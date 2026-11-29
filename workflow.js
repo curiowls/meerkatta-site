@@ -38,16 +38,20 @@ export const workflows = {
   'mac-capture': {
     label: 'Mac · Inspiration', title: 'Catch the side thought without changing direction.',
     scene: 'A useful idea arrives while you’re working on something else. Give it a home and return to your focus.',
-    steps: ['Open capture in MeerKatta.', 'Say the idea and why it matters without trying to finish it.', 'Save it in your Library, then return to the work in front of you.'],
+    steps: ['Click outside any text field and press your Mac dictation hotkey.', 'Say the idea and why it matters without trying to finish it.', 'Save it from the floating Capture widget into your Library, then return to your work.'],
     prompt: 'An idea for later… This connects to… The next thing to explore is…',
     habit: 'Review your saved thoughts at the end of one work session.',
+    ctaHref: '/use-cases/ai-dictation-for-mac/#two-modes',
+    ctaLabel: 'See Mac Capture mode',
   },
   'mac-focus': {
     label: 'Mac · Productive focus', title: 'Start the draft before editing the sentence.',
     scene: 'A blank email, document, or AI prompt is waiting. You can explain the intent before you can phrase it.',
-    steps: ['Focus the destination text field after completing MeerKatta’s permissions setup.', 'Use your configured shortcut and speak the goal, context, and constraints.', 'Review the inserted draft for meaning and details before sending or running it.'],
+    steps: ['Focus the destination text field after granting Microphone and Accessibility permissions.', 'Hold your configured hotkey (fn by default) and speak the goal, context, and constraints.', 'Release to insert the cleaned draft, then review names and details before sending.'],
     prompt: 'What I’m trying to achieve is… The important context is… Please keep…',
     habit: 'Pick one daily writing task and begin with a spoken draft.',
+    ctaHref: '/use-cases/ai-dictation-for-mac/#setup',
+    ctaLabel: 'Set up Mac dictation',
   },
 };
 

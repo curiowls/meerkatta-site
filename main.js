@@ -307,3 +307,84 @@ document.querySelectorAll('[data-page-nav]').forEach(pageNav => {
   window.addEventListener('touchstart', releaseClickLock, { passive: true });
   window.addEventListener('resize', () => updatePageNav(true));
 });
+
+// Interactive Mac fn-key dictation motion demo ([data-mac-hotkey-demo]).
+document.querySelectorAll('[data-mac-hotkey-demo]').forEach(demo => {
+  const stepButtons = Array.from(demo.querySelectorAll('[data-demo-step]'));
+  const replayButtons = Array.from(demo.querySelectorAll('[data-demo-replay]'));
+  const keyState = demo.querySelector('[data-demo-key-state]');
+  const spokenLabel = demo.querySelector('[data-demo-spoken-label]');
+  const cursorNote = demo.querySelector('[data-demo-cursor-note]');
+  const pillText = demo.querySelector('[data-demo-pill-text]');
+
+  let timers = [];
+  let hasPlayedOnView = false;
+
+  const clearTimers = () => {
+    timers.forEach(id => clearTimeout(id));
+    timers = [];
+  };
+
+  const prefersReducedMotion = () =>
+    typeof window.matchMedia === 'function'
+    && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const setPhase = phase => {
+    demo.dataset.macDemoPhase = phase;
+    stepButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.demoStep === phase));
+    });
+    if (keyState?.dataset?.[phase] !== undefined) keyState.textContent = keyState.dataset[phase];
+    if (spokenLabel?.dataset?.[phase] !== undefined) spokenLabel.textContent = spokenLabel.dataset[phase];
+    if (cursorNote?.dataset?.[phase] !== undefined) cursorNote.textContent = cursorNote.dataset[phase];
+    if (pillText?.dataset?.[phase] !== undefined) pillText.textContent = pillText.dataset[phase];
+  };
+
+  const playSequence = () => {
+    clearTimers();
+    if (prefersReducedMotion()) {
+      setPhase('done');
+      return;
+    }
+    setPhase('listening');
+    timers.push(setTimeout(() => setPhase('polishing'), 3300));
+    timers.push(setTimeout(() => setPhase('done'), 4750));
+  };
+
+  stepButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      clearTimers();
+      setPhase(button.dataset.demoStep || 'done');
+    });
+  });
+
+  replayButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      hasPlayedOnView = true;
+      playSequence();
+    });
+  });
+
+  if (typeof IntersectionObserver === 'function') {
+    const observer = new IntersectionObserver(entries => {
+      const entry = entries[0];
+      if (!entry) return;
+      if (entry.isIntersecting && !hasPlayedOnView && !document.hidden) {
+        hasPlayedOnView = true;
+        playSequence();
+      } else if (!entry.isIntersecting) {
+        clearTimers();
+      }
+    }, { threshold: 0.35 });
+    observer.observe(demo);
+  }
+
+  if (typeof document.addEventListener === 'function') {
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        clearTimers();
+        setPhase('done');
+      }
+    });
+  }
+});

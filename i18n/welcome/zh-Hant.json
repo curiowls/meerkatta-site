@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "title": "開始使用 MeerKatta — Mac、iPhone、iPad 與 Apple Watch",
+    "description": "幾分鐘內在 Mac、iPhone、iPad 或 Apple Watch 上完成 MeerKatta 設定：記下第一個想法、選擇託管 AI 或自有 API 金鑰，並把快速記錄放到順手的位置。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbCurrent": "開始使用",
+    "ogAlt": "在 Mac、iPhone、iPad 和 Apple Watch 上開始使用 MeerKatta。"
+  },
+  "payment": {
+    "eyebrow": "付款完成",
+    "title": "歡迎使用 MeerKatta。",
+    "lead": "正在為你準備授權。開啟 MeerKatta 完成方案啟用，接著依照下方裝置說明完成第一次記錄。",
+    "openApp": "開啟 MeerKatta",
+    "notePrefix": "如果購買時已在 App 中登入，方案通常會自動同步。若一分鐘後仍未顯示，請在 MeerKatta 中打開**帳戶與方案**並重新整理權限。你也可以直接輸入收據郵件中的授權金鑰，或聯絡 ",
+    "noteSuffix": "。"
+  },
+  "hero": {
+    "eyebrow": "開始使用",
+    "title": "兩分鐘，留下第一個想法。",
+    "lead": "先在手邊的裝置裝好 MeerKatta，不必急著調整設定，直接說出一個真實的念頭；之後再把快速記錄放到最順手的位置。",
+    "macCta": "下載 Mac 版",
+    "iosCta": "取得 iPhone、iPad 與 Apple Watch 版",
+    "trialNote": "Mac 版免費試用 7 天，無須信用卡。iPhone、iPad 與 Apple Watch 版請至 [App Store](appStore) 下載。"
+  },
+  "pageNav": {
+    "ariaLabel": "本頁導覽",
+    "label": "本頁目錄",
+    "items": [
+      { "id": "devices", "label": "依裝置上手" },
+      { "id": "ai-setup", "label": "AI 設定" },
+      { "id": "quick-access", "label": "快速存取" },
+      { "id": "voice", "label": "個人語氣" },
+      { "id": "troubleshooting", "label": "疑難排解" }
+    ]
+  },
+  "devices": {
+    "eyebrow": "第一步 · 選擇你的裝置",
+    "title": "先在手邊的裝置上，說出一個真實念頭。",
+    "lead": "建議先在 App 內完成一次記錄，把必要權限一次搞定。快速鍵、鎖定畫面小工具與語氣偏好，等第一次順手後再設定更輕鬆。",
+    "cards": [
+      {
+        "id": "mac",
+        "tag": "macOS",
+        "title": "在 Mac 上",
+        "steps": [
+          "開啟下載的 DMG，將 MeerKatta 拖進**應用程式**，並依提示允許**麥克風**與**輔助使用**權限（隨時可在**權限與控制**中調整）。",
+          "把游標點進任何郵件、訊息、文件或提示詞欄位；如果在文字欄外喚起，則會開啟快速記錄浮窗。",
+          "按住 `fn`（或連按兩次 `fn` 開啟免手持模式），自然說完後放開。MeerKatta 會整理好文字並直接插入游標處，或存進你的**記錄**。"
+        ],
+        "linkText": "Mac 聽寫完整指南",
+        "linkHref": "/use-cases/ai-dictation-for-mac/",
+        "englishOnly": true
+      },
+      {
+        "id": "ios",
+        "tag": "iOS",
+        "title": "在 iPhone 或 iPad 上",
+        "steps": [
+          "從 [App Store](appStore) 安裝並開啟 MeerKatta，依提示允許**麥克風**權限。",
+          "在 App 內點一下錄音，說出一個還沒成形的念頭或回覆，停止後即可在**記錄**中檢視整理好的文字。",
+          "想在訊息、郵件或備忘錄裡直接語音輸入，只需在系統設定加入 **MeerKatta 鍵盤**並開啟**允許完整取用**（步驟見下方）。"
+        ],
+        "linkText": "iPhone 與 iPad 完整指南",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/",
+        "englishOnly": true
+      },
+      {
+        "id": "watch",
+        "tag": "watchOS",
+        "title": "在 Apple Watch 上",
+        "steps": [
+          "先在已配對的 iPhone 上完成安裝與初始設定，手錶端 MeerKatta 會自動安裝。",
+          "將 **MeerKatta 複雜功能**加到常用錶面，即使沒帶手機也能抬手一鍵記錄。",
+          "點一下錄音、說出想法，停止後看到 **Safe on your Watch** 即已妥善留在錶上。隨時可在手錶回放；重新連上手機後，整理好的文字就會出現在 iPhone 的**記錄**中。"
+        ],
+        "linkText": "Apple Watch 完整指南",
+        "linkHref": "/use-cases/voice-notes-apple-watch/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "aiSetup": {
+    "eyebrow": "第二步 · AI 處理方式",
+    "title": "開箱即用託管 AI，或接上你自己的引擎。",
+    "lead": "每一種方案都享有同樣流暢的聽寫與記錄體驗。你可以交給 MeerKatta 託管，也可以直接連接自己的 API 金鑰、離線本機模型或開發者 CLI。",
+    "options": [
+      {
+        "tag": "免設定",
+        "title": "託管 AI（按月或按年訂閱）",
+        "body": "登入就能開始使用，不必設定任何 API 金鑰或模型。語音轉寫與文字潤飾自動完成，雲端零資料留存。"
+      },
+      {
+        "tag": "買斷版 · BYOK",
+        "title": "MeerKatta + Your AI",
+        "body": "打開**服務供應商與密鑰**，即可連接自己的 OpenAI、Anthropic 或 Gemini API 金鑰，使用裝置端離線轉寫（**Apple Speech** 或 Mac 上的**裝置端 Whisper**），或在 Mac 上透過 **Claude Code** / **Codex CLI** 整理文字。"
+      }
+    ],
+    "links": [
+      {
+        "text": "自有 API 金鑰（BYOK）設定指南",
+        "href": "/journal/dictation-with-your-own-api-key/",
+        "englishOnly": true
+      },
+      {
+        "text": "在 Mac 上用 Claude Code 與 Codex CLI 潤飾",
+        "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/",
+        "englishOnly": true
+      }
+    ],
+    "imageAlt": "Mac 版 MeerKatta 服務供應商與密鑰畫面，顯示離線轉寫、雲端 API 金鑰以及 Claude Code 與 Codex CLI 潤飾選項。",
+    "imageCaption": "**Mac 版服務供應商與密鑰**（畫面示意為英文）：在同一個地方切換託管 AI、自有 API 金鑰、離線 Whisper 或本機 CLI 潤飾。"
+  },
+  "quickAccess": {
+    "eyebrow": "第三步 · 快速存取",
+    "title": "讓記下想法比忘記它更容易。",
+    "lead": "在 App 內完成第一次記錄後，把 MeerKatta 放到最順手的位置：鎖定畫面小工具、手錶錶面，或是系統鍵盤。",
+    "cards": [
+      {
+        "frame": "phone",
+        "image": "/assets/use-cases/iphone-lockscreen-activity.webp",
+        "imageWidth": 600,
+        "imageHeight": 1304,
+        "imageAlt": "iPhone 鎖定畫面上顯示 MeerKatta 快速記錄小工具與即時動態錄音列。",
+        "title": "iPhone 鎖定畫面小工具",
+        "steps": [
+          "長按鎖定畫面，點一下**自訂**，再選擇**鎖定畫面**。",
+          "點一下時間下方的小工具列，選擇 **MeerKatta**。",
+          "點一下**完成**。之後輕點即可直達錄音（iOS 會在開啟 App 前要求解鎖）。"
+        ],
+        "linkText": "Apple 官方鎖定畫面小工具指南",
+        "linkHref": "https://support.apple.com/zh-tw/118610",
+        "external": true,
+        "englishOnly": false
+      },
+      {
+        "frame": "watch",
+        "image": "/assets/use-cases/watch-complication.webp",
+        "imageWidth": 374,
+        "imageHeight": 446,
+        "imageAlt": "Apple Watch 錶面上顯示的 MeerKatta 複雜功能，輕點即可開始語音記錄。",
+        "title": "Apple Watch 錶面複雜功能",
+        "steps": [
+          "長按目前錶面，接著點一下**編輯**。",
+          "向左滑動到**複雜功能**，點選順手的角落或欄位。",
+          "捲動找到 **MeerKatta** 並選取，按下**數位錶冠**儲存。"
+        ],
+        "linkText": "手錶設定與離線同步說明",
+        "linkHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "external": false,
+        "englishOnly": true
+      },
+      {
+        "frame": "tablet",
+        "image": "/assets/use-cases/ipad-keyboard.webp",
+        "imageWidth": 900,
+        "imageHeight": 1200,
+        "imageAlt": "在 iPad 應用程式中啟用 MeerKatta 語音鍵盤直接聽寫。",
+        "title": "iPhone 與 iPad 語音鍵盤",
+        "steps": [
+          "開啟**設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤⋯**，選擇 **MeerKatta**。",
+          "在鍵盤清單中點開 **MeerKatta**，開啟**允許完整取用**。",
+          "在任何 App 中輕點或長按**地球**鍵切換到 MeerKatta，再點麥克風開始口述。"
+        ],
+        "linkText": "鍵盤設定與隱私說明",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "external": false,
+        "englishOnly": true
+      }
+    ]
+  },
+  "voice": {
+    "eyebrow": "第四步 · 使用一天之後",
+    "title": "讓文字更像你，再回頭看看留下的想法。",
+    "lead": "第一次開口前不需要調整設定。用上一兩天後，做這兩件小事，MeerKatta 會明顯更合手。",
+    "bannerAlt": "戴眼鏡的 MeerKatta 狐獴看著筆記本與對話泡泡的插畫。",
+    "cards": [
+      {
+        "tag": "個人化",
+        "title": "教 MeerKatta 認識你的詞彙與語氣",
+        "body": "在 MeerKatta 中打開**聲音與表達**，選擇輕度、均衡或深度潤飾風格，貼上一小段你平常寫的文字，並加入最多 200 個**特殊詞彙**（人名、縮寫與團隊術語）。也可以設定**保留詞彙**與**通常移除的短語**，讓整理後的文字仍然像你的語氣。",
+        "linkText": "自訂詞彙與語氣指南",
+        "linkHref": "/use-cases/custom-vocabulary/",
+        "englishOnly": true
+      },
+      {
+        "tag": "日常習慣",
+        "title": "挑一個固定時刻回到「記錄」",
+        "body": "已經知道文字要放哪裡（郵件、訊息或 AI 提示詞）時，直接聽寫最俐落；念頭還沒決定歸處時，先用記錄留住它。挑一個原本就有的日常節點——像是回到座位或散步結束——翻看一則儲存的記錄，把它推進成下一步行動。",
+        "linkText": "閱讀：回到你留下的想法",
+        "linkHref": "/journal/return-to-what-you-capture/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "troubleshooting": {
+    "eyebrow": "疑難排解",
+    "title": "常見小狀況，快速排除。",
+    "lead": "第一天遇到的大多數問題，通常只差一個權限或方案重新整理步驟。如果還是卡關，歡迎直接寄信給我們。",
+    "items": [
+      {
+        "question": "付款後授權沒有馬上出現",
+        "answer": "如果購買時已在 App 中登入，請稍候約一分鐘，接著在 Mac 上打開**帳戶與方案**（或在 iPhone/iPad 上打開 **Plan & Access**）重新整理權限。你也可以手動貼上收據郵件中的授權金鑰。若仍未生效，請用結帳時的電子郵件聯絡 hello@meerkatta.com。"
+      },
+      {
+        "question": "在 Mac 上聽寫完只複製到剪貼簿，沒有自動貼上",
+        "answer": "這通常表示 MeerKatta 尚未取得**輔助使用**權限，或目前聚焦的 App 沒有提供標準文字欄位。整理好的文字已經在剪貼簿中，按 `⌘V` 就能立刻貼上。若要開啟自動插入，請在 MeerKatta 中打開**權限與控制**，確認 macOS **系統設定**裡已開啟**輔助使用**權限。"
+      },
+      {
+        "question": "iPhone 或 iPad 鍵盤無法開始語音輸入",
+        "answer": "請檢查兩項設定：第一，在 iOS 設定中確認已為 MeerKatta 開啟**麥克風**權限；第二，打開**設定 → 一般 → 鍵盤 → 鍵盤 → MeerKatta**，確認**允許完整取用**已經開啟，鍵盤才能順利連接 MeerKatta 的語音處理流程。"
+      },
+      {
+        "question": "沒有註冊帳戶，要怎麼回復 Apple 購買項目？",
+        "answer": "請確認你的 iPhone 或 iPad 登入的是當初購買所使用的同一個 Apple 帳號。開啟 MeerKatta，前往 **Plan & Access**，在 **Manage access** 下選擇 **Restore Purchases**。請注意，回復購買只會回復你的方案，不會復原已刪除的記錄內容。"
+      }
+    ],
+    "supportTitle": "還需要協助嗎？",
+    "supportBody": "寄信告訴我們你使用的裝置與遇到的狀況即可，不需要附上私密筆記內容。聯絡我們無須帳戶，也不需要付費方案。",
+    "supportEmailCta": "寄信給 hello@meerkatta.com",
+    "supportHelpCta": "瀏覽協助與常見問題"
+  }
+}

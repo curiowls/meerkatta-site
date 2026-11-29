@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "title": "Primeiros passos no MeerKatta — Mac, iPhone, iPad e Apple Watch",
+    "description": "Configure o MeerKatta em poucos minutos no Mac, iPhone, iPad ou Apple Watch: faça sua primeira captura, escolha entre IA gerenciada ou sua própria chave de API e adicione acessos rápidos.",
+    "breadcrumbHome": "Início",
+    "breadcrumbCurrent": "Primeiros passos",
+    "ogAlt": "Primeiros passos no MeerKatta no Mac, iPhone, iPad e Apple Watch."
+  },
+  "payment": {
+    "eyebrow": "Pagamento concluído",
+    "title": "Boas-vindas ao MeerKatta.",
+    "lead": "Sua licença está sendo preparada. Abra o MeerKatta para concluir a ativação do seu plano e escolha seu dispositivo abaixo para fazer a primeira captura.",
+    "openApp": "Abrir MeerKatta",
+    "notePrefix": "Se você finalizou a compra com a conta conectada, o plano deve aparecer automaticamente. Se ainda não aparecer após um minuto, abra **Account & Plan** no MeerKatta e atualize seu acesso. Você também pode inserir manualmente a chave de licença enviada no e-mail do recibo ou falar com a gente em ",
+    "noteSuffix": "."
+  },
+  "hero": {
+    "eyebrow": "Primeiros passos",
+    "title": "Sua primeira captura em dois minutos.",
+    "lead": "Instale o MeerKatta no dispositivo que está na sua frente, fale uma ideia real antes de mexer em ajustes e depois deixe o acesso rápido onde sua mão já vai.",
+    "macCta": "Baixar para Mac",
+    "iosCta": "Para iPhone, iPad e Apple Watch",
+    "trialNote": "O Mac inclui 7 dias grátis sem precisar de cartão. Para iPhone, iPad e Apple Watch, baixe direto na [App Store](appStore)."
+  },
+  "pageNav": {
+    "ariaLabel": "Nesta página",
+    "label": "Nesta página",
+    "items": [
+      { "id": "devices", "label": "Seu dispositivo" },
+      { "id": "ai-setup", "label": "Configuração de IA" },
+      { "id": "quick-access", "label": "Acesso rápido" },
+      { "id": "voice", "label": "Sua voz" },
+      { "id": "troubleshooting", "label": "Solução de problemas" }
+    ]
+  },
+  "devices": {
+    "eyebrow": "Passo 1 · Escolha seu dispositivo",
+    "title": "Comece com uma ideia real, de onde você já está.",
+    "lead": "Faça primeiro uma captura rápida dentro do app para deixar as permissões resolvidas. Atalhos, widgets e ajustes de estilo entram naturalmente depois dessa primeira tentativa.",
+    "cards": [
+      {
+        "id": "mac",
+        "tag": "macOS",
+        "title": "No Mac",
+        "steps": [
+          "Abra o arquivo DMG baixado, arraste o MeerKatta para **Aplicativos** e permita **Microfone** e **Acessibilidade** quando solicitado (você pode ajustar a qualquer momento em **Permissions & Control**).",
+          "Clique dentro de um e-mail, chat, documento ou prompt — ou fora de qualquer campo de texto para abrir uma captura rápida.",
+          "Segure `fn` (ou toque duas vezes em `fn` no modo mãos livres), fale naturalmente e solte. O MeerKatta organiza o texto e insere no cursor ou salva na sua Biblioteca."
+        ],
+        "linkText": "Guia completo de ditado no Mac",
+        "linkHref": "/use-cases/ai-dictation-for-mac/",
+        "englishOnly": true
+      },
+      {
+        "id": "ios",
+        "tag": "iOS",
+        "title": "No iPhone ou iPad",
+        "steps": [
+          "Instale o MeerKatta pela [App Store](appStore), abra o app e permita o acesso ao **Microfone**.",
+          "Toque em gravar dentro do app, fale um rascunho de ideia ou resposta e pare para revisar o texto limpo na sua Biblioteca.",
+          "Para ditar diretamente no Mensagens, Mail ou Notas, adicione o **teclado MeerKatta** nos Ajustes e ative **Permitir Acesso Total** (passos abaixo)."
+        ],
+        "linkText": "Guia completo para iPhone e iPad",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/",
+        "englishOnly": true
+      },
+      {
+        "id": "watch",
+        "tag": "watchOS",
+        "title": "No Apple Watch",
+        "steps": [
+          "Conclua primeiro a configuração no iPhone emparelhado para que o app do MeerKatta seja instalado automaticamente no relógio.",
+          "Adicione a **complicação do MeerKatta** ao seu mostrador para capturar ideias com um toque, mesmo longe do telefone.",
+          "Toque em gravar, fale sua ideia e pare até aparecer **Safe on your Watch**. Ouça no pulso quando quiser; assim que sincronizar, o texto organizado aparece na Biblioteca do iPhone."
+        ],
+        "linkText": "Guia completo para Apple Watch",
+        "linkHref": "/use-cases/voice-notes-apple-watch/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "aiSetup": {
+    "eyebrow": "Passo 2 · Processamento",
+    "title": "Use a IA gerenciada pronta para uso ou conecte a sua.",
+    "lead": "Todos os planos entregam o mesmo fluxo tranquilo de ditado e captura. Você escolhe se o MeerKatta cuida da IA ou se prefere usar suas próprias chaves, modelos offline ou CLI de desenvolvimento.",
+    "options": [
+      {
+        "tag": "Pronto para usar",
+        "title": "IA gerenciada (Mensal ou Anual)",
+        "body": "Funciona assim que você entra na conta, sem chaves de API nem escolha de modelos. A transcrição e a revisão rodam automaticamente, sem retenção de dados na nuvem."
+      },
+      {
+        "tag": "Lifetime · BYOK",
+        "title": "MeerKatta + Your AI",
+        "body": "Abra **Providers & Keys** para conectar suas chaves de API da OpenAI, Anthropic ou Gemini, transcrever offline no aparelho (**Apple Speech** ou **Local Whisper** no Mac) ou fazer a limpeza no Mac via **Claude Code** ou **Codex CLI**."
+      }
+    ],
+    "links": [
+      {
+        "text": "Guia para usar sua própria chave de API (BYOK)",
+        "href": "/journal/dictation-with-your-own-api-key/",
+        "englishOnly": true
+      },
+      {
+        "text": "Limpeza no Mac com Claude Code e Codex CLI",
+        "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/",
+        "englishOnly": true
+      }
+    ],
+    "imageAlt": "Janela Providers & Keys do MeerKatta no Mac mostrando transcrição offline, provedores por chave de API e opções de limpeza com Claude Code ou Codex CLI.",
+    "imageCaption": "**Providers & Keys no Mac** (interface em inglês): alterne entre IA gerenciada, suas chaves de API, Whisper offline ou limpeza local por CLI no mesmo lugar."
+  },
+  "quickAccess": {
+    "eyebrow": "Passo 3 · Acesso rápido",
+    "title": "Deixe mais fácil capturar a ideia do que perdê-la.",
+    "lead": "Quando a primeira captura dentro do app estiver funcionando, coloque o MeerKatta onde sua mão já vai — na Tela Bloqueada, no mostrador do Watch ou no teclado.",
+    "cards": [
+      {
+        "frame": "phone",
+        "image": "/assets/use-cases/iphone-lockscreen-activity.webp",
+        "imageWidth": 600,
+        "imageHeight": 1304,
+        "imageAlt": "Tela Bloqueada do iPhone exibindo o widget de captura rápida do MeerKatta e a Atividade ao Vivo gravando.",
+        "title": "Widget na Tela Bloqueada",
+        "steps": [
+          "Mantenha pressionada a Tela Bloqueada, toque em **Personalizar** e depois em **Tela Bloqueada**.",
+          "Toque na fileira de widgets abaixo do relógio e escolha **MeerKatta**.",
+          "Toque em **OK** ou **Concluído**. Um toque leva direto à gravação (o iOS pede para desbloquear antes de abrir o app)."
+        ],
+        "linkText": "Guia da Apple para widgets na Tela Bloqueada",
+        "linkHref": "https://support.apple.com/pt-br/118610",
+        "external": true,
+        "englishOnly": false
+      },
+      {
+        "frame": "watch",
+        "image": "/assets/use-cases/watch-complication.webp",
+        "imageWidth": 374,
+        "imageHeight": 446,
+        "imageAlt": "Mostrador do Apple Watch com a complicação do MeerKatta para notas de voz com um toque.",
+        "title": "Complicação no Apple Watch",
+        "steps": [
+          "Mantenha pressionado o mostrador atual e toque em **Editar**.",
+          "Deslize para a esquerda até **Complicações** e toque no canto ou espaço que preferir.",
+          "Role até **MeerKatta**, escolha a complicação e aperte a **Digital Crown** para salvar."
+        ],
+        "linkText": "Configuração do Watch e envio offline",
+        "linkHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "external": false,
+        "englishOnly": true
+      },
+      {
+        "frame": "tablet",
+        "image": "/assets/use-cases/ipad-keyboard.webp",
+        "imageWidth": 900,
+        "imageHeight": 1200,
+        "imageAlt": "Teclado de voz do MeerKatta ativo em um app no iPad para ditar diretamente.",
+        "title": "Teclado de voz no iPhone e iPad",
+        "steps": [
+          "Abra **Ajustes → Geral → Teclado → Teclados → Adicionar Novo Teclado…** e escolha **MeerKatta**.",
+          "Toque em **MeerKatta** na lista de teclados e ative **Permitir Acesso Total**.",
+          "Em qualquer app, toque ou segure a tecla do **Globo** para mudar para o MeerKatta e toque no microfone para ditar."
+        ],
+        "linkText": "Configuração do teclado e privacidade",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "external": false,
+        "englishOnly": true
+      }
+    ]
+  },
+  "voice": {
+    "eyebrow": "Passo 4 · Depois do primeiro dia",
+    "title": "Deixe o texto com a sua cara e volte ao que você guardou.",
+    "lead": "Você não precisa ajustar nada antes da primeira captura. Depois de um ou dois dias, dois pequenos hábitos deixam o MeerKatta bem mais afiado.",
+    "bannerAlt": "Ilustração do suricato do MeerKatta de óculos olhando um caderno ao lado de um balão de fala.",
+    "cards": [
+      {
+        "tag": "Personalização",
+        "title": "Ensine suas palavras e seu estilo",
+        "body": "Abra **Voice** no MeerKatta para escolher revisão leve, equilibrada ou mais intensa, colar um trecho curto da sua escrita e adicionar até 200 **Special Words** (nomes, siglas e termos do seu trabalho). Você também pode definir **Words to Keep** e **Phrases to Usually Remove** para o texto continuar soando como você.",
+        "linkText": "Guia de vocabulário personalizado e tom",
+        "linkHref": "/use-cases/custom-vocabulary/",
+        "englishOnly": true
+      },
+      {
+        "tag": "Hábito diário",
+        "title": "Escolha um momento para revisitar a Biblioteca",
+        "body": "O ditado brilha quando o destino já está claro — um e-mail, mensagem ou prompt de IA. A captura brilha quando a ideia surge antes da hora. Escolha um gatilho natural — ao voltar para a mesa ou terminar uma caminhada — para transformar uma nota salva na Biblioteca em um próximo passo.",
+        "linkText": "Ler: Volte ao que você captura",
+        "linkHref": "/journal/return-to-what-you-capture/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "troubleshooting": {
+    "eyebrow": "Solução de problemas",
+    "title": "Contratempos comuns, soluções rápidas.",
+    "lead": "Quase todos os tropeços do primeiro dia se resolvem com uma permissão ou atualizando a licença. Se algo ainda atrapalhar, escreva direto para a gente.",
+    "items": [
+      {
+        "question": "Minha licença não apareceu após o pagamento",
+        "answer": "Se você comprou com a conta conectada, aguarde cerca de um minuto, abra **Account & Plan** no Mac (ou **Plan & Access** no iPhone/iPad) e atualize seu acesso. Você também pode digitar manualmente a chave de licença enviada no e-mail do recibo. Ainda sem aparecer? Envie um e-mail para hello@meerkatta.com usando o endereço da compra."
+      },
+      {
+        "question": "No Mac o ditado copiou o texto em vez de colar",
+        "answer": "Isso acontece quando o MeerKatta ainda precisa da permissão de **Acessibilidade** ou o app ativo não expõe um campo de texto padrão. Seu texto organizado já está na área de transferência — aperte `⌘V` para colar na hora. Para ativar a inserção automática, abra **Permissions & Control** no MeerKatta e confirme que **Acessibilidade** está ativada nos **Ajustes do Sistema** do macOS."
+      },
+      {
+        "question": "O teclado no iPhone ou iPad não começa a ditar",
+        "answer": "Confira dois ajustes: primeiro, confirme se o acesso ao **Microfone** está ativado para o MeerKatta nos Ajustes do iOS; segundo, abra **Ajustes → Geral → Teclado → Teclados → MeerKatta** e verifique se **Permitir Acesso Total** está ligado para que o teclado alcance o processamento de voz do MeerKatta."
+      },
+      {
+        "question": "Como restauro uma compra da Apple sem ter conta?",
+        "answer": "Confirme se o iPhone ou iPad está conectado à mesma Conta Apple usada na compra. Abra o MeerKatta, vá em **Plan & Access** e toque em **Restore Purchases** em **Manage access**. Restaurar a compra recupera seu plano, não notas excluídas da Biblioteca."
+      }
+    ],
+    "supportTitle": "Ainda precisa de ajuda?",
+    "supportBody": "Escreva contando qual dispositivo você usa e o que aconteceu — não precisa enviar o conteúdo privado das suas notas. Não é preciso ter conta nem plano pago para falar com a gente.",
+    "supportEmailCta": "Enviar e-mail para hello@meerkatta.com",
+    "supportHelpCta": "Ver Ajuda e perguntas frequentes"
+  }
+}

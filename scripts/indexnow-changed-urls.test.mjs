@@ -92,3 +92,10 @@ test('homepage renderer and locale home catalog changes select affected homepage
   assert.deepEqual(collectChangedUrls(['i18n/home.mjs'], snapshot, snapshot), [`${origin}/`, `${origin}/fr/`, `${origin}/ja/`])
   assert.deepEqual(collectChangedUrls(['i18n/home/en.json'], snapshot, snapshot), [`${origin}/`])
 })
+
+test('welcome renderer and locale welcome catalog changes select affected welcome pages', async () => {
+  const snapshot = await fixture()
+  assert.deepEqual(collectChangedUrls(['i18n/welcome.mjs'], snapshot, snapshot), [`${origin}/fr/welcome/`, `${origin}/ja/welcome/`, `${origin}/welcome/`])
+  assert.deepEqual(collectChangedUrls(['i18n/welcome/en.json'], snapshot, snapshot), [`${origin}/welcome/`])
+  assert.deepEqual(collectChangedUrls(['i18n/welcome/ja.json'], snapshot, snapshot), [`${origin}/ja/welcome/`])
+})

@@ -91,6 +91,21 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (home) urls.add(home)
       }
     }
+    if (path === 'i18n/welcome.mjs') {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const welcome = routes.get('welcome')
+          if (welcome) urls.add(welcome)
+        }
+      }
+    }
+    const welcomeCatalog = path.match(/^i18n\/welcome\/([^/]+)\.json$/)
+    if (welcomeCatalog) {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const welcome = snapshot.localized.get(welcomeCatalog[1])?.get('welcome')
+        if (welcome) urls.add(welcome)
+      }
+    }
     const catalog = path.match(/^i18n\/locales\/([^/]+)\.json$/)
     if (!catalog) continue
     const code = catalog[1]

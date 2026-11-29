@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "title": "Erste Schritte mit MeerKatta — Mac, iPhone, iPad & Apple Watch",
+    "description": "Richte MeerKatta in wenigen Minuten auf Mac, iPhone, iPad oder Apple Watch ein: erste Aufnahme, verwaltete KI oder eigener API-Schlüssel sowie Schnellzugriffe.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbCurrent": "Erste Schritte",
+    "ogAlt": "Erste Schritte mit MeerKatta auf Mac, iPhone, iPad und Apple Watch."
+  },
+  "payment": {
+    "eyebrow": "Zahlung abgeschlossen",
+    "title": "Willkommen bei MeerKatta.",
+    "lead": "Deine Lizenz wird vorbereitet. Öffne MeerKatta, um deinen Tarif zu aktivieren, und wähle dann unten dein Gerät für die erste Aufnahme.",
+    "openApp": "MeerKatta öffnen",
+    "notePrefix": "Wenn du beim Kauf in der App angemeldet warst, sollte dein Tarif automatisch erscheinen. Falls er nach einer Minute noch nicht sichtbar ist, öffne in MeerKatta **Konto & Plan** und aktualisiere deinen Zugriff. Du kannst auch den Lizenzschlüssel aus deiner Bestätigungs-E-Mail eingeben oder uns schreiben an ",
+    "noteSuffix": "."
+  },
+  "hero": {
+    "eyebrow": "Erste Schritte",
+    "title": "Deine erste Aufnahme in zwei Minuten.",
+    "lead": "Installiere MeerKatta auf dem Gerät vor dir, sprich zuerst einen echten Gedanken ein – noch ohne an Einstellungen zu feilen – und lege dir anschließend Schnellzugriffe griffbereit.",
+    "macCta": "Für Mac laden",
+    "iosCta": "Für iPhone, iPad & Apple Watch",
+    "trialNote": "Auf dem Mac sind 7 Tage kostenlos ohne Kreditkarte enthalten. Die App für iPhone, iPad und Apple Watch lädst du im [App Store](appStore)."
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      { "id": "devices", "label": "Dein Gerät" },
+      { "id": "ai-setup", "label": "KI-Einrichtung" },
+      { "id": "quick-access", "label": "Schnellzugriff" },
+      { "id": "voice", "label": "Deine Stimme" },
+      { "id": "troubleshooting", "label": "Hilfe bei Problemen" }
+    ]
+  },
+  "devices": {
+    "eyebrow": "Schritt 1 · Gerät wählen",
+    "title": "Starte mit einem echten Gedanken, direkt auf deinem Gerät.",
+    "lead": "Mach zuerst eine kurze Aufnahme direkt in der App, damit alle Berechtigungen erledigt sind. Kurzbefehle, Widgets und dein Schreibstil ergeben sich danach ganz von selbst.",
+    "cards": [
+      {
+        "id": "mac",
+        "tag": "macOS",
+        "title": "Auf dem Mac",
+        "steps": [
+          "Öffne die geladene DMG-Datei, ziehe MeerKatta in **Programme** und erlaube **Mikrofon** sowie **Bedienungshilfen**, wenn danach gefragt wird (jederzeit anpassbar unter **Berechtigungen & Steuerung**).",
+          "Klicke in eine E-Mail, einen Chat, ein Dokument oder ein Prompt-Feld – oder außerhalb eines Textfelds, wenn du eine schnelle Notiz im Aufnahmemodus festhalten möchtest.",
+          "Halte `fn` gedrückt (oder tippe `fn` zweimal für freihändiges Sprechen), sprich natürlich und lass los. MeerKatta glättet den Text und fügt ihn direkt am Cursor ein oder speichert ihn in deiner **Bibliothek**."
+        ],
+        "linkText": "Ausführliche Mac-Diktier-Anleitung",
+        "linkHref": "/use-cases/ai-dictation-for-mac/",
+        "englishOnly": true
+      },
+      {
+        "id": "ios",
+        "tag": "iOS",
+        "title": "Auf iPhone oder iPad",
+        "steps": [
+          "Installiere MeerKatta aus dem [App Store](appStore), öffne die App und erlaube den Zugriff auf das **Mikrofon**.",
+          "Tippe in der App auf Aufnahme, sprich einen ersten Gedanken oder eine Antwort und stoppe, um den bereinigten Text in deiner **Bibliothek** zu prüfen.",
+          "Um in Nachrichten, Mail oder Notizen direkt zu diktieren, füge die **MeerKatta-Tastatur** in den Einstellungen hinzu und aktiviere **Vollen Zugriff erlauben** (Schritte unten)."
+        ],
+        "linkText": "Ausführliche Anleitung für iPhone & iPad",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/",
+        "englishOnly": true
+      },
+      {
+        "id": "watch",
+        "tag": "watchOS",
+        "title": "Auf der Apple Watch",
+        "steps": [
+          "Schließe zuerst die Einrichtung auf deinem gekoppelten iPhone ab, damit sich MeerKatta automatisch auf der Watch installiert.",
+          "Füge die **MeerKatta-Komplikation** zu deinem Zifferblatt hinzu, um Gedanken auch ohne iPhone mit einem Tipp festzuhalten.",
+          "Tippe auf Aufnahme, sprich deinen Gedanken und stoppe, bis **Safe on your Watch** erscheint. Du kannst ihn jederzeit am Handgelenk abspielen; nach dem Abgleich liegt der bereinigte Text in deiner iPhone-**Bibliothek**."
+        ],
+        "linkText": "Ausführliche Apple-Watch-Anleitung",
+        "linkHref": "/use-cases/voice-notes-apple-watch/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "aiSetup": {
+    "eyebrow": "Schritt 2 · Verarbeitung",
+    "title": "Direkt mit verwalteter KI starten – oder deine eigene verbinden.",
+    "lead": "Jeder Tarif nutzt denselben ruhigen Ablauf für Diktat und Aufnahme. Du entscheidest, ob MeerKatta die KI übernimmt oder ob du eigene Schlüssel, Offline-Modelle oder deine Entwickler-CLI anbindest.",
+    "options": [
+      {
+        "tag": "Ohne Einrichtung",
+        "title": "Verwaltete KI (Monatlich oder Jährlich)",
+        "body": "Sofort nach der Anmeldung startklar – ohne API-Schlüssel oder Modellwahl. Transkription und Textüberarbeitung laufen automatisch, ohne Speicherung in der Cloud."
+      },
+      {
+        "tag": "Lifetime · BYOK",
+        "title": "MeerKatta + Deine KI",
+        "body": "Öffne **Anbieter & Schlüssel**, um eigene API-Schlüssel von OpenAI, Anthropic oder Gemini einzutragen, offline auf dem Gerät zu transkribieren (**Apple Speech** oder **Whisper auf dem Gerät** auf dem Mac) oder die Nachbearbeitung auf dem Mac über **Claude Code** oder **Codex CLI** laufen zu lassen."
+      }
+    ],
+    "links": [
+      {
+        "text": "Anleitung für eigene API-Schlüssel (BYOK)",
+        "href": "/journal/dictation-with-your-own-api-key/",
+        "englishOnly": true
+      },
+      {
+        "text": "Textbereinigung auf dem Mac mit Claude Code & Codex CLI",
+        "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/",
+        "englishOnly": true
+      }
+    ],
+    "imageAlt": "Das Fenster „Anbieter & Schlüssel“ von MeerKatta auf dem Mac mit Offline-Transkription, API-Schlüssel-Anbietern sowie Claude Code und Codex CLI.",
+    "imageCaption": "**Anbieter & Schlüssel auf dem Mac** (englische Vorschau): Wechsle an einer Stelle zwischen verwalteter KI, eigenen API-Schlüsseln, Offline-Whisper oder lokaler CLI-Überarbeitung."
+  },
+  "quickAccess": {
+    "eyebrow": "Schritt 3 · Schnellzugriff",
+    "title": "Festhalten soll leichter sein als Vergessen.",
+    "lead": "Sobald die erste Aufnahme in der App klappt, platziere MeerKatta dort, wo deine Hand ohnehin landet – auf dem Sperrbildschirm, dem Watch-Zifferblatt oder in der Tastatur.",
+    "cards": [
+      {
+        "frame": "phone",
+        "image": "/assets/use-cases/iphone-lockscreen-activity.webp",
+        "imageWidth": 600,
+        "imageHeight": 1304,
+        "imageAlt": "iPhone-Sperrbildschirm mit MeerKatta-Schnellaufnahme-Widget und laufender Live-Aktivität.",
+        "title": "iPhone-Sperrbildschirm-Widget",
+        "steps": [
+          "Halte den Sperrbildschirm gedrückt, tippe auf **Anpassen** und wähle **Sperrbildschirm**.",
+          "Tippe auf die Widget-Zeile unter der Uhrzeit und wähle **MeerKatta**.",
+          "Tippe auf **Fertig**. Ein Tipp führt direkt zur Aufnahme (iOS bittet vor dem Öffnen der App ums Entsperren)."
+        ],
+        "linkText": "Apple-Anleitung für Sperrbildschirm-Widgets",
+        "linkHref": "https://support.apple.com/de-de/118610",
+        "external": true,
+        "englishOnly": false
+      },
+      {
+        "frame": "watch",
+        "image": "/assets/use-cases/watch-complication.webp",
+        "imageWidth": 374,
+        "imageHeight": 446,
+        "imageAlt": "Apple-Watch-Zifferblatt mit der MeerKatta-Komplikation für Sprachnotizen mit einem Tipp.",
+        "title": "Apple-Watch-Komplikation",
+        "steps": [
+          "Halte dein aktuelles Zifferblatt gedrückt und tippe auf **Bearbeiten**.",
+          "Wische nach links zu **Komplikationen** und tippe auf eine freie Ecke oder Position.",
+          "Scrolle zu **MeerKatta**, wähle die Komplikation und drücke die **Digital Crown** zum Speichern."
+        ],
+        "linkText": "Watch-Einrichtung & Offline-Übertragung",
+        "linkHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "external": false,
+        "englishOnly": true
+      },
+      {
+        "frame": "tablet",
+        "image": "/assets/use-cases/ipad-keyboard.webp",
+        "imageWidth": 900,
+        "imageHeight": 1200,
+        "imageAlt": "Aktive MeerKatta-Sprachtastatur in einer iPad-App zum direkten Diktieren.",
+        "title": "Sprachtastatur auf iPhone & iPad",
+        "steps": [
+          "Öffne **Einstellungen → Allgemein → Tastatur → Tastaturen → Tastatur hinzufügen …** und wähle **MeerKatta**.",
+          "Tippe in der Tastaturliste auf **MeerKatta** und aktiviere **Vollen Zugriff erlauben**.",
+          "Tippe oder halte in einer beliebigen App die **Globus**-Taste, wechsle zu MeerKatta und tippe zum Diktieren auf das Mikrofon."
+        ],
+        "linkText": "Tastatur-Einrichtung & Datenschutz",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "external": false,
+        "englishOnly": true
+      }
+    ]
+  },
+  "voice": {
+    "eyebrow": "Schritt 4 · Nach dem ersten Tag",
+    "title": "Gib deinen Texten deinen Ton – und greif Gespeichertes wieder auf.",
+    "lead": "Vor der ersten Aufnahme musst du nichts feinjustieren. Nach ein, zwei Tagen machen zwei kleine Gewohnheiten MeerKatta spürbar besser.",
+    "bannerAlt": "Illustration des MeerKatta-Erdmännchens mit Brille vor einem Notizbuch und einer Sprechblase.",
+    "cards": [
+      {
+        "tag": "Personalisierung",
+        "title": "Bring MeerKatta deine Wörter & deinen Stil bei",
+        "body": "Öffne **Stimme** in MeerKatta, wähle zwischen leichter, ausgewogener oder stärkerer Überarbeitung, füge eine kurze Textprobe von dir ein und hinterlege bis zu 200 **Spezielle Wörter** (Namen, Kürzel und Fachbegriffe). Über **Zu behaltende Wörter** und **Phrasen, die normalerweise entfernt werden sollen** klingt das Ergebnis weiter nach dir.",
+        "linkText": "Anleitung zu eigenem Wortschatz & Stil",
+        "linkHref": "/use-cases/custom-vocabulary/",
+        "englishOnly": true
+      },
+      {
+        "tag": "Gewohnheit",
+        "title": "Such dir einen festen Moment für deine Bibliothek",
+        "body": "Diktieren spielt seine Stärke aus, wenn das Ziel klar ist – E-Mail, Chat oder KI-Prompt. Aufnahmen glänzen, wenn ein Gedanke früher auftaucht. Verknüpfe den Blick in deine **Bibliothek** mit einem festen Moment – etwa beim Zurückkehren an den Schreibtisch oder nach einem Spaziergang – und mach aus einer Notiz den nächsten Schritt.",
+        "linkText": "Lesen: Zu festgehaltenen Gedanken zurückkehren",
+        "linkHref": "/journal/return-to-what-you-capture/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "troubleshooting": {
+    "eyebrow": "Hilfe bei Problemen",
+    "title": "Typische Stolpersteine, schnell gelöst.",
+    "lead": "Die meisten Startschwierigkeiten liegen an einer einzelnen Berechtigung oder der Lizenzaktualisierung. Wenn trotzdem etwas klemmt, schreib uns direkt.",
+    "items": [
+      {
+        "question": "Meine Lizenz erscheint nach dem Kauf nicht",
+        "answer": "Wenn du beim Kauf angemeldet warst, warte etwa eine Minute, öffne auf dem Mac **Konto & Plan** (oder **Plan & Access** auf iPhone/iPad) und aktualisiere deinen Zugriff. Alternativ kannst du den Lizenzschlüssel aus deiner Kaufbestätigung manuell eingeben. Klappt es noch nicht? Schreib mit deiner Kauf-E-Mail-Adresse an hello@meerkatta.com."
+      },
+      {
+        "question": "Auf dem Mac wurde mein Text kopiert statt eingefügt",
+        "answer": "Das passiert, wenn MeerKatta noch keine **Bedienungshilfen**-Berechtigung hat oder die aktive App kein Standard-Textfeld bereitstellt. Dein fertiger Text liegt bereits in der Zwischenablage – drücke `⌘V`, um ihn sofort einzufügen. Für automatisches Einfügen öffne **Berechtigungen & Steuerung** in MeerKatta und prüfe, ob **Bedienungshilfen** in den macOS-**Systemeinstellungen** aktiv sind."
+      },
+      {
+        "question": "Die Tastatur auf iPhone oder iPad startet das Diktat nicht",
+        "answer": "Prüfe zwei Punkte: Erstens, ob in den iOS-Einstellungen der **Mikrofon**-Zugriff für MeerKatta erlaubt ist; zweitens, öffne **Einstellungen → Allgemein → Tastatur → Tastaturen → MeerKatta** und stelle sicher, dass **Vollen Zugriff erlauben** aktiviert ist, damit die Tastatur MeerKattas Sprachverarbeitung erreichen kann."
+      },
+      {
+        "question": "Wie stelle ich einen Apple-Kauf ohne Konto wieder her?",
+        "answer": "Stelle sicher, dass dein iPhone oder iPad mit demselben Apple Account angemeldet ist wie beim Kauf. Öffne MeerKatta, gehe zu **Plan & Access** und wähle **Restore Purchases** unter **Manage access**. Dabei wird dein Tarif wiederhergestellt, nicht jedoch gelöschte Notizen aus der Bibliothek."
+      }
+    ],
+    "supportTitle": "Brauchst du noch Unterstützung?",
+    "supportBody": "Schreib uns kurz, welches Gerät du nutzt und was passiert ist – private Notizinhalte musst du nicht mitschicken. Du brauchst weder ein Konto noch einen bezahlten Tarif.",
+    "supportEmailCta": "E-Mail an hello@meerkatta.com",
+    "supportHelpCta": "Hilfe & FAQ ansehen"
+  }
+}

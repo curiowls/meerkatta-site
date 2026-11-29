@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "title": "MeerKatta 시작하기 — Mac, iPhone, iPad 및 Apple Watch",
+    "description": "Mac, iPhone, iPad, Apple Watch에서 몇 분 만에 MeerKatta를 설정하세요. 첫 기록 남기기, 관리형 AI 또는 직접 API 키 연결, 빠른 실행 추가까지 한눈에 안내합니다.",
+    "breadcrumbHome": "홈",
+    "breadcrumbCurrent": "시작하기",
+    "ogAlt": "Mac, iPhone, iPad 및 Apple Watch에서 MeerKatta 시작하기."
+  },
+  "payment": {
+    "eyebrow": "결제가 완료되었습니다",
+    "title": "MeerKatta에 오신 것을 환영합니다.",
+    "lead": "라이선스를 준비하고 있습니다. MeerKatta를 열어 플랜을 활성화한 뒤, 아래에서 사용 중인 기기에 맞춰 첫 기록을 시작해 보세요.",
+    "openApp": "MeerKatta 열기",
+    "notePrefix": "앱에 로그인한 상태로 결제했다면 플랜이 자동으로 반영됩니다. 1분 정도 지나도 보이지 않으면 MeerKatta에서 **계정 및 플랜**을 열어 접근 권한을 새로고침해 주세요. 영수증 이메일의 라이선스 키를 직접 입력하거나 ",
+    "noteSuffix": "으로 문의하실 수도 있습니다."
+  },
+  "hero": {
+    "eyebrow": "시작하기",
+    "title": "2분이면 첫 생각을 남길 수 있어요.",
+    "lead": "지금 눈앞에 있는 기기에 MeerKatta를 설치하고, 설정을 만지기 전에 떠오른 생각 하나를 그대로 말해 보세요. 빠른 실행 배치는 그다음에 해도 충분합니다.",
+    "macCta": "Mac용 다운로드",
+    "iosCta": "iPhone, iPad 및 Apple Watch용 받기",
+    "trialNote": "Mac에서는 카드 등록 없이 7일 무료 체험을 제공합니다. iPhone, iPad 및 Apple Watch 앱은 [App Store](appStore)에서 내려받을 수 있습니다."
+  },
+  "pageNav": {
+    "ariaLabel": "이 페이지 목차",
+    "label": "이 페이지",
+    "items": [
+      { "id": "devices", "label": "기기별 시작" },
+      { "id": "ai-setup", "label": "AI 설정" },
+      { "id": "quick-access", "label": "빠른 실행" },
+      { "id": "voice", "label": "내 말투 맞추기" },
+      { "id": "troubleshooting", "label": "문제 해결" }
+    ]
+  },
+  "devices": {
+    "eyebrow": "1단계 · 기기 선택",
+    "title": "지금 있는 자리에서, 진짜 생각 하나부터.",
+    "lead": "먼저 앱 안에서 짧은 기록을 한 번 해 두면 권한 설정이 깔끔하게 끝납니다. 단축키, 위젯, 말투 조정은 그 첫 경험 뒤에 더 자연스럽게 이어집니다.",
+    "cards": [
+      {
+        "id": "mac",
+        "tag": "macOS",
+        "title": "Mac에서",
+        "steps": [
+          "내려받은 DMG를 열어 MeerKatta를 **응용 프로그램**으로 옮기고, 안내에 따라 **마이크**와 **손쉬운 사용** 권한을 허용하세요(**권한 및 제어**에서 언제든 바꿀 수 있습니다).",
+          "이메일, 메신저, 문서, 프롬프트 입력란을 클릭하세요. 입력란 바깥에서 실행하면 빠른 기록 창으로 바로 열립니다.",
+          "`fn` 키를 누른 채(또는 `fn`을 두 번 눌러 핸즈프리로) 자연스럽게 말하고 떼세요. MeerKatta가 문장을 다듬어 커서 위치에 입력하거나 **라이브러리**에 저장합니다."
+        ],
+        "linkText": "Mac 받아쓰기 전체 가이드",
+        "linkHref": "/use-cases/ai-dictation-for-mac/",
+        "englishOnly": true
+      },
+      {
+        "id": "ios",
+        "tag": "iOS",
+        "title": "iPhone 또는 iPad에서",
+        "steps": [
+          "[App Store](appStore)에서 MeerKatta를 설치해 열고 **마이크** 접근 권한을 허용하세요.",
+          "앱 안에서 녹음을 눌러 아직 정리되지 않은 생각이나 답장을 말한 뒤 멈추면, 다듬어진 글이 **라이브러리**에 저장됩니다.",
+          "메시지, Mail, 메모에서 바로 음성 입력을 쓰려면 설정에서 **MeerKatta 키보드**를 추가하고 **전체 접근 허용**을 켜세요(아래 단계 참고)."
+        ],
+        "linkText": "iPhone 및 iPad 전체 가이드",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/",
+        "englishOnly": true
+      },
+      {
+        "id": "watch",
+        "tag": "watchOS",
+        "title": "Apple Watch에서",
+        "steps": [
+          "먼저 연결된 iPhone에서 초기 설정을 마치면 Apple Watch에도 MeerKatta 앱이 자동으로 설치됩니다.",
+          "시계 페이스에 **MeerKatta 컴플리케이션**을 올려 두면 휴대폰 없이도 손목에서 한 번에 기록할 수 있습니다.",
+          "녹음을 눌러 생각을 말하고 **Safe on your Watch**가 뜰 때까지 멈춤을 기다리세요. 손목에서 언제든 다시 들을 수 있고, 동기화되면 정리된 글이 iPhone **라이브러리**에 도착합니다."
+        ],
+        "linkText": "Apple Watch 전체 가이드",
+        "linkHref": "/use-cases/voice-notes-apple-watch/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "aiSetup": {
+    "eyebrow": "2단계 · AI 처리 방식",
+    "title": "바로 쓰는 관리형 AI도, 직접 연결하는 내 AI도.",
+    "lead": "어떤 요금제를 쓰든 차분한 받아쓰기와 기록 흐름은 같습니다. MeerKatta에 맡길지, 본인 API 키·오프라인 모델·개발자 CLI를 직접 연결할지 선택하세요.",
+    "options": [
+      {
+        "tag": "설정 없음",
+        "title": "관리형 AI (월간 또는 연간 구독)",
+        "body": "로그인하자마자 바로 쓸 수 있습니다. API 키나 모델 설정 없이 음성 전사와 글 다듬기가 자동으로 작동하며, 클라우드에 데이터가 남지 않습니다."
+      },
+      {
+        "tag": "평생 소장 · BYOK",
+        "title": "MeerKatta + 당신의 AI",
+        "body": "**제공자 및 키**에서 OpenAI, Anthropic, Gemini API 키를 연결하거나, 오프라인 기기 내 전사(**Apple Speech** 또는 Mac의 **온디바이스 Whisper**)를 쓰고, Mac 다듬기를 **Claude Code**나 **Codex CLI**로 돌릴 수 있습니다."
+      }
+    ],
+    "links": [
+      {
+        "text": "직접 API 키 연결(BYOK) 가이드",
+        "href": "/journal/dictation-with-your-own-api-key/",
+        "englishOnly": true
+      },
+      {
+        "text": "Mac에서 Claude Code 및 Codex CLI로 다듬기",
+        "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/",
+        "englishOnly": true
+      }
+    ],
+    "imageAlt": "오프라인 전사, API 키 제공자, Claude Code 및 Codex CLI 옵션을 보여 주는 Mac용 MeerKatta 제공자 및 키 화면.",
+    "imageCaption": "**Mac 제공자 및 키**(영문 화면 예시): 관리형 AI, 직접 API 키, 오프라인 Whisper, 로컬 CLI 다듬기를 한 곳에서 전환합니다."
+  },
+  "quickAccess": {
+    "eyebrow": "3단계 · 빠른 실행",
+    "title": "생각이 사라지기 전에, 손이 먼저 닿도록.",
+    "lead": "앱 안에서 첫 기록이 잘 됐다면 손이 자주 가는 자리에 MeerKatta를 두세요. 잠금 화면, Watch 페이스, 키보드에서 바로 시작할 수 있습니다.",
+    "cards": [
+      {
+        "frame": "phone",
+        "image": "/assets/use-cases/iphone-lockscreen-activity.webp",
+        "imageWidth": 600,
+        "imageHeight": 1304,
+        "imageAlt": "MeerKatta 빠른 기록 위젯과 녹음 중인 실시간 현황 배너가 표시된 iPhone 잠금 화면.",
+        "title": "iPhone 잠금 화면 위젯",
+        "steps": [
+          "잠금 화면을 길게 누른 뒤 **사용자화**를 탭하고 **잠금 화면**을 선택하세요.",
+          "시계 아래 위젯 영역을 탭하고 **MeerKatta**를 고르세요.",
+          "**완료**를 탭합니다. 이제 한 번 탭하면 바로 녹음으로 이어집니다(앱을 열기 전 iOS가 잠금 해제를 요청합니다)."
+        ],
+        "linkText": "Apple 공식 잠금 화면 위젯 안내",
+        "linkHref": "https://support.apple.com/ko-kr/118610",
+        "external": true,
+        "englishOnly": false
+      },
+      {
+        "frame": "watch",
+        "image": "/assets/use-cases/watch-complication.webp",
+        "imageWidth": 374,
+        "imageHeight": 446,
+        "imageAlt": "원탭 음성 메모를 위한 MeerKatta 컴플리케이션이 배치된 Apple Watch 페이스.",
+        "title": "Apple Watch 페이스 컴플리케이션",
+        "steps": [
+          "현재 시계 페이스를 길게 누른 다음 **편집**을 탭하세요.",
+          "왼쪽으로 쓸어 **컴플리케이션**으로 이동해 원하는 모서리나 슬롯을 탭하세요.",
+          "**MeerKatta**를 찾아 컴플리케이션을 고르고 **Digital Crown**을 눌러 저장합니다."
+        ],
+        "linkText": "Watch 설정 및 오프라인 동기화 안내",
+        "linkHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "external": false,
+        "englishOnly": true
+      },
+      {
+        "frame": "tablet",
+        "image": "/assets/use-cases/ipad-keyboard.webp",
+        "imageWidth": 900,
+        "imageHeight": 1200,
+        "imageAlt": "iPad 앱 안에서 직접 받아쓰기에 사용 중인 MeerKatta 음성 키보드.",
+        "title": "iPhone 및 iPad 음성 키보드",
+        "steps": [
+          "**설정 → 일반 → 키보드 → 키보드 → 새로운 키보드 추가…**에서 **MeerKatta**를 선택하세요.",
+          "키보드 목록에서 **MeerKatta**를 탭한 뒤 **전체 접근 허용**을 켜세요.",
+          "어느 앱에서든 **지구본** 키를 탭하거나 길게 눌러 MeerKatta로 전환한 다음 마이크를 눌러 말하세요."
+        ],
+        "linkText": "키보드 설정 및 개인정보 안내",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "external": false,
+        "englishOnly": true
+      }
+    ]
+  },
+  "voice": {
+    "eyebrow": "4단계 · 첫날을 보낸 뒤",
+    "title": "내 말투를 익히게 하고, 남겨 둔 생각으로 돌아오세요.",
+    "lead": "첫 기록 전에 설정을 다 맞출 필요는 없습니다. 하루 이틀 써 본 뒤 이 두 가지를 더해 두면 체감이 확 달라집니다.",
+    "bannerAlt": "안경을 쓴 MeerKatta 미어캣이 노트와 말풍선을 바라보는 일러스트.",
+    "cards": [
+      {
+        "tag": "개인화",
+        "title": "내 단어와 문체 알려 주기",
+        "body": "MeerKatta의 **음성**에서 가볍게·균형 있게·적극적으로 다듬기 강도를 고르고, 평소 글 샘플을 짧게 붙여 넣거나 이름·약어·팀 용어를 최대 200개까지 **특수 단어**에 등록하세요. **유지할 단어**와 **일반적으로 제거할 문구**를 정해 두면 다듬은 뒤에도 나다운 말투가 살아납니다.",
+        "linkText": "사용자 어휘 및 어조 가이드",
+        "linkHref": "/use-cases/custom-vocabulary/",
+        "englishOnly": true
+      },
+      {
+        "tag": "작은 습관",
+        "title": "라이브러리를 열어 볼 순간 하나 정하기",
+        "body": "이메일, 메신저, AI 프롬프트처럼 보낼 곳이 정해졌을 때는 받아쓰기가 편하고, 생각이 먼저 떠올랐을 때는 기록 모드가 어울립니다. 책상에 돌아왔을 때나 산책을 마쳤을 때처럼 자연스러운 순간 하나를 정해 **라이브러리**의 메모를 다음 행동으로 이어 보세요.",
+        "linkText": "읽기: 남겨 둔 생각으로 돌아오기",
+        "linkHref": "/journal/return-to-what-you-capture/",
+        "englishOnly": true
+      }
+    ]
+  },
+  "troubleshooting": {
+    "eyebrow": "문제 해결",
+    "title": "자주 겪는 문제, 빠른 해결.",
+    "lead": "첫날 겪는 문제는 대부분 권한 하나나 라이선스 새로고침으로 해결됩니다. 그래도 막히는 부분이 있으면 바로 메일을 보내 주세요.",
+    "items": [
+      {
+        "question": "결제 후 라이선스가 바로 표시되지 않아요",
+        "answer": "로그인한 상태로 구매했다면 1분 정도 기다린 뒤 Mac의 **계정 및 플랜**(iPhone/iPad는 **Plan & Access**)에서 접근 권한을 새로고침해 보세요. 영수증 이메일에 담긴 라이선스 키를 직접 입력할 수도 있습니다. 계속 반영되지 않으면 결제에 사용한 이메일과 함께 hello@meerkatta.com으로 연락해 주세요."
+      },
+      {
+        "question": "Mac에서 자동 입력 대신 클립보드에 복사만 되었어요",
+        "answer": "MeerKatta에 **손쉬운 사용** 권한이 없거나, 현재 앱이 표준 텍스트 입력란을 제공하지 않을 때 생깁니다. 다듬어진 글은 이미 클립보드에 복사되어 있으니 `⌘V`로 바로 붙여넣을 수 있습니다. 자동 입력을 켜려면 MeerKatta의 **권한 및 제어**를 열고 macOS **시스템 설정**에서 **손쉬운 사용**이 켜져 있는지 확인하세요."
+      },
+      {
+        "question": "iPhone 또는 iPad 키보드에서 음성 입력이 시작되지 않아요",
+        "answer": "두 가지 설정을 확인해 주세요. 먼저 iOS 설정에서 MeerKatta의 **마이크** 권한이 허용되어 있는지 보고, 이어서 **설정 → 일반 → 키보드 → 키보드 → MeerKatta**로 들어가 키보드가 MeerKatta 음성 파이프라인에 연결될 수 있도록 **전체 접근 허용**이 켜져 있는지 확인하세요."
+      },
+      {
+        "question": "계정 없이 Apple 구매를 어떻게 복원하나요?",
+        "answer": "구매할 때 사용한 것과 같은 Apple 계정으로 iPhone이나 iPad에 로그인되어 있는지 확인하세요. MeerKatta에서 **Plan & Access**로 이동해 **Manage access** 아래의 **Restore Purchases**를 선택하면 됩니다. 구매 복원은 요금제만 복원하며, 삭제한 라이브러리 메모는 되살리지 않습니다."
+      }
+    ],
+    "supportTitle": "아직 도움이 필요하신가요?",
+    "supportBody": "사용 중인 기기와 겪은 상황을 이메일로 알려 주세요. 개인 메모 내용은 보내지 않으셔도 됩니다. 계정이나 유료 플랜 없이도 언제든 문의하실 수 있습니다.",
+    "supportEmailCta": "hello@meerkatta.com으로 메일 보내기",
+    "supportHelpCta": "도움말 및 자주 묻는 질문 보기"
+  }
+}

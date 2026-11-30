@@ -388,3 +388,46 @@ document.querySelectorAll('[data-mac-hotkey-demo]').forEach(demo => {
     });
   }
 });
+
+// Interactive Voice polish-style & custom-vocabulary preview ([data-voice-demo]).
+document.querySelectorAll('[data-voice-demo]').forEach(demo => {
+  const levelButtons = Array.from(demo.querySelectorAll('[data-voice-level]'));
+  const vocabButton = demo.querySelector('[data-voice-vocab-toggle]');
+  const panels = Array.from(demo.querySelectorAll('[data-voice-panel]'));
+  if (!levelButtons.length || !panels.length) return;
+
+  let level = demo.dataset.voiceDefaultLevel || 'balanced';
+  let vocabOn = demo.dataset.voiceDefaultVocab !== 'off';
+
+  const render = () => {
+    const key = `${level}-${vocabOn ? 'on' : 'off'}`;
+    demo.dataset.voiceVocab = vocabOn ? 'on' : 'off';
+    levelButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.voiceLevel === level));
+    });
+    if (vocabButton) {
+      vocabButton.setAttribute('aria-pressed', String(vocabOn));
+      const label = vocabButton.dataset[vocabOn ? 'labelOn' : 'labelOff'];
+      if (label) vocabButton.textContent = label;
+    }
+    panels.forEach(panel => {
+      panel.hidden = panel.dataset.voicePanel !== key;
+    });
+  };
+
+  levelButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      level = button.dataset.voiceLevel || 'balanced';
+      render();
+    });
+  });
+
+  if (vocabButton) {
+    vocabButton.addEventListener('click', () => {
+      vocabOn = !vocabOn;
+      render();
+    });
+  }
+
+  render();
+});

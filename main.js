@@ -432,29 +432,34 @@ document.querySelectorAll('[data-voice-demo]').forEach(demo => {
   render();
 });
 
-// Interactive spoken-to-prompt scenario switcher ([data-prompt-demo]).
-document.querySelectorAll('[data-prompt-demo]').forEach(demo => {
-  const buttons = Array.from(demo.querySelectorAll('[data-prompt-scenario]'));
-  const panels = Array.from(demo.querySelectorAll('[data-prompt-panel]'));
-  if (!buttons.length || !panels.length) return;
+// Interactive scenario switchers ([data-prompt-demo] & [data-capture-demo]).
+const initScenarioDemos = (containerAttr, buttonAttr, panelAttr, defaultKey) => {
+  document.querySelectorAll(`[${containerAttr}]`).forEach(demo => {
+    const buttons = Array.from(demo.querySelectorAll(`[${buttonAttr}]`));
+    const panels = Array.from(demo.querySelectorAll(`[${panelAttr}]`));
+    if (!buttons.length || !panels.length) return;
 
-  let active = demo.dataset.promptDefault || buttons[0].dataset.promptScenario;
+    let active = demo.getAttribute(defaultKey) || buttons[0].getAttribute(buttonAttr);
 
-  const render = () => {
+    const render = () => {
+      buttons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button.getAttribute(buttonAttr) === active));
+      });
+      panels.forEach(panel => {
+        panel.hidden = panel.getAttribute(panelAttr) !== active;
+      });
+    };
+
     buttons.forEach(button => {
-      button.setAttribute('aria-pressed', String(button.dataset.promptScenario === active));
+      button.addEventListener('click', () => {
+        active = button.getAttribute(buttonAttr) || active;
+        render();
+      });
     });
-    panels.forEach(panel => {
-      panel.hidden = panel.dataset.promptPanel !== active;
-    });
-  };
 
-  buttons.forEach(button => {
-    button.addEventListener('click', () => {
-      active = button.dataset.promptScenario || active;
-      render();
-    });
+    render();
   });
+};
 
-  render();
-});
+initScenarioDemos('data-prompt-demo', 'data-prompt-scenario', 'data-prompt-panel', 'data-prompt-default');
+initScenarioDemos('data-capture-demo', 'data-capture-scenario', 'data-capture-panel', 'data-capture-default');

@@ -1,4 +1,144 @@
 /* Scoped styles for /use-cases/voice-notes-apple-watch/. Uses --type-* tokens only. */
+.watch-page .use-case-hero-inner {
+  max-width: none;
+}
+
+.watch-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 310px);
+  gap: 44px;
+  align-items: center;
+}
+
+.watch-hero-copy {
+  min-width: 0;
+}
+
+.watch-hero-visual {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px 18px 8px;
+}
+
+.watch-hero-frame {
+  position: relative;
+  display: inline-block;
+  width: 214px;
+  max-width: 100%;
+  padding: 10px;
+  border-radius: 42px;
+  border: 3px solid #b5afa7;
+  background: #1f1d1b;
+  box-shadow: 0 16px 36px rgba(40, 32, 24, 0.16);
+}
+
+.watch-hero-frame::after {
+  content: "";
+  position: absolute;
+  top: 28%;
+  right: -7px;
+  width: 5px;
+  height: 30px;
+  border-radius: 0 3px 3px 0;
+  background: #9f9990;
+}
+
+.watch-hero-screen {
+  position: relative;
+  display: block;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.watch-hero-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.watch-tap-ring {
+  position: absolute;
+  left: 80.6%;
+  top: 83.1%;
+  width: 30%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px solid rgba(240, 198, 154, 0.92);
+  box-shadow: 0 0 0 4px rgba(240, 198, 154, 0.22);
+  pointer-events: none;
+}
+
+.watch-tap-ring::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(240, 198, 154, 0.65);
+  animation: watch-tap-ripple 2.8s ease-out infinite;
+}
+
+.watch-tap-finger {
+  position: absolute;
+  right: -44px;
+  bottom: -44px;
+  width: 104px;
+  height: 104px;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 14px rgba(28, 22, 17, 0.28));
+  animation: watch-tap-nudge 2.8s ease-in-out infinite;
+}
+
+.watch-hero-caption {
+  margin: 14px 0 0;
+  color: var(--ink-muted);
+  font-size: var(--type-caption);
+  line-height: 1.45;
+  text-align: center;
+  max-width: 24ch;
+}
+
+.watch-hero-caption strong {
+  color: var(--ink);
+}
+
+@keyframes watch-tap-ripple {
+  0%, 14% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  28% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+  72%, 100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+@keyframes watch-tap-nudge {
+  0%, 100% {
+    transform: translate(4px, 4px);
+  }
+  24%, 38% {
+    transform: translate(0, 0);
+  }
+  65% {
+    transform: translate(4px, 4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .watch-tap-ring::after,
+  .watch-tap-finger {
+    animation: none;
+  }
+}
+
 .watch-summary {
   margin-top: 32px;
   padding: 24px 28px;
@@ -24,6 +164,48 @@
   color: var(--ink);
   font-size: var(--type-body);
   line-height: 1.6;
+}
+
+.watch-moments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.watch-moment-card {
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.watch-moment-tag {
+  margin: 0;
+  color: #365c55;
+  font-size: var(--type-caption);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.watch-moment-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--type-title-small);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.watch-moment-card p:not(.watch-moment-tag) {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--type-body);
+  line-height: 1.65;
 }
 
 .watch-journey-grid {
@@ -257,7 +439,7 @@
 .watch-table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 540px;
+  min-width: 640px;
   text-align: left;
   font-size: var(--type-body);
 }
@@ -277,7 +459,7 @@
 .watch-table tbody th {
   color: var(--ink);
   font-weight: 600;
-  width: 24%;
+  width: 20%;
 }
 .watch-table-note {
   margin-top: 16px;
@@ -331,12 +513,30 @@
 }
 
 @media (max-width: 980px) {
+  .watch-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .watch-hero-visual {
+    padding: 8px 28px 24px 0;
+    justify-self: center;
+  }
   .watch-journey-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .watch-handoff,
   .watch-setup-layout {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .watch-moments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .watch-moment-card {
+    padding: 22px;
   }
 }
 

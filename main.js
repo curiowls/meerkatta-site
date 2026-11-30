@@ -431,3 +431,30 @@ document.querySelectorAll('[data-voice-demo]').forEach(demo => {
 
   render();
 });
+
+// Interactive spoken-to-prompt scenario switcher ([data-prompt-demo]).
+document.querySelectorAll('[data-prompt-demo]').forEach(demo => {
+  const buttons = Array.from(demo.querySelectorAll('[data-prompt-scenario]'));
+  const panels = Array.from(demo.querySelectorAll('[data-prompt-panel]'));
+  if (!buttons.length || !panels.length) return;
+
+  let active = demo.dataset.promptDefault || buttons[0].dataset.promptScenario;
+
+  const render = () => {
+    buttons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.promptScenario === active));
+    });
+    panels.forEach(panel => {
+      panel.hidden = panel.dataset.promptPanel !== active;
+    });
+  };
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      active = button.dataset.promptScenario || active;
+      render();
+    });
+  });
+
+  render();
+});

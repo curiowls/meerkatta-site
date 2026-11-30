@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "KI-Diktat für Mac: Spracheingabe per Taste — MeerKatta",
+    "description": "Taste gedrückt halten, natürlich sprechen und sauberen Text direkt am Mac-Cursor einfügen. Offline-Whisper & Apple Speech, BYOK oder Verwaltete KI. 7 Tage gratis testen.",
+    "ogImageAlt": "MeerKatta KI-Diktat für Mac mit Kurzbefehl und Ansicht Anbieter & Schlüssel.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "KI-Diktat für Mac"
+  },
+  "schema": {
+    "featureList": [
+      "Globaler Mac-Diktierkurzbefehl (standardmäßig fn, gedrückt halten oder zweimal tippen für freihändig)",
+      "Fokus-Erkennung: fügt in aktive Textfelder ein oder öffnet automatisch den Aufnahmemodus",
+      "Lokale Offline-Transkription auf dem Mac mit Apple Speech oder Whisper auf dem Gerät",
+      "Freie Wahl zwischen Verwalteter KI, eigenen BYOK-APIs, lokalen Modellen oder Claude Code & Codex CLI auf dem Mac",
+      "Eigenes Vokabular (bis zu 200 Spezielle Wörter), Füllwort-Kontrolle sowie leichte, ausgewogene oder stärkere Überarbeitung"
+    ],
+    "offerDescription": "7 Tage kostenlos auf dem Mac ohne Kreditkarte; Verwaltete KI (9,99 USD/Monat oder 99,99 USD/Jahr) oder einmalige Lizenz MeerKatta + Deine KI (BYOK) zum Einführungspreis (33 USD)."
+  },
+  "hero": {
+    "eyebrow": "KI-Diktat für Mac",
+    "title": "Sprich direkt am Mac-Cursor – ohne mitten im Gedanken zu redigieren.",
+    "lead": "Halte deine Diktiertaste gedrückt, sprich eine E-Mail, Slack-Antwort, Notiz oder einen Coding-Prompt frei heraus und lass los: Der bereinigte Text landet direkt an deinem Cursor. Ist kein Textfeld aktiv, öffnet dieselbe Taste den Aufnahmemodus und speichert die Idee in deiner Bibliothek.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Preise ansehen",
+    "trialNote": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte. Läuft nahtlos zusammen mit iPhone, iPad und Apple Watch aus dem [App Store](appStore).",
+    "summaryAria": "Kurzübersicht",
+    "summaryLabel": "Warum Spracheingabe auf dem Mac hier so ruhig bleibt",
+    "summaryItems": [
+      "**Eine Taste, zwei Ziele:** Textfeld fokussiert → Einfügen am Cursor; kein Textfeld aktiv → schwebendes Aufnahmefenster in deine **Bibliothek**.",
+      "**Für rohes Sprechen gebaut:** Pausen, Füllwörter und Selbstkorrekturen mitten im Satz werden erst nach dem Loslassen bereinigt – nichts flackert beim Denken.",
+      "**Dein Motor, deine Wahl:** sofort startklare **Verwaltete KI**, lokales **Apple Speech** oder **Whisper auf dem Gerät**, eigene BYOK-APIs, lokale Modelle oder Mac-Nachbearbeitung über **Claude Code** & **Codex CLI**."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "how-it-works", "label": "So funktioniert’s"},
+      {"id": "two-modes", "label": "Zwei Modi"},
+      {"id": "setup", "label": "Einrichtung"},
+      {"id": "providers", "label": "Offline & KI"},
+      {"id": "comparison", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Sprechen, loslassen, prüfen",
+    "title": "Vom rohen gesprochenen Entwurf zum fertigen Text am Cursor.",
+    "lead": "Beim Tippen korrigierst du oft schon, bevor der Gedanke fertig ist. MeerKatta nimmt auf, solange du deine Taste hältst (oder nach zweimaligem Tippen freihändig), transkribiert, glättet und fügt nach dem Stoppen ein – den letzten Blick vor dem Senden behältst immer du.",
+    "demo": {
+      "stepsAria": "Schritte der Diktier-Demo",
+      "stepListening": "1. fn halten & sprechen",
+      "stepPolishing": "2. Loslassen zum Glätten",
+      "stepDone": "3. Am Cursor eingefügt",
+      "replay": "↻ Animation wiederholen",
+      "replayAria": "fn-Diktier-Demo erneut abspielen",
+      "keyListening": "fn gedrückt — Aufnahme läuft",
+      "keyPolishing": "fn losgelassen — Text wird geglättet",
+      "keyDone": "Standardtaste: fn",
+      "keyHint": "Halte `fn` zum Sprechen gedrückt oder tippe zweimal für freihändig. Klicke auf Taste oder Schritte zum Wiederholen.",
+      "spokenListening": "Stimme wird aufgenommen",
+      "spokenPolishing": "Füllwörter & Korrekturen bereinigen",
+      "spokenDone": "Was du gesagt hast",
+      "spokenChunk1": "„Hi Maya, ~~ähm~~ danke für den Vorschlag.",
+      "spokenChunk2": "~~Ach warte, Dienstagnachmittag ist komplett voll – sagen wir lieber~~ Mittwoch nach 14 Uhr oder Donnerstagvormittag.",
+      "spokenChunk3": "Was passt dir besser?“",
+      "mailAria": "Beispiel-Mail-Fenster",
+      "mailTitle": "Mail — Neue Nachricht",
+      "mailToLabel": "An:",
+      "mailToValue": "Maya Chen",
+      "mailSubjectLabel": "Betreff:",
+      "mailSubjectValue": "Rückmeldung zum Vorschlag",
+      "cursorInitial": "Cursor bereit",
+      "cursorListening": "Cursor wartet — Text erscheint nach dem Loslassen von fn",
+      "cursorPolishing": "Antwort wird formatiert…",
+      "mailOutputGreeting": "Hi Maya,",
+      "mailOutputBody": "danke für den Vorschlag. Ich kann Mittwoch nach 14 Uhr oder Donnerstagvormittag. Was passt dir besser?",
+      "pillListening": "Hört zu…",
+      "pillPolishing": "Transkribiert & glättet…",
+      "pillDone": "In Mail eingefügt",
+      "disclosure": "Illustratives Bewegungsbeispiel, keine echte App-Aufzeichnung. Prüfe Namen, Termine und Zusagen vor dem Absenden immer kurz selbst."
+    }
+  },
+  "twoModes": {
+    "eyebrow": "Fokus-Erkennung",
+    "title": "Dieselbe Taste. Zwei passende Ziele.",
+    "lead": "Du musst dir keine getrennten Kurzbefehle fürs Schreiben und fürs Notieren merken. Beim Druck auf deine Diktiertaste prüft MeerKatta, ob im aktiven Fenster ein editierbares Textfeld fokussiert ist, und routet automatisch.",
+    "cards": [
+      {
+        "tag": "Textfeld fokussiert",
+        "title": "Direkt in die aktive App einfügen",
+        "body": "Klicke in Mail, Slack, Notizen, Google Docs, Notion, Cursor, Claude Code oder Codex, halte deine Taste gedrückt, sprich und lass los. MeerKatta merkt sich genau dieses Feld und fügt den bereinigten Text nach der Verarbeitung dort ein.",
+        "linkText": "Lesen: Mac-Diktiertaste für schnelle Antworten",
+        "linkHref": "/journal/the-reply-already-has-a-place/"
+      },
+      {
+        "tag": "Kein Textfeld fokussiert",
+        "title": "Flüchtige Gedanken im Aufnahmemodus festhalten",
+        "body": "Du liest gerade ein PDF, stöberst im Browser oder schaust auf den Schreibtisch? Dieselbe Taste öffnet das schwebende Aufnahmefenster statt ins Leere zu laufen – mit sauberem Text für deine **Bibliothek**, **Kopieren**, **Teilen** oder **Weitersprechen**.",
+        "linkText": "Lesen: Direktes Diktat vs. separate Aufnahme",
+        "linkHref": "/journal/not-every-thought-belongs-in-the-reply/"
+      }
+    ],
+    "callout": "**Klare Grenze bei Fokus & Einfügen:** Das Routing orientiert sich am macOS-Bedienungshilfen-Fokus, nicht an KI-Vermutungen – wer „als Notiz speichern“ sagt, während der Cursor in einer E-Mail steht, fügt trotzdem in die E-Mail ein. Wechselst du mitten beim Sprechen das Fenster oder blockiert eine App automatisches Einfügen (z. B. geschützte Felder), zwingt MeerKatta nie ein Fenster nach vorn, sondern legt den Text sicher in die Zwischenablage (`⌘V`)."
+  },
+  "setup": {
+    "eyebrow": "Einrichtung & macOS-Berechtigungen",
+    "title": "In zwei Minuten startklar – mit sicherem Fallback ohne Stress.",
+    "lead": "Erteile die Berechtigungen einmalig unter **Berechtigungen & Steuerung**, damit Spracheingabe in allen deinen gewohnten Mac-Apps reibungslos läuft.",
+    "stepsAria": "MeerKatta auf dem Mac einrichten",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Installieren & Mikrofon erlauben",
+        "body": "Öffne die DMG-Datei, ziehe MeerKatta in **Programme** und erlaube den Zugriff auf das **Mikrofon**. Deine 7-tägige Gratis-Testphase startet sofort ohne Kreditkarte."
+      },
+      {
+        "index": "02",
+        "title": "Bedienungshilfen für Auto-Einfügen aktivieren",
+        "body": "Aktiviere MeerKatta unter **Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen**, damit aktive Textfelder erkannt werden. Ohne diese Freigabe funktionieren Aufnahmemodus und Zwischenablage (`⌘V`) trotzdem."
+      },
+      {
+        "index": "03",
+        "title": "Taste wählen & einmal kurz testen",
+        "body": "Behalte die Standardtaste `fn` oder wähle deine eigene unter **Berechtigungen & Steuerung** und teste einen kurzen Satz in deiner Mail- oder Notizen-App."
+      }
+    ]
+  },
+  "providers": {
+    "eyebrow": "Offline- & KI-Optionen",
+    "title": "Sofort einsatzbereit – oder mit eigenen Modellen, Schlüsseln oder CLIs.",
+    "lead": "MeerKatta trennt **Transkription** (Sprache zu Text) von **Überarbeitung** (optionale Glättung). Starte ohne Einrichtung mit Verwalteter KI oder kombiniere mit der einmaligen BYOK-Lizenz Offline-Engines, Cloud-APIs oder lokale Coding-CLIs.",
+    "imageAria": "Ansicht Anbieter & Schlüssel in MeerKatta für Mac in voller Größe öffnen",
+    "imageAlt": "MeerKatta Mac-Einstellungen unter Anbieter & Schlüssel mit Optionen für Transkription (Apple Speech, Whisper auf dem Gerät, Groq, OpenRouter) und Überarbeitung (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Echter Mac-Bildschirm Anbieter & Schlüssel:** wähle lokale Offline-Transkription (*Apple Speech* oder *Whisper auf dem Gerät*) oder Cloud-APIs – kombiniert mit optionaler Nachbearbeitung wie *Claude Code* und *Codex CLI*.",
+    "stackTitle": "So löst die Mac-App Offline-Modus, eigenen Stil und Ausfallsicherheit",
+    "bullets": [
+      "**Offline-Transkription auf dem Gerät:** nutze **Apple Speech** oder **Whisper auf dem Gerät** direkt auf dem Mac ohne Internetverbindung – ganz ohne Nachbearbeitung oder gepaart mit einem lokalen Modell.",
+      "**Claude Code & Codex CLI (nur Mac):** mit der einmaligen BYOK-Lizenz erkennt MeerKatta installierte `claude`- und `codex`-CLIs, sodass berechtigte Abos Transkripte ohne zusätzliche API-Rechnung glätten können. [CLI-Anleitung lesen →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+      "**Deine Stimme & eigenes Vokabular:** wähle *leichte*, *ausgewogene* oder *stärkere* Überarbeitung, analysiere optional eine kurze Textprobe und pflege bis zu 200 **Spezielle Wörter**, **Zu behaltende Wörter** sowie **Phrasen, die normalerweise entfernt werden sollen**. [Vokabular entdecken →](/use-cases/custom-vocabulary/)",
+      "**Sanfte Fallbacks bei Störungen:** ist ein Cloud-Dienst offline, kann der Mac auf konfiguriertes Apple Speech oder Whisper ausweichen; schlägt die Nachbearbeitung fehl, fügt MeerKatta das Rohtranskript ein und informiert dich, statt die Aufnahme zu verlieren."
+    ],
+    "stackNote": "Unsicher zwischen eigenen Schlüsseln und Rundum-sorglos-Paket? Vergleiche beide Wege in unserem [Leitfaden BYOK vs. Verwaltete KI](/journal/dictation-with-your-own-api-key/)."
+  },
+  "comparison": {
+    "eyebrow": "Fairer Vergleich",
+    "title": "Integriertes macOS-Diktat vs. MeerKatta auf dem Mac",
+    "lead": "Das eingebaute macOS-Diktat ist kostenlos, sofort da und unschlagbar für kurze Sätze, die du schon fertig im Kopf hast. MeerKatta spielt seine Stärke aus, wenn Gedanken erst beim Sprechen entstehen, länger werden oder Fachbegriffe enthalten.",
+    "colWorkflow": "Ablauf",
+    "colBuiltin": "Integriertes macOS-Diktat",
+    "colMeerkatta": "MeerKatta auf dem Mac",
+    "rows": [
+      {
+        "label": "Wofür ideal",
+        "builtin": "Kurze, klare Sätze ohne Einrichtungsaufwand",
+        "meerkatta": "Rohentwürfe, E-Mail-Antworten, lautes Denken, Selbstkorrekturen und Coding-Prompts"
+      },
+      {
+        "label": "Glättung & Korrekturen",
+        "builtin": "Überwiegend wörtlich; behält Füllwörter, Abbrüche und Wiederholungen bei",
+        "meerkatta": "Entfernt Füllwörter und Fehlstarts nach dem Stoppen in *leichter*, *ausgewogener* oder *stärkerer* Stufe"
+      },
+      {
+        "label": "Kein Textfeld aktiv",
+        "builtin": "Erfordert zuerst einen aktiven Cursor in einem Textfeld",
+        "meerkatta": "Öffnet automatisch den Aufnahmemodus zum Speichern, Kopieren, Teilen oder Weitersprechen in der Bibliothek"
+      },
+      {
+        "label": "Vokabular & Ton",
+        "builtin": "Begrenzte Kontrolle über Fachbegriffe und Stil",
+        "meerkatta": "Bis zu 200 Spezielle Wörter, Zu behaltende Wörter, zu entfernende Phrasen und optionales Stimmprofil"
+      },
+      {
+        "label": "Offline & KI-Wahl",
+        "builtin": "Nur Apples integrierte Verarbeitung",
+        "meerkatta": "Verwaltete KI (9,99 USD/Monat oder 99,99 USD/Jahr) oder einmaliges BYOK (33 USD Einführungspreis) mit Apple Speech / lokalem Whisper, Cloud-APIs, lokalen Modellen oder Claude Code / Codex CLI"
+      }
+    ],
+    "note": "Wenn du hauptsächlich kurze, wörtliche Sätze diktierst, reicht das integrierte macOS-Diktat oft schon aus. Teste MeerKatta 7 Tage kostenlos mit deinen echten E-Mails und Prompts."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Häufige Fragen zum Mac-KI-Diktat.",
+    "items": [
+      {
+        "question": "Wie funktioniert die Diktiertaste auf dem Mac – muss ich sie gedrückt halten?",
+        "answer": "Halte deine Diktiertaste (`fn` standardmäßig, anpassbar unter **Berechtigungen & Steuerung**), sprich natürlich und lass los zum Transkribieren, Glätten und Einfügen. Für längere Entwürfe tippe die Taste zweimal, um freihändig zu starten und zu stoppen. MeerKatta verarbeitet erst nach dem Ende, statt unruhig Wörter live hin- und herzuspringen."
+      },
+      {
+        "question": "Welche macOS-Berechtigungen braucht MeerKatta – und was, wenn eine App das Einfügen blockiert?",
+        "answer": "MeerKatta benötigt **Mikrofon** für die Aufnahme und **Bedienungshilfen**, um aktive Textfelder zu erkennen und am Cursor einzufügen. Fehlen Bedienungshilfen, wechselst du das Fenster oder blockiert eine App automatisches Einfügen, landet der fertige Text sicher in der Zwischenablage (`⌘V`) oder im Aufnahmemodus."
+      },
+      {
+        "question": "Kann MeerKatta auf dem Mac offline diktieren, ohne Audio in die Cloud zu senden?",
+        "answer": "Für die Transkription ja. Wähle auf dem Mac **Apple Speech** oder **Whisper auf dem Gerät** für lokale Sprache-zu-Text-Verarbeitung ohne Internet und schalte die Nachbearbeitung aus oder nutze ein lokales Modell. Verwaltete KI und Cloud-BYOK-APIs brauchen Internet; die [lokale Bereinigung mit Claude Code oder Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/) sendet nur Text, kein Audio, an deine installierte CLI."
+      },
+      {
+        "question": "Was unterscheidet MeerKatta vom integrierten macOS-Diktat?",
+        "answer": "Das eingebaute macOS-Diktat ist kostenlos und ideal für fertige Sätze. MeerKatta ist für unfertige Gedanken, Selbstkorrekturen mitten im Satz, eigenes Vokabular, *leichte*, *ausgewogene* oder *stärkere* Überarbeitung, automatischen Aufnahmemodus ohne Textfeld sowie freie Wahl zwischen Verwalteter KI, BYOK-APIs, lokalen Modellen oder Claude Code und Codex CLI gemacht."
+      },
+      {
+        "question": "Wie funktionieren Testphase und Preise auf dem Mac?",
+        "answer": "[Lade die Mac-App herunter](macDownload) und teste sie 7 Tage gratis ohne Kreditkarte. Danach wählst du Verwaltete KI für 9,99 USD/Monat oder 99,99 USD/Jahr (entspricht 8,33 USD/Monat) oder die einmalige Lizenz *MeerKatta + Deine KI* (BYOK) zum Einführungspreis von 33 USD (16 USD Rabatt auf 49 USD; etwaige API-Kosten deiner Anbieter fallen separat an). Alle Details stehen unter [Preise](pricing)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "MeerKatta auf dem Mac testen",
+    "title": "Probier es mit der nächsten Antwort oder dem nächsten Prompt.",
+    "lead": "Lade MeerKatta für Mac und teste es 7 Tage gratis – ganz ohne Kreditkarte. Mit optionaler iCloud-Synchronisation bleibt deine Bibliothek auch mit iPhone, iPad und Apple Watch aus dem [App Store](appStore) verbunden.",
+    "relatedLabel": "Weitere Anleitungen:",
+    "relatedLinks": [
+      {"label": "Mac-Diktiertaste für Antworten", "href": "/journal/the-reply-already-has-a-place/"},
+      {"label": "Direktes Diktat vs. separate Aufnahme", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
+      {"label": "Nachbearbeitung mit Claude Code & Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},
+      {"label": "BYOK vs. Verwaltete KI", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Sprach-Prompts für KI-Workflows", "href": "/use-cases/ai-workflows/"},
+      {"label": "Spracheingabe auf iPhone & iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Sprachnotizen auf der Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"}
+    ],
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Für iPhone, iPad & Watch laden",
+    "tertiaryCta": "Alle Anwendungen"
+  }
+}

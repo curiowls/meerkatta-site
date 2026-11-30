@@ -1,5 +1,5 @@
 import {existsSync, readFileSync} from 'node:fs';
-import {appStore, escapeHtml as e, macDownload, openGraphLocales, origin, pagePath} from './config.mjs';
+import {appStore, escapeHtml as e, macDownload, openGraphLocales, origin, pagePath, pages} from './config.mjs';
 
 const welcomePath = code => new URL(`./welcome/${code}.json`, import.meta.url);
 
@@ -27,6 +27,20 @@ function plain(text) {
     .replace(/\[([^\]]+)\]\((appStore|macDownload)\)/g, '$1')
     .replace(/\*\*([^*]+)\*\*/g, '$1')
     .replace(/`([^`]+)`/g, '$1');
+}
+
+function resolveGuideLink(rawHref, englishOnly, code) {
+  if (!rawHref || rawHref.startsWith('http://') || rawHref.startsWith('https://')) {
+    return {href: rawHref, englishOnly: Boolean(englishOnly)};
+  }
+  const hashIndex = rawHref.indexOf('#');
+  const pathPart = hashIndex >= 0 ? rawHref.slice(0, hashIndex) : rawHref;
+  const hashPart = hashIndex >= 0 ? rawHref.slice(hashIndex) : '';
+  const normalized = pathPart.replace(/^\/|\/$/g, '');
+  if (pages.includes(normalized)) {
+    return {href: pagePath(code, normalized) + hashPart, englishOnly: false};
+  }
+  return {href: rawHref, englishOnly: Boolean(englishOnly)};
 }
 
 function guideLabel(text, englishOnly, code, c) {
@@ -101,8 +115,9 @@ export function renderWelcome(code, c) {
   const deviceCards = w.devices.cards
     .map(card => {
       const steps = card.steps.map(step => `<li>${rich(step)}</li>`).join('');
-      const label = guideLabel(card.linkText, card.englishOnly, code, c);
-      return `<article class="gs-card gs-device-card" data-device-guide="${e(card.id)}"><p class="gs-card-tag">${e(card.tag)}</p><h3>${e(card.title)}</h3><ol class="gs-step-list">${steps}</ol><a class="gs-card-link" href="${e(card.linkHref)}"${langAttr(card.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a></article>`;
+      const target = resolveGuideLink(card.linkHref, card.englishOnly, code);
+      const label = guideLabel(card.linkText, target.englishOnly, code, c);
+      return `<article class="gs-card gs-device-card" data-device-guide="${e(card.id)}"><p class="gs-card-tag">${e(card.tag)}</p><h3>${e(card.title)}</h3><ol class="gs-step-list">${steps}</ol><a class="gs-card-link" href="${e(target.href)}"${langAttr(target.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a></article>`;
     })
     .join('');
 
@@ -112,25 +127,28 @@ export function renderWelcome(code, c) {
 
   const aiLinks = w.aiSetup.links
     .map(item => {
-      const label = guideLabel(item.text, item.englishOnly, code, c);
-      return `<a class="gs-inline-link" href="${e(item.href)}"${langAttr(item.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a>`;
+      const target = resolveGuideLink(item.href, item.englishOnly, code);
+      const label = guideLabel(item.text, target.englishOnly, code, c);
+      return `<a class="gs-inline-link" href="${e(target.href)}"${langAttr(target.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a>`;
     })
     .join('');
 
   const accessCards = w.quickAccess.cards
     .map(card => {
       const steps = card.steps.map(step => `<li>${rich(step)}</li>`).join('');
-      const label = guideLabel(card.linkText, card.englishOnly, code, c);
+      const target = resolveGuideLink(card.linkHref, card.englishOnly, code);
+      const label = guideLabel(card.linkText, target.englishOnly, code, c);
       const externalAttrs = card.external ? ' target="_blank" rel="noopener noreferrer"' : '';
       const arrow = card.external ? '↗' : '→';
-      return `<article class="gs-card gs-access-card"><figure class="gs-access-stage gs-frame-${e(card.frame)}"><a href="${e(card.image)}" target="_blank" rel="noopener noreferrer" aria-label="${e(card.imageAlt)}"><img src="${e(card.image)}" width="${card.imageWidth}" height="${card.imageHeight}" loading="lazy" alt="${e(card.imageAlt)}"></a></figure><div class="gs-access-body"><h3>${e(card.title)}</h3><ol class="gs-step-list">${steps}</ol><a class="gs-card-link" href="${e(card.linkHref)}"${langAttr(card.englishOnly)}${externalAttrs}>${e(label)}&nbsp;<span aria-hidden="true">${arrow}</span></a></div></article>`;
+      return `<article class="gs-card gs-access-card"><figure class="gs-access-stage gs-frame-${e(card.frame)}"><a href="${e(card.image)}" target="_blank" rel="noopener noreferrer" aria-label="${e(card.imageAlt)}"><img src="${e(card.image)}" width="${card.imageWidth}" height="${card.imageHeight}" loading="lazy" alt="${e(card.imageAlt)}"></a></figure><div class="gs-access-body"><h3>${e(card.title)}</h3><ol class="gs-step-list">${steps}</ol><a class="gs-card-link" href="${e(target.href)}"${langAttr(target.englishOnly)}${externalAttrs}>${e(label)}&nbsp;<span aria-hidden="true">${arrow}</span></a></div></article>`;
     })
     .join('');
 
   const voiceCards = w.voice.cards
     .map(card => {
-      const label = guideLabel(card.linkText, card.englishOnly, code, c);
-      return `<article class="gs-card gs-voice-card"><p class="gs-card-tag">${e(card.tag)}</p><h3>${e(card.title)}</h3><p>${rich(card.body)}</p><a class="gs-card-link" href="${e(card.linkHref)}"${langAttr(card.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a></article>`;
+      const target = resolveGuideLink(card.linkHref, card.englishOnly, code);
+      const label = guideLabel(card.linkText, target.englishOnly, code, c);
+      return `<article class="gs-card gs-voice-card"><p class="gs-card-tag">${e(card.tag)}</p><h3>${e(card.title)}</h3><p>${rich(card.body)}</p><a class="gs-card-link" href="${e(target.href)}"${langAttr(target.englishOnly)}>${e(label)}&nbsp;<span aria-hidden="true">→</span></a></article>`;
     })
     .join('');
 

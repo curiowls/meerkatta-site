@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Ditado com IA para Mac: digite por voz com atalho — MeerKatta",
+    "description": "Segure um atalho, fale naturalmente e insira texto limpo no cursor do Mac. Whisper offline e Apple Speech, BYOK ou IA gerenciada. 7 dias grátis, sem cartão.",
+    "ogImageAlt": "Ditado com IA do MeerKatta para Mac com atalho de teclado e tela Providers & Keys.",
+    "breadcrumbHome": "Início",
+    "breadcrumbUseCases": "Casos de uso",
+    "breadcrumbCurrent": "Ditado com IA para Mac"
+  },
+  "schema": {
+    "featureList": [
+      "Atalho global de ditado no Mac (fn por padrão; segure ou toque duas vezes para modo mãos livres)",
+      "Roteamento por foco: insere no cursor em campos editáveis ou abre o modo Captura flutuante",
+      "Transcrição offline no dispositivo com Apple Speech ou Local Whisper no Mac",
+      "Escolha entre IA gerenciada, APIs BYOK na nuvem, modelos locais ou limpeza no Mac via Claude Code e Codex CLI",
+      "Vocabulário personalizado (até 200 Special Words), controle de vícios de linguagem e revisão leve, equilibrada ou mais intensa"
+    ],
+    "offerDescription": "7 dias grátis no Mac sem cartão de crédito; IA gerenciada (US$ 9,99/mês ou US$ 99,99/ano) ou licença única MeerKatta + Your AI (BYOK) no preço de lançamento (US$ 33)."
+  },
+  "hero": {
+    "eyebrow": "Ditado com IA para Mac",
+    "title": "Fale direto no cursor do Mac — sem parar para editar no meio.",
+    "lead": "Segure seu atalho de ditado, fale um e-mail, mensagem no Slack, documento ou prompt de código e solte para inserir o texto limpo exatamente onde você estava digitando. Sem nenhum campo focado, o mesmo atalho abre o modo Captura para salvar a ideia na sua Biblioteca.",
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Ver preços",
+    "trialNote": "7 dias grátis no Mac, sem cartão de crédito. Funciona em conjunto com iPhone, iPad e Apple Watch na [App Store](appStore).",
+    "summaryAria": "Resumo rápido",
+    "summaryLabel": "Por que ditar no Mac fica mais tranquilo aqui",
+    "summaryItems": [
+      "**Um atalho, dois destinos:** campo editável focado → insere no cursor; sem campo focado → captura flutuante salva na sua **Biblioteca**.",
+      "**Feito para a fala real:** pausas, vícios de linguagem e correções no meio da frase são limpos depois que você solta a tecla — nunca atrapalhando seu raciocínio.",
+      "**Escolha o seu motor:** IA gerenciada pronta para usar, **Apple Speech** ou **Local Whisper** offline, chaves API próprias (BYOK), modelos locais ou limpeza no Mac via **Claude Code** e **Codex CLI**."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Nesta página",
+    "label": "Nesta página",
+    "items": [
+      {"id": "how-it-works", "label": "Como funciona"},
+      {"id": "two-modes", "label": "Dois modos"},
+      {"id": "setup", "label": "Permissões"},
+      {"id": "providers", "label": "Offline e IA"},
+      {"id": "comparison", "label": "Comparar"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Fale, solte, revise",
+    "title": "De um rascunho falado ao texto limpo no seu cursor.",
+    "lead": "Digitar faz você virar revisor antes de terminar o pensamento. O MeerKatta grava enquanto você segura o atalho (ou com toque duplo no modo mãos livres), depois transcreve, revisa e insere quando você para — deixando a revisão final sempre com você.",
+    "demo": {
+      "stepsAria": "Etapas da demonstração de ditado",
+      "stepListening": "1. Segure fn e fale",
+      "stepPolishing": "2. Solte para revisar",
+      "stepDone": "3. Inserido no cursor",
+      "replay": "↻ Repetir animação",
+      "replayAria": "Repetir demonstração do atalho fn",
+      "keyListening": "Segurando fn — ouvindo",
+      "keyPolishing": "Soltou fn — organizando o texto",
+      "keyDone": "Atalho padrão: fn",
+      "keyHint": "Segure `fn` para falar ou toque duas vezes para modo mãos livres. Clique na tecla ou nas etapas para repetir.",
+      "spokenListening": "Gravando voz",
+      "spokenPolishing": "Removendo pausas e correções",
+      "spokenDone": "O que você falou",
+      "spokenChunk1": "“Oi Maya, ~~hm~~ obrigado pela proposta.",
+      "spokenChunk2": "~~Na verdade espera, terça à tarde está lotada — melhor~~ quarta depois das duas ou quinta de manhã.",
+      "spokenChunk3": "Qual horário funciona melhor para você?”",
+      "mailAria": "Janela de exemplo do Mail",
+      "mailTitle": "Mail — Nova mensagem",
+      "mailToLabel": "Para:",
+      "mailToValue": "Maya Chen",
+      "mailSubjectLabel": "Assunto:",
+      "mailSubjectValue": "Retorno sobre a proposta",
+      "cursorInitial": "Cursor aguardando",
+      "cursorListening": "Cursor aguardando — o texto entra ao soltar fn",
+      "cursorPolishing": "Formatando sua resposta…",
+      "mailOutputGreeting": "Oi Maya,",
+      "mailOutputBody": "Obrigado pela proposta. Posso na quarta depois das duas ou na quinta de manhã. Qual horário funciona melhor para você?",
+      "pillListening": "Ouvindo…",
+      "pillPolishing": "Transcrevendo e revisando…",
+      "pillDone": "Inserido no Mail",
+      "disclosure": "Demonstração animada ilustrativa, não uma gravação real do app. Sempre revise nomes, datas e compromissos antes de enviar."
+    }
+  },
+  "twoModes": {
+    "eyebrow": "Roteamento por foco",
+    "title": "O mesmo atalho. Dois destinos inteligentes.",
+    "lead": "Você não precisa decorar atalhos separados para digitar e para anotar. Ao acionar seu atalho de ditado no Mac, o MeerKatta verifica se o app em foco tem um campo editável ativo e escolhe o caminho certo.",
+    "cards": [
+      {
+        "tag": "Campo editável focado",
+        "title": "Insira direto no app em que você já está",
+        "body": "Clique dentro do Mail, Slack, Notas, Google Docs, Notion, Cursor, Claude Code ou Codex, segure o atalho, fale e solte. O MeerKatta guarda a referência daquele campo e insere o texto limpo assim que o processamento termina.",
+        "linkText": "Ler: Atalho de ditado no Mac para respostas",
+        "linkHref": "/journal/the-reply-already-has-a-place/"
+      },
+      {
+        "tag": "Nenhum campo focado",
+        "title": "Salve uma ideia à parte no modo Captura",
+        "body": "Lendo um PDF, navegando em abas ou olhando para a mesa? O mesmo atalho abre o widget flutuante de captura em vez de não fazer nada — entregando texto pronto para salvar na **Biblioteca**, **Copiar**, **Compartilhar** ou **Continuar falando**.",
+        "linkText": "Ler: Ditado direto vs. captura separada",
+        "linkHref": "/journal/not-every-thought-belongs-in-the-reply/"
+      }
+    ],
+    "callout": "**Limite honesto sobre foco e colagem:** o roteamento segue o foco de Acessibilidade do macOS, não adivinhação de IA — dizer “salve isso como nota” com o cursor dentro de um e-mail ainda insere no e-mail. E se você trocar de janela durante o ditado ou um app bloquear a colagem automática (como campos seguros), o MeerKatta nunca força uma janela para frente: deixa seu texto salvo na área de transferência (`⌘V`)."
+  },
+  "setup": {
+    "eyebrow": "Instalação e permissões do macOS",
+    "title": "Pronto em dois minutos — com plano B seguro se deixar permissões para depois.",
+    "lead": "Conceda as permissões uma vez em **Permissions & Control** para ditar com fluidez nos apps do Mac que você usa todo dia.",
+    "stepsAria": "Configurar o MeerKatta no Mac",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Instale e permita acesso ao Microfone",
+        "body": "Abra o DMG, arraste o MeerKatta para **Aplicativos** e permita o **Microfone** para gravar sua voz. Seu teste grátis de 7 dias começa na hora, sem cartão."
+      },
+      {
+        "index": "02",
+        "title": "Ative Acessibilidade para colar no cursor",
+        "body": "Ative o MeerKatta em **Ajustes do Sistema → Privacidade e Segurança → Acessibilidade** para detectar campos ativos e colar no cursor. Sem isso, o modo Captura e a cópia (`⌘V`) continuam funcionando."
+      },
+      {
+        "index": "03",
+        "title": "Escolha seu atalho e teste uma frase",
+        "body": "Mantenha a tecla padrão `fn` ou escolha outra em **Permissions & Control** e faça um teste curto no seu e-mail ou app de notas antes de um rascunho longo."
+      }
+    ]
+  },
+  "providers": {
+    "eyebrow": "Opções offline e de IA",
+    "title": "Pronto para usar — ou com seus próprios modelos, chaves ou CLIs.",
+    "lead": "O MeerKatta separa **Transcribing** (fala para texto) de **Polishing** (revisão opcional). Comece sem configuração na IA gerenciada ou migre para a licença única BYOK e combine motores offline locais, APIs na nuvem ou CLIs de código.",
+    "imageAria": "Ver a tela Providers & Keys do MeerKatta no Mac em tamanho real",
+    "imageAlt": "Tela Providers & Keys do MeerKatta no Mac exibindo opções de Transcribing (Apple Speech, On-device Whisper, Groq, OpenRouter) e Polishing (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Tela real de Providers & Keys no Mac:** escolha transcrição offline local (*Apple Speech* ou *Local Whisper*) ou APIs na nuvem, combinada com revisão opcional — incluindo *Claude Code* e *Codex CLI*.",
+    "stackTitle": "Como o Mac lida com modo offline, seu estilo e imprevistos",
+    "bullets": [
+      "**Transcrição offline no dispositivo:** escolha **Apple Speech** ou **Local Whisper** direto no Mac para transcrever sem internet, com a revisão desligada ou ligada a um modelo local.",
+      "**Limpeza com Claude Code e Codex CLI (só no Mac):** com a licença única BYOK, o MeerKatta detecta as CLIs `claude` e `codex` instaladas para que assinaturas elegíveis revisem transcrições sem uma fatura de API separada. [Ler o guia de CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+      "**Sua voz e vocabulário personalizado:** escolha revisão *leve*, *equilibrada* ou *mais intensa*, analise opcionalmente uma amostra da sua escrita e mantenha até 200 **Special Words**, **Words to Keep** e **Phrases to Usually Remove**. [Explorar vocabulário personalizado →](/use-cases/custom-vocabulary/)",
+      "**Planos B sem perder o áudio:** se um transcritor na nuvem ficar fora do ar, o Mac pode recorrer ao Apple Speech ou Local Whisper quando configurado; se a revisão falhar, o MeerKatta entrega a transcrição bruta e avisa você."
+    ],
+    "stackNote": "Em dúvida entre gerenciar chaves ou usar tudo pronto? Compare os dois caminhos no nosso [guia BYOK vs. IA gerenciada](/journal/dictation-with-your-own-api-key/)."
+  },
+  "comparison": {
+    "eyebrow": "Comparação justa",
+    "title": "Ditado nativo do macOS vs. MeerKatta no Mac",
+    "lead": "O ditado nativo do macOS é gratuito, já vem instalado e funciona muito bem quando você já sabe a frase exata. O MeerKatta mostra seu valor quando você está raciocinando em voz alta, corrige ideias no meio ou usa nomes e termos técnicos.",
+    "colWorkflow": "Fluxo",
+    "colBuiltin": "Ditado nativo do macOS",
+    "colMeerkatta": "MeerKatta no Mac",
+    "rows": [
+      {
+        "label": "Melhor uso",
+        "builtin": "Frases curtas e diretas quando você já sabe as palavras exatas e não quer configurar nada",
+        "meerkatta": "Rascunhos, respostas de e-mail, pensar em voz alta, autocorreções e prompts de código"
+      },
+      {
+        "label": "Limpeza e correções",
+        "builtin": "Transcrição quase literal; mantém hesitações, desvios e repetições",
+        "meerkatta": "Remove vícios e recomeços depois que você para, com revisão *leve*, *equilibrada* ou *mais intensa*"
+      },
+      {
+        "label": "Sem campo focado",
+        "builtin": "Exige um cursor editável ativo antes de começar",
+        "meerkatta": "Abre o modo Captura automaticamente para salvar, copiar, compartilhar ou continuar falando na Biblioteca"
+      },
+      {
+        "label": "Vocabulário e voz",
+        "builtin": "Controle limitado de vocabulário do sistema",
+        "meerkatta": "Até 200 Special Words, Words to Keep, Phrases to Usually Remove e perfil de voz opcional"
+      },
+      {
+        "label": "Offline e escolha de IA",
+        "builtin": "Apenas processamento da Apple",
+        "meerkatta": "IA gerenciada (US$ 9,99/mês ou US$ 99,99/ano) ou BYOK único (US$ 33 lançamento) com Apple Speech / Whisper local, APIs na nuvem, modelos locais ou Claude Code / Codex CLI"
+      }
+    ],
+    "note": "Se você só dita frases curtas e literais, o ditado nativo do macOS pode bastar. Teste o MeerKatta grátis por 7 dias nos seus e-mails e prompts reais para sentir a diferença."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Detalhes sobre o ditado com IA no Mac.",
+    "items": [
+      {
+        "question": "Como funciona o atalho de ditado no Mac? Preciso ficar segurando?",
+        "answer": "Segure seu atalho (`fn` por padrão, ajustável em **Permissions & Control**), fale naturalmente e solte para transcrever, revisar e inserir. Para textos maiores, toque duas vezes no atalho para ligar e desligar o modo mãos livres. O MeerKatta processa depois que você para, em vez de jogar palavras instáveis na tela enquanto você fala."
+      },
+      {
+        "question": "De quais permissões do macOS o MeerKatta precisa e o que acontece se um app bloquear a colagem?",
+        "answer": "O MeerKatta pede permissão de **Microfone** para gravar sua voz e de **Acessibilidade** para detectar campos editáveis e colar no cursor. Se Acessibilidade não estiver ativa, se você mudar de janela ou se um app bloquear colagem automática, seu texto fica pronto na área de transferência (`⌘V`) ou abre no modo Captura."
+      },
+      {
+        "question": "O MeerKatta funciona offline no Mac sem enviar áudio para a nuvem?",
+        "answer": "Sim, na transcrição. No Mac você pode usar **Apple Speech** ou **Local Whisper** para transcrever localmente sem internet, deixando a revisão desligada ou ligada a um modelo local. IA gerenciada e APIs BYOK na nuvem precisam de internet; a [limpeza local via Claude Code e Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/) envia apenas texto — nunca áudio — à sua CLI instalada."
+      },
+      {
+        "question": "Qual a diferença entre o MeerKatta e o ditado nativo do macOS?",
+        "answer": "O ditado nativo é gratuito e bom para frases já prontas. O MeerKatta foi feito para pensamentos soltos, correções no meio da frase, vocabulário personalizado, revisão *leve*, *equilibrada* ou *mais intensa*, modo Captura automático sem campo ativo e liberdade entre IA gerenciada, APIs BYOK, modelos locais ou Claude Code e Codex CLI."
+      },
+      {
+        "question": "Como funcionam o teste grátis e os preços no Mac?",
+        "answer": "[Baixe o app para Mac](macDownload) e teste grátis por 7 dias sem cartão de crédito. Depois, escolha IA gerenciada por US$ 9,99/mês ou US$ 99,99/ano (equivalente a US$ 8,33/mês), ou compre a licença única *MeerKatta + Your AI* (BYOK) pelo preço de lançamento de US$ 33 (US$ 16 de desconto sobre US$ 49; custos de uso dos provedores de API são separados). Veja todos os detalhes em [Preços](pricing)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Experimente no Mac",
+    "title": "Comece pela próxima resposta ou prompt que você iria digitar.",
+    "lead": "Baixe o MeerKatta para Mac e teste grátis por 7 dias — sem cartão de crédito. Com a sincronização opcional pelo iCloud, sua Biblioteca continua conectada no iPhone, iPad e Apple Watch pela [App Store](appStore).",
+    "relatedLabel": "Guias relacionados:",
+    "relatedLinks": [
+      {"label": "Atalho de ditado no Mac para respostas", "href": "/journal/the-reply-already-has-a-place/"},
+      {"label": "Ditado direto vs. captura separada", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
+      {"label": "Limpeza com Claude Code e Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},
+      {"label": "BYOK vs. IA gerenciada", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Prompts por voz para fluxos de IA", "href": "/use-cases/ai-workflows/"},
+      {"label": "Digitação por voz no iPhone e iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Notas de voz no Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"}
+    ],
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Baixar para iPhone, iPad e Watch",
+    "tertiaryCta": "Todos os casos de uso"
+  }
+}

@@ -99,3 +99,21 @@ test('welcome renderer and locale welcome catalog changes select affected welcom
   assert.deepEqual(collectChangedUrls(['i18n/welcome/en.json'], snapshot, snapshot), [`${origin}/welcome/`])
   assert.deepEqual(collectChangedUrls(['i18n/welcome/ja.json'], snapshot, snapshot), [`${origin}/ja/welcome/`])
 })
+
+test('localized use-case renderer and catalog changes select affected use-case pages', async () => {
+  const snapshot = await fixture({
+    'i18n/config.mjs': `
+export const languages = [{"code":"en"},{"code":"fr"},{"code":"ja"}];
+export const pages = ['', 'about', 'pricing', 'use-cases', 'use-cases/ai-dictation-for-mac', 'welcome', 'help'];
+export const pagePath = (code, page = '') => (code === 'en' ? '/' : '/' + code + '/') + (page ? page + '/' : '');
+`,
+  })
+  assert.deepEqual(collectChangedUrls(['i18n/use-cases/ai-dictation-for-mac.mjs'], snapshot, snapshot), [
+    `${origin}/fr/use-cases/ai-dictation-for-mac/`,
+    `${origin}/ja/use-cases/ai-dictation-for-mac/`,
+    `${origin}/use-cases/ai-dictation-for-mac/`,
+  ])
+  assert.deepEqual(collectChangedUrls(['i18n/use-cases/ai-dictation-for-mac/ja.json'], snapshot, snapshot), [
+    `${origin}/ja/use-cases/ai-dictation-for-mac/`,
+  ])
+})

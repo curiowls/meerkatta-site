@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {languages, pages, origin, appStore, macDownload, pagePath, languagePicker, alternates, openGraphLocales, escapeHtml as e} from './config.mjs';
 import {renderHomepage} from './home.mjs';
 import {renderWelcome} from './welcome.mjs';
+import {renderMacDictation} from './use-cases/ai-dictation-for-mac.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 export const catalogs = Object.fromEntries(languages.map(({code}) => [code, JSON.parse(readFileSync(resolve(root, `i18n/locales/${code}.json`), 'utf8'))]));
@@ -32,7 +33,7 @@ function content(code, page, c) {
     const usd = value => new Intl.NumberFormat(code, {style:'currency', currency:'USD', currencyDisplay:'code', maximumFractionDigits:2}).format(value);
     return `<section class="locale-section"><h1>${e(p.title)}</h1><p class="locale-lead">${e(p.lead)}</p>${link(appStore, c.common.ios, 'btn-secondary')}<p class="locale-notice">${e(p.checkoutNote)}</p><div class="plan-grid"><article class="plan-card featured"><h2>${e(p.ownTitle)}</h2><p>${e(p.ownText)}</p><p class="price">${e(usd(33))}</p><p>${e(p.launch)}</p>${link('/pay/?plan=lifetime', p.buy, 'btn-primary')}</article><article class="plan-card"><h2>${e(p.managedTitle)}</h2><p>${e(p.managedText)}</p><p class="price">${e(usd(9.99))} <span>/ ${e(p.month)}</span></p>${link('/pay/?plan=monthly', p.monthly, 'btn-secondary')}<p class="price">${e(usd(99.99))} <span>/ ${e(p.year)}</span></p><p>${e(p.annualNote)}</p>${link('/pay/?plan=yearly', p.yearly, 'btn-primary')}</article></div><p class="hero-download-details">${e(c.common.trial)}</p></section>${section(c.nav[4], faq(p.faq))}`;
   }
-  if (page === 'use-cases') return `<section class="locale-section"><h1>${e(c.useCases.title)}</h1><p class="locale-lead">${e(c.useCases.lead)}</p>${cards(c.useCases.cards, 'about-trust-grid')}${link(path('welcome'), c.common.getStarted, 'btn-primary')}</section>${section(c.useCases.englishGuide, `<ul class="locale-guide-links">${[['ai-dictation-for-mac','Mac · AI'],['thought-capture', c.home.features[0][0]],['custom-vocabulary', c.home.features[2][0]],['ai-workflows','AI']].map(([slug, title]) => `<li>${link(`/use-cases/${slug}/`, `${title} (${c.common.english})`)}</li>`).join('')}</ul>`)}${section(c.common.next, downloads(c))}`;
+  if (page === 'use-cases') return `<section class="locale-section"><h1>${e(c.useCases.title)}</h1><p class="locale-lead">${e(c.useCases.lead)}</p>${cards(c.useCases.cards, 'about-trust-grid')}${link(path('welcome'), c.common.getStarted, 'btn-primary')}</section>${section(c.useCases.englishGuide, `<ul class="locale-guide-links">${[['ai-dictation-for-mac','Mac · AI'],['thought-capture', c.home.features[0][0]],['custom-vocabulary', c.home.features[2][0]],['ai-workflows','AI']].map(([slug, title]) => { const route = `use-cases/${slug}`; const localized = pages.includes(route); return `<li>${link(localized ? pagePath(code, route) : `/${route}/`, localized ? title : `${title} (${c.common.english})`)}</li>`; }).join('')}</ul>`)}${section(c.common.next, downloads(c))}`;
   return `<section class="locale-section"><h1>${e(c.help.title)}</h1><p class="locale-lead">${e(c.help.lead)}</p><div class="hero-actions">${link(path('welcome'), c.nav[3], 'btn-primary')}${link('mailto:hello@meerkatta.com', c.common.support, 'btn-secondary')}</div>${faq(c.help.faq)}</section>`;
 }
 
@@ -40,6 +41,7 @@ export function renderPage(code, page) {
   const c = catalogs[code];
   if (page === '') return renderHomepage(code, c);
   if (page === 'welcome') return renderWelcome(code, c);
+  if (page === 'use-cases/ai-dictation-for-mac') return renderMacDictation(code, c);
   const data = c[page === '' ? 'home' : page === 'use-cases' ? 'useCases' : page];
   const url = origin + pagePath(code, page);
   const title = `${data.title} | MeerKatta`;
@@ -74,6 +76,7 @@ export function localizationPlugin() {
         const page = segments.slice(code === 'en' ? 0 : 1).join('/');
         if (page === '') return renderHomepage(code, catalogs[code]);
         if (page === 'welcome') html = renderWelcome(code, catalogs[code]);
+        if (page === 'use-cases/ai-dictation-for-mac') html = renderMacDictation(code, catalogs[code]);
         if (!html.includes('class="nav-inner"')) return html;
         const translated = pages.includes(page);
         const c = catalogs[code];

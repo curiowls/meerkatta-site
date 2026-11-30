@@ -106,6 +106,24 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (welcome) urls.add(welcome)
       }
     }
+    const useCaseRenderer = path.match(/^i18n\/use-cases\/([^/]+)\.mjs$/)
+    if (useCaseRenderer) {
+      const routeKey = `use-cases/${useCaseRenderer[1]}`
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const target = routes.get(routeKey)
+          if (target) urls.add(target)
+        }
+      }
+    }
+    const useCaseCatalog = path.match(/^i18n\/use-cases\/([^/]+)\/([^/]+)\.json$/)
+    if (useCaseCatalog) {
+      const routeKey = `use-cases/${useCaseCatalog[1]}`
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const target = snapshot.localized.get(useCaseCatalog[2])?.get(routeKey)
+        if (target) urls.add(target)
+      }
+    }
     const catalog = path.match(/^i18n\/locales\/([^/]+)\.json$/)
     if (!catalog) continue
     const code = catalog[1]

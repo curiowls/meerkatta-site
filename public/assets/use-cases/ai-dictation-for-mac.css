@@ -1,4 +1,48 @@
 /* Scoped styles for /use-cases/ai-dictation-for-mac/. Uses --type-* tokens only. */
+:lang(ko) .mac-guide-page,
+:lang(ko) .mac-guide-page p,
+:lang(ko) .mac-guide-page li,
+:lang(ko) .mac-guide-page h1,
+:lang(ko) .mac-guide-page h2,
+:lang(ko) .mac-guide-page h3 {
+  word-break: keep-all;
+}
+
+.mac-guide-page h1,
+.mac-guide-page h2,
+.mac-guide-page h3 {
+  text-wrap: balance;
+}
+
+:lang(ja) .mac-guide-page h1,
+:lang(ja) .mac-guide-page h2,
+:lang(ja) .mac-guide-page h3,
+:lang(zh-Hans) .mac-guide-page h1,
+:lang(zh-Hans) .mac-guide-page h2,
+:lang(zh-Hans) .mac-guide-page h3,
+:lang(zh-Hant) .mac-guide-page h1,
+:lang(zh-Hant) .mac-guide-page h2,
+:lang(zh-Hant) .mac-guide-page h3 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+.mac-guide-page .eyebrow,
+.mac-guide-page .mac-summary .summary-label,
+.mac-guide-page .mac-spoken-label,
+.mac-guide-page .mac-mode-card .mode-tag {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .mac-guide-page .eyebrow,
+:lang(ko) .mac-guide-page .eyebrow,
+:lang(zh-Hans) .mac-guide-page .eyebrow,
+:lang(zh-Hant) .mac-guide-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
 .use-case-hero {
   padding-top: 122px;
   padding-bottom: 48px;
@@ -16,8 +60,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .mac-summary ul {
   margin: 0;
@@ -272,8 +315,7 @@
   color: var(--ink-dim);
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .mac-spoken-wave {
@@ -632,8 +674,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .mac-mode-card h3 {
   margin: 0;

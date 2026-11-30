@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Mac 向け AI 音声入力：ショートカットでカーソルに直接入力 — MeerKatta",
+    "description": "ショートカットキーを押して自然に話すだけで、整えた文章を Mac のカーソル位置に挿入。オフライン Whisper・Apple Speech、BYOK、マネージド AI に対応。7日間無料。",
+    "ogImageAlt": "MeerKatta の Mac 向け AI 音声入力と「プロバイダーとキー」設定画面。",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbUseCases": "活用シーン",
+    "breadcrumbCurrent": "Mac 向け AI 音声入力"
+  },
+  "schema": {
+    "featureList": [
+      "Mac のグローバル音声入力キー（初期設定は fn。長押しまたは2回押しでハンズフリー対応）",
+      "フォーカス自動判別：入力欄があればカーソル位置へ挿入、なければフローティング記録モードを起動",
+      "Apple Speech やオンデバイス Whisper によるローカル・オフライン文字起こし",
+      "マネージド AI、BYOK クラウド API、ローカルモデル、Mac 専用の Claude Code / Codex CLI 整理から自由に選択",
+      "カスタム語彙（特殊語 最大200語）、フィラー制御、控えめ・バランス・しっかりの文章整理スタイル"
+    ],
+    "offerDescription": "Mac はクレジットカード不要で7日間無料トライアル。マネージド AI（月額 $9.99 / 年額 $99.99）または買い切り MeerKatta + あなたのAI（BYOK）発売記念価格（$33）。"
+  },
+  "hero": {
+    "eyebrow": "Mac 向け AI 音声入力",
+    "title": "考えを止めずに、Mac のカーソルへそのまま話す。",
+    "lead": "ショートカットキーを押したまま、メール、Slack の返信、書類の下書き、コーディングプロンプトを自然に話して離すだけ。整えた文章がそのままカーソル位置に入ります。入力欄を選んでいないときは同じキーで記録モードが開き、**ライブラリ**へ残せます。",
+    "primaryCta": "Mac 版をダウンロード",
+    "secondaryCta": "料金を見る",
+    "trialNote": "Mac は7日間無料、クレジットカード不要。[App Store](appStore) の iPhone・iPad・Apple Watch 版とも連携できます。",
+    "summaryAria": "概要",
+    "summaryLabel": "Mac の音声入力が落ち着いて使える理由",
+    "summaryItems": [
+      "**1つのキーで2つの行き先：**入力欄にカーソルがあるとき → その場へ挿入。入力欄がないとき → フローティング記録として**ライブラリ**へ保存。",
+      "**整っていない話し方のままで大丈夫：**間（ま）、言いよどみ、途中の言い直しもキーを離してからまとめて整理。考えている最中に文字が暴れません。",
+      "**エンジンを自由に選べる：**設定不要の**マネージド AI**、オフラインの **Apple Speech**／**オンデバイス Whisper**、BYOK API、ローカルモデル、Mac 専用の **Claude Code**・**Codex CLI** 整理に対応。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "このページの内容",
+    "label": "このページの内容",
+    "items": [
+      {"id": "how-it-works", "label": "使い方"},
+      {"id": "two-modes", "label": "2つのモード"},
+      {"id": "setup", "label": "権限と設定"},
+      {"id": "providers", "label": "オフラインと AI"},
+      {"id": "comparison", "label": "比較"},
+      {"id": "faq", "label": "よくある質問"}
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "話す、離す、確認する",
+    "title": "思いついたままの口語を、カーソル位置の整った文章へ。",
+    "lead": "キーボード入力だと、考え切る前に推敲が始まってしまいます。MeerKatta はキーを押している間（または2回押しのハンズフリー中）に静かに録音し、止めてから文字起こし・文章整理・挿入を実行。最終確認と送信はいつもあなたの手元に残ります。",
+    "demo": {
+      "stepsAria": "音声入力デモのステップ",
+      "stepListening": "1. fn を押して話す",
+      "stepPolishing": "2. 離して整える",
+      "stepDone": "3. カーソルに挿入",
+      "replay": "↻ デモを再生",
+      "replayAria": "fn キー音声入力デモを再生",
+      "keyListening": "fn を長押し中 — 聞き取り中",
+      "keyPolishing": "fn を離しました — 文章を整理中",
+      "keyDone": "初期ショートカット：fn",
+      "keyHint": "`fn` を長押しして話すか、2回押しでハンズフリー。キーやステップを押すと再生できます。",
+      "spokenListening": "音声を録音中",
+      "spokenPolishing": "言いよどみ・言い直しを整理中",
+      "spokenDone": "話した内容",
+      "spokenChunk1": "「マヤさん、~~えーと~~ 提案書ありがとうございます。",
+      "spokenChunk2": "~~あ、待って火曜の午後は埋まってたな——えっと~~ 水曜の14時以降か木曜の午前中なら空いています。",
+      "spokenChunk3": "どちらがご都合よいでしょうか？」",
+      "mailAria": "メール作成画面の例",
+      "mailTitle": "メール — 新規メッセージ",
+      "mailToLabel": "宛先：",
+      "mailToValue": "マヤ・チェン",
+      "mailSubjectLabel": "件名：",
+      "mailSubjectValue": "ご提案の件について",
+      "cursorInitial": "カーソル待機中",
+      "cursorListening": "カーソル待機中 — fn を離すと文章が入ります",
+      "cursorPolishing": "返信を整えています…",
+      "mailOutputGreeting": "マヤさん",
+      "mailOutputBody": "ご提案ありがとうございます。水曜の14時以降か木曜の午前中なら打ち合わせ可能です。どちらがご都合よいでしょうか。",
+      "pillListening": "聞き取り中…",
+      "pillPolishing": "文字起こし・整理中…",
+      "pillDone": "メールに挿入しました",
+      "disclosure": "動きのイメージを示すデモであり、実機の収録出力ではありません。送信前に氏名・日時・約束内容は必ずご確認ください。"
+    }
+  },
+  "twoModes": {
+    "eyebrow": "フォーカスに応じた自動切り替え",
+    "title": "同じキーで、2つの行き先を自然に使い分け。",
+    "lead": "「直接入力」と「メモ保存」で別々のショートカットを覚える必要はありません。Mac でキーを押すと、手前のアプリに編集可能な入力欄があるかを判定して自動で振り分けます。",
+    "cards": [
+      {
+        "tag": "入力欄にフォーカスあり",
+        "title": "今使っているアプリへそのまま挿入",
+        "body": "メール、Slack、メモ、Google ドキュメント、Notion、Cursor、Claude Code、Codex の入力欄をクリックして話し、キーを離します。MeerKatta はその入力欄を覚えておき、処理が終わると整えた文章を直接挿入します。",
+        "linkText": "詳しく読む：返信を Mac ショートカットで音声入力",
+        "linkHref": "/journal/the-reply-already-has-a-place/"
+      },
+      {
+        "tag": "入力欄にフォーカスなし",
+        "title": "別の思いつきを記録モードで受け止める",
+        "body": "PDF を読んでいるとき、ブラウザを見ているとき、デスクトップ上のときも同じキーでフローティング記録が開きます。整えた文章を**ライブラリに保存**、**コピー**、**共有**、または**続けて話す**ことができます。",
+        "linkText": "詳しく読む：直接入力と独立した記録の使い分け",
+        "linkHref": "/journal/not-every-thought-belongs-in-the-reply/"
+      }
+    ],
+    "callout": "**フォーカス判定と貼り付けの正直な仕様：**振り分けは AI の推測ではなく macOS のアクセシビリティのフォーカスに従います。メール入力欄にカーソルがある状態で「メモに保存して」と話してもメールに入力されます。また、録音中に別ウィンドウへ移った場合や自動貼り付けが制限されたアプリ（パスワード欄など）では、ウィンドウを強制的に切り替えずクリップボード（`⌘V`）へ安全に保持します。"
+  },
+  "setup": {
+    "eyebrow": "セットアップと macOS 権限",
+    "title": "2分で準備完了。権限設定を後回しにしても安心です。",
+    "lead": "**権限と制御**で一度だけ許可しておくと、普段使っている Mac アプリ全体でスムーズに音声入力できます。",
+    "stepsAria": "Mac で MeerKatta を設定する手順",
+    "steps": [
+      {
+        "index": "01",
+        "title": "インストールしてマイクを許可",
+        "body": "DMG を開いて MeerKatta を**アプリケーション**へ移動し、**マイク**へのアクセスを許可します。クレジットカード不要の7日間無料トライアルがすぐ始まります。"
+      },
+      {
+        "index": "02",
+        "title": "アクセシビリティをオンにして自動挿入を有効化",
+        "body": "**システム設定 → プライバシーとセキュリティ → アクセシビリティ**で MeerKatta を有効にすると、入力欄を認識してカーソル位置へ貼り付けられます。オフのままでも記録モードとコピー（`⌘V`）は使えます。"
+      },
+      {
+        "index": "03",
+        "title": "キーを選んで短い一文でテスト",
+        "body": "初期設定の `fn` キーのまま、または**権限と制御**で好みのキーに変更し、メールやメモで短い一文を試してから長い下書きに使いましょう。"
+      }
+    ]
+  },
+  "providers": {
+    "eyebrow": "オフラインと AI の選択肢",
+    "title": "手間いらずのマネージドも、自分のモデル・API・CLI も。",
+    "lead": "MeerKatta は**文字起こし**と**文章整理**を分けて選べます。設定不要のマネージド AI で始めることも、買い切り BYOK でローカルオフライン・クラウド API・コーディング CLI を組み合わせることも可能です。",
+    "imageAria": "MeerKatta Mac 版の「プロバイダーとキー」画面を原寸で表示",
+    "imageAlt": "MeerKatta Mac 版の「プロバイダーとキー」設定画面。文字起こし（Apple Speech、オンデバイス Whisper、Groq、OpenRouter）と文章整理（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）を選択可能。",
+    "imageCaption": "**実際の Mac 版「プロバイダーとキー」画面：**ローカル文字起こし（*Apple Speech*／*オンデバイス Whisper*）やクラウド API に、*Claude Code* や *Codex CLI* を含む好みの整理エンジンを組み合わせられます。",
+    "stackTitle": "オフライン動作・自分の文体・トラブル時の備え",
+    "bullets": [
+      "**オンデバイスのオフライン文字起こし：**Mac 上で **Apple Speech** または**オンデバイス Whisper** を選べば、インターネット接続なしでも文字起こし可能。文章整理はオフにもローカルモデル連携にもできます。",
+      "**Claude Code・Codex CLI での文章整理（Mac 限定）：**買い切り BYOK ライセンスでは、インストール済みの `claude`／`codex` CLI を検出し、対応プランで別途 API 課金なしにテキスト整理が行えます。[CLI 整理ガイドを読む →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+      "**自分の声とカスタム語彙：****音声**設定で*控えめ*・*バランス*・*しっかり*の整理強度を選び、普段の文章サンプルを分析したり、最大200語の**特殊語**、**保持する言葉**、**通常削除するフレーズ**を登録できます。[カスタム語彙を見る →](/use-cases/custom-vocabulary/)",
+      "**回線トラブル時のフォールバック：**クラウド文字起こしが使えないときは設定済みの Apple Speech やオンデバイス Whisper へ切り替え可能。整理に失敗しても録音は消えず、元の文字起こし結果を挿入してお知らせします。"
+    ],
+    "stackNote": "自分の API キー管理とマネージド AI のどちらが合うか迷ったら、[BYOK とマネージド AI の比較ガイド](/journal/dictation-with-your-own-api-key/)をご覧ください。"
+  },
+  "comparison": {
+    "eyebrow": "率直な比較",
+    "title": "macOS 標準の音声入力 vs. MeerKatta（Mac 版）",
+    "lead": "Apple 標準の macOS 音声入力は無料で設定いらず、言い切る文が決まっている短い入力には最適です。MeerKatta は、話しながら考えをまとめるときや複数文の下書き、固有名詞が多い場面で力を発揮します。",
+    "colWorkflow": "比較項目",
+    "colBuiltin": "macOS 標準の音声入力",
+    "colMeerkatta": "MeerKatta（Mac 版）",
+    "rows": [
+      {
+        "label": "向いている場面",
+        "builtin": "言葉が決まっている短い一文を、設定なしですぐ入力したいとき",
+        "meerkatta": "メール返信、ラフな下書き、口頭での思考整理、言い直し、コーディングプロンプト"
+      },
+      {
+        "label": "文章整理と言い直し",
+        "builtin": "ほぼ逐語的な書き起こし。言いよどみや言い直しがそのまま残る",
+        "meerkatta": "停止後にフィラーと言い直しを整理（*控えめ*・*バランス*・*しっかり*）"
+      },
+      {
+        "label": "入力欄がないとき",
+        "builtin": "あらかじめ編集可能なカーソル位置が必要",
+        "meerkatta": "自動で記録モードが開き、**ライブラリ**へ保存・コピー・共有・追記が可能"
+      },
+      {
+        "label": "語彙と文体",
+        "builtin": "システム標準の辞書中心",
+        "meerkatta": "最大200語の特殊語、保持する言葉、削除フレーズ、任意の文体プロフィール"
+      },
+      {
+        "label": "オフラインと AI 選択",
+        "builtin": "Apple 標準エンジン固定",
+        "meerkatta": "マネージド AI（月額 $9.99 / 年額 $99.99）、または買い切り BYOK（発売記念価格 $33）で Apple Speech・Whisper・クラウド API・ローカルモデル・Claude Code / Codex CLI に対応"
+      }
+    ],
+    "note": "短い定型文の入力が中心なら macOS 標準の音声入力で十分なこともあります。まずは7日間の無料トライアルで、普段のメールやプロンプトで試してみてください。"
+  },
+  "faq": {
+    "eyebrow": "よくある質問",
+    "title": "Mac 向け AI 音声入力の Q&A。",
+    "items": [
+      {
+        "question": "Mac の音声入力ショートカットはどう使いますか？ずっと押し続ける必要がありますか？",
+        "answer": "初期設定の `fn` キー（**権限と制御**で変更可能）を長押しして自然に話し、離すと文字起こし・整理・挿入が行われます。長い文章はキーを2回押すだけでハンズフリー録音を開始・終了できます。話し終えてから処理するため、入力中に文字が揺れ動きません。"
+      },
+      {
+        "question": "必要な macOS の権限は何ですか？自動貼り付けできないアプリではどうなりますか？",
+        "answer": "録音用の**マイク**権限と、入力欄を検出してカーソルに挿入するための**アクセシビリティ**権限が必要です。アクセシビリティが未許可の場合や、録音中にウィンドウを切り替えた場合、自動貼り付けを制限するアプリでは、整えた文章をクリップボード（`⌘V`）に保持するか記録画面を開いて内容を保護します。"
+      },
+      {
+        "question": "音声をクラウドに送らず、Mac 上でオフライン音声入力できますか？",
+        "answer": "文字起こしは完全オフラインに対応しています。Mac で **Apple Speech** または**オンデバイス Whisper** を選び、文章整理をオフにするかローカルモデルと組み合わせられます。マネージド AI やクラウド BYOK API はネット接続が必要ですが、[Claude Code・Codex CLI による整理](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)は音声ではなくテキストのみをローカル CLI に渡します。"
+      },
+      {
+        "question": "macOS 標準の音声入力との一番の違いは何ですか？",
+        "answer": "標準機能は無料で手軽な一方、逐語入力が中心です。MeerKatta は口語の下書き、途中の言い直し、カスタム語彙と*控えめ*・*バランス*・*しっかり*の整理、入力欄がないときの自動記録モード、そしてマネージド AI・BYOK API・ローカルモデル・Claude Code / Codex CLI の選択に対応しています。"
+      },
+      {
+        "question": "Mac 版の無料トライアルと料金体系を教えてください。",
+        "answer": "[Mac 版をダウンロード](macDownload)すると、クレジットカード不要で7日間無料でお試しいただけます。その後はマネージド AI（月額 $9.99、または年額 $99.99＝月あたり $8.33 相当）、あるいは買い切りライセンス *MeerKatta + あなたのAI*（BYOK）発売記念価格 $33（通常 $49 から $16 引き・各プロバイダーの API 利用料は別途）から選べます。詳しくは[料金ページ](pricing)へ。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Mac で MeerKatta を試す",
+    "title": "次に書くはずだった返信やプロンプトから始めてみませんか。",
+    "lead": "Mac 版 MeerKatta はクレジットカード不要で7日間無料。任意の iCloud 同期を有効にすれば、[App Store](appStore) の iPhone・iPad・Apple Watch 版とライブラリがつながります。",
+    "relatedLabel": "関連ガイド：",
+    "relatedLinks": [
+      {"label": "返信を Mac ショートカットで音声入力", "href": "/journal/the-reply-already-has-a-place/"},
+      {"label": "直接入力と独立した記録の使い分け", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
+      {"label": "Claude Code・Codex CLI での文章整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},
+      {"label": "BYOK とマネージド AI の比較", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "AI ワークフロー向け音声プロンプト", "href": "/use-cases/ai-workflows/"},
+      {"label": "iPhone・iPad での音声入力", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Apple Watch 音声メモ", "href": "/use-cases/voice-notes-apple-watch/"}
+    ],
+    "primaryCta": "Mac 版をダウンロード",
+    "secondaryCta": "iPhone・iPad・Watch 版を入手",
+    "tertiaryCta": "すべての活用シーン"
+  }
+}

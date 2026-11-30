@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Mac AI 語音聽寫：快速鍵直插游標處 — MeerKatta",
+    "description": "按住快速鍵自然開口，放手就將整理好的文字插入 Mac 游標處。支援裝置端離線 Whisper 與 Apple Speech、自帶 API 金鑰或託管 AI。Mac 免費試用 7 天，免綁卡。",
+    "ogImageAlt": "MeerKatta Mac AI 語音聽寫與服務供應商與密鑰設定畫面。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbUseCases": "使用情境",
+    "breadcrumbCurrent": "Mac AI 語音聽寫"
+  },
+  "schema": {
+    "featureList": [
+      "Mac 全域聽寫快速鍵（預設 fn，按住說話或連按兩次開啟免手持模式）",
+      "依焦點自動分流：游標在文字欄內直接插入，文字欄外自動開啟懸浮記錄模式",
+      "支援 Apple Speech 與裝置端 Whisper 本機離線語音轉寫",
+      "自由選擇託管 AI、自備 API 金鑰（BYOK）、本機模型或 Mac 專屬 Claude Code / Codex CLI 文字整理",
+      "支援自訂詞彙（最多 200 個特殊詞彙）、口頭禪控制，以及輕度、均衡或深度潤飾風格"
+    ],
+    "offerDescription": "Mac 免費試用 7 天，無需信用卡；可選託管 AI（$9.99/月或 $99.99/年）或一次性買斷 MeerKatta + Your AI（BYOK）首發價（$33）。"
+  },
+  "hero": {
+    "eyebrow": "Mac AI 語音聽寫",
+    "title": "在 Mac 游標處直接開口說，不必邊想邊改字。",
+    "lead": "按住聽寫快速鍵，自然說出郵件、Slack 回覆、文件草稿或程式提示詞，放手便將整理乾淨的文字直接插入游標處。若當下沒有點進任何輸入欄，同一個快速鍵會開啟記錄模式，把想法穩穩收進你的**記錄**。",
+    "primaryCta": "下載 Mac 版",
+    "secondaryCta": "查看價格",
+    "trialNote": "Mac 免費試用 7 天，無需信用卡。可與 [App Store](appStore) 上的 iPhone、iPad 及 Apple Watch 版搭配使用。",
+    "summaryAria": "重點摘要",
+    "summaryLabel": "為什麼在 Mac 上用 MeerKatta 聽寫更從容",
+    "summaryItems": [
+      "**一個快速鍵，兩種去向：**游標在輸入欄內 → 直接插入當前位置；未選取輸入欄 → 喚出懸浮記錄窗並存進**記錄**。",
+      "**為自然口語設計：**停頓、語氣詞與說到一半的改口都在放手後一次整理，不會邊說邊跳字打斷思路。",
+      "**引擎由你決定：**免設定的**託管 AI**、離線 **Apple Speech** 或**裝置端 Whisper**、自備 API 金鑰（BYOK）、本機模型，以及 Mac 專屬的 **Claude Code** / **Codex CLI** 整理。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "本頁導覽",
+    "label": "本頁導覽",
+    "items": [
+      {"id": "how-it-works", "label": "運作方式"},
+      {"id": "two-modes", "label": "兩種模式"},
+      {"id": "setup", "label": "權限設定"},
+      {"id": "providers", "label": "離線與 AI 選項"},
+      {"id": "comparison", "label": "功能比較"},
+      {"id": "faq", "label": "常見問題"}
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "開口、放手、確認",
+    "title": "隨口說出的草稿，整理後插入游標處。",
+    "lead": "敲鍵盤常讓你在念頭還沒說完前就急著刪改。MeerKatta 在按住快速鍵時安靜錄音（或連按兩次開啟免手持模式），放手後才轉寫、潤飾並插入，最後的確認與送出始終掌握在你手裡。",
+    "demo": {
+      "stepsAria": "聽寫示範步驟",
+      "stepListening": "1. 按住 fn 說話",
+      "stepPolishing": "2. 放手自動整理",
+      "stepDone": "3. 插入游標處",
+      "replay": "↻ 重播示範",
+      "replayAria": "重播 fn 快速鍵聽寫示範",
+      "keyListening": "按住 fn — 正在聆聽",
+      "keyPolishing": "已放開 fn — 正在整理文字",
+      "keyDone": "預設快速鍵：fn",
+      "keyHint": "按住 `fn` 說話，或連按兩次開啟免手持模式。點擊按鍵或步驟標籤即可重播。",
+      "spokenListening": "正在錄音",
+      "spokenPolishing": "清除語助詞並保留修正後的意思",
+      "spokenDone": "你剛剛說的話",
+      "spokenChunk1": "「Maya 妳好，~~嗯~~ 謝謝寄來的提案。",
+      "spokenChunk2": "~~對了等一下，週二下午已經排滿了，改說~~ 週三下午兩點後或週四上午都可以。",
+      "spokenChunk3": "看哪個時間對妳比較方便？」",
+      "mailAria": "郵件撰寫視窗範例",
+      "mailTitle": "郵件 — 新增郵件",
+      "mailToLabel": "收件人：",
+      "mailToValue": "Maya Chen",
+      "mailSubjectLabel": "主旨：",
+      "mailSubjectValue": "提案後續確認",
+      "cursorInitial": "游標就緒",
+      "cursorListening": "游標等待中 — 放開 fn 後插入整理好的文字",
+      "cursorPolishing": "正在整理你的回覆…",
+      "mailOutputGreeting": "Maya 妳好：",
+      "mailOutputBody": "謝謝寄來的提案。我週三下午兩點後或週四上午都可以，請問哪個時間對妳比較方便？",
+      "pillListening": "正在聆聽…",
+      "pillPolishing": "正在轉寫與潤飾…",
+      "pillDone": "已插入郵件",
+      "disclosure": "此為示意動畫，並非實錄輸出。送出前請務必確認人名、日期與具體約定。"
+    }
+  },
+  "twoModes": {
+    "eyebrow": "依焦點自動分流",
+    "title": "同一個快速鍵，自動判斷該落在哪裡。",
+    "lead": "不必為「直接輸入」和「隨手記想法」背兩組快速鍵。在 Mac 上按下聽寫快速鍵時，MeerKatta 會判斷目前視窗是否聚焦在可編輯欄位，再決定文字去向。",
+    "cards": [
+      {
+        "tag": "游標在輸入欄內",
+        "title": "直接插入你正在使用的 App",
+        "body": "把游標點進郵件、Slack、備忘錄、Google Docs、Notion、Cursor、Claude Code 或 Codex，按住快速鍵說完放手。MeerKatta 會記住原本的欄位，並在整理完成後直接插入。",
+        "linkText": "閱讀：用 Mac 快速鍵直接聽寫回覆",
+        "linkHref": "/journal/the-reply-already-has-a-place/"
+      },
+      {
+        "tag": "未選取可編輯欄位",
+        "title": "用記錄模式接住突發靈感",
+        "body": "正在讀 PDF、逛網頁或停在桌面？按下同一個快速鍵會喚出懸浮記錄視窗，讓你把整理好的文字一鍵**儲存至記錄**、**拷貝**、**分享**或**繼續說**。",
+        "linkText": "閱讀：直接聽寫與獨立記錄的差別",
+        "linkHref": "/journal/not-every-thought-belongs-in-the-reply/"
+      }
+    ],
+    "callout": "**關於焦點判斷與貼上的誠實邊界：**分流嚴格依照 macOS 輔助使用焦點，而不是讓 AI 猜測意圖——游標在郵件裡時，就算口頭說「存成筆記」，文字仍會插入郵件。若中途切換視窗或某些 App（如密碼欄、受限終端機）阻擋自動貼上，MeerKatta 絕不會強行搶焦點，而是把整理好的文字安全放進剪貼簿（`⌘V`）。"
+  },
+  "setup": {
+    "eyebrow": "安裝與 macOS 權限",
+    "title": "兩分鐘完成設定，暫未授權也有安全備援。",
+    "lead": "在**權限與控制**中完成一次基礎授權，就能在你常用的 Mac App 中順暢使用語音輸入。",
+    "stepsAria": "在 Mac 上設定 MeerKatta",
+    "steps": [
+      {
+        "index": "01",
+        "title": "安裝並允許麥克風權限",
+        "body": "開啟下載的 DMG，將 MeerKatta 拖進**應用程式**，依提示允許**麥克風**權限即可錄音。7 天免費試用立即開始，無需綁定信用卡。"
+      },
+      {
+        "index": "02",
+        "title": "開啟輔助使用以支援自動貼上",
+        "body": "在**系統設定 → 隱私權與安全性 → 輔助使用**中啟用 MeerKatta，即可偵測焦點欄位並在游標處貼上。即使暫未開啟，記錄模式與剪貼簿拷貝（`⌘V`）依然可用。"
+      },
+      {
+        "index": "03",
+        "title": "選好快速鍵，先試一句話",
+        "body": "保留預設的 `fn` 鍵，或在**權限與控制**中改成順手的快速鍵，先在常用的郵件或筆記裡試說一句短話。"
+      }
+    ]
+  },
+  "providers": {
+    "eyebrow": "離線與 AI 選項",
+    "title": "即裝即用，或自由接入你的本機模型、金鑰與 CLI。",
+    "lead": "MeerKatta 將**轉寫**（語音轉文字）與**潤飾**（可選文字整理）分開管理。你可以先用免設定的託管 AI 起步，也能選擇買斷版 BYOK，自由搭配本機離線引擎、雲端 API 或本機程式 CLI。",
+    "imageAria": "檢視大圖：MeerKatta Mac 服務供應商與密鑰介面",
+    "imageAlt": "MeerKatta Mac 服務供應商與密鑰設定畫面，顯示轉寫選項（Apple Speech、裝置端 Whisper、Groq、OpenRouter）與潤飾選項（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",
+    "imageCaption": "**Mac 端真實「服務供應商與密鑰」畫面：**可選本機離線轉寫（*Apple Speech* 或*裝置端 Whisper*）或雲端 API，並自由搭配文字潤飾，包括本機 *Claude Code* 與 *Codex CLI*。",
+    "stackTitle": "Mac 端如何兼顧離線隱私、個人語氣與容錯備援",
+    "bullets": [
+      "**裝置端離線語音轉寫：**直接在 Mac 上選擇內建 **Apple Speech** 或**裝置端 Whisper**，斷網也能本機轉寫；潤飾可關閉，或搭配本機模型使用。",
+      "**Claude Code 與 Codex CLI 整理（Mac 專屬）：**使用買斷版 BYOK 時，MeerKatta 可偵測本機已安裝的 `claude` 與 `codex` CLI，讓符合資格的訂閱協助整理逐字稿，無需額外 API 帳單。[閱讀 CLI 整理指南 →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+      "**個人語氣與自訂詞彙：**在**聲音與表達**中選擇*輕度*、*均衡*或*深度*潤飾，選擇性分析寫作樣本，並維護最多 200 個**特殊詞彙**、**保留詞彙**與**通常移除的短語**。[探索自訂詞彙 →](/use-cases/custom-vocabulary/)",
+      "**連線異常時的優雅備援：**雲端轉寫離線時，Mac 可退回已設定的 Apple Speech 或裝置端 Whisper；若潤飾失敗，MeerKatta 會先插入原始轉寫文字並通知你，不會遺失錄音。"
+    ],
+    "stackNote": "不確定該自備金鑰還是交給託管？在[自備 API 金鑰與託管 AI 比較指南](/journal/dictation-with-your-own-api-key/)中一次看清。"
+  },
+  "comparison": {
+    "eyebrow": "公平比較",
+    "title": "macOS 內建聽寫 vs. MeerKatta Mac 版",
+    "lead": "Apple 內建的 macOS 聽寫免費且零設定，非常適合心中已有確切字句的短句。但當想法還在成形、跨越多個句子，或夾雜專有名詞與技術術語時，MeerKatta 能替你省下大量回頭修改的時間。",
+    "colWorkflow": "使用情境",
+    "colBuiltin": "macOS 內建聽寫",
+    "colMeerkatta": "MeerKatta Mac 版",
+    "rows": [
+      {
+        "label": "最適合",
+        "builtin": "已想好確切措辭、追求零設定的簡短句子",
+        "meerkatta": "草稿、郵件回覆、邊想邊說、途中改口與程式提示詞"
+      },
+      {
+        "label": "整理與自我修正",
+        "builtin": "偏向逐字直出，會保留停頓、繞路與口頭禪",
+        "meerkatta": "放手後自動去除贅詞與重說，支援*輕度*、*均衡*或*深度*潤飾"
+      },
+      {
+        "label": "未選取文字欄時",
+        "builtin": "必須先點進可編輯的游標位置",
+        "meerkatta": "自動開啟記錄模式，可存進**記錄**、拷貝、分享或繼續說話"
+      },
+      {
+        "label": "詞彙與語氣",
+        "builtin": "系統詞彙自訂空間有限",
+        "meerkatta": "最多 200 個特殊詞彙、保留詞彙、通常移除短語與可選個人語氣指引"
+      },
+      {
+        "label": "離線與 AI 選擇",
+        "builtin": "僅限 Apple 內建引擎",
+        "meerkatta": "託管 AI（$9.99/月或 $99.99/年），或一次性 BYOK（首發價 $33），支援離線 Apple Speech / Whisper、雲端 API、本機模型或 Claude Code / Codex CLI"
+      }
+    ],
+    "note": "若平常只聽寫簡短的逐字句子，macOS 內建聽寫也許就足夠。歡迎用 7 天免費試用把 MeerKatta 放進日常郵件和提示詞中親身體驗。"
+  },
+  "faq": {
+    "eyebrow": "常見問題",
+    "title": "Mac AI 語音聽寫常見問題。",
+    "items": [
+      {
+        "question": "Mac 聽寫快速鍵怎麼用？需要一直按住嗎？",
+        "answer": "預設按住 `fn` 鍵（可在**權限與控制**中自訂），自然說完放手即可轉寫、潤飾並插入。較長草稿只需連按兩次快速鍵即可開關免手持錄音。MeerKatta 會在說完後統一處理，不會邊說邊在編輯器裡跳動文字。"
+      },
+      {
+        "question": "需要哪些 macOS 權限？若某個 App 阻擋自動貼上怎麼辦？",
+        "answer": "MeerKatta 需要**麥克風**權限錄音，以及**輔助使用**權限偵測輸入欄並在游標處貼上。若尚未開啟輔助使用、中途切換視窗或該 App 限制自動貼上，整理好的文字會安全放入剪貼簿（按 `⌘V` 貼上）或留在記錄窗中。"
+      },
+      {
+        "question": "可以在 Mac 上完全離線聽寫，不把音訊送到雲端嗎？",
+        "answer": "轉寫步驟可以完全離線。在 Mac 上選擇 **Apple Speech** 或**裝置端 Whisper** 就能於本機完成語音轉文字，並可關閉潤飾或搭配本機模型。託管 AI 與雲端 BYOK API 需要網路；本機 [Claude Code 與 Codex CLI 整理](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)只傳送文字給本機 CLI，不會上傳音訊。"
+      },
+      {
+        "question": "MeerKatta 和 macOS 內建聽寫有什麼不同？",
+        "answer": "macOS 內建聽寫免費且適合已想好的短句。MeerKatta 專為口語草稿、句中自我修正、自訂詞彙與*輕度* / *均衡* / *深度*潤飾、無輸入欄時自動切換記錄模式而設計，並可自由選擇託管 AI、BYOK API、本機模型或 Claude Code / Codex CLI。"
+      },
+      {
+        "question": "Mac 版免費試用與價格方案如何計算？",
+        "answer": "[下載 Mac 版](macDownload)即可免費試用 7 天，無需信用卡。試用後可選託管 AI（$9.99/月或 $99.99/年，折合 $8.33/月），或購買一次性 *MeerKatta + Your AI*（BYOK）授權，首發價 $33（原價 $49 折抵 $16；第三方 API 用量費另計）。詳情請見[價格頁面](pricing)。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "在 Mac 上體驗 MeerKatta",
+    "title": "從下一封原本要手打的回覆或提示詞開始。",
+    "lead": "下載 MeerKatta Mac 版免費試用 7 天，無需信用卡。開啟可選的 iCloud 同步後，你的記錄也能與 [App Store](appStore) 上的 iPhone、iPad 和 Apple Watch 保持同步。",
+    "relatedLabel": "相關指南：",
+    "relatedLinks": [
+      {"label": "Mac 快速鍵直插回覆", "href": "/journal/the-reply-already-has-a-place/"},
+      {"label": "直接聽寫 vs. 獨立記錄", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
+      {"label": "Claude Code 與 Codex CLI 整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},
+      {"label": "自備 API 金鑰 vs. 託管 AI", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "語音輸入 AI 工作流提示詞", "href": "/use-cases/ai-workflows/"},
+      {"label": "iPhone 與 iPad 語音輸入", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Apple Watch 語音筆記", "href": "/use-cases/voice-notes-apple-watch/"}
+    ],
+    "primaryCta": "下載 Mac 版",
+    "secondaryCta": "取得 iPhone、iPad 與 Watch 版",
+    "tertiaryCta": "瀏覽全部情境"
+  }
+}

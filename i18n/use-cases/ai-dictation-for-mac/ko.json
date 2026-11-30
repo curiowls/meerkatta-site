@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Mac AI 받아쓰기: 단축키로 커서에 바로 음성 입력 — MeerKatta",
+    "description": "단축키를 누르고 자연스럽게 말하면 다듬어진 글이 Mac 커서 위치에 바로 입력됩니다. 오프라인 Whisper·Apple Speech, BYOK, 관리형 AI 지원. 카드 없이 7일 무료 체험.",
+    "ogImageAlt": "MeerKatta Mac AI 받아쓰기와 제공자 및 키 설정 화면.",
+    "breadcrumbHome": "홈",
+    "breadcrumbUseCases": "활용 사례",
+    "breadcrumbCurrent": "Mac AI 받아쓰기"
+  },
+  "schema": {
+    "featureList": [
+      "Mac 전역 받아쓰기 단축키(기본값 fn, 길게 누르기 또는 두 번 눌러 핸즈프리 지원)",
+      "포커스 자동 분기: 입력란 안이면 커서에 바로 입력, 바깥이면 빠른 기록 창 자동 실행",
+      "Apple Speech 및 온디바이스 Whisper를 통한 오프라인 기기 내 음성 전사",
+      "관리형 AI, BYOK 클라우드 API, 로컬 모델, Mac 전용 Claude Code / Codex CLI 다듬기 중 자유롭게 선택",
+      "사용자 어휘(최대 200개 특수 단어), 군말 제어, 가볍게·균형 있게·적극적으로 다듬기 스타일"
+    ],
+    "offerDescription": "Mac에서 신용카드 없이 7일 무료 체험; 관리형 AI(월 $9.99 또는 연 $99.99) 또는 평생 소장 MeerKatta + 당신의 AI(BYOK) 출시 특가($33)."
+  },
+  "hero": {
+    "eyebrow": "Mac AI 받아쓰기",
+    "title": "생각이 끊기기 전에, Mac 커서에서 바로 말하세요.",
+    "lead": "받아쓰기 단축키를 누른 채 이메일, Slack 답장, 문서 초안, 코딩 프롬프트를 자연스럽게 말하고 떼면 다듬어진 문장이 커서 위치에 바로 입력됩니다. 입력란 바깥에서 누르면 같은 키로 기록 모드가 열려 생각이 **라이브러리**에 남습니다.",
+    "primaryCta": "Mac용 다운로드",
+    "secondaryCta": "요금 보기",
+    "trialNote": "Mac 7일 무료 체험, 신용카드 불필요. [App Store](appStore)의 iPhone·iPad·Apple Watch 앱과 함께 쓸 수 있습니다.",
+    "summaryAria": "핵심 요약",
+    "summaryLabel": "Mac 음성 입력이 여기서 편안한 이유",
+    "summaryItems": [
+      "**단축키 하나로 두 가지 흐름:** 입력란에 커서가 있으면 → 바로 입력, 입력란 바깥이면 → 플로팅 기록 창으로 **라이브러리**에 저장.",
+      "**거친 말투도 그대로 괜찮습니다:** 망설임, 군말, 문장 중간의 말 바꾸기까지 키를 뗀 뒤 깔끔하게 정리하므로 생각하는 동안 글자가 흔들리지 않습니다.",
+      "**엔진을 내 방식대로 선택:** 설정 없는 **관리형 AI**, 오프라인 **Apple Speech**·**온디바이스 Whisper**, BYOK API, 로컬 모델, Mac 전용 **Claude Code**·**Codex CLI** 다듬기 지원."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "이 페이지 목차",
+    "label": "이 페이지 목차",
+    "items": [
+      {"id": "how-it-works", "label": "작동 방식"},
+      {"id": "two-modes", "label": "두 가지 모드"},
+      {"id": "setup", "label": "권한 설정"},
+      {"id": "providers", "label": "오프라인·AI 선택"},
+      {"id": "comparison", "label": "비교"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "말하고, 떼고, 확인하기",
+    "title": "두서없이 말한 초안이 커서 위의 깔끔한 문장으로.",
+    "lead": "타이핑은 생각이 채 끝나기도 전에 편집부터 하게 만듭니다. MeerKatta는 단축키를 누른 동안(또는 두 번 눌러 핸즈프리로) 조용히 녹음한 뒤, 멈추면 전사·다듬기·입력을 처리합니다. 최종 확인과 전송은 언제나 사용자가 결정합니다.",
+    "demo": {
+      "stepsAria": "받아쓰기 데모 단계",
+      "stepListening": "1. fn 누르고 말하기",
+      "stepPolishing": "2. 떼서 다듬기",
+      "stepDone": "3. 커서에 입력 완료",
+      "replay": "↻ 데모 다시 보기",
+      "replayAria": "fn 단축키 받아쓰기 데모 다시 재생",
+      "keyListening": "fn 누르는 중 — 듣는 중",
+      "keyPolishing": "fn 뗌 — 문장 다듬는 중",
+      "keyDone": "기본 단축키: fn",
+      "keyHint": "`fn`을 누른 채 말하거나 두 번 눌러 핸즈프리로 쓰세요. 키나 단계 버튼을 누르면 다시 재생됩니다.",
+      "spokenListening": "음성 녹음 중",
+      "spokenPolishing": "군말과 말 수정 정리 중",
+      "spokenDone": "내가 말한 내용",
+      "spokenChunk1": "“마야 님, ~~음~~ 제안서 보내 주셔서 감사합니다.",
+      "spokenChunk2": "~~아 잠깐만, 화요일 오후는 일정이 꽉 찼네—그냥~~ 수요일 오후 두 시 이후나 목요일 오전이 괜찮아요.",
+      "spokenChunk3": "어느 시간이 편하실까요?”",
+      "mailAria": "Mail 작성 창 예시",
+      "mailTitle": "Mail — 새로운 메시지",
+      "mailToLabel": "받는 사람:",
+      "mailToValue": "마야 첸",
+      "mailSubjectLabel": "제목:",
+      "mailSubjectValue": "제안서 회신 드립니다",
+      "cursorInitial": "커서 대기 중",
+      "cursorListening": "커서 대기 중 — fn을 떼면 문장이 입력됩니다",
+      "cursorPolishing": "답장을 다듬는 중…",
+      "mailOutputGreeting": "마야 님, 안녕하세요.",
+      "mailOutputBody": "제안서 보내 주셔서 감사합니다. 수요일 오후 2시 이후나 목요일 오전에 미팅 가능합니다. 어느 시간이 편하실까요?",
+      "pillListening": "듣는 중…",
+      "pillPolishing": "전사 및 다듬는 중…",
+      "pillDone": "Mail에 입력됨",
+      "disclosure": "이해를 돕기 위한 모션 데모이며 실제 녹화 출력이 아닙니다. 전송 전 이름·날짜·약속 내용은 항상 확인하세요."
+    }
+  },
+  "twoModes": {
+    "eyebrow": "포커스 기반 분기",
+    "title": "같은 단축키, 상황에 맞는 두 가지 도착지.",
+    "lead": "직접 입력용과 메모용 단축키를 따로 외울 필요가 없습니다. Mac에서 단축키를 누르면 MeerKatta가 현재 앱에 편집 가능한 입력란이 포커스되어 있는지 확인해 알아서 연결합니다.",
+    "cards": [
+      {
+        "tag": "입력란이 선택된 상태",
+        "title": "쓰고 있던 앱에 바로 입력",
+        "body": "Mail, Slack, 메모, Google Docs, Notion, Cursor, Claude Code, Codex 입력란을 클릭하고 단축키를 누른 채 말한 뒤 떼세요. MeerKatta가 해당 입력란을 기억해 두었다가 정리된 글을 바로 채워 넣습니다.",
+        "linkText": "읽기: Mac 받아쓰기 단축키로 답장 쓰기",
+        "linkHref": "/journal/the-reply-already-has-a-place/"
+      },
+      {
+        "tag": "선택된 입력란이 없을 때",
+        "title": "별도 생각을 기록 모드로 받기",
+        "body": "PDF를 읽거나 웹 페이지를 보거나 바탕화면에 멈춰 있을 때도 같은 단축키가 플로팅 기록 창을 엽니다. 다듬어진 글을 **라이브러리에 저장**, **복사**, **공유**, **이어서 말하기**로 바로 이어 갈 수 있습니다.",
+        "linkText": "읽기: 직접 받아쓰기 vs. 별도 기록 모드",
+        "linkHref": "/journal/not-every-thought-belongs-in-the-reply/"
+      }
+    ],
+    "callout": "**포커스와 붙여넣기의 정직한 한계:** 분기는 AI 추측이 아니라 macOS 손쉬운 사용 포커스를 따릅니다. 이메일 입력란에 커서가 있을 때 “이건 메모로 저장해”라고 말해도 이메일에 입력됩니다. 또한 말하는 도중 창을 바꾸거나 보안 필드처럼 자동 붙여넣기를 막는 앱에서는 창을 강제로 전환하지 않고 클립보드(`⌘V`)에 안전하게 보관합니다."
+  },
+  "setup": {
+    "eyebrow": "설치 및 macOS 권한",
+    "title": "2분이면 준비 끝 — 권한을 미뤄도 안전한 대안이 있습니다.",
+    "lead": "**권한 및 제어**에서 한 번만 허용해 두면 매일 쓰는 Mac 앱 어디서나 자연스럽게 음성 입력할 수 있습니다.",
+    "stepsAria": "Mac에서 MeerKatta 설정하기",
+    "steps": [
+      {
+        "index": "01",
+        "title": "설치 및 마이크 접근 허용",
+        "body": "DMG를 열어 MeerKatta를 **응용 프로그램**으로 옮기고 **마이크** 권한을 허용하세요. 신용카드 없는 7일 무료 체험이 바로 시작됩니다."
+      },
+      {
+        "index": "02",
+        "title": "자동 입력을 위한 손쉬운 사용 허용",
+        "body": "**시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용**에서 MeerKatta를 켜면 활성 입력란을 감지해 커서에 붙여 넣습니다. 꺼 두어도 기록 모드와 클립보드 복사(`⌘V`)는 작동합니다."
+      },
+      {
+        "index": "03",
+        "title": "단축키를 고르고 한 문장 테스트",
+        "body": "기본 `fn` 키를 쓰거나 **권한 및 제어**에서 원하는 키로 바꾼 뒤, 주로 쓰는 메일이나 메모 앱에서 짧은 문장으로 한 번 확인해 보세요."
+      }
+    ]
+  },
+  "providers": {
+    "eyebrow": "오프라인 및 AI 선택",
+    "title": "바로 쓰는 관리형부터 내 모델·API 키·CLI까지.",
+    "lead": "MeerKatta는 **전사**(음성→텍스트)와 **다듬기**(선택적 문장 정리)를 분리합니다. 설정 없는 관리형 AI로 바로 시작하거나, 평생 소장 BYOK 라이선스로 오프라인 엔진·클라우드 API·코딩 CLI를 조합해 보세요.",
+    "imageAria": "MeerKatta Mac 제공자 및 키 화면 크게 보기",
+    "imageAlt": "MeerKatta Mac 제공자 및 키 설정 화면. 전사 옵션(Apple Speech, 온디바이스 Whisper, Groq, OpenRouter)과 다듬기 옵션(Codex CLI, Claude Code, OpenRouter, Groq, Cerebras) 표시.",
+    "imageCaption": "**실제 Mac '제공자 및 키' 화면:** 로컬 오프라인 전사(*Apple Speech* 또는 *온디바이스 Whisper*)나 클라우드 API에 *Claude Code*·*Codex CLI* 등 원하는 다듬기 엔진을 짝지을 수 있습니다.",
+    "stackTitle": "Mac의 오프라인 모드, 나만의 말투, 오류 대비 방식",
+    "bullets": [
+      "**기기 내 오프라인 전사:** Mac에서 **Apple Speech**나 **온디바이스 Whisper**를 고르면 인터넷 없이도 음성을 글로 바꿀 수 있습니다. 다듬기를 끄거나 로컬 모델과 연결할 수도 있습니다.",
+      "**Claude Code 및 Codex CLI 다듬기(Mac 전용):** 평생 소장 BYOK 라이선스에서는 설치된 `claude`·`codex` CLI를 감지해, 지원 구독으로 별도 API 요금 없이 텍스트를 다듬을 수 있습니다. [CLI 다듬기 가이드 읽기 →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+      "**내 말투와 사용자 어휘:** **음성** 설정에서 *가볍게*, *균형 있게*, *적극적으로* 강도를 고르고, 글 샘플을 분석하거나 최대 200개의 **특수 단어**, **유지할 단어**, **일반적으로 제거할 문구**를 관리하세요. [사용자 어휘 살펴보기 →](/use-cases/custom-vocabulary/)",
+      "**네트워크가 흔들려도 안전한 복구:** 클라우드 전사가 오프라인이면 설정된 Apple Speech나 온디바이스 Whisper로 전환할 수 있고, 다듬기에 실패해도 녹음을 버리지 않고 원본 전사 결과를 입력해 알려 드립니다."
+    ],
+    "stackNote": "API 키를 직접 연결할지, 관리형 AI를 쓸지 고민된다면 [BYOK vs. 관리형 AI 결정 가이드](/journal/dictation-with-your-own-api-key/)에서 비교해 보세요."
+  },
+  "comparison": {
+    "eyebrow": "공정한 비교",
+    "title": "macOS 기본 받아쓰기 vs. MeerKatta Mac 앱",
+    "lead": "Apple 기본 macOS 받아쓰기는 무료이고 이미 설치되어 있어, 이미 머릿속에 완성된 짧은 문장을 넣기에 좋습니다. MeerKatta는 말하면서 생각을 정리하거나 여러 문장, 전문 용어가 섞일 때 진가를 발휘합니다.",
+    "colWorkflow": "항목",
+    "colBuiltin": "macOS 기본 받아쓰기",
+    "colMeerkatta": "MeerKatta Mac 앱",
+    "rows": [
+      {
+        "label": "어울리는 상황",
+        "builtin": "문장이 이미 정해져 있고 별도 설정 없이 짧게 입력할 때",
+        "meerkatta": "초안 작성, 이메일 답장, 말로 생각 정리, 중도 수정, 코딩 프롬프트"
+      },
+      {
+        "label": "문장 정리와 말 수정",
+        "builtin": "대부분 말한 그대로 입력되어 망설임·반복·군말이 남음",
+        "meerkatta": "녹음 종료 후 군말과 말 바꾸기를 정리(*가볍게*·*균형 있게*·*적극적으로*)"
+      },
+      {
+        "label": "입력란이 없을 때",
+        "builtin": "먼저 편집 가능한 커서 위치가 필요함",
+        "meerkatta": "자동으로 기록 모드를 열어 **라이브러리** 저장·복사·공유·이어 말하기 지원"
+      },
+      {
+        "label": "어휘와 문체",
+        "builtin": "시스템 기본 어휘 중심의 제한적 제어",
+        "meerkatta": "최대 200개 특수 단어, 유지할 단어, 제거 문구 및 선택형 음성 프로필"
+      },
+      {
+        "label": "오프라인 및 AI 선택",
+        "builtin": "Apple 기본 처리 방식만 지원",
+        "meerkatta": "관리형 AI(월 $9.99 또는 연 $99.99) 또는 평생 소장 BYOK(출시 특가 $33)로 Apple Speech·Whisper·클라우드 API·로컬 모델·Claude Code / Codex CLI 지원"
+      }
+    ],
+    "note": "짧은 문장을 그대로 받아쓰는 용도라면 macOS 기본 받아쓰기로도 충분할 수 있습니다. 7일 무료 체험으로 실제 업무 이메일과 프롬프트에 써 보며 차이를 느껴 보세요."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Mac AI 받아쓰기 자주 묻는 질문.",
+    "items": [
+      {
+        "question": "Mac 받아쓰기 단축키는 어떻게 쓰나요? 계속 누르고 있어야 하나요?",
+        "answer": "기본 단축키 `fn`(**권한 및 제어**에서 변경 가능)을 누른 채 자연스럽게 말하고 떼면 전사·다듬기·입력이 완료됩니다. 긴 초안은 단축키를 두 번 눌러 핸즈프리 녹음을 켜고 끌 수 있습니다. 말이 끝난 뒤 한 번에 정리하므로 입력 중 글자가 흔들리지 않습니다."
+      },
+      {
+        "question": "어떤 macOS 권한이 필요하며, 앱이 붙여넣기를 막으면 어떻게 되나요?",
+        "answer": "녹음용 **마이크** 권한과, 편집 가능한 입력란을 감지해 커서에 입력하는 **손쉬운 사용** 권한이 필요합니다. 손쉬운 사용이 꺼져 있거나, 도중에 창을 옮겼거나, 자동 붙여넣기가 제한된 앱에서는 완성된 글이 클립보드(`⌘V`)에 저장되거나 기록 창으로 열려 내용이 유실되지 않습니다."
+      },
+      {
+        "question": "오디오를 클라우드에 보내지 않고 Mac에서 오프라인으로 받아쓸 수 있나요?",
+        "answer": "전사 단계는 완전 오프라인으로 가능합니다. Mac에서 **Apple Speech** 또는 **온디바이스 Whisper**를 선택해 인터넷 없이 음성 전사를 실행하고, 다듬기를 끄거나 로컬 모델과 조합할 수 있습니다. 관리형 AI와 클라우드 BYOK API는 인터넷이 필요하며, 로컬 [Claude Code·Codex CLI 다듬기](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)는 오디오가 아닌 텍스트만 설치된 CLI로 전달합니다."
+      },
+      {
+        "question": "macOS 기본 받아쓰기와 무엇이 다른가요?",
+        "answer": "기본 받아쓰기는 무료로 짧은 문장에 유용합니다. MeerKatta는 거친 생각 정리, 문장 중간의 말 수정, 사용자 어휘 및 *가볍게*·*균형 있게*·*적극적으로* 다듬기, 입력란 바깥에서의 자동 기록 모드, 그리고 관리형 AI·BYOK API·로컬 모델·Claude Code / Codex CLI 선택권에 초점을 맞추었습니다."
+      },
+      {
+        "question": "Mac 무료 체험과 요금은 어떻게 되나요?",
+        "answer": "[Mac 앱을 다운로드](macDownload)하면 신용카드 없이 7일간 무료로 체험할 수 있습니다. 이후 월 $9.99 또는 연 $99.99(월 $8.33 상당)의 관리형 AI를 쓰거나, 평생 소장 *MeerKatta + 당신의 AI*(BYOK)를 출시 특가 $33(정가 $49에서 $16 할인, 각 API 제공자 사용료 별도)에 구매할 수 있습니다. 자세한 내용은 [요금 페이지](pricing)를 참고하세요."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Mac에서 MeerKatta 체험하기",
+    "title": "다음에 직접 타이핑하려던 답장이나 프롬프트부터 시작해 보세요.",
+    "lead": "Mac용 MeerKatta를 다운로드해 신용카드 없이 7일 무료로 써 보세요. 선택형 iCloud 동기화를 켜면 [App Store](appStore)의 iPhone·iPad·Apple Watch와도 라이브러리가 이어집니다.",
+    "relatedLabel": "관련 가이드:",
+    "relatedLinks": [
+      {"label": "Mac 단축키로 답장 받아쓰기", "href": "/journal/the-reply-already-has-a-place/"},
+      {"label": "직접 받아쓰기 vs. 별도 기록", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
+      {"label": "Claude Code·Codex CLI 다듬기", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},
+      {"label": "BYOK vs. 관리형 AI", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "AI 워크플로 음성 프롬프트", "href": "/use-cases/ai-workflows/"},
+      {"label": "iPhone·iPad 음성 입력", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Apple Watch 음성 메모", "href": "/use-cases/voice-notes-apple-watch/"}
+    ],
+    "primaryCta": "Mac용 다운로드",
+    "secondaryCta": "iPhone·iPad·Watch 앱 받기",
+    "tertiaryCta": "모든 활용 사례"
+  }
+}

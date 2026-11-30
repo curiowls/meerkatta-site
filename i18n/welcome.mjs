@@ -65,6 +65,13 @@ export function renderWelcome(code, c) {
         description: w.meta.description,
         inLanguage: code,
         isPartOf: {'@id': `${origin}/#website`},
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: `${origin}/assets/meerkatta-curious-search.jpg`,
+          contentUrl: `${origin}/assets/meerkatta-curious-search.jpg`,
+          width: 1200,
+          height: 1200,
+        },
       },
       {
         '@type': 'BreadcrumbList',
@@ -158,10 +165,13 @@ export function renderWelcome(code, c) {
   <meta name="twitter:description" content="${e(w.meta.description)}">
   <meta name="twitter:image" content="${origin}/assets/meerkatta-curious-search.jpg">
   <meta name="twitter:image:alt" content="${e(w.meta.ogAlt)}">
-  <link rel="icon" href="/favicon.ico" sizes="128x128">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
+  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="/favicon-lbg.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/favicon-dbg.png" media="(prefers-color-scheme: dark)">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="256x256">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">

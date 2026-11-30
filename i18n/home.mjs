@@ -81,7 +81,7 @@ export function renderHomepage(code, c) {
     {'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'MeerKatta',inLanguage:languages.map(l=>l.code),publisher:{'@id':origin+'/#organization'},about:{'@id':origin+'/#software'}},
     {'@type':'Organization','@id':origin+'/#organization',name:'MeerKatta',url:origin+'/',email:'hello@meerkatta.com',logo:origin+'/assets/meerkatta-app-icon.png',parentOrganization:{'@id':'https://lugugul.com/#organization'}},
     {'@type':'Organization','@id':'https://lugugul.com/#organization',name:'Lugugul Design',url:'https://lugugul.com/'},
-    {'@type':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:code,isPartOf:{'@id':origin+'/#website'},about:{'@id':origin+'/#software'},primaryImageOfPage:{'@type':'ImageObject',contentUrl:origin+'/assets/meerkatta-curious-search.jpg',width:1200,height:1200}},
+    {'@type':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:code,isPartOf:{'@id':origin+'/#website'},about:{'@id':origin+'/#software'},primaryImageOfPage:{'@type':'ImageObject',url:origin+'/assets/meerkatta-curious-search.jpg',contentUrl:origin+'/assets/meerkatta-curious-search.jpg',width:1200,height:1200}},
     {'@type':'SoftwareApplication','@id':origin+'/#software',name:'MeerKatta',applicationCategory:'ProductivityApplication',applicationSubCategory:'AI dictation and thought capture',operatingSystem:'macOS, iOS, iPadOS, watchOS',url:origin+'/',sameAs:appStore,downloadUrl:macDownload,image:origin+'/assets/meerkatta-curious-search.jpg',description,publisher:{'@id':'https://lugugul.com/#organization'},offers:[
       {'@type':'Offer',name:copy.t101,price:'33.00',priceCurrency:'USD',availability:'https://schema.org/InStock',url:origin+path('pricing')},
       {'@type':'Offer',name:copy.t111,price:'99.99',priceCurrency:'USD',availability:'https://schema.org/InStock',url:origin+path('pricing'),description:copy.t114},
@@ -104,10 +104,13 @@ export function renderHomepage(code, c) {
   <meta name="twitter:title" content="${e(title)}"><meta name="twitter:description" content="${e(description)}">
   <meta name="twitter:image" content="${origin}/assets/meerkatta-curious-search.jpg"><meta name="twitter:image:alt" content="MeerKatta">
   <link rel="image_src" href="${origin}/assets/meerkatta-curious-search.jpg">
-  <link rel="icon" href="/favicon.ico" sizes="128x128">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
+  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="/favicon-lbg.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/favicon-dbg.png" media="(prefers-color-scheme: dark)">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="256x256">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/world/world.css"><link rel="stylesheet" href="/world/home.css"><link rel="stylesheet" href="/world/chrome.css">

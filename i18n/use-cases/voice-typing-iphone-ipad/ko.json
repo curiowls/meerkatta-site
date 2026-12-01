@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "iPhone·iPad 음성 입력 키보드 및 잠금 화면 기록 — MeerKatta",
+    "description": "MeerKatta 키보드로 iPhone과 iPad 앱에 바로 음성 입력하고, 떠오른 생각은 잠금 화면에서 원탭으로 라이브러리에 저장하세요. 솔직한 설정 방법, 제한 사항, App Store 안내.",
+    "ogImageAlt": "iPhone 및 iPad용 MeerKatta 음성 입력 키보드와 잠금 화면 빠른 기록.",
+    "breadcrumbHome": "홈",
+    "breadcrumbUseCases": "활용 사례",
+    "breadcrumbCurrent": "iPhone·iPad 음성 입력"
+  },
+  "schema": {
+    "featureList": [
+      "메시지, Mail, 미리 알림, 메모 및 지원 앱에서 바로 쓰는 iPhone·iPad용 MeerKatta 음성 키보드",
+      "잠금 화면 및 홈 화면 빠른 기록 위젯, 실시간 현황과 Dynamic Island에서 한 번에 생각 이어 가기",
+      "입력 직후 빠른 문장부호 키, 숫자/기호/이모티콘 전환, 상황에 맞는 줄바꿈·보내기 버튼 제공",
+      "전체·기록·빠른 입력 탭, 검색, 선택형 라벨, iCloud 동기화를 갖춘 iPhone·iPad 라이브러리",
+      "관리형 AI 또는 지원 BYOK API 제공자, 선택형 Apple Speech 백업 전사 및 7일 로컬 복구 오디오"
+    ],
+    "offerDescription": "iPhone, iPad, Apple Watch용 MeerKatta는 App Store에서 받을 수 있습니다. 관리형 AI 구독 또는 평생 소장 MeerKatta + 당신의 AI(BYOK)의 현지 가격과 체험 자격은 결제 전 Apple이 안내합니다."
+  },
+  "hero": {
+    "eyebrow": "iPhone·iPad 음성 입력",
+    "title": "iPhone·iPad에서 바로 말하고, 떠오른 생각은 잠금 화면에서 즉시 기록하세요.",
+    "lead": "지원 앱에서는 MeerKatta 키보드로 답장을 바로 말하고, 이동 중 스친 생각은 잠금 화면에서 **라이브러리**로 저장하세요. 망설임, 군말, 문장 중간의 말 바꾸기까지 깔끔하게 정리해 엄지 수정 시간을 줄여 줍니다.",
+    "primaryCta": "iPhone·iPad용 받기",
+    "secondaryCta": "요금 보기",
+    "summaryAria": "핵심 요약",
+    "summaryLabel": "두 가지 진입점, 하나의 차분한 습관",
+    "summaryItems": [
+      "**보낼 곳이 이미 정해졌나요?** 메시지, Mail, 미리 알림, 메모에서 **MeerKatta 키보드**로 전환해 자연스럽게 말하고 멈추면 다듬어진 문장이 커서에 바로 입력됩니다.",
+      "**이동 중 생각이 먼저 떠올랐나요?** 잠금 화면이나 홈 화면의 **빠른 기록 위젯**, 또는 실시간 현황에서 바로 이어 말해 검색 가능한 **라이브러리**에 저장하세요.",
+      "**iOS 규칙을 숨김없이 안내:** *전체 접근 허용*이 필요한 이유, 오프라인 동작 범위, 타사 키보드 제한 영역을 분명하게 설명합니다."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "이 페이지 목차",
+    "label": "이 페이지 목차",
+    "items": [
+      {"id": "modes", "label": "개요"},
+      {"id": "keyboard", "label": "키보드"},
+      {"id": "lock-screen", "label": "잠금 화면"},
+      {"id": "ipad", "label": "iPad·라이브러리"},
+      {"id": "comparison", "label": "비교"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "modes": {
+    "eyebrow": "상황에 맞는 진입점 선택",
+    "title": "지금 순간에 가장 자연스러운 입구로 시작하세요.",
+    "lead": "모바일 음성 입력이 답답한 가장 큰 이유는 모든 생각을 하나의 입력창에 밀어 넣기 때문입니다. 이미 보낼 곳이 있는 답장과 먼저 안전하게 담아 둘 아이디어를 나누면 흐름이 훨씬 가벼워집니다.",
+    "cards": [
+      {
+        "tag": "보낼 곳이 정해졌을 때",
+        "title": "MeerKatta 키보드로 앱에 바로 받아쓰기",
+        "body": "iPhone이나 iPad에서 메시지, 이메일 답장, 미리 알림, 짧은 수정에 가장 잘 맞습니다. 지구본 키로 전환한 뒤 마이크를 눌러 거친 초안—중간 수정 포함—을 말하고 멈추면 정돈된 글이 커서에 입력됩니다.",
+        "targetId": "keyboard",
+        "jumpText": "키보드 설정 및 제한 보기 ↓"
+      },
+      {
+        "tag": "어디에 둘지 아직 미정일 때",
+        "title": "잠금 화면에서 라이브러리로 바로 기록",
+        "body": "산책 중, 회의 사이, 잠들기 직전에 떠오른 생각에 딱 맞습니다. 잠금 화면 빠른 기록 위젯이나 실시간 현황에서 바로 남겨 두면 나중에 복사, 공유, 이어 쓰기가 편한 메모로 정리됩니다.",
+        "targetId": "lock-screen",
+        "jumpText": "잠금 화면 및 실시간 현황 보기 ↓"
+      }
+    ]
+  },
+  "keyboard": {
+    "eyebrow": "iPhone·iPad 받아쓰기 키보드",
+    "title": "이미 열어 둔 앱 안에서 그대로 말하세요.",
+    "lead": "MeerKatta 키보드는 iPhone과 iPad의 표준 텍스트 입력란에서 작동하며, 깔끔한 녹음·중지 화면, 입력 직후 문장부호 단축 키, 상황에 맞는 줄바꿈·보내기 버튼을 제공합니다.",
+    "imageAria": "iPad Apple 미리 알림에서 실행 중인 MeerKatta 키보드 크게 보기",
+    "imageAlt": "iPad Apple 미리 알림에서 활성화된 MeerKatta 사용자 지정 키보드. 메모 제목, 실시간 파형, 타이머, 중지 버튼, 지구본 전환 키, 키보드 숨기기 제어 표시.",
+    "imageCaption": "**iPad Apple 미리 알림의 실제 MeerKatta 키보드:** 눌러서 말하고 멈추면 전사·다듬기 후 메모에 바로 들어갑니다. 같은 키보드 확장이 iPhone에서도 작동합니다.",
+    "stackTitle": "iPhone과 iPad에서 MeerKatta 키보드가 작동하는 방식",
+    "stackLead": "iOS 또는 iPadOS 설정에서 한 번 켜 두면 기본 Apple 키보드 옆에 자리 잡아 메시지, 이메일, 미리 알림, 메모에서 바로 받아쓸 수 있습니다.",
+    "bullets": [
+      "**전체 접근 허용:** iOS는 음성 녹음, 사용자 음성 프로필과 특수 단어 불러오기, 선택한 전사·다듬기 서비스로의 오디오 전송을 수행하는 타사 키보드에 전체 접근 허용을 요구합니다.",
+      "**말하고, 멈추고, 입력하기:** MeerKatta 키보드의 마이크를 눌러 멈춤과 말 바꾸기가 섞인 초안을 편하게 말한 뒤 중지를 누르면 다듬어진 문장이 커서 위치에 입력됩니다.",
+      "**입력 직후 빠른 제어:** 정돈된 글이 입력되면 빠른 문장부호 키(`@ # . , ? ! '`), 숫자·기호·이모티콘 모드, 상황에 맞는 줄바꿈 또는 보내기 버튼이 나타나 키보드를 바로 바꾸지 않고 마무리할 수 있습니다."
+    ],
+    "callout": "**미리 알아 둘 정직한 제한:** 보안 암호 입력란이나 타사 키보드를 막아 둔 앱에서는 사용자 지정 키보드가 열리지 않습니다. 또한 MeerKatta는 말하는 도중 실시간으로 글자를 흘려 넣는 대신, 중지를 누른 뒤 전사와 다듬기를 처리합니다. 전송 전 이름·날짜·숫자는 꼭 확인하세요.",
+    "stepsAria": "MeerKatta 키보드 설정 단계",
+    "steps": [
+      {
+        "index": "01",
+        "title": "먼저 MeerKatta 앱 안에서 기본 설정 마치기",
+        "body": "[App Store](appStore)에서 설치해 마이크 접근을 허용하고, **관리형 AI** 또는 지원하는 BYOK 제공자를 고른 뒤 키보드를 켜기 전에 앱 안에서 짧게 한 번 기록해 보세요."
+      },
+      {
+        "index": "02",
+        "title": "키보드 추가 및 전체 접근 허용 켜기",
+        "body": "**설정 → 일반 → 키보드 → 키보드 → 새로운 키보드 추가… → MeerKatta**를 선택한 다음, 목록에서 **MeerKatta**를 열어 **전체 접근 허용**을 켜세요."
+      },
+      {
+        "index": "03",
+        "title": "지구본 키로 전환해 받아쓰기",
+        "body": "메시지, Mail, 미리 알림, 메모를 열고 **지구본** 키로 MeerKatta를 선택한 뒤 녹음을 눌러 자연스럽게 말하고 멈추면 다듬어진 글이 입력됩니다."
+      }
+    ]
+  },
+  "lockScreen": {
+    "eyebrow": "iPhone 잠금 화면 및 실시간 현황",
+    "title": "엄지가 닿는 자리에 빠른 기록을 두세요.",
+    "lead": "잠금 화면 바로가기는 눈에 잘 띄는 곳에 올려 둔 뒤에야 스치는 생각을 잡아 줍니다. MeerKatta는 항상 고정되는 빠른 기록 위젯과 세션 중 표시되는 실시간 현황 배너 두 가지를 제공합니다.",
+    "pairAria": "iPhone 잠금 화면 실시간 현황에서 기록 화면으로의 흐름",
+    "leftImageAria": "MeerKatta 실시간 현황이 표시된 iPhone 잠금 화면 크게 보기",
+    "leftImageAlt": "진행 중인 세션 상태와 생각 이어 가기 버튼이 표시된 iPhone 잠금 화면의 MeerKatta 실시간 현황 배너.",
+    "leftCaption": "**잠금 화면 실시간 현황:** 진행 중인 세션 상태를 보고 원탭으로 생각 이어 가기.",
+    "rightImageAria": "iPhone MeerKatta 기록 검토 화면 크게 보기",
+    "rightImageAlt": "라이브러리에 저장된 다듬어진 메모와 라벨, 이어서 말하기·복사·공유·삭제 동작이 표시된 iPhone MeerKatta 기록 화면.",
+    "rightCaption": "**기록 서랍:** 다듬어진 글이 **라이브러리**에 저장되어 이어 말하기, 복사, 공유가 바로 가능합니다.",
+    "stackTitle": "빠른 기록 위젯 vs. 실시간 현황",
+    "widgetParagraph": "**빠른 기록 위젯(놓아 둔 자리에 항상 고정):** 하나의 MeerKatta 위젯이 잠금 화면 원형, 잠금 화면 직사각형, 홈 화면 소형(2×2) 세 슬롯을 지원합니다. 탭하면 바로 기록 서랍이 열려 즉시 말하고 멈춘 뒤 **라이브러리**에 저장된 메모를 확인할 수 있습니다.",
+    "liveActivityParagraph": "**실시간 현황 및 Dynamic Island(세션이 활성화된 동안):** 세션이 진행되는 동안 잠금 화면 배너와 지원 iPhone의 Dynamic Island에 상태가 표시되어, 앱 아이콘을 찾지 않고도 하던 생각을 바로 이어 갈 수 있습니다.",
+    "callout": "**잠금 해제 및 명령에 대한 분명한 기준:** 위젯은 MeerKatta 기록 화면으로 바로 들어가는 진입점이며, Face ID·Touch ID·암호 해제나 OS 권한 요청을 우회하지 않습니다. 또한 기록은 말을 메모로 저장하는 기능입니다. “샘한테 프로젝터 물어보기”라고 말하면 나를 위한 메모로 남을 뿐, 샘에게 메시지를 자동 전송하지 않습니다.",
+    "stepsAria": "iPhone 잠금 화면에 MeerKatta 추가하기",
+    "steps": [
+      {
+        "index": "01",
+        "title": "잠금 화면 사용자화 열기",
+        "body": "잠금 화면을 길게 누르고 **사용자화** → **잠금 화면**을 탭한 뒤, iPhone이 요청하면 인증을 완료하세요."
+      },
+      {
+        "index": "02",
+        "title": "빠른 기록 위젯 선택하기",
+        "body": "시계 아래 위젯 영역(또는 **위젯 추가**)을 탭하고 **MeerKatta**를 골라 원형이나 직사각형 위젯을 추가하세요. 자리가 꽉 찼다면 기존 위젯 하나를 빼면 됩니다."
+      },
+      {
+        "index": "03",
+        "title": "완료를 누르고 한 번 테스트하기",
+        "body": "위젯 선택기를 닫고 **완료**를 탭한 뒤, 편안히 멈춰 선 상태에서 10초짜리 테스트 기록을 한 번 해 두면 산책 중에도 망설임 없이 쓸 수 있습니다."
+      }
+    ],
+    "stepsNote": "공식 안내: [Apple 지원: iPhone에서 위젯 추가 및 편집하기](https://support.apple.com/ko-kr/118610). 메뉴 이름과 위치는 iOS·iPadOS 버전에 따라 약간 다를 수 있습니다."
+  },
+  "ipad": {
+    "eyebrow": "iPad 및 기기 간 라이브러리",
+    "title": "iPad에서 넉넉하게 정리하고, 자리에 앉으면 바로 동기화.",
+    "lead": "iPad에서는 두 습관이 자연스럽게 합쳐집니다. 미리 알림·메모·Mail에 MeerKatta 키보드로 바로 받아쓰거나, 넓은 **라이브러리**를 열어 iPhone과 Apple Watch에서 남긴 기록을 필터링·복사·공유·확장하세요.",
+    "stackTitle": "모든 생각을 쉽게 다시 찾고 이어 가기",
+    "bullets": [
+      "**정돈된 라이브러리 보기:** *전체*, *기록*, *빠른 입력* 탭을 오가고 저장된 메모를 검색하며 선택형 라벨(*할 일*, *일기*, *꿈*, *아이디어*)로 걸러 볼 수 있습니다.",
+      "**모바일에서도 내 말투와 어휘 그대로:** **음성**에서 *가볍게*, *균형 있게*, *적극적으로* 다듬기 강도를 고르고, iPhone과 iPad에서도 고유 명사와 팀 용어를 정확히 유지하세요.",
+      "**백업 전사 및 복구 오디오:** 지원하는 기기와 언어에서는 *제공자 및 키*에서 **Apple Speech**를 선택형 백업 엔진으로 둘 수 있습니다(클라우드 전사는 음성 인식 권한이 필요하지 않습니다). iPhone·iPad의 복구 오디오는 영구 아카이브가 아니라 기기에 최대 7일간 로컬 보관됩니다.",
+      "**모든 Apple 기기를 넘나드는 흐름:** 선택형 iCloud 동기화와 적격 구매 연동을 켜면 **라이브러리**가 iPhone, iPad, Apple Watch(iPhone 경유), Mac을 자연스럽게 오갑니다. 단, 로컬 Claude Code / Codex CLI 다듬기는 [Mac 전용](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)이며, iPhone·iPad에서는 **관리형 AI** 또는 지원 BYOK API 제공자를 사용합니다."
+    ],
+    "imageAria": "iPad의 MeerKatta 라이브러리 크게 보기",
+    "imageAlt": "전체·기록·빠른 입력 탭, 검색창, 라벨 필터, 저장된 음성 메모 세 건이 보이는 iPad용 MeerKatta 라이브러리.",
+    "imageCaption": "**iPad의 MeerKatta 라이브러리:** *기록*과 *빠른 입력* 항목을 살피고, 라벨 필터·검색·복사 또는 이어서 말하기를 바로 실행하세요."
+  },
+  "comparison": {
+    "eyebrow": "공정한 비교",
+    "title": "iPhone·iPad 기본 Apple 받아쓰기 vs. MeerKatta",
+    "lead": "Apple 기본 마이크 키는 이미 설치되어 있고, 짧고 분명한 문장에 아주 좋습니다. MeerKatta는 말하기의 더 어지러운 절반—소리 내어 생각하기, 중간에 고쳐 말하기, 앱을 열기 전에 아이디어 붙잡기—를 위해 만들었습니다.",
+    "colWorkflow": "항목",
+    "colBuiltin": "기본 Apple 받아쓰기",
+    "colMeerkatta": "iPhone·iPad용 MeerKatta",
+    "rows": [
+      {
+        "label": "가장 잘 맞는 상황",
+        "builtin": "할 말이 머릿속에 정리되어 있고 추가 설정 없이 짧게 답장할 때",
+        "meerkatta": "긴 메시지, 거친 초안, 문장 중간의 말 수정, 앱을 고르기 전 떠오른 아이디어 기록"
+      },
+      {
+        "label": "설정 및 권한",
+        "builtin": "iOS·iPadOS 표준 텍스트 입력란에서 즉시 사용",
+        "meerkatta": "MeerKatta 키보드 활성화와 **전체 접근 허용**, 마이크 권한 필요"
+      },
+      {
+        "label": "문장 다듬기 및 어휘",
+        "builtin": "자동 구두점이 포함된 축어적 음성 인식 중심",
+        "meerkatta": "*가볍게*·*균형 있게*·*적극적으로* 다듬기 스타일과 사용자 어휘로 거친 표현과 수정 정리"
+      },
+      {
+        "label": "잠금 화면 및 라이브러리",
+        "builtin": "먼저 앱을 열고 입력란을 탭해야 시작 가능",
+        "meerkatta": "잠금·홈 화면 빠른 기록 위젯, 실시간 현황, 라벨 검색이 되는 **라이브러리**"
+      },
+      {
+        "label": "요금 및 AI 선택",
+        "builtin": "iOS 및 iPadOS에 무료 포함",
+        "meerkatta": "[App Store](appStore)에서 **관리형 AI** 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 제공. 현지 가격과 체험 자격은 구매 전 Apple이 표시"
+      }
+    ],
+    "note": "짧고 정확한 답장만 받아쓴다면 기본 Apple 받아쓰기로 충분할 수 있습니다. 정리되지 않은 생각, 고유 용어, 잠금 화면 전용 기록 공간으로 놓치거나 다시 치는 수고를 줄이고 싶을 때 MeerKatta를 선택하세요."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "iPhone·iPad 음성 입력 세부 안내.",
+    "items": [
+      {
+        "question": "MeerKatta 키보드가 왜 ‘전체 접근 허용’을 요청하나요?",
+        "answer": "iOS와 iPadOS는 **전체 접근 허용**을 켜지 않으면 타사 키보드의 기능을 기본적으로 제한합니다. 키보드에서 음성을 녹음하고, 사용자의 음성 프로필과 특수 단어 설정을 읽으며, 선택한 전사·다듬기 서비스로 오디오를 보내려면 이 권한이 필요합니다. MeerKatta는 사용자가 마이크 버튼을 명시적으로 탭한 뒤에만 녹음합니다."
+      },
+      {
+        "question": "잠금 화면 위젯이 Face ID를 우회하거나 혼자서 듣고 있나요?",
+        "answer": "아니요. 빠른 기록 위젯은 탭할 때 MeerKatta의 기록 서랍을 바로 열어 주는 진입점을 잠금 화면이나 홈 화면에 놓아 줍니다. Face ID, Touch ID, 암호 해제나 OS 마이크 권한을 우회하지 않으며, MeerKatta는 절대 상시 대기 녹음을 하지 않습니다."
+      },
+      {
+        "question": "MeerKatta 키보드는 모든 iPhone·iPad 앱에서 작동하나요?",
+        "answer": "메시지, Mail, 미리 알림, 메모, 메신저 등 대부분 앱의 표준 텍스트 입력란에서 작동합니다. 모든 iOS·iPadOS 타사 키보드와 마찬가지로 보안 암호 입력란이나 외부 키보드를 제한하는 앱에는 표시되지 않습니다. 그런 앱에서는 MeerKatta 안에서 기록한 뒤 다듬어진 글을 복사하거나 공유해 사용하세요."
+      },
+      {
+        "question": "신호가 끊기거나 백업 전사를 쓰고 싶으면 어떻게 되나요?",
+        "answer": "지원 기기와 언어에서는 **제공자 및 키**에서 Apple Speech를 선택형 백업 전사 엔진으로 켤 수 있습니다(클라우드 전사는 음성 인식 권한이 필요하지 않습니다). iPhone과 iPad의 복구 오디오는 영구 아카이브가 아니라 최대 7일간 로컬에 보관됩니다."
+      },
+      {
+        "question": "iPhone·iPad 요금은 어떻게 되며 계정이 필요한가요?",
+        "answer": "iPhone, iPad, Apple Watch용 MeerKatta는 [App Store](appStore)에서 받을 수 있습니다. 결제 전 Apple이 현지 가격, 관리형 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 옵션, 무료 체험 자격을 표시합니다. [App Store](appStore) 구매 및 복원에는 MeerKatta 계정이 필요 없으며, 선택적으로 로그인하면 적격 구매를 Mac, iPhone, iPad, Apple Watch에 연동할 수 있습니다. 자세한 내용은 [요금](pricing), [BYOK vs. 관리형 AI](/journal/dictation-with-your-own-api-key/), [도움말](help)을 참고하세요."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "iPhone·iPad에서 MeerKatta 시작하기",
+    "title": "답장 하나, 또는 잠금 화면 기록 하나로 시작해 보세요.",
+    "lead": "[App Store](appStore)에서 MeerKatta를 받아 앱 안에서 첫 기록을 남겨 본 뒤, 권한 설정을 마치고 키보드나 잠금 화면 위젯을 추가해 보세요.",
+    "relatedLabel": "관련 가이드:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "iPhone·iPad 활용 사례"},
+      {"href": "/use-cases/voice-notes-apple-watch/", "label": "Apple Watch 음성 메모"},
+      {"href": "/use-cases/thought-capture/", "label": "생각 기록 및 음성 메모"},
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Mac AI 받아쓰기"},
+      {"href": "/welcome/", "label": "시작하기"},
+      {"href": "/help/", "label": "App Store 및 구매 복원 도움말"}
+    ],
+    "primaryCta": "iPhone·iPad용 받기",
+    "secondaryCta": "Mac용 다운로드",
+    "tertiaryCta": "모든 활용 사례"
+  }
+}

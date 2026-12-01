@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "iPhone 與 iPad 語音輸入與鎖定畫面記錄 — MeerKatta",
+    "description": "用 MeerKatta 語音鍵盤在 iPhone 和 iPad 直接口述回覆，或從鎖定畫面一鍵記下想法並存進「記錄」。透明的設定步驟、使用邊界與 App Store 資訊。",
+    "ogImageAlt": "MeerKatta 在 iPhone 與 iPad 上的語音輸入鍵盤與鎖定畫面記錄功能。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbUseCases": "使用情境",
+    "breadcrumbCurrent": "iPhone 與 iPad 語音輸入"
+  },
+  "schema": {
+    "featureList": [
+      "適用於 iPhone 與 iPad 的 MeerKatta 第三方語音鍵盤，支援訊息、郵件、提醒事項、備忘錄與常用通訊 App",
+      "鎖定畫面與主畫面快速記錄小工具，以及即時動態與動態島狀態，輕點即可延續想法",
+      "文字插入後提供常用標點快捷鍵、數字／符號／表情切換，以及符合情境的換行或傳送鍵",
+      "iPhone 與 iPad 端清楚分類的記錄庫（全部、記錄、快捷輸入），支援搜尋、可選標籤與 iCloud 同步",
+      "支援託管 AI 或自備 API 金鑰（BYOK）服務商，另提供可選 Apple Speech 備援轉寫與 7 天本機還原音訊"
+    ],
+    "offerDescription": "在 App Store 取得適用於 iPhone、iPad 與 Apple Watch 的 MeerKatta。購買前 Apple 會顯示託管 AI 訂閱或一次性買斷 MeerKatta + Your AI（BYOK）的在地價格與試用資格。"
+  },
+  "hero": {
+    "eyebrow": "iPhone 與 iPad 語音輸入",
+    "title": "iPhone 與 iPad 語音輸入，鎖定畫面也能一鍵記下想法。",
+    "lead": "用 MeerKatta 語音鍵盤在支援的 App 裡直接說出回覆，或從鎖定畫面隨手記下剛冒出的念頭並存進**記錄**。MeerKatta 會自動整理停頓、語助詞與中途改口，少花時間用拇指逐字刪改。",
+    "primaryCta": "取得 iPhone 與 iPad 版",
+    "secondaryCta": "查看價格",
+    "summaryAria": "重點摘要",
+    "summaryLabel": "兩個入口，一種從容的習慣",
+    "summaryItems": [
+      "**已經知道要寫在哪裡？** 在訊息、郵件、提醒事項或備忘錄切到 **MeerKatta 鍵盤**，自然開口、點停止，把整理乾淨的文字直接插入游標處。",
+      "**走在路上突然想到一件事？** 輕點鎖定畫面或主畫面上的**快速記錄小工具**——或即時動態裡的接續入口——直接存進可搜尋的**記錄**。",
+      "**坦誠面對 iOS 系統規範：** 清楚說明*允許完整取用*的用途、離線能力，以及哪些輸入欄支援第三方鍵盤。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "本頁導覽",
+    "label": "本頁導覽",
+    "items": [
+      {"id": "modes", "label": "總覽"},
+      {"id": "keyboard", "label": "語音鍵盤"},
+      {"id": "lock-screen", "label": "鎖定畫面"},
+      {"id": "ipad", "label": "iPad 與記錄"},
+      {"id": "comparison", "label": "功能比較"},
+      {"id": "faq", "label": "常見問題"}
+    ]
+  },
+  "modes": {
+    "eyebrow": "選對入口",
+    "title": "不同情境，用最順手的入口。",
+    "lead": "手機上語音輸入之所以卡手，往往是因為把所有話都硬塞進同一個框裡。把已經有歸處的回覆，和還需要先穩穩接住的靈感分開，一切就順暢多了。",
+    "cards": [
+      {
+        "tag": "已有明確去處",
+        "title": "用 MeerKatta 鍵盤在 App 裡直接口述",
+        "body": "適合在 iPhone 或 iPad 上傳訊息、回郵件、記提醒或快速修改。點地球鍵切換鍵盤，按麥克風自然說草稿——包含說到一半改口——再點停止，就能把整理好的文字插入游標處。",
+        "targetId": "keyboard",
+        "jumpText": "查看鍵盤設定與邊界 ↓"
+      },
+      {
+        "tag": "還沒想好歸處",
+        "title": "從鎖定畫面一鍵記進「記錄」",
+        "body": "適合散步途中、會議空檔或睡前閃過的念頭。輕點鎖定畫面上的快速記錄小工具——或從即時動態回到會話——留下一則乾淨、可搜尋的筆記，稍後再拷貝、分享或繼續補充。",
+        "targetId": "lock-screen",
+        "jumpText": "查看鎖定畫面小工具與即時動態 ↓"
+      }
+    ]
+  },
+  "keyboard": {
+    "eyebrow": "iPhone 與 iPad 聽寫鍵盤",
+    "title": "在已經開啟的 App 裡直接開口。",
+    "lead": "MeerKatta 鍵盤運作於 iPhone 與 iPad 的標準文字欄位，提供清爽的錄音與停止介面、插入後的快捷標點鍵，以及貼合情境的換行或傳送按鈕。",
+    "imageAria": "全螢幕檢視 iPad 提醒事項中的 MeerKatta 語音鍵盤",
+    "imageAlt": "iPad 上 Apple 提醒事項中啟用的 MeerKatta 自訂語音鍵盤，顯示筆記標題、即時波形、計時器、停止鈕、地球切換鍵與收合鍵盤鍵。",
+    "imageCaption": "**iPad 提醒事項中的 MeerKatta 鍵盤實拍：** 點一下開口、點停止完成轉寫潤飾並直接插入筆記。同一套鍵盤延伸功能同樣在 iPhone 上運作。",
+    "stackTitle": "MeerKatta 鍵盤在 iPhone 與 iPad 上如何運作",
+    "stackLead": "在 iOS 或 iPadOS 系統設定中啟用後，MeerKatta 鍵盤會與 Apple 預設鍵盤並列，讓你在訊息、郵件、提醒事項與備忘錄裡直接語音輸入。",
+    "bullets": [
+      "**允許完整取用：** iOS 規定第三方語音鍵盤必須開啟完整取用權限，才能錄音、讀取你的聲音設定與自訂詞彙，並將語音送到你選擇的轉寫與潤飾服務。",
+      "**說話、停止、插入：** 點一下 MeerKatta 鍵盤上的麥克風，自然說出草稿——包含停頓與中途改口——再點停止，即可轉寫、潤飾並把整潔文字插入游標處。",
+      "**插入後的快捷控制：** 文字插入游標處後，會出現常用標點快捷鍵（`@ # . , ? ! '`）、數字／符號／表情切換，以及情境化的換行或傳送按鈕，不必馬上切回原鍵盤就能收尾。"
+    ],
+    "callout": "**先說清楚的系統邊界：** 自訂鍵盤無法出現在密碼欄或停用第三方鍵盤的 App 中。MeerKatta 是在點「停止」後一次完成轉寫與潤飾，而非邊說邊逐字跳出。送出前請務必確認人名、日期與數字。",
+    "stepsAria": "設定 MeerKatta 語音鍵盤",
+    "steps": [
+      {
+        "index": "01",
+        "title": "先在 MeerKatta 內完成初次設定",
+        "body": "從 [App Store](appStore) 安裝，允許麥克風權限，選好**託管 AI**或你支援的 BYOK 服務供應商，並在 App 內先試錄一則簡短記錄再啟用鍵盤。"
+      },
+      {
+        "index": "02",
+        "title": "新增鍵盤並開啟完整取用",
+        "body": "開啟**設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤⋯ → MeerKatta**，再於鍵盤清單點開 **MeerKatta** 並開啟**允許完整取用**。"
+      },
+      {
+        "index": "03",
+        "title": "用地球鍵切換並開始聽寫",
+        "body": "開啟訊息、郵件、提醒事項或備忘錄，點一下**地球**鍵切換到 MeerKatta，點錄音自然說話，點停止即可插入整理好的文字。"
+      }
+    ]
+  },
+  "lockScreen": {
+    "eyebrow": "iPhone 鎖定畫面與即時動態",
+    "title": "把快速記錄放到拇指碰得到的位置。",
+    "lead": "鎖定畫面捷徑只有真的放在抬眼就看得到的地方，才能留住稍縱即逝的想法。MeerKatta 提供兩種獨立入口：常駐的快速記錄小工具，以及錄音期間的即時動態橫幅。",
+    "pairAria": "從 iPhone 鎖定畫面即時動態進入記錄畫面",
+    "leftImageAria": "全螢幕檢視顯示 MeerKatta 即時動態的 iPhone 鎖定畫面",
+    "leftImageAlt": "iPhone 鎖定畫面上顯示 MeerKatta 即時動態橫幅，呈現進行中的會話狀態與接續想法按鈕。",
+    "leftCaption": "**鎖定畫面即時動態：** 隨時掌握會話狀態，一鍵接續剛才的思緒。",
+    "rightImageAria": "全螢幕檢視 iPhone 上 MeerKatta 記錄檢視畫面",
+    "rightImageAlt": "iPhone 上 MeerKatta 記錄畫面，顯示已潤飾並儲存至記錄的筆記、標籤，以及繼續口述、拷貝、分享與捨棄按鈕。",
+    "rightCaption": "**記錄抽屜：** 整理好的文字直接存入**記錄**，可繼續說、拷貝或分享。",
+    "stackTitle": "快速記錄小工具 vs. 即時動態",
+    "widgetParagraph": "**快速記錄小工具（永遠停在你擺的位置）：** 同一個 MeerKatta 小工具支援三種尺寸位置——鎖定畫面圓形、鎖定畫面矩形與主畫面小型（2×2）。輕點即直達 MeerKatta 記錄抽屜，馬上說話、點停止，並在**記錄**裡檢視整理好的文字。",
+    "liveActivityParagraph": "**即時動態與動態島（會話進行時顯示）：** 在進行中的會話期間，MeerKatta 會在鎖定畫面顯示橫幅，並在支援的 iPhone 動態島呈現進度，讓你不必翻找 App 圖示就能接續思路。",
+    "callout": "**關於解鎖與語音指令的明確邊界：** 小工具用來開啟 MeerKatta 記錄畫面，不會繞過 Face ID、Touch ID、密碼或系統權限提示。此外，記錄只會將你的話存為筆記——口述「問 Sam 投影機的事」會替你留下提醒，不會自動傳訊息給 Sam。",
+    "stepsAria": "將 MeerKatta 加入 iPhone 鎖定畫面",
+    "steps": [
+      {
+        "index": "01",
+        "title": "自訂你的鎖定畫面",
+        "body": "長按鎖定畫面，點一下**自訂**，選擇**鎖定畫面**，依提示完成解鎖驗證。"
+      },
+      {
+        "index": "02",
+        "title": "選擇快速記錄小工具",
+        "body": "點一下時間下方的小工具列（或**加入小工具**），選擇 **MeerKatta**，加入圓形或矩形快速記錄小工具。若空間已滿，先移除一個現有小工具即可。"
+      },
+      {
+        "index": "03",
+        "title": "點完成並試錄一次",
+        "body": "關閉小工具選單，點一下**完成**，在輕鬆靜止的狀態下先做一次 10 秒試錄，熟悉介面後出門散步就能順手使用。"
+      }
+    ],
+    "stepsNote": "官方參考：[Apple 支援：如何在 iPhone 上加入及編輯小工具](https://support.apple.com/zh-tw/118610)。按鈕名稱與位置可能隨 iOS 與 iPadOS 版本略有不同。"
+  },
+  "ipad": {
+    "eyebrow": "iPad 與跨裝置記錄庫",
+    "title": "回到 iPad 從容整理，跨裝置自動同步。",
+    "lead": "iPad 把兩種習慣合而為一：既能用 MeerKatta 鍵盤在提醒事項、備忘錄或郵件裡直接口述，也能展開完整的**記錄**，篩選、拷貝、分享與延伸之前在 iPhone 或 Apple Watch 留下的筆記。",
+    "stackTitle": "讓每個想法都好找、好接著寫",
+    "bullets": [
+      "**清楚整理的記錄檢視：** 在*全部*、*記錄*與*快捷輸入*分頁間切換，搜尋已儲存的筆記，並透過可選標籤（*任務*、*日記*、*夢境*、*想法*）快速篩選。",
+      "**行動裝置同樣保留個人語氣與詞彙：** 在**聲音與表達**中選擇*輕度*、*均衡*或*深度*潤飾風格，微調個人語氣，並隨身保留常用人名與專有名詞。",
+      "**備援轉寫與還原音訊：** 在*服務供應商與密鑰*中可於支援的裝置與語言啟用 **Apple Speech** 作為備援轉寫（雲端轉寫不需語音辨識權限）。iPhone 與 iPad 上的還原音訊會在本機保留最多 7 天，而非永久封存。",
+      "**橫跨你的 Apple 裝置：** 開啟可選 iCloud 同步並連結有效購買後，你的**記錄**會在 iPhone、iPad、Apple Watch（經由 iPhone）與 Mac 之間流通。提醒：本機 Claude Code / Codex CLI 整理為 [Mac 專屬](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)；在 iPhone 與 iPad 上可使用**託管 AI**或支援的 BYOK API 服務供應商。"
+    ],
+    "imageAria": "全螢幕檢視 iPad 上的 MeerKatta 記錄畫面",
+    "imageAlt": "iPad 上的 MeerKatta 記錄畫面，顯示全部、記錄與快捷輸入分頁、搜尋列、標籤篩選與三則已儲存的語音筆記。",
+    "imageCaption": "**iPad 上的 MeerKatta 記錄：** 瀏覽*記錄*與*快捷輸入*項目，依可選標籤篩選，搜尋、拷貝或繼續口述。"
+  },
+  "comparison": {
+    "eyebrow": "公平比較",
+    "title": "iPhone 與 iPad 內建聽寫 vs. MeerKatta",
+    "lead": "Apple 內建的麥克風鍵開箱就能用，適合簡短、措辭已經想好的句子。MeerKatta 則是為了說話裡更凌亂的那一半而設計——邊想邊說、說到一半改口，或還沒打開任何 App 前先留住靈感。",
+    "colWorkflow": "使用情境",
+    "colBuiltin": "Apple 內建聽寫",
+    "colMeerkatta": "iPhone 與 iPad 版 MeerKatta",
+    "rows": [
+      {
+        "label": "最合適的場景",
+        "builtin": "句子已經在腦中成形、不想多做設定的簡短回覆",
+        "meerkatta": "較長訊息、口語初稿、句中自我修正，以及選定 App 前先接住想法"
+      },
+      {
+        "label": "設定與權限",
+        "builtin": "在 iOS 與 iPadOS 標準文字欄中開箱即用",
+        "meerkatta": "需啟用 MeerKatta 鍵盤並開啟**允許完整取用**與麥克風權限"
+      },
+      {
+        "label": "文字潤飾與風格",
+        "builtin": "以逐字轉寫與自動標點為主",
+        "meerkatta": "整理語助詞與中途改口，提供*輕度*、*均衡*、*深度*潤飾風格與自訂詞彙"
+      },
+      {
+        "label": "鎖定畫面與記錄庫",
+        "builtin": "必須先開啟 App 並點進文字欄",
+        "meerkatta": "鎖定畫面與主畫面快速記錄小工具、即時動態入口，以及可搜尋、可加標籤的**記錄**"
+      },
+      {
+        "label": "價格與 AI 選擇",
+        "builtin": "隨 iOS 與 iPadOS 免費提供",
+        "meerkatta": "在 [App Store](appStore) 選擇**託管 AI** 訂閱或一次性買斷 *MeerKatta + Your AI*（BYOK）；購買前由 Apple 顯示在地價格與試用資格"
+      }
+    ],
+    "note": "如果你平時只口述簡短、逐字的回覆，Apple 內建聽寫也許已經夠用。當零碎思緒、專有詞彙與專屬鎖定畫面記錄能幫你省下重打或忘記的麻煩時，MeerKatta 會更順手。"
+  },
+  "faq": {
+    "eyebrow": "常見問題",
+    "title": "iPhone 與 iPad 語音輸入常見細節。",
+    "items": [
+      {
+        "question": "為什麼 MeerKatta 鍵盤需要開啟「允許完整取用」？",
+        "answer": "iOS 與 iPadOS 預設會限制第三方鍵盤的功能，除非開啟**允許完整取用**。MeerKatta 需要此權限才能透過鍵盤錄音、讀取你的聲音設定與自訂詞彙，並把音訊送到你選擇的轉寫與潤飾服務。只有當你明確點擊麥克風按鈕時，MeerKatta 才會開始錄音。"
+      },
+      {
+        "question": "鎖定畫面小工具會繞過 Face ID，或自己偷偷錄音嗎？",
+        "answer": "不會。快速記錄小工具只是在鎖定畫面或主畫面放上一個入口，點一下就會直接進入 MeerKatta 的記錄抽屜。它不會繞過 Face ID、Touch ID、密碼或系統麥克風權限，MeerKatta 也從不會在背景持續監聽。"
+      },
+      {
+        "question": "MeerKatta 鍵盤能在所有 iPhone 與 iPad App 裡使用嗎？",
+        "answer": "它適用於多數 App 的標準文字欄位，包括訊息、郵件、提醒事項、備忘錄與聊天軟體。如同所有 iOS / iPadOS 第三方鍵盤，它無法在密碼欄或停用第三方鍵盤的 App 中顯示。遇到這類 App 時，可以先在 MeerKatta 裡錄下，再拷貝或分享整理好的文字。"
+      },
+      {
+        "question": "沒有網路訊號或想開啟備援轉寫引擎怎麼辦？",
+        "answer": "在支援的裝置與語言上，你可以在**服務供應商與密鑰**中啟用 Apple Speech 作為可選備援轉寫引擎；使用雲端轉寫並不需要語音辨識權限。iPhone 與 iPad 上的還原音訊會在本機保存最多 7 天，而非永久音訊封存。"
+      },
+      {
+        "question": "iPhone 與 iPad 版如何計費？需要註冊帳號嗎？",
+        "answer": "請在 [App Store](appStore) 取得適用於 iPhone、iPad 與 Apple Watch 的 MeerKatta。購買前 Apple 會顯示在地價格、託管訂閱或一次性買斷 *MeerKatta + Your AI*（BYOK）方案與試用資格。在 [App Store](appStore) 購買或回復購買都不需要 MeerKatta 帳號；若希望將有效購買連結至 Mac、iPhone、iPad 與 Apple Watch，可選擇登入。詳情請見[價格](pricing)、[自備 API 金鑰與託管 AI 比較](/journal/dictation-with-your-own-api-key/)或[說明](help)。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "在 iPhone 與 iPad 上體驗 MeerKatta",
+    "title": "先試一則回覆，或一次鎖定畫面記錄。",
+    "lead": "前往 [App Store](appStore) 取得 MeerKatta，先在 App 內完成第一次記錄，權限就緒後再加入語音鍵盤或鎖定畫面小工具。",
+    "relatedLabel": "相關指南：",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "iPhone 與 iPad 使用情境"},
+      {"href": "/use-cases/voice-notes-apple-watch/", "label": "Apple Watch 語音筆記"},
+      {"href": "/use-cases/thought-capture/", "label": "隨手記錄想法與語音筆記"},
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Mac AI 語音聽寫"},
+      {"href": "/welcome/", "label": "開始使用"},
+      {"href": "/help/", "label": "App Store 與回復購買說明"}
+    ],
+    "primaryCta": "取得 iPhone 與 iPad 版",
+    "secondaryCta": "下載 Mac 版",
+    "tertiaryCta": "查看全部使用情境"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "Digitação por voz no iPhone e iPad e captura na Tela Bloqueada — MeerKatta",
+    "description": "Digite por voz no iPhone e iPad com o teclado MeerKatta, mais captura com um toque na Tela Bloqueada direto para a Biblioteca. Passos claros, limites e App Store.",
+    "ogImageAlt": "Teclado de voz MeerKatta e captura pela Tela Bloqueada no iPhone e iPad.",
+    "breadcrumbHome": "Início",
+    "breadcrumbUseCases": "Casos de uso",
+    "breadcrumbCurrent": "Digitação por voz no iPhone e iPad"
+  },
+  "schema": {
+    "featureList": [
+      "Teclado de voz MeerKatta para iPhone e iPad no Mensagens, Mail, Lembretes, Notas e apps compatíveis",
+      "Widgets de captura rápida na Tela Bloqueada e na Tela de Início, além de Atividade ao Vivo e Dynamic Island para retomar ideias",
+      "Teclas rápidas de pontuação após inserir, alternância para números/símbolos/emojis e botão contextual Retorno ou Enviar",
+      "Biblioteca organizada no iPhone e iPad com abas Tudo, Captura e Entrada Rápida, busca, rótulos opcionais e sincronização via iCloud",
+      "IA gerenciada ou provedores BYOK compatíveis, além de backup opcional com Apple Speech e áudio de recuperação local por 7 dias"
+    ],
+    "offerDescription": "Baixe o MeerKatta na App Store para iPhone, iPad e Apple Watch. A Apple exibe os preços locais de IA gerenciada ou da compra única MeerKatta + Your AI (BYOK) e a elegibilidade para teste antes da compra."
+  },
+  "hero": {
+    "eyebrow": "Digitação por voz no iPhone e iPad",
+    "title": "Digite por voz no iPhone e iPad — ou capture na Tela Bloqueada quando a ideia vier antes.",
+    "lead": "Fale respostas direto nos apps compatíveis com o teclado MeerKatta, ou capture pensamentos de passagem pela Tela Bloqueada para guardar na sua **Biblioteca**. O MeerKatta limpa pausas, vícios de fala e correções no meio da frase para você editar menos com o polegar.",
+    "primaryCta": "Baixar para iPhone e iPad",
+    "secondaryCta": "Ver preços",
+    "summaryAria": "Resumo rápido",
+    "summaryLabel": "Duas superfícies, um hábito tranquilo",
+    "summaryItems": [
+      "**Já sabe onde vai escrever?** Troque para o **teclado MeerKatta** no Mensagens, Mail, Lembretes ou Notas, fale naturalmente, toque em parar e insira o texto limpo no cursor.",
+      "**A ideia surgiu em movimento?** Toque no **widget de captura rápida** na Tela Bloqueada ou na Tela de Início — ou continue por uma Atividade ao Vivo — para salvar direto na sua Biblioteca pesquisável.",
+      "**Transparente com as regras do iOS:** passo a passo claro para *Permitir Acesso Total*, o que funciona offline e quais campos aceitam teclados de terceiros."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Nesta página",
+    "label": "Nesta página",
+    "items": [
+      {"id": "modes", "label": "Visão geral"},
+      {"id": "keyboard", "label": "Teclado"},
+      {"id": "lock-screen", "label": "Tela Bloqueada"},
+      {"id": "ipad", "label": "iPad e Biblioteca"},
+      {"id": "comparison", "label": "Comparação"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "modes": {
+    "eyebrow": "Escolha o ponto de entrada",
+    "title": "Combine cada momento com a superfície certa.",
+    "lead": "Quase todo atrito ao falar no celular vem de tentar enfiar todo pensamento na mesma caixa. Separe as respostas que já têm lugar certo das ideias soltas que precisam de um lugar seguro primeiro.",
+    "cards": [
+      {
+        "tag": "Destino definido",
+        "title": "Dite direto nos apps com o teclado MeerKatta",
+        "body": "Melhor para mensagens, respostas de e-mail, lembretes e ajustes rápidos no iPhone ou iPad. Mude de teclado com a tecla do Globo, toque no microfone, fale seu rascunho — incluindo mudanças no meio da frase — e toque em parar para inserir o texto pronto no cursor.",
+        "targetId": "keyboard",
+        "jumpText": "Ver configuração e limites do teclado ↓"
+      },
+      {
+        "tag": "Destino ainda aberto",
+        "title": "Capture da Tela Bloqueada direto para a Biblioteca",
+        "body": "Melhor quando uma ideia aparece caminhando, entre reuniões ou antes de dormir. Toque no widget de captura rápida na Tela Bloqueada — ou volte pela Atividade ao Vivo — para guardar uma nota limpa e pesquisável que você pode copiar, compartilhar ou continuar depois.",
+        "targetId": "lock-screen",
+        "jumpText": "Ver Tela Bloqueada e Atividade ao Vivo ↓"
+      }
+    ]
+  },
+  "keyboard": {
+    "eyebrow": "Teclado de ditado para iPhone e iPad",
+    "title": "Fale direto no app que já está aberto.",
+    "lead": "O teclado MeerKatta funciona em campos de texto padrão no iPhone e no iPad — oferecendo uma superfície limpa de gravar e parar, teclas rápidas de pontuação após inserir e botão contextual Retorno ou Enviar.",
+    "imageAria": "Ver teclado MeerKatta no app Lembretes da Apple no iPad em tamanho real",
+    "imageAlt": "Teclado personalizado MeerKatta ativo no Lembretes da Apple no iPad, exibindo uma nota, forma de onda ao vivo, cronômetro, botão parar, tecla Globo e botão para recolher o teclado.",
+    "imageCaption": "**Teclado real do MeerKatta no Lembretes no iPad:** toque para falar, toque em parar para transcrever e polir, e insira direto na nota. A mesma extensão de teclado funciona no iPhone.",
+    "stackTitle": "Como o teclado MeerKatta funciona no iPhone e iPad",
+    "stackLead": "Depois de ativado nos Ajustes do iOS ou iPadOS, o teclado MeerKatta fica ao lado do teclado padrão da Apple para você ditar direto em mensagens, e-mails, lembretes e notas.",
+    "bullets": [
+      "**Permitir Acesso Total:** o iOS exige Acesso Total para teclados de terceiros que gravam ditado por voz, leem seu perfil de voz e vocabulário personalizado e enviam o áudio ao serviço de processamento escolhido.",
+      "**Fale, pare e insira:** toque no microfone do teclado MeerKatta, fale seu rascunho — com pausas e correções no meio da frase — e toque em parar para transcrever, revisar e inserir o texto limpo no cursor.",
+      "**Controles rápidos após inserir:** assim que o MeerKatta insere o texto, aparecem teclas rápidas de pontuação (`@ # . , ? ! '`), modos de números, símbolos e emojis, além de um botão contextual Retorno ou Enviar para concluir sem trocar de teclado na hora."
+    ],
+    "callout": "**Limites honestos para saber antes:** teclados personalizados não podem aparecer em campos de senha nem em apps que bloqueiam teclados de terceiros. O MeerKatta transcreve e revisa depois que você toca em Parar, em vez de ir escrevendo ao vivo enquanto você fala. Revise nomes, datas e números antes de enviar.",
+    "stepsAria": "Configurar o teclado MeerKatta",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Conclua o ajuste dentro do MeerKatta primeiro",
+        "body": "Instale pela [App Store](appStore), permita o acesso ao microfone, escolha **IA gerenciada** ou seu provedor BYOK compatível e faça uma captura curta dentro do app antes de ativar o teclado."
+      },
+      {
+        "index": "02",
+        "title": "Adicione o teclado e ative o Acesso Total",
+        "body": "Abra **Ajustes → Geral → Teclado → Teclados → Adicionar Novo Teclado… → MeerKatta**, depois toque em **MeerKatta** na lista e ative **Permitir Acesso Total**."
+      },
+      {
+        "index": "03",
+        "title": "Alterne pela tecla Globo e dite",
+        "body": "Abra Mensagens, Mail, Lembretes ou Notas, toque na tecla do **Globo** para escolher o MeerKatta, toque em gravar, fale naturalmente e toque em parar para inserir o texto limpo."
+      }
+    ]
+  },
+  "lockScreen": {
+    "eyebrow": "Tela Bloqueada do iPhone e Atividade ao Vivo",
+    "title": "Deixe a captura rápida ao alcance do polegar.",
+    "lead": "Um atalho na Tela Bloqueada só salva uma ideia passageira depois que você o coloca onde vai ver. O MeerKatta oferece dois pontos de entrada distintos: um widget fixo de captura rápida e um banner ativo de Atividade ao Vivo.",
+    "pairAria": "Da Atividade ao Vivo na Tela Bloqueada do iPhone para a tela de captura",
+    "leftImageAria": "Ver Tela Bloqueada do iPhone com Atividade ao Vivo do MeerKatta em tamanho real",
+    "leftImageAlt": "Tela Bloqueada do iPhone exibindo o banner da Atividade ao Vivo do MeerKatta com o tempo da sessão e botão para continuar o pensamento.",
+    "leftCaption": "**Atividade ao Vivo na Tela Bloqueada:** status da sessão ativa com retorno em um toque.",
+    "rightImageAria": "Ver tela de revisão de captura do MeerKatta no iPhone em tamanho real",
+    "rightImageAlt": "Tela de captura do MeerKatta no iPhone mostrando uma nota polida salva na Biblioteca com rótulo Idea e ações de continuar ditando, copiar, compartilhar e descartar.",
+    "rightCaption": "**Gaveta de captura:** texto limpo salvo na Biblioteca — continue ditando, copie ou compartilhe.",
+    "stackTitle": "Widget de captura rápida vs. Atividade ao Vivo",
+    "widgetParagraph": "**Widget de captura rápida (sempre parado onde você colocar):** um único widget do MeerKatta oferece três formatos — circular e retangular na Tela Bloqueada e pequeno (2×2) na Tela de Início. Um toque abre o MeerKatta direto na gaveta de captura para falar, parar e revisar a nota salva na Biblioteca.",
+    "liveActivityParagraph": "**Atividade ao Vivo e Dynamic Island (enquanto a sessão está ativa):** durante uma sessão ativa, o MeerKatta exibe um banner na Tela Bloqueada e o status na Dynamic Island em iPhones compatíveis para acompanhar ou retomar uma ideia sem procurar o ícone do app.",
+    "callout": "**Limite claro sobre desbloqueio e comandos:** o widget abre a tela de captura do MeerKatta — ele não promete burlar Face ID, Touch ID, senha ou permissões do sistema. E a captura salva suas palavras como nota: dizer “perguntar ao Sam sobre o projetor” guarda esse lembrete para você em vez de enviar uma mensagem automática ao Sam.",
+    "stepsAria": "Adicionar o MeerKatta à Tela Bloqueada do iPhone",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Personalize a Tela Bloqueada",
+        "body": "Mantenha pressionada a Tela Bloqueada, toque em **Personalizar**, escolha **Tela Bloqueada** e autentique-se se o iPhone pedir."
+      },
+      {
+        "index": "02",
+        "title": "Escolha o widget de captura rápida",
+        "body": "Toque na fileira de widgets (ou **Adicionar Widgets**), escolha **MeerKatta** e adicione o formato circular ou retangular. Remova um widget se a fileira estiver cheia."
+      },
+      {
+        "index": "03",
+        "title": "Toque em Concluído e teste uma vez",
+        "body": "Feche o seletor, toque em **OK** ou **Concluído** e faça uma captura teste de 10 segundos com calma para sentir o fluxo antes de precisar dele andando."
+      }
+    ],
+    "stepsNote": "Referência oficial: [Suporte da Apple: como adicionar e editar widgets no iPhone](https://support.apple.com/pt-br/118610). Os rótulos e posições podem variar um pouco conforme a versão do iOS e iPadOS."
+  },
+  "ipad": {
+    "eyebrow": "iPad e Biblioteca entre dispositivos",
+    "title": "Espaço para revisar no iPad — sincronizado quando você voltar à mesa.",
+    "lead": "O iPad reúne os dois hábitos: dite direto no Lembretes, Notas ou Mail com o teclado MeerKatta, ou abra sua Biblioteca completa para filtrar, copiar, compartilhar e expandir notas capturadas antes no iPhone ou Apple Watch.",
+    "stackTitle": "Deixe cada ideia fácil de encontrar e continuar",
+    "bullets": [
+      "**Visualizações organizadas na Biblioteca:** alterne entre *All*, *Capture* e *Quick Input*, pesquise nas notas salvas e filtre por rótulos opcionais (*Task*, *Journal*, *Dream*, *Idea*).",
+      "**Sua voz e vocabulário no celular e tablet:** escolha revisão leve, equilibrada ou mais intensa em **Voice**, ajuste seu perfil e mantenha nomes e termos próprios no iPhone e iPad.",
+      "**Transcrição de backup e áudio de recuperação:** o **Apple Speech** está disponível como backup opcional em *Providers & Keys* nos dispositivos e idiomas compatíveis (a transcrição na nuvem não exige permissão de Reconhecimento de Fala). O áudio de recuperação no iPhone e iPad fica salvo localmente por até sete dias — não como arquivo permanente.",
+      "**Em todos os seus dispositivos Apple:** com o iCloud opcional ativado e uma compra elegível vinculada, sua Biblioteca acompanha iPhone, iPad, Apple Watch (via iPhone) e Mac. A limpeza local via Claude Code / Codex CLI é [exclusiva do Mac](/journal/dictation-cleanup-with-claude-code-and-codex-cli/); no iPhone e iPad você usa **IA gerenciada** ou provedores BYOK compatíveis."
+    ],
+    "imageAria": "Ver Biblioteca do MeerKatta no iPad em tamanho real",
+    "imageAlt": "Biblioteca do MeerKatta no iPad exibindo as abas All, Capture e Quick Input, barra de busca, filtros de rótulos e três notas de voz salvas.",
+    "imageCaption": "**Biblioteca do MeerKatta no iPad:** navegue por itens de *Capture* e *Quick Input*, filtre por rótulos opcionais, pesquise, copie ou continue ditando."
+  },
+  "comparison": {
+    "eyebrow": "Comparação justa",
+    "title": "Ditado integrado da Apple no iPhone e iPad vs. MeerKatta",
+    "lead": "O microfone nativo da Apple já vem instalado e funciona muito bem para frases curtas e exatas. O MeerKatta foi feito para a parte mais solta de falar — quando você pensa em voz alta, muda de ideia no meio ou captura algo antes de abrir um app.",
+    "colWorkflow": "Fluxo",
+    "colBuiltin": "Ditado integrado da Apple",
+    "colMeerkatta": "MeerKatta no iPhone e iPad",
+    "rows": [
+      {
+        "label": "Onde encaixa melhor",
+        "builtin": "Respostas curtas e claras quando você já sabe a frase exata e quer zero configuração",
+        "meerkatta": "Mensagens longas, rascunhos falados, correções no meio da frase e ideias capturadas antes de escolher um app"
+      },
+      {
+        "label": "Configuração e permissões",
+        "builtin": "Pronto de fábrica nos campos padrão do iOS e iPadOS",
+        "meerkatta": "Exige ativar o teclado MeerKatta com **Permitir Acesso Total** e permissão de microfone"
+      },
+      {
+        "label": "Limpeza e estilo",
+        "builtin": "Transcrição principalmente literal com pontuação automática",
+        "meerkatta": "Limpa frases soltas e autocorreções com estilos leve, equilibrado ou intenso e vocabulário personalizado"
+      },
+      {
+        "label": "Tela Bloqueada e Biblioteca",
+        "builtin": "Exige abrir um app e tocar em um campo de texto primeiro",
+        "meerkatta": "Widgets de captura rápida na Tela Bloqueada e de Início, Atividade ao Vivo e Biblioteca pesquisável com rótulos"
+      },
+      {
+        "label": "Preços e escolha de IA",
+        "builtin": "Incluído gratuitamente no iOS e iPadOS",
+        "meerkatta": "Assinatura **IA gerenciada** ou compra única *MeerKatta + Your AI* (BYOK) na [App Store](appStore); a Apple mostra preços locais e elegibilidade para teste antes da compra"
+      }
+    ],
+    "note": "Se você só dita respostas curtas e literais, o ditado nativo da Apple talvez já resolva. Escolha o MeerKatta quando ideias soltas, termos próprios e um atalho dedicado na Tela Bloqueada evitam que você perca ou redigite o que queria dizer."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Detalhes da digitação por voz no iPhone e iPad.",
+    "items": [
+      {
+        "question": "Por que o teclado MeerKatta pede “Permitir Acesso Total”?",
+        "answer": "O iOS e o iPadOS restringem teclados de terceiros por padrão até você ativar **Permitir Acesso Total**. O MeerKatta precisa disso para gravar ditado pelo teclado, ler seu perfil de voz e vocabulário personalizado e enviar o áudio ao serviço de transcrição e revisão escolhido. O MeerKatta só grava depois que você toca explicitamente no botão de microfone."
+      },
+      {
+        "question": "O widget da Tela Bloqueada pula o Face ID ou escuta sozinho?",
+        "answer": "Não. O widget de captura rápida coloca um atalho na sua Tela Bloqueada ou Tela de Início que abre o MeerKatta direto na gaveta de captura ao tocar. Ele não promete pular Face ID, Touch ID, código ou permissões de microfone, e o MeerKatta nunca fica escutando o tempo todo."
+      },
+      {
+        "question": "O teclado MeerKatta funciona em todos os apps do iPhone e iPad?",
+        "answer": "Funciona em campos de texto padrão na maioria dos apps, incluindo Mensagens, Mail, Lembretes, Notas e mensageiros. Como qualquer teclado de terceiros no iOS ou iPadOS, não pode aparecer em campos de senha ou apps que desativam teclados externos. Nesses casos, capture dentro do MeerKatta e copie ou compartilhe o texto limpo."
+      },
+      {
+        "question": "O que acontece se eu ficar sem sinal ou quiser transcrição de backup?",
+        "answer": "O Apple Speech está disponível como mecanismo opcional de backup em **Providers & Keys** nos dispositivos e idiomas compatíveis; a transcrição na nuvem não exige permissão de Reconhecimento de Fala. O áudio de recuperação no iPhone e iPad fica guardado localmente por até sete dias — não como arquivo permanente."
+      },
+      {
+        "question": "Quanto custa o MeerKatta no iPhone e iPad e preciso criar conta?",
+        "answer": "Baixe o MeerKatta para iPhone, iPad e Apple Watch na [App Store](appStore). A Apple exibe preços locais, assinatura gerenciada ou compra única *MeerKatta + Your AI* (BYOK) e elegibilidade de teste antes da compra. Nenhuma conta MeerKatta é obrigatória para comprar ou restaurar compras da [App Store](appStore), e o login opcional vincula uma compra elegível entre Mac, iPhone, iPad e Apple Watch. Veja [Preços](pricing), [BYOK vs. IA gerenciada](/journal/dictation-with-your-own-api-key/) ou [Ajuda](help)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Teste o MeerKatta no iPhone e iPad",
+    "title": "Comece com uma resposta ou uma captura na Tela Bloqueada.",
+    "lead": "Baixe o MeerKatta na [App Store](appStore), faça sua primeira captura no app e depois adicione o teclado ou o widget da Tela Bloqueada com as permissões já resolvidas.",
+    "relatedLabel": "Guias relacionados:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "Fluxos para iPhone e iPad"},
+      {"href": "/use-cases/voice-notes-apple-watch/", "label": "Notas de voz no Apple Watch"},
+      {"href": "/use-cases/thought-capture/", "label": "Captura de ideias e notas de voz"},
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Ditado com IA para Mac"},
+      {"href": "/welcome/", "label": "Primeiros passos"},
+      {"href": "/help/", "label": "Ajuda da App Store e restauração"}
+    ],
+    "primaryCta": "Baixar para iPhone e iPad",
+    "secondaryCta": "Baixar para Mac",
+    "tertiaryCta": "Todos os casos de uso"
+  }
+}

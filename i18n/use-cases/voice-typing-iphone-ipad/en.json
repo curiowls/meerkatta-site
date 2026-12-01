@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "iPhone & iPad Voice Typing & Lock Screen Capture — MeerKatta",
+    "description": "Voice typing on iPhone and iPad with the MeerKatta keyboard, plus one-tap Lock Screen capture to your Library. Honest setup steps, limits, and App Store info.",
+    "ogImageAlt": "MeerKatta voice typing keyboard and Lock Screen capture on iPhone and iPad.",
+    "breadcrumbHome": "Home",
+    "breadcrumbUseCases": "Use Cases",
+    "breadcrumbCurrent": "iPhone & iPad Voice Typing"
+  },
+  "schema": {
+    "featureList": [
+      "MeerKatta third-party voice typing keyboard for iPhone and iPad across Messages, Mail, Reminders, Notes, and supported apps",
+      "Quick Capture Lock Screen and Home Screen widgets plus Live Activity and Dynamic Island status with one-tap Continue thought",
+      "Post-insertion quick punctuation keys, emoji/symbols switch, and contextual Return or Send controls",
+      "Organized Library on iPhone and iPad with All, Capture, and Quick Input tabs, search, optional labels, and iCloud sync",
+      "Managed AI or supported BYOK API providers plus optional Apple Speech backup transcription and 7-day local recovery audio"
+    ],
+    "offerDescription": "Get MeerKatta on the App Store for iPhone, iPad, and Apple Watch. Apple shows local pricing for Managed AI or one-time MeerKatta + Your AI (BYOK) and trial eligibility before you buy."
+  },
+  "hero": {
+    "eyebrow": "iPhone & iPad voice typing",
+    "title": "Voice typing for iPhone & iPad—plus Lock Screen capture when an idea hits first.",
+    "lead": "Speak replies directly into supported apps with the MeerKatta keyboard, or catch passing thoughts from your Lock Screen and save them to your Library. MeerKatta cleans up rough speech, pauses, and self-corrections so you spend less time thumb-editing.",
+    "primaryCta": "Get for iPhone & iPad",
+    "secondaryCta": "See pricing",
+    "summaryAria": "Quick summary",
+    "summaryLabel": "Two surfaces, one calm habit",
+    "summaryItems": [
+      "**Already have a destination?** Switch to the **MeerKatta Keyboard** in Messages, Mail, Reminders, or Notes, speak naturally, tap stop, and insert cleaned text where you are typing.",
+      "**Idea arrived on the move?** Tap the **Quick Capture widget** on your Lock Screen or Home Screen—or **Continue thought** on a Live Activity—to save it straight to your searchable Library.",
+      "**Built honestly around iOS rules:** clear setup steps for *Allow Full Access*, what works offline, and which text fields accept third-party keyboards."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "On this page",
+    "label": "On this page",
+    "items": [
+      {"id": "modes", "label": "Overview"},
+      {"id": "keyboard", "label": "Keyboard"},
+      {"id": "lock-screen", "label": "Lock Screen"},
+      {"id": "ipad", "label": "iPad & Library"},
+      {"id": "comparison", "label": "Compare"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "modes": {
+    "eyebrow": "Choose the entry point",
+    "title": "Match the moment to the right surface.",
+    "lead": "Most mobile voice friction comes from forcing every spoken thought through the same box. Separate the replies that already have a place from the sparks that need a safe shelf first.",
+    "cards": [
+      {
+        "tag": "Destination known",
+        "title": "Dictate into apps with the MeerKatta Keyboard",
+        "body": "Best for messages, email replies, reminders, and quick edits on iPhone or iPad. Switch keyboards with the Globe key, tap the microphone, speak your rough draft—including mid-sentence changes—and tap stop to insert polished text at the cursor.",
+        "targetId": "keyboard",
+        "jumpText": "See keyboard setup & limits ↓"
+      },
+      {
+        "tag": "Destination unclear",
+        "title": "Capture from the Lock Screen into your Library",
+        "body": "Best when a thought arrives during a walk, between meetings, or right before bed. Tap the Quick Capture Lock Screen widget—or jump back in from a Live Activity—to save a clean, searchable note you can copy, share, or continue later.",
+        "targetId": "lock-screen",
+        "jumpText": "See Lock Screen & Live Activity setup ↓"
+      }
+    ]
+  },
+  "keyboard": {
+    "eyebrow": "Dictation keyboard for iPhone & iPad",
+    "title": "Speak into the app you already have open.",
+    "lead": "The MeerKatta keyboard runs inside standard text fields on both iPhone and iPad—giving you a clean record-and-stop surface, quick punctuation keys after insertion, and contextual Return or Send buttons.",
+    "imageAria": "View MeerKatta keyboard inside Apple Reminders on iPad at full size",
+    "imageAlt": "MeerKatta custom keyboard active inside Apple Reminders on iPad, showing a note titled An idea for the weekend, live recording waveform, timer, stop button, Globe switcher, and hide-keyboard control.",
+    "imageCaption": "**Real MeerKatta Keyboard in Apple Reminders on iPad:** tap to speak, tap stop to transcribe and polish, then insert directly into your note. The same keyboard extension runs on iPhone.",
+    "stackTitle": "How the MeerKatta keyboard works on iPhone and iPad",
+    "stackLead": "Once enabled in iOS or iPadOS Settings, the MeerKatta keyboard sits alongside your standard Apple keyboard so you can dictate directly into messages, emails, reminders, and notes.",
+    "bullets": [
+      "**Allow Full Access:** iOS requires Full Access for third-party keyboards that handle voice dictation, read your voice profile and custom vocabulary settings, and send speech to your chosen processing service.",
+      "**Speak, stop, and insert:** tap the microphone on the MeerKatta keyboard, speak your rough draft—including pauses and mid-sentence corrections—then tap stop to transcribe, polish, and insert the cleaned text at your cursor.",
+      "**Quick controls after insertion:** once MeerKatta inserts cleaned text at your cursor, quick punctuation keys (`@ # . , ? ! '`), numbers/symbols/emoji modes, and a contextual Return or Send button appear so you can finish the message without switching back right away."
+    ],
+    "callout": "**Honest limits to know up front:** Custom keyboards cannot appear in secure password fields or apps that disable third-party keyboards. MeerKatta transcribes and polishes after you tap Stop rather than streaming words live as you speak. Review names, dates, and numbers before sending.",
+    "stepsAria": "Set up the MeerKatta keyboard",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Finish setup inside MeerKatta first",
+        "body": "Install from the [App Store](appStore), grant microphone access, pick Managed AI or your supported BYOK provider, and try one short capture inside the app before enabling the keyboard."
+      },
+      {
+        "index": "02",
+        "title": "Add the keyboard & Allow Full Access",
+        "body": "Open **Settings → General → Keyboard → Keyboards → Add New Keyboard → MeerKatta**, then open MeerKatta in that list and turn on **Allow Full Access**."
+      },
+      {
+        "index": "03",
+        "title": "Switch with the Globe key & dictate",
+        "body": "Open Messages, Mail, Reminders, or Notes, tap the Globe key to pick MeerKatta, then tap record, speak naturally, and tap stop to insert cleaned text."
+      }
+    ]
+  },
+  "lockScreen": {
+    "eyebrow": "iPhone Lock Screen & Live Activity",
+    "title": "Put quick capture where your thumb can reach it.",
+    "lead": "A Lock Screen shortcut only saves a passing thought after you place it where you will see it. MeerKatta gives you two distinct entry points—a parked Quick Capture widget and an active Live Activity banner.",
+    "pairAria": "iPhone Lock Screen Live Activity to Capture screen",
+    "leftImageAria": "View iPhone Lock Screen with MeerKatta Live Activity at full size",
+    "leftImageAlt": "iPhone Lock Screen displaying the MeerKatta Live Activity banner reading Keep your flow, 14 minutes, with a Continue thought button.",
+    "leftCaption": "**Lock Screen Live Activity:** active session status with one-tap *Continue thought*.",
+    "rightImageAria": "View MeerKatta iPhone Capture review screen at full size",
+    "rightImageAlt": "MeerKatta iPhone Capture screen showing a polished weekend market note marked Saved to Library with the Idea label and Continue dictating, Copy, Share, and Discard actions.",
+    "rightCaption": "**Capture drawer:** cleaned text saved to Library—continue dictating, copy, or share.",
+    "stackTitle": "Quick Capture widget vs. Live Activity",
+    "widgetParagraph": "**Quick Capture Widget (always parked where you put it):** One MeerKatta widget supports three slots—Lock Screen circular, Lock Screen rectangular, and Home Screen small (2×2). Tapping it opens MeerKatta directly into the capture drawer so you can speak immediately, tap stop, and review the cleaned note saved in your Library.",
+    "liveActivityParagraph": "**Live Activity & Dynamic Island (while a session is active):** During an active session, MeerKatta displays a Lock Screen banner (*Keep your flow* · *Continue thought*) and Dynamic Island status on supported iPhones so you can see progress or pick up a thought without hunting for the app icon.",
+    "callout": "**Clear boundary on unlock & commands:** The widget opens MeerKatta’s capture screen—it is not a promise to bypass Face ID, Touch ID, passcode unlock, or OS permission prompts. And capture saves your words as a note; saying “ask Sam about the projector” keeps the reminder for you rather than sending Sam a message automatically.",
+    "stepsAria": "Add MeerKatta to your iPhone Lock Screen",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Customize your Lock Screen",
+        "body": "Touch and hold your Lock Screen, tap **Customize**, choose your Lock Screen, and authenticate if your iPhone asks."
+      },
+      {
+        "index": "02",
+        "title": "Choose the Quick Capture widget",
+        "body": "Tap the widget row (or **Add Widgets**), choose **MeerKatta**, and add the circular or rectangular Quick Capture slot. Remove an existing widget if the row is full."
+      },
+      {
+        "index": "03",
+        "title": "Tap Done and test once",
+        "body": "Close the widget picker, tap **Done**, and run one 10-second test capture while comfortably stopped so you know how the drawer feels before you need it on a walk."
+      }
+    ],
+    "stepsNote": "Setup reference: [Apple Support: How to add and edit widgets on your iPhone](https://support.apple.com/en-us/118610). Labels and placement can vary slightly by iOS and iPadOS version."
+  },
+  "ipad": {
+    "eyebrow": "iPad & cross-device Library",
+    "title": "Room to review on iPad—synced when you sit back down.",
+    "lead": "iPad brings both habits together: dictate directly into Reminders, Notes, or Mail with the MeerKatta keyboard, or open your full Library to filter, copy, share, and expand notes captured earlier on iPhone or Apple Watch.",
+    "stackTitle": "Keep every thought easy to find and continue",
+    "bullets": [
+      "**Organized Library views:** Switch between *All*, *Capture*, and *Quick Input* tabs, search across saved notes, and filter by optional labels (*Task*, *Journal*, *Dream*, *Idea*).",
+      "**Personal voice & vocabulary on mobile:** Choose *Light*, *Balanced*, or *Heavy* polish styles, tune your voice profile, and keep custom names and terms right on iPhone and iPad.",
+      "**Backup transcription & recovery audio:** Optional **Apple Speech** backup is available in *Providers & Keys* on supported devices and languages (cloud transcription does not require Speech Recognition permission). Recovery audio on iPhone and iPad is kept locally for up to seven days—not as a permanent audio archive.",
+      "**Across your Apple devices:** With optional iCloud sync enabled and an eligible purchase linked across devices, your Library moves across iPhone, iPad, Apple Watch (via iPhone), and Mac. Note that local Claude Code / Codex CLI cleanup is [Mac-only](/journal/dictation-cleanup-with-claude-code-and-codex-cli/); on iPhone and iPad you use Managed AI or supported BYOK API providers."
+    ],
+    "imageAria": "View MeerKatta Library on iPad at full size",
+    "imageAlt": "MeerKatta iPad Library showing All, Capture, and Quick Input tabs, search bar, Task, Journal, Dream, and Idea filter pills, and three saved voice notes.",
+    "imageCaption": "**MeerKatta Library on iPad:** browse *Capture* and *Quick Input* entries, filter by optional labels, search, copy, or continue dictating."
+  },
+  "comparison": {
+    "eyebrow": "Fair comparison",
+    "title": "Built-in Apple Dictation on iPhone & iPad vs. MeerKatta",
+    "lead": "Apple’s built-in microphone key is already installed and great for quick, exact sentences. MeerKatta is built for the messier half of speaking—when you are thinking out loud, correcting yourself, or catching an idea before opening a target app.",
+    "colWorkflow": "Workflow",
+    "colBuiltin": "Built-in Apple Dictation",
+    "colMeerkatta": "MeerKatta on iPhone & iPad",
+    "rows": [
+      {
+        "label": "Best fit",
+        "builtin": "Short, clear replies when you already know the exact sentence and want zero extra setup",
+        "meerkatta": "Longer messages, rough first drafts, mid-sentence corrections, and ideas caught before choosing an app"
+      },
+      {
+        "label": "Setup & permissions",
+        "builtin": "Works out of the box in standard iOS/iPadOS text fields",
+        "meerkatta": "Requires enabling the MeerKatta keyboard with **Allow Full Access** and microphone permission"
+      },
+      {
+        "label": "Text cleanup & voice",
+        "builtin": "Primarily verbatim speech-to-text with automatic punctuation",
+        "meerkatta": "Polishes rough phrasing and self-corrections with *Light*, *Balanced*, or *Heavy* polish styles and custom vocabulary"
+      },
+      {
+        "label": "Lock Screen & Library",
+        "builtin": "Requires opening an app and focusing a text field first",
+        "meerkatta": "Quick Capture Lock Screen & Home Screen widgets, Live Activity (*Continue thought*), and searchable Library with optional labels"
+      },
+      {
+        "label": "Pricing & AI choice",
+        "builtin": "Included free with iOS and iPadOS",
+        "meerkatta": "Managed AI subscription or one-time *MeerKatta + Your AI* (BYOK) on the [App Store](appStore); Apple displays local prices and trial eligibility before you buy"
+      }
+    ],
+    "note": "If you only dictate short, verbatim replies, built-in Apple Dictation may already be all you need. Choose MeerKatta when rough thoughts, custom terms, and a dedicated Lock Screen capture shelf save you from losing or retyping what you meant."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "iPhone & iPad voice typing details.",
+    "items": [
+      {
+        "question": "Why does the MeerKatta keyboard ask for Allow Full Access?",
+        "answer": "iOS and iPadOS restrict third-party keyboards by default unless **Allow Full Access** is turned on. MeerKatta needs Allow Full Access so the keyboard can record voice dictation, read your voice profile and custom vocabulary settings, and send audio to your chosen transcription and polishing service. MeerKatta only records after you explicitly tap the microphone button."
+      },
+      {
+        "question": "Does the Lock Screen widget bypass Face ID or start listening on its own?",
+        "answer": "No. Adding the Quick Capture widget puts an entry point on your Lock Screen or Home Screen that opens MeerKatta directly into the capture drawer when you tap it. It does not promise bypassing Face ID, Touch ID, passcode unlock, or OS microphone permissions, and MeerKatta is never always-on listening."
+      },
+      {
+        "question": "Does the MeerKatta keyboard work in every iPhone and iPad app?",
+        "answer": "It works in standard text fields across most apps, including Messages, Mail, Reminders, Notes, and chat apps. Like any iOS or iPadOS third-party keyboard, it cannot appear in secure password fields or apps that disable custom keyboards. When an app does not allow custom keyboards, you can capture inside MeerKatta and copy or share the cleaned note."
+      },
+      {
+        "question": "What happens if I lose signal or want backup transcription on iPhone or iPad?",
+        "answer": "Apple Speech is available as an optional backup transcription engine in **Providers & Keys** on supported devices and languages; cloud transcription does not require Speech Recognition permission. Recovery audio on iPhone and iPad is kept locally for up to seven days rather than as a permanent audio archive."
+      },
+      {
+        "question": "How is MeerKatta priced on iPhone and iPad, and do I need an account?",
+        "answer": "Get MeerKatta for iPhone, iPad, and Apple Watch on the [App Store](appStore). Apple displays local prices, managed subscription or one-time *MeerKatta + Your AI* (BYOK) options, and trial eligibility before you buy. No MeerKatta account is required to buy or restore [App Store](appStore) purchases, and optional sign-in links an eligible purchase across Mac, iPhone, iPad, and Apple Watch. See [Pricing](pricing), [BYOK vs. managed AI](/journal/dictation-with-your-own-api-key/), or [Help](help) for details."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Try MeerKatta on iPhone & iPad",
+    "title": "Start with one reply or one Lock Screen capture.",
+    "lead": "Get MeerKatta on the [App Store](appStore), make your first capture inside the app, then add the keyboard or Lock Screen widget once permissions are out of the way.",
+    "relatedLabel": "Related guides:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "iPhone & iPad workflow finder"},
+      {"href": "/use-cases/voice-notes-apple-watch/", "label": "Apple Watch voice notes"},
+      {"href": "/use-cases/thought-capture/", "label": "Thought capture & voice notes"},
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "AI dictation for Mac"},
+      {"href": "/welcome/", "label": "Getting started"},
+      {"href": "/help/", "label": "App Store & restore help"}
+    ],
+    "primaryCta": "Get for iPhone & iPad",
+    "secondaryCta": "Download for Mac",
+    "tertiaryCta": "All use cases"
+  }
+}

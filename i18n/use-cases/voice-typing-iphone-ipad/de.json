@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "Spracheingabe auf iPhone & iPad und Sperrbildschirm-Aufnahme — MeerKatta",
+    "description": "Diktiere auf iPhone und iPad mit der MeerKatta-Tastatur oder halte Ideen vom Sperrbildschirm direkt in deiner Bibliothek fest. Klare Einrichtung, Grenzen und App Store.",
+    "ogImageAlt": "MeerKatta-Sprachtastatur und Sperrbildschirm-Aufnahme auf iPhone und iPad.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "Spracheingabe auf iPhone & iPad"
+  },
+  "schema": {
+    "featureList": [
+      "MeerKatta-Sprachtastatur für iPhone und iPad in Nachrichten, Mail, Erinnerungen, Notizen und unterstützten Apps",
+      "Schnellaufnahme-Widgets für Sperr- und Home-Bildschirm sowie Live-Aktivität und Dynamic Island zum Fortsetzen von Gedanken",
+      "Schnelltasten für Satzzeichen nach dem Einfügen, Ziffern/Symbole/Emojis und kontextabhängige Eingabe- oder Senden-Taste",
+      "Übersichtliche Bibliothek auf iPhone und iPad mit Tabs Alle, Aufnahme und Schnelleingabe, Suche, optionalen Labels und iCloud-Sync",
+      "Verwaltete KI oder unterstützte BYOK-Anbieter plus optionales Apple Speech als Backup und lokale Wiederherstellungs-Audios für 7 Tage"
+    ],
+    "offerDescription": "Hol dir MeerKatta im App Store für iPhone, iPad und Apple Watch. Apple zeigt vor dem Kauf lokale Preise für Verwaltete KI oder den Einmalkauf MeerKatta + Deine KI (BYOK) sowie Testberechtigungen an."
+  },
+  "hero": {
+    "eyebrow": "Spracheingabe auf iPhone & iPad",
+    "title": "Spracheingabe für iPhone & iPad – plus Aufnahme vom Sperrbildschirm, wenn der Gedanke zuerst da ist.",
+    "lead": "Sprich Antworten mit der MeerKatta-Tastatur direkt in unterstützte Apps, oder fang flüchtige Ideen vom Sperrbildschirm direkt in deiner **Bibliothek** auf. MeerKatta bereinigt Stockungen, Füllwörter und Selbstkorrekturen, damit du kaum noch mit dem Daumen nachbearbeiten musst.",
+    "primaryCta": "Für iPhone & iPad laden",
+    "secondaryCta": "Preise ansehen",
+    "summaryAria": "Kurzübersicht",
+    "summaryLabel": "Zwei Zugänge, eine ruhige Gewohnheit",
+    "summaryItems": [
+      "**Das Ziel steht schon fest?** Wechsle in Nachrichten, Mail, Erinnerungen oder Notizen zur **MeerKatta-Tastatur**, sprich frei heraus, tippe auf Stopp und füge den bereinigten Text am Cursor ein.",
+      "**Die Idee kommt unterwegs?** Tippe auf das **Schnellaufnahme-Widget** auf dem Sperr- oder Home-Bildschirm – oder setze über eine Live-Aktivität fort – und sichere sie direkt in deiner durchsuchbaren Bibliothek.",
+      "**Ehrlich entlang der iOS-Regeln gebaut:** klare Schritte für *Vollen Zugriff erlauben*, was offline läuft und welche Textfelder Drittanbieter-Tastaturen zulassen."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "modes", "label": "Überblick"},
+      {"id": "keyboard", "label": "Tastatur"},
+      {"id": "lock-screen", "label": "Sperrbildschirm"},
+      {"id": "ipad", "label": "iPad & Bibliothek"},
+      {"id": "comparison", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "modes": {
+    "eyebrow": "Den passenden Einstieg wählen",
+    "title": "Jeder Moment hat seine eigene Fläche.",
+    "lead": "Die meiste Reibung bei mobiler Spracheingabe entsteht, wenn jeder Gedanke durch dasselbe Eingabefeld muss. Trenne Antworten mit festem Ziel von Einfällen, die erst einmal einen sicheren Platz brauchen.",
+    "cards": [
+      {
+        "tag": "Ziel bekannt",
+        "title": "Mit der MeerKatta-Tastatur direkt in Apps diktieren",
+        "body": "Ideal für Nachrichten, E-Mail-Antworten, Erinnerungen und schnelle Korrekturen auf iPhone oder iPad. Über die Globus-Taste wechseln, Mikrofon antippen, frei sprechen – inklusive Umformulierungen mitten im Satz – und mit Stopp den fertigen Text am Cursor einfügen.",
+        "targetId": "keyboard",
+        "jumpText": "Tastatur-Einrichtung & Grenzen ansehen ↓"
+      },
+      {
+        "tag": "Ziel noch offen",
+        "title": "Vom Sperrbildschirm direkt in die Bibliothek aufnehmen",
+        "body": "Ideal beim Spaziergang, zwischen Terminen oder kurz vor dem Einschlafen. Tippe auf das Schnellaufnahme-Widget am Sperrbildschirm – oder steig über eine Live-Aktivität wieder ein – für eine saubere, durchsuchbare Notiz zum Kopieren, Teilen oder Weiterführen.",
+        "targetId": "lock-screen",
+        "jumpText": "Sperrbildschirm & Live-Aktivität ansehen ↓"
+      }
+    ]
+  },
+  "keyboard": {
+    "eyebrow": "Diktiertastatur für iPhone & iPad",
+    "title": "Sprich direkt in die App, die schon offen ist.",
+    "lead": "Die MeerKatta-Tastatur läuft in Standard-Textfeldern auf iPhone und iPad – mit klarer Aufnahme-und-Stopp-Fläche, schnellen Satzzeichentasten nach dem Einfügen und kontextabhängiger Eingabe- oder Senden-Taste.",
+    "imageAria": "MeerKatta-Tastatur in Apple Erinnerungen auf dem iPad in voller Größe ansehen",
+    "imageAlt": "Aktive MeerKatta-Tastatur in Apple Erinnerungen auf dem iPad mit einer Notiz, laufender Wellenform, Timer, Stopp-Taste, Globus-Umschalter und Taste zum Ausblenden der Tastatur.",
+    "imageCaption": "**Echte MeerKatta-Tastatur in Apple Erinnerungen auf dem iPad:** tippen zum Sprechen, stoppen zum Transkribieren und Glätten, dann direkt in deine Notiz einfügen. Dieselbe Tastaturerweiterung läuft auf dem iPhone.",
+    "stackTitle": "So arbeitet die MeerKatta-Tastatur auf iPhone und iPad",
+    "stackLead": "Einmal in den iOS- oder iPadOS-Einstellungen aktiviert, steht die MeerKatta-Tastatur neben deiner normalen Apple-Tastatur bereit für Nachrichten, E-Mails, Erinnerungen und Notizen.",
+    "bullets": [
+      "**Vollen Zugriff erlauben:** iOS verlangt vollen Zugriff für Drittanbieter-Tastaturen, die Sprache aufnehmen, dein Stimmprofil und deinen eigenen Wortschatz lesen und Audio an deinen gewählten Dienst senden.",
+      "**Sprechen, stoppen, einfügen:** Tippe auf das Mikrofon der MeerKatta-Tastatur, sprich deinen Rohentwurf – samt Pausen und Korrekturen – und tippe auf Stopp, um den geglätteten Text am Cursor einzufügen.",
+      "**Schnelle Tasten nach dem Einfügen:** Direkt nach dem Einfügen erscheinen Satzzeichen-Schnelltasten (`@ # . , ? ! '`), Zahlen-/Symbol-/Emoji-Modi sowie eine passende Eingabe- oder Senden-Taste, damit du die Nachricht ohne sofortiges Umschalten abschließen kannst."
+    ],
+    "callout": "**Ehrliche Grenzen vorab:** Eigene Tastaturen erscheinen nie in Passwortfeldern oder in Apps, die Drittanbieter-Tastaturen sperren. MeerKatta transkribiert und glättet nach dem Tippen auf Stopp statt Wörter live beim Sprechen einzublenden. Prüfe Namen, Daten und Zahlen vor dem Absenden.",
+    "stepsAria": "MeerKatta-Tastatur einrichten",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Zuerst in MeerKatta alles einrichten",
+        "body": "Installiere aus dem [App Store](appStore), erlaube den Mikrofonzugriff, wähle **Verwaltete KI** oder deinen unterstützten BYOK-Anbieter und probiere eine kurze Aufnahme in der App aus, bevor du die Tastatur aktivierst."
+      },
+      {
+        "index": "02",
+        "title": "Tastatur hinzufügen & vollen Zugriff erlauben",
+        "body": "Öffne **Einstellungen → Allgemein → Tastatur → Tastaturen → Tastatur hinzufügen … → MeerKatta**, tippe dann in der Liste auf **MeerKatta** und aktiviere **Vollen Zugriff erlauben**."
+      },
+      {
+        "index": "03",
+        "title": "Mit der Globus-Taste wechseln & diktieren",
+        "body": "Öffne Nachrichten, Mail, Erinnerungen oder Notizen, tippe auf die **Globus**-Taste für MeerKatta, starte die Aufnahme, sprich natürlich und tippe auf Stopp zum Einfügen."
+      }
+    ]
+  },
+  "lockScreen": {
+    "eyebrow": "iPhone-Sperrbildschirm & Live-Aktivität",
+    "title": "Leg die Schnellaufnahme genau in Daumenreichweite.",
+    "lead": "Ein Kurzbefehl am Sperrbildschirm rettet flüchtige Ideen erst, wenn er dort liegt, wo du hinschaust. MeerKatta bietet zwei getrennte Zugänge: ein festes Schnellaufnahme-Widget und ein aktives Live-Aktivitäts-Banner.",
+    "pairAria": "Von der Live-Aktivität auf dem iPhone-Sperrbildschirm zur Aufnahmeansicht",
+    "leftImageAria": "iPhone-Sperrbildschirm mit MeerKatta-Live-Aktivität in voller Größe ansehen",
+    "leftImageAlt": "iPhone-Sperrbildschirm mit dem MeerKatta-Live-Aktivitäts-Banner, laufender Sitzungszeit und Taste zum Fortsetzen des Gedankens.",
+    "leftCaption": "**Sperrbildschirm-Live-Aktivität:** laufende Sitzung im Blick mit schnellem Weiterführen.",
+    "rightImageAria": "MeerKatta-Aufnahmeansicht auf dem iPhone in voller Größe ansehen",
+    "rightImageAlt": "MeerKatta-Aufnahmebildschirm auf dem iPhone mit einer geglätteten Notiz, gespeichert in der Bibliothek mit Label Idee sowie Aktionen zum Weiterdiktieren, Kopieren, Teilen und Verwerfen.",
+    "rightCaption": "**Aufnahmefenster:** bereinigter Text in der Bibliothek – weiterdiktieren, kopieren oder teilen.",
+    "stackTitle": "Schnellaufnahme-Widget vs. Live-Aktivität",
+    "widgetParagraph": "**Schnellaufnahme-Widget (bleibt fest an seinem Platz):** Ein MeerKatta-Widget unterstützt drei Plätze – rund und rechteckig auf dem Sperrbildschirm sowie klein (2×2) auf dem Home-Bildschirm. Ein Tipp öffnet MeerKatta direkt in der Aufnahme, damit du sofort sprechen, stoppen und den Text in deiner Bibliothek prüfen kannst.",
+    "liveActivityParagraph": "**Live-Aktivität & Dynamic Island (während einer laufenden Sitzung):** Während einer aktiven Sitzung zeigt MeerKatta ein Banner am Sperrbildschirm und den Status in der Dynamic Island unterstützter iPhones, damit du ohne App-Suche den Faden wieder aufnehmen kannst.",
+    "callout": "**Klare Grenze bei Entsperren & Befehlen:** Das Widget öffnet den Aufnahmebildschirm von MeerKatta – es verspricht kein Umgehen von Face ID, Touch ID, Code oder Systemberechtigungen. Außerdem speichert die Aufnahme deine Worte als Notiz: „Frag Sam wegen des Beamers“ bleibt deine Erinnerung und sendet Sam keine automatische Nachricht.",
+    "stepsAria": "MeerKatta zum iPhone-Sperrbildschirm hinzufügen",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Sperrbildschirm anpassen",
+        "body": "Halte den Sperrbildschirm gedrückt, tippe auf **Anpassen**, wähle **Sperrbildschirm** und entsperre dein iPhone bei Aufforderung."
+      },
+      {
+        "index": "02",
+        "title": "Schnellaufnahme-Widget auswählen",
+        "body": "Tippe auf die Widget-Zeile (oder **Widgets hinzufügen**), wähle **MeerKatta** und füge das runde oder rechteckige Widget hinzu. Entferne ein vorhandenes Widget, falls die Zeile voll ist."
+      },
+      {
+        "index": "03",
+        "title": "Auf Fertig tippen und einmal testen",
+        "body": "Schließe die Auswahl, tippe auf **Fertig** und mach in Ruhe eine 10-Sekunden-Testaufnahme, damit sich der Ablauf vertraut anfühlt, bevor du ihn unterwegs brauchst."
+      }
+    ],
+    "stepsNote": "Offizielle Referenz: [Apple Support: Widgets auf dem iPhone hinzufügen und bearbeiten](https://support.apple.com/de-de/118610). Bezeichnungen und Positionen können je nach iOS- und iPadOS-Version leicht abweichen."
+  },
+  "ipad": {
+    "eyebrow": "iPad & geräteübergreifende Bibliothek",
+    "title": "Raum zum Prüfen auf dem iPad – synchron, sobald du wieder sitzt.",
+    "lead": "Das iPad vereint beide Wege: diktiere mit der MeerKatta-Tastatur direkt in Erinnerungen, Notizen oder Mail, oder öffne deine gesamte Bibliothek, um Notizen von iPhone oder Apple Watch zu filtern, zu kopieren, zu teilen und auszubauen.",
+    "stackTitle": "Jeden Gedanken leicht wiederfinden und weiterführen",
+    "bullets": [
+      "**Übersichtliche Bibliotheks-Ansichten:** Wechsle zwischen *Alle*, *Aufnahme* und *Schnelleingabe*, durchsuche gespeicherte Notizen und filtere nach optionalen Labels (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*).",
+      "**Eigene Stimme & Wortschatz auch mobil:** Wähle *leichte*, *ausgewogene* oder *stärkere* Überarbeitung, passe dein Profil unter **Stimme** an und behalte eigene Namen und Fachbegriffe auf iPhone und iPad.",
+      "**Backup-Transkription & Wiederherstellungs-Audio:** Optionales **Apple Speech** steht in *Anbieter & Schlüssel* auf unterstützten Geräten und Sprachen als Backup bereit (Cloud-Transkription benötigt keine Spracherkennungs-Freigabe). Wiederherstellungs-Audios bleiben auf iPhone und iPad bis zu sieben Tage lokal gespeichert – nicht als dauerhaftes Archiv.",
+      "**Auf all deinen Apple-Geräten:** Mit optionalem iCloud-Sync und verknüpftem Kauf wandert deine Bibliothek zwischen iPhone, iPad, Apple Watch (über das iPhone) und Mac. Beachte: Lokale Nachbearbeitung per Claude Code / Codex CLI gibt es [nur auf dem Mac](/journal/dictation-cleanup-with-claude-code-and-codex-cli/); auf iPhone und iPad nutzt du **Verwaltete KI** oder unterstützte BYOK-Anbieter."
+    ],
+    "imageAria": "MeerKatta-Bibliothek auf dem iPad in voller Größe ansehen",
+    "imageAlt": "MeerKatta-Bibliothek auf dem iPad mit den Tabs Alle, Aufnahme und Schnelleingabe, Suchleiste, Label-Filtern und drei gespeicherten Sprachnotizen.",
+    "imageCaption": "**MeerKatta-Bibliothek auf dem iPad:** stöbere in *Aufnahme*- und *Schnelleingabe*-Einträgen, filtere nach Labels, suche, kopiere oder diktiere weiter."
+  },
+  "comparison": {
+    "eyebrow": "Fairer Vergleich",
+    "title": "Integriertes Apple-Diktat auf iPhone & iPad vs. MeerKatta",
+    "lead": "Apples eingebaute Mikrofontaste ist schon da und ideal für kurze, druckreife Sätze. MeerKatta ist für die ungeordnete Hälfte des Sprechens gemacht – wenn du laut denkst, dich verbesserst oder eine Idee vor dem Öffnen einer App festhältst.",
+    "colWorkflow": "Ablauf",
+    "colBuiltin": "Integriertes Apple-Diktat",
+    "colMeerkatta": "MeerKatta auf iPhone & iPad",
+    "rows": [
+      {
+        "label": "Wofür es am besten passt",
+        "builtin": "Kurze, klare Antworten, wenn der genaue Satz schon im Kopf ist und nichts eingerichtet werden soll",
+        "meerkatta": "Längere Nachrichten, grobe Erstentwürfe, Korrekturen mitten im Satz und Ideen vor der App-Wahl"
+      },
+      {
+        "label": "Einrichtung & Rechte",
+        "builtin": "Sofort einsatzbereit in Standard-Textfeldern unter iOS und iPadOS",
+        "meerkatta": "Erfordert die MeerKatta-Tastatur mit **Vollen Zugriff erlauben** und Mikrofonfreigabe"
+      },
+      {
+        "label": "Textglättung & Stimme",
+        "builtin": "Überwiegend wortwörtliche Sprache-zu-Text-Umwandlung mit automatischer Zeichensetzung",
+        "meerkatta": "Glättet rohe Formulierungen und Selbstkorrekturen mit *leichter*, *ausgewogener* oder *stärkerer* Überarbeitung und eigenem Wortschatz"
+      },
+      {
+        "label": "Sperrbildschirm & Bibliothek",
+        "builtin": "Erfordert zuerst das Öffnen einer App und das Antippen eines Textfelds",
+        "meerkatta": "Schnellaufnahme-Widgets für Sperr- und Home-Bildschirm, Live-Aktivität und durchsuchbare Bibliothek mit Labels"
+      },
+      {
+        "label": "Preis & KI-Wahl",
+        "builtin": "Kostenlos in iOS und iPadOS enthalten",
+        "meerkatta": "Abo für **Verwaltete KI** oder Einmalkauf *MeerKatta + Deine KI* (BYOK) im [App Store](appStore); Apple zeigt lokale Preise und Testberechtigung vor dem Kauf"
+      }
+    ],
+    "note": "Wenn du nur kurze, wortgenaue Antworten diktierst, reicht Apples integriertes Diktat vielleicht schon aus. Wähle MeerKatta, wenn rohe Gedanken, eigene Begriffe und eine feste Sperrbildschirm-Ablage verhindern, dass dir wichtige Ideen verloren gehen."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Details zur Spracheingabe auf iPhone & iPad.",
+    "items": [
+      {
+        "question": "Warum fragt die MeerKatta-Tastatur nach „Vollen Zugriff erlauben“?",
+        "answer": "iOS und iPadOS schränken Drittanbieter-Tastaturen standardmäßig ein, solange **Vollen Zugriff erlauben** aus ist. MeerKatta braucht diese Freigabe, damit die Tastatur Sprache aufnehmen, dein Stimmprofil und deinen Wortschatz lesen und Audio an deinen gewählten Transkriptions- und Glättungsdienst senden kann. MeerKatta nimmt erst auf, wenn du ausdrücklich auf das Mikrofon tippst."
+      },
+      {
+        "question": "Umgeht das Sperrbildschirm-Widget Face ID oder hört es von selbst mit?",
+        "answer": "Nein. Das Schnellaufnahme-Widget setzt einen Einstiegspunkt auf deinen Sperr- oder Home-Bildschirm, der MeerKatta beim Antippen direkt in der Aufnahme öffnet. Es verspricht kein Umgehen von Face ID, Touch ID, Code oder Mikrofon-Freigaben, und MeerKatta hört niemals dauerhaft mit."
+      },
+      {
+        "question": "Funktioniert die MeerKatta-Tastatur in jeder iPhone- und iPad-App?",
+        "answer": "Sie funktioniert in Standard-Textfeldern der meisten Apps, darunter Nachrichten, Mail, Erinnerungen, Notizen und Messenger. Wie jede Drittanbieter-Tastatur unter iOS oder iPadOS darf sie nicht in Passwortfeldern oder Apps erscheinen, die fremde Tastaturen sperren. Dort kannst du in MeerKatta aufnehmen und den fertigen Text kopieren oder teilen."
+      },
+      {
+        "question": "Was passiert ohne Empfang oder wenn ich eine Backup-Transkription möchte?",
+        "answer": "Apple Speech steht in **Anbieter & Schlüssel** als optionale Backup-Engine auf unterstützten Geräten und Sprachen bereit; Cloud-Transkription braucht keine Spracherkennungs-Freigabe. Wiederherstellungs-Audios bleiben auf iPhone und iPad bis zu sieben Tage lokal gespeichert und nicht als dauerhaftes Archiv."
+      },
+      {
+        "question": "Was kostet MeerKatta auf iPhone und iPad, und brauche ich ein Konto?",
+        "answer": "Hol dir MeerKatta für iPhone, iPad und Apple Watch im [App Store](appStore). Apple zeigt vor dem Kauf lokale Preise, verwaltetes Abo oder den Einmalkauf *MeerKatta + Deine KI* (BYOK) sowie die Testberechtigung an. Für Kauf oder Wiederherstellung im [App Store](appStore) ist kein MeerKatta-Konto nötig; eine optionale Anmeldung verknüpft einen berechtigten Kauf über Mac, iPhone, iPad und Apple Watch. Siehe [Preise](pricing), [BYOK vs. Verwaltete KI](/journal/dictation-with-your-own-api-key/) oder [Hilfe](help)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "MeerKatta auf iPhone & iPad ausprobieren",
+    "title": "Starte mit einer Antwort oder einer Sperrbildschirm-Aufnahme.",
+    "lead": "Hol dir MeerKatta im [App Store](appStore), mach deine erste Aufnahme direkt in der App und füge danach Tastatur oder Sperrbildschirm-Widget hinzu, sobald die Berechtigungen erledigt sind.",
+    "relatedLabel": "Weitere Anleitungen:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "Anwendungen für iPhone & iPad"},
+      {"href": "/use-cases/voice-notes-apple-watch/", "label": "Sprachnotizen auf der Apple Watch"},
+      {"href": "/use-cases/thought-capture/", "label": "Gedanken festhalten & Sprachnotizen"},
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "KI-Diktat für Mac"},
+      {"href": "/welcome/", "label": "Erste Schritte"},
+      {"href": "/help/", "label": "Hilfe zu App Store & Wiederherstellung"}
+    ],
+    "primaryCta": "Für iPhone & iPad laden",
+    "secondaryCta": "Für Mac laden",
+    "tertiaryCta": "Alle Anwendungen"
+  }
+}

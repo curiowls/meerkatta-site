@@ -1,4 +1,47 @@
 /* Scoped styles for /use-cases/voice-typing-iphone-ipad/. Uses --type-* tokens only. */
+:lang(ko) .ios-guide-page,
+:lang(ko) .ios-guide-page p,
+:lang(ko) .ios-guide-page li,
+:lang(ko) .ios-guide-page h1,
+:lang(ko) .ios-guide-page h2,
+:lang(ko) .ios-guide-page h3 {
+  word-break: keep-all;
+}
+
+.ios-guide-page h1,
+.ios-guide-page h2,
+.ios-guide-page h3 {
+  text-wrap: balance;
+}
+
+:lang(ja) .ios-guide-page h1,
+:lang(ja) .ios-guide-page h2,
+:lang(ja) .ios-guide-page h3,
+:lang(zh-Hans) .ios-guide-page h1,
+:lang(zh-Hans) .ios-guide-page h2,
+:lang(zh-Hans) .ios-guide-page h3,
+:lang(zh-Hant) .ios-guide-page h1,
+:lang(zh-Hant) .ios-guide-page h2,
+:lang(zh-Hant) .ios-guide-page h3 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+.ios-guide-page .eyebrow,
+.ios-guide-page .ios-summary .summary-label,
+.ios-guide-page .ios-mode-card .mode-tag {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .ios-guide-page .eyebrow,
+:lang(ko) .ios-guide-page .eyebrow,
+:lang(zh-Hans) .ios-guide-page .eyebrow,
+:lang(zh-Hant) .ios-guide-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
 .use-case-hero {
   padding-top: 122px;
   padding-bottom: 48px;
@@ -16,8 +59,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .ios-summary ul {
   margin: 0;
@@ -51,8 +93,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .ios-mode-card h3 {
   margin: 0;

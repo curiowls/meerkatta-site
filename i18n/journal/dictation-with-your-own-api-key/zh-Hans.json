@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "自带 API 密钥 AI 听写：BYOK 终身版 vs. 托管订阅对比 | MeerKatta",
+    "description": "对比自带 API 密钥 AI 听写（$33 终身买断，支持 API 密钥或 Claude Code / Codex CLI）与托管 AI（$9.99/月），含内置离线转写与真实成本拆解。",
+    "ogImageAlt": "MeerKatta 自带 API 密钥（BYOK）AI 听写决策指南。",
+    "breadcrumbHome": "首页",
+    "breadcrumbJournal": "产品随笔",
+    "breadcrumbCurrent": "自带 API 密钥 AI 听写：BYOK vs. 托管订阅"
+  },
+  "schema": {
+    "blogName": "MeerKatta 产品随笔"
+  },
+  "hero": {
+    "dateLabel": "决策指南 · 2026年11月26日",
+    "eyebrow": "BYOK vs. 托管 AI",
+    "title": "自带 API 密钥 AI 听写：BYOK 值得选吗？",
+    "lede": "自带 API 密钥给你更多选择，也省去再多付一份按月扣费的软件订阅。同时，它也意味着你要自己配置和维护多一个服务商账号。"
+  },
+  "shortAnswer": {
+    "label": "一句话结论",
+    "title": "选你愿意承担的那份管理方式，而不只是看标签。",
+    "paragraphs": [
+      "**选 BYOK（MeerKatta 终身版，首发 $33 / 原价 $49）：** 如果你想一次买断软件，手头已经有受支持的云端 API 密钥——或者想**在 Mac 上直接复用已有的 Claude Code 或 Codex CLI 订阅来完成文字润色**，不必为听写再多付一份月费。",
+      "**选托管 AI（MeerKatta 订阅版，$9.99/月或 $99.99/年）：** 如果你想要稳定且更快的云端转写与 AI 整理润色——由我们按实测选出速度最快的服务商组合——零配置、不用管密钥或 CLI、账单单一清晰。",
+      "**两种方案都内置离线兜底：** Mac 版自带两种本地设备端转写引擎——**Apple Speech** 与**设备端 Whisper**。它们的准确率不如大型云端模型，联网时云端转写仍更出色；但内置离线转写让你在飞机上或无网环境里依然能照常听写。"
+    ],
+    "limit": "两种方案没有高低之分，也不是“专业版 vs. 入门版”的差别，核心捕捉与听写流程完全一致。"
+  },
+  "intro": "大多数 AI 听写应用不管你别处是否已经在为 AI 付费，都把你锁在按月订阅里。如果你因为工作或个人项目本来就在管理 API 密钥，只为整理润色口语草稿再交一份加价月费，难免觉得多余。反过来，如果你只想按住快捷键说一封邮件然后继续手头的事，去注册开发者账号、查 token 账单，反而成了干活之前的额外负担。",
+  "stages": {
+    "title": "BYOK 听写如何工作：拆成两个独立步骤",
+    "lead": "在 MeerKatta 里，把语音变成清晰文字分为两个彼此独立的阶段：**转写**负责把声音转成原始文本，**润色**负责去掉口头禅、理顺说到一半的改口，并按你的本意整理排版。在 Mac 的**服务商与密钥**设置中，你可以为两个阶段自由混搭不同服务商。",
+    "listAria": "自带密钥听写流程",
+    "steps": [
+      {
+        "title": "1. 开口说",
+        "summary": "MeerKatta 录音并完成语音转写。",
+        "detail": "联网时可选云端转写 API 获得更高准确率；没有网络时可切到内置离线的 **Apple Speech** 或**设备端 Whisper**。"
+      },
+      {
+        "title": "2. 整理润色",
+        "summary": "由你选定的润色服务商整理并理顺文字。",
+        "detail": "既可用云端 API 密钥（如 Groq、OpenRouter 或 Cerebras），也可在 Mac 上通过已安装的 **Codex CLI** 或 **Claude Code** 订阅完成润色。"
+      },
+      {
+        "title": "3. 核对使用",
+        "summary": "可编辑的文字直接落到光标处或存进**记录**。",
+        "detail": "发送或保存前，快速确认人名、日期、数字和承诺事项。"
+      }
+    ],
+    "imageAria": "全屏查看 Mac 版 MeerKatta 服务商与密钥界面",
+    "imageAlt": "Mac 版 MeerKatta 服务商与密钥界面，展示转写选项（Apple Speech、设备端 Whisper、Groq、OpenRouter）与润色选项（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",
+    "imageCaption": "**Mac 端真实「服务商与密钥」界面：** 转写与润色分开配置——包含两款内置离线转写引擎，以及可与云端 API 密钥并用的 Codex CLI / Claude Code 本地润色。",
+    "afterParagraphs": [
+      "**坦诚说明两款内置离线转写引擎。** 内置的 **Apple Speech** 与**设备端 Whisper**（Whisper Small）完全在本地运行，无需联网。本地转写的准确率确实比不上大型云端模型，尤其是面对冷门人名或嘈杂环境时，因此联网状态下“云端转写 + AI 润色”依然是日常更强组合。把这两款离线引擎直接放进应用，是为了确保你在航班上或信号不稳的地方也不会断档。",
+      "**复用 Claude Code 或 Codex CLI 做整理润色。** 市面上多数 BYOK 听写工具只接受开发者 API 密钥。在 Mac 上，MeerKatta 终身版能在润色面板中自动检测本机已安装的 **Codex CLI** 与 **Claude Code**，让原本就订阅了合资格编程工具的开发者直接复用现有环境整理文字，无需再单独打理一份润色 API 账单。自动检测只负责发现已安装的 CLI——你仍需拥有已登录且符合资格的对应订阅，并遵守该服务商的用量限制与条款。"
+    ]
+  },
+  "costSplit": {
+    "title": "真实成本拆解：$33 一次买断 vs. 托管订阅",
+    "lead": "**软件费用和 AI 用量费用要分开看。** 一次性 BYOK 许可买的是 MeerKatta 软件本身，不包含第三方服务商的免费或无限额度。听写产生的 API 调用费用由你的 AI 服务商按你名下账号单独计费（遵循该服务商当时的费率与限额）。",
+    "colPoint": "对比维度",
+    "colByok": "MeerKatta 终身版（BYOK）",
+    "colManaged": "MeerKatta 订阅版（托管 AI）",
+    "rows": [
+      {
+        "label": "Mac 与官网软件价格",
+        "byok": "**$33 一次买断**首发价（原价 $49）",
+        "managed": "**$9.99/月**，或 **$99.99/年**（折合 $8.33/月，省 $19.89）"
+      },
+      {
+        "label": "AI 处理费用",
+        "byok": "直接支付给你选的受支持服务商——或在 Mac 润色环节复用你已有的合资格 Claude Code / Codex CLI 订阅",
+        "managed": "正常范围内的托管转写与润色均已包含"
+      },
+      {
+        "label": "初次配置",
+        "byok": "在 Mac「服务商与密钥」里选择转写与润色服务商（填入 API 密钥或自动检测 Codex / Claude Code CLI）",
+        "managed": "零配置——无需 API 密钥或第三方账号，打开即用"
+      },
+      {
+        "label": "速度与稳定性",
+        "byok": "效果会略有差异，响应速度的差距则可能很大，取决于你选的服务商与模型",
+        "managed": "响应更稳定流畅——由 MeerKatta 根据实测挑选速度最快的服务商方案"
+      },
+      {
+        "label": "内置离线转写",
+        "byok": "Mac 内置：Apple Speech 与设备端 Whisper（准确率低于大型云端模型，但断网可用）",
+        "managed": "Mac 内置：Apple Speech 与设备端 Whisper（准确率低于大型云端模型，但断网可用）"
+      },
+      {
+        "label": "免费试用",
+        "byok": "Mac 免费试用 7 天，无需绑卡",
+        "managed": "Mac 免费试用 7 天，无需绑卡；[App Store](appStore) 显示 iOS/iPadOS 当地试用资格"
+      },
+      {
+        "label": "退款与取消",
+        "byok": "符合条件的 Mac/官网购买享 14 天无理由退款期",
+        "managed": "随时取消；符合条件的 Mac/官网购买适用 14 天按比例退款政策"
+      }
+    ],
+    "afterParagraphs": [
+      "**BYOK 到底什么时候更省钱？** 可以把“一次性 $33 + 你的实际服务商用量费”拿来和“每年 $99.99”对照。由于语音转文字与短文本润色的开销会因服务商、模型和每周听写时长而异，我们不会笼统宣称 BYOK 一定最便宜。实际使用中，本来就在用 API 服务商、公司提供 API 密钥，或打算多年持续使用的人，往往更偏爱一次买断；想要账单可预期、彻底省心不折腾配置的人，通常更适合托管 AI。",
+      "**写给使用 Codex 或 Claude Code 的开发者：** 在 Mac 上，MeerKatta 终身版还能检测本机安装的 Codex 与 Claude Code CLI 来执行润色步骤。自动检测只识别已安装工具——你仍需具备对应服务商的已认证合资格订阅，并受其用量上限与条款约束。[阅读完整 Claude Code 与 Codex CLI 润色指南 →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
+    ]
+  },
+  "privacy": {
+    "title": "隐私真相：为什么自带 API 密钥不等于离线模式",
+    "lead": "**自带密钥并不是一纸通用隐私保证。** 当你把个人 API 密钥连到云端 AI 服务时，听写请求依然会通过网络发往该云端服务商。你需要自行查看对方的数据留存条款、妥善保管密钥，并遵守所在团队对工作内容的规定。",
+    "sublead": "BYOK *真正*改变的是数据路径与掌控权：",
+    "bullets": [
+      "**直连你选的服务商：** 需要云端处理的音频和文本直接发往你配置的受支持服务商，不再经过 MeerKatta 的托管 AI 代理。",
+      "**默认本地资料库：** 你保存的记录默认存在本机资料库中，开启 iCloud 同步后才会跨设备同步。具体存储与处理方式见[隐私政策](/privacy/)。",
+      "**真正的离线兜底是独立能力：** 在飞机上、没信号的地方，或者只想先留草稿不做云端润色时，基础原始转写无需云端 AI 也能运行。"
+    ]
+  },
+  "choice": {
+    "title": "谁适合选 BYOK——谁干脆跳过它",
+    "byokHeading": "选 BYOK 终身版（$33），如果……",
+    "byokItems": [
+      "你本来就有受支持 AI 服务商的账号，或能通过公司拿到 API 密钥。",
+      "你更喜欢一次买断 Mac 软件，不想再叠加一份每月近 10 美元的订阅。",
+      "你希望自己直接掌控服务商账号、模型选择和用量上限，并且接受不同服务商在速度与效果上的差异。",
+      "你日常已经在 Mac 上使用合资格的 Codex 或 Claude Code CLI。"
+    ],
+    "managedHeading": "选托管订阅版，如果……",
+    "managedItems": [
+      "你想两分钟就开始稳定快速的听写和润色（采用我们实测最快的服务商），不想专门注册开发者账号。",
+      "你不想另外盯着 API 账单、密钥轮换或速率限制。",
+      "相比折腾 AI 栈，你更在意先养成每天开口记想法的习惯。",
+      "你偏爱单一明确、随时可取消的月付（$9.99）或年付（$99.99）方案。"
+    ],
+    "checkFirst": "**先在应用里看清当前支持的服务商。** MeerKatta 不空口承诺市面上每一个大模型，而是专注把 Mac「服务商与密钥」里明确列出的配置打磨稳妥。建议先开 7 天试用，亲眼看一眼可用服务商，再结合[当前价格方案](/pricing/)做决定。",
+    "platformNote": "平台说明：以上关于服务商界面的说明针对 Mac。在 iPhone、iPad 与 Apple Watch 上，[App Store](appStore) 会在购买前展示当地价格、一次性买断 MeerKatta + Your AI 或订阅方案，以及试用资格。"
+  },
+  "faq": {
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "$33 的 MeerKatta 终身版包含 AI API 用量费吗？",
+        "answer": "不包含。一次性终身版（首发价 $33，原价 $49）只覆盖 MeerKatta 软件本身。当你接入自己的 API 密钥时，听写产生的调用费用由你的 AI 服务商在你的账号下单独结算。"
+      },
+      {
+        "question": "MeerKatta BYOK 支持哪些 AI 服务商？",
+        "answer": "在 Mac 上，**服务商与密钥**将转写（内置离线的 Apple Speech 与设备端 Whisper，以及 Groq、OpenRouter 等云端 API）和润色（Codex CLI、Claude Code、OpenRouter、Groq 与 Cerebras）分开配置。受支持服务商列表可能随时间演进，始终以应用内实际显示为准；使用 CLI 润色需拥有该服务商已登录且符合资格的订阅。"
+      },
+      {
+        "question": "自带密钥听写是完全离线的吗？",
+        "answer": "不是。把你自己的 API 密钥或 CLI 接到云端服务，本质上仍使用云端处理并遵循对方的数据政策。在云端 AI 润色之外，Mac 版 MeerKatta 内置了两款本地离线转写引擎——**Apple Speech** 与**设备端 Whisper**——让你在没有网络时（如飞行途中）依然可以继续听写。"
+      },
+      {
+        "question": "在决定选 BYOK 还是订阅版之前，可以先试用 MeerKatta 吗？",
+        "answer": "可以。Mac 版 MeerKatta 提供 7 天免费试用，无需绑卡。你可以先试着口述一封真实邮件或一段随手草稿，再到[价格页面](/pricing/)决定选终身版还是订阅版。在 iPhone 与 iPad 上，Apple 会在 [App Store](appStore) 显示当地价格与试用资格。"
+      },
+      {
+        "question": "购买一次就能同时解锁 Mac、iPhone、iPad 和 Apple Watch 吗？",
+        "answer": "可以。登录账号后，在 Mac 官网或 [App Store](appStore) 完成的合资格购买同样会解锁你其他设备上的 MeerKatta。扣费、取消与退款规则以你购买的平台为准（参见[服务条款](/terms/)与[退款政策](/refund/)）。"
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "先试再定",
+    "title": "先体验流程，再选方案。",
+    "body": "就说一条你本来就要写的消息或草稿。先感受语音听写与捕捉是否贴合你的日常，再决定自己想亲手打理多少 AI 配置。",
+    "primaryCta": "下载 Mac 版",
+    "pricingCta": "对比方案与价格",
+    "iosCta": "获取 iPhone 与 iPad 版",
+    "trialNote": "Mac：免费试用 7 天，无需绑卡。iPhone、iPad 与 Apple Watch 的价格与试用资格请查看 [App Store](appStore)。"
+  },
+  "related": {
+    "label": "继续了解",
+    "title": "Mac AI 听写：按住快捷键直接语音输入",
+    "titleHref": "/use-cases/ai-dictation-for-mac/",
+    "body": "了解 Mac 上按住说话、松手插入光标的完整体验，或阅读[如何在 AI 听写中保留你自己的说话风格](/journal/keep-the-words-you-would-use/)。"
+  }
+}

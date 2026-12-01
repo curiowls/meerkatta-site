@@ -124,6 +124,24 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (target) urls.add(target)
       }
     }
+    const journalRenderer = path.match(/^i18n\/journal\/([^/]+)\.mjs$/)
+    if (journalRenderer) {
+      const routeKey = `journal/${journalRenderer[1]}`
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const target = routes.get(routeKey)
+          if (target) urls.add(target)
+        }
+      }
+    }
+    const journalCatalog = path.match(/^i18n\/journal\/([^/]+)\/([^/]+)\.json$/)
+    if (journalCatalog) {
+      const routeKey = `journal/${journalCatalog[1]}`
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const target = snapshot.localized.get(journalCatalog[2])?.get(routeKey)
+        if (target) urls.add(target)
+      }
+    }
     const catalog = path.match(/^i18n\/locales\/([^/]+)\.json$/)
     if (!catalog) continue
     const code = catalog[1]

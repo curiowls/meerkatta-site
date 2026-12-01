@@ -34,3 +34,34 @@
   .ai-path > li { grid-template-columns:1fr; gap:12px; }
   .ai-choices { grid-template-columns:1fr; }
 }
+
+/* Multilingual typography & casing protection */
+.field-note .eyebrow { text-transform:none; letter-spacing:0.02em; }
+:lang(ja) .field-note .eyebrow,
+:lang(ko) .field-note .eyebrow,
+:lang(zh-Hans) .field-note .eyebrow,
+:lang(zh-Hant) .field-note .eyebrow {
+  font-family:inherit;
+  font-weight:600;
+}
+
+:lang(ja) .field-note h1,
+:lang(ja) .field-note h2,
+:lang(zh-Hans) .field-note h1,
+:lang(zh-Hans) .field-note h2,
+:lang(zh-Hant) .field-note h1,
+:lang(zh-Hant) .field-note h2 {
+  text-wrap:auto;
+  word-break:auto-phrase;
+}
+
+:lang(ko) .field-note h1,
+:lang(ko) .field-note h2,
+:lang(ko) .field-note h3,
+:lang(ko) .field-note p,
+:lang(ko) .field-note li,
+:lang(ko) .field-note th,
+:lang(ko) .field-note td,
+:lang(ko) .field-note summary {
+  word-break:keep-all;
+}

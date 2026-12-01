@@ -8,6 +8,7 @@ import {renderMacDictation} from './use-cases/ai-dictation-for-mac.mjs';
 import {renderIosVoiceTyping} from './use-cases/voice-typing-iphone-ipad.mjs';
 import {renderWatchGuide} from './use-cases/voice-notes-apple-watch.mjs';
 import {renderCustomVocabulary} from './use-cases/custom-vocabulary.mjs';
+import {renderByokGuide} from './journal/dictation-with-your-own-api-key.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 export const catalogs = Object.fromEntries(languages.map(({code}) => [code, JSON.parse(readFileSync(resolve(root, `i18n/locales/${code}.json`), 'utf8'))]));
@@ -48,6 +49,7 @@ export function renderPage(code, page) {
   if (page === 'use-cases/voice-typing-iphone-ipad') return renderIosVoiceTyping(code, c);
   if (page === 'use-cases/voice-notes-apple-watch') return renderWatchGuide(code, c);
   if (page === 'use-cases/custom-vocabulary') return renderCustomVocabulary(code, c);
+  if (page === 'journal/dictation-with-your-own-api-key') return renderByokGuide(code, c);
   const data = c[page === '' ? 'home' : page === 'use-cases' ? 'useCases' : page];
   const url = origin + pagePath(code, page);
   const title = `${data.title} | MeerKatta`;
@@ -86,6 +88,7 @@ export function localizationPlugin() {
         if (page === 'use-cases/voice-typing-iphone-ipad') html = renderIosVoiceTyping(code, catalogs[code]);
         if (page === 'use-cases/voice-notes-apple-watch') html = renderWatchGuide(code, catalogs[code]);
         if (page === 'use-cases/custom-vocabulary') html = renderCustomVocabulary(code, catalogs[code]);
+        if (page === 'journal/dictation-with-your-own-api-key') html = renderByokGuide(code, catalogs[code]);
         if (!html.includes('class="nav-inner"')) return html;
         const translated = pages.includes(page);
         const c = catalogs[code];

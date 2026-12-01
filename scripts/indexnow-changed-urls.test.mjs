@@ -117,3 +117,21 @@ export const pagePath = (code, page = '') => (code === 'en' ? '/' : '/' + code +
     `${origin}/ja/use-cases/ai-dictation-for-mac/`,
   ])
 })
+
+test('localized journal renderer and catalog changes select affected journal pages', async () => {
+  const snapshot = await fixture({
+    'i18n/config.mjs': `
+export const languages = [{"code":"en"},{"code":"fr"},{"code":"ja"}];
+export const pages = ['', 'about', 'pricing', 'use-cases', 'journal/dictation-with-your-own-api-key', 'welcome', 'help'];
+export const pagePath = (code, page = '') => (code === 'en' ? '/' : '/' + code + '/') + (page ? page + '/' : '');
+`,
+  })
+  assert.deepEqual(collectChangedUrls(['i18n/journal/dictation-with-your-own-api-key.mjs'], snapshot, snapshot), [
+    `${origin}/fr/journal/dictation-with-your-own-api-key/`,
+    `${origin}/ja/journal/dictation-with-your-own-api-key/`,
+    `${origin}/journal/dictation-with-your-own-api-key/`,
+  ])
+  assert.deepEqual(collectChangedUrls(['i18n/journal/dictation-with-your-own-api-key/fr.json'], snapshot, snapshot), [
+    `${origin}/fr/journal/dictation-with-your-own-api-key/`,
+  ])
+})

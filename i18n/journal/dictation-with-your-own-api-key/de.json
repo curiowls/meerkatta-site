@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "BYOK KI-Diktat: Eigener API-Schlüssel vs. Verwaltetes Abo | MeerKatta",
+    "description": "Vergleiche BYOK KI-Diktat ($33 einmalig mit API-Schlüssel oder Claude Code / Codex CLI) vs. Verwaltete KI ($9.99/Monat) – inkl. Offline-Transkription & Kosten.",
+    "ogImageAlt": "MeerKatta Entscheidungsleitfaden für KI-Diktat mit eigenem API-Schlüssel (BYOK).",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbJournal": "Notizen aus der Praxis",
+    "breadcrumbCurrent": "BYOK KI-Diktat: Eigener API-Schlüssel vs. Abo"
+  },
+  "schema": {
+    "blogName": "MeerKatta Notizen aus der Praxis"
+  },
+  "hero": {
+    "dateLabel": "Entscheidungshilfe · 26. November 2026",
+    "eyebrow": "BYOK vs. Verwaltete KI",
+    "title": "KI-Diktat mit eigenem API-Schlüssel: Lohnt sich BYOK?",
+    "lede": "Ein eigener API-Schlüssel gibt dir mehr Auswahl und erspart dir ein weiteres monatliches Software-Abo. Gleichzeitig bedeutet er ein zusätzliches Konto, das du einrichten und im Blick behalten musst."
+  },
+  "shortAnswer": {
+    "label": "Die kurze Antwort",
+    "title": "Wähle die Verantwortung, nicht nur das Etikett.",
+    "paragraphs": [
+      "**Wähle BYOK (MeerKatta Lifetime, $33 Einführungspreis / $49 regulär),** wenn du eine Einmallizenz möchtest und bereits einen unterstützten Cloud-API-Schlüssel hast – oder auf dem Mac **dein bestehendes Claude Code- oder Codex CLI-Abo für die Textglättung nutzen** willst, statt ein weiteres monatliches Diktier-Abo abzuschließen.",
+      "**Wähle Verwaltete KI (MeerKatta Abo, $9.99/Monat oder $99.99/Jahr),** wenn du konstant schnelle Cloud-Transkription und KI-Glättung mit dem laut unseren Tests schnellsten Anbieter willst – sofort einsatzbereit ohne Einrichtung, ohne Schlüssel oder CLIs und mit einer planbaren Rechnung.",
+      "**Offline-Rückfall in beiden Tarifen:** Der Mac bringt zwei integrierte lokale Transkriptions-Engines mit – **Apple Speech** und **Whisper auf dem Gerät**. Ihre Genauigkeit erreicht nicht die eines großen Cloud-Modells, sodass Cloud-Transkription online klar stärker bleibt; offline diktierst du damit aber selbst im Flugzeug weiter."
+    ],
+    "limit": "Keiner der beiden Wege ist professioneller oder technischer. Beide bieten denselben Kern-Workflow für Aufnahme und Diktat."
+  },
+  "intro": "Die meisten KI-Diktier-Apps zwingen dich in ein Monatsabo – ganz gleich, ob du anderswo längst für KI-Dienste zahlst. Wenn du beruflich oder privat ohnehin einen API-Schlüssel verwaltest, fühlt sich ein zweiter laufender Aufschlag allein fürs Glätten gesprochener Entwürfe oft unnötig an. Willst du hingegen einfach eine Taste halten, eine E-Mail einsprechen und weiterarbeiten, ist das Anlegen eines Entwicklerkontos samt Token-Rechnung Arbeit vor der eigentlichen Arbeit.",
+  "stages": {
+    "title": "So funktioniert BYOK-Diktat: zwei getrennte Aufgaben",
+    "lead": "In MeerKatta läuft der Weg von Sprache zu klarem Text in zwei getrennten Schritten ab: **Transkription** wandelt deine Stimme in Rohtext um, und **Überarbeitung** entfernt Füllwörter, sortiert Selbstkorrekturen und strukturiert den Entwurf in deinem Sinn. Auf dem Mac kannst du unter **Anbieter & Schlüssel** für beide Schritte unabhängig kombinieren.",
+    "listAria": "Ablauf beim Diktieren mit eigenem API-Schlüssel",
+    "steps": [
+      {
+        "title": "1. Sprechen",
+        "summary": "MeerKatta nimmt deine Stimme auf und transkribiert sie.",
+        "detail": "Wähle eine Cloud-Transkriptions-API für höhere Genauigkeit oder wechsle ohne Netz auf integriertes lokales **Apple Speech** oder **Whisper auf dem Gerät**."
+      },
+      {
+        "title": "2. Glätten",
+        "summary": "Dein gewählter Überarbeitungs-Anbieter bereinigt und gliedert den Text.",
+        "detail": "Nutze einen Cloud-API-Schlüssel (wie Groq, OpenRouter oder Cerebras) oder lass die Überarbeitung auf dem Mac über dein installiertes **Codex CLI**- oder **Claude Code**-Abo laufen."
+      },
+      {
+        "title": "3. Prüfen",
+        "summary": "Bearbeitbarer Text landet direkt am Cursor oder in deiner **Bibliothek**.",
+        "detail": "Prüfe Namen, Daten, Zahlen und Zusagen kurz vor dem Absenden oder Speichern."
+      }
+    ],
+    "imageAria": "MeerKatta Mac Anbieter und Schlüssel in voller Größe ansehen",
+    "imageAlt": "MeerKatta Mac Einstellungen unter Anbieter & Schlüssel mit Transkriptionsoptionen (Apple Speech, Whisper auf dem Gerät, Groq, OpenRouter) und Überarbeitungsoptionen (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Echte Mac-Ansicht „Anbieter & Schlüssel“:** Transkription und Überarbeitung sind getrennt konfigurierbar – inklusive zweier Offline-Transkribierer und direkter Codex CLI / Claude Code-Glättung neben Cloud-API-Schlüsseln.",
+    "afterParagraphs": [
+      "**Zwei integrierte Offline-Transkribierer, ehrlich eingeordnet.** Integriertes **Apple Speech** und **Whisper auf dem Gerät** (Whisper Small) laufen komplett lokal ohne Netzverbindung. On-Device-Transkription ist nicht so genau wie ein großes Cloud-Modell – vor allem bei seltenen Namen oder Hintergrundgeräuschen –, daher bleibt Cloud-Transkription + KI-Glättung online die stärkere Alltagsoption. Beide Offline-Optionen an Bord zu haben bedeutet aber, dass dein Diktat selbst im Flugzeug oder bei wackligem Empfang funktioniert.",
+      "**Claude Code oder Codex CLI fürs Glätten weiterverwenden.** Die meisten BYOK-Diktierwerkzeuge akzeptieren nur klassische Entwickler-API-Schlüssel. Auf dem Mac erkennt MeerKatta Lifetime installierte **Codex CLI**- und **Claude Code**-Tools im Überarbeitungsbereich automatisch – so können Entwickler, die bereits ein berechtigtes Coding-Abo bezahlen, genau dieses Setup zur Textglättung nutzen statt eine weitere API-Rechnung zu pflegen. Die Erkennung findet lediglich das installierte CLI; du benötigst weiterhin ein angemeldetes, berechtigtes Abo, und es gelten die Nutzungslimits und Bedingungen des Anbieters."
+    ]
+  },
+  "costSplit": {
+    "title": "Echte Kostenaufteilung: $33 Einmallizenz vs. verwaltetes Abo",
+    "lead": "**Trenne Softwarekosten und KI-Nutzungskosten klar voneinander.** Eine einmalige BYOK-Lizenz schaltet die MeerKatta-App frei – sie beinhaltet keine kostenlose oder unbegrenzte KI-Nutzung bei Drittanbietern. Deine API-Aufrufe rechnet dein gewählter Anbieter direkt über dein eigenes Konto ab (zu den dort geltenden Preisen und Limits).",
+    "colPoint": "Vergleichspunkt",
+    "colByok": "MeerKatta Lifetime (BYOK)",
+    "colManaged": "MeerKatta Abo (Verwaltete KI)",
+    "rows": [
+      {
+        "label": "Mac- & Web-Softwarepreis",
+        "byok": "**$33 einmalig** zum Einführungspreis (regulär $49)",
+        "managed": "**$9.99/Monat** oder **$99.99/Jahr** (entspricht $8.33/Monat, $19.89 Ersparnis)"
+      },
+      {
+        "label": "KI-Verarbeitungskosten",
+        "byok": "Direkt an deinen unterstützten Anbieter – oder über dein bestehendes berechtigtes Claude Code / Codex CLI-Abo auf dem Mac",
+        "managed": "Für normale verwaltete Transkription und Glättung enthalten"
+      },
+      {
+        "label": "Ersteinrichtung",
+        "byok": "Transkribierer und Glättungs-Anbieter unter Mac „Anbieter & Schlüssel“ wählen (API-Schlüssel oder automatisch erkanntes Codex / Claude Code CLI)",
+        "managed": "Keine – funktioniert sofort ohne API-Schlüssel oder Anbieterkonten"
+      },
+      {
+        "label": "Tempo & Konstanz",
+        "byok": "Die Qualität schwankt leicht und das Tempo stark – je nach gewähltem Anbieter und Modell",
+        "managed": "Konstant flott – MeerKatta wählt die laut unseren Tests schnellste Anbieter-Kombination"
+      },
+      {
+        "label": "Integrierte Offline-Transkription",
+        "byok": "Auf dem Mac enthalten: Apple Speech & Whisper auf dem Gerät (geringere Genauigkeit als große Cloud-Modelle, funktioniert ohne Netz)",
+        "managed": "Auf dem Mac enthalten: Apple Speech & Whisper auf dem Gerät (geringere Genauigkeit als große Cloud-Modelle, funktioniert ohne Netz)"
+      },
+      {
+        "label": "Kostenlose Testphase",
+        "byok": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte",
+        "managed": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte; der [App Store](appStore) zeigt lokale iOS-/iPadOS-Testbedingungen"
+      },
+      {
+        "label": "Erstattung & Kündigung",
+        "byok": "14 Tage Rückgaberecht ohne Rückfragen bei berechtigten Mac-/Web-Käufen",
+        "managed": "Jederzeit kündbar; 14-tägige anteilige Erstattung bei berechtigten Mac-/Web-Käufen"
+      }
+    ],
+    "afterParagraphs": [
+      "**Wann spart BYOK tatsächlich Geld?** Vergleiche einmalig $33 plus deine realen Anbieterkosten mit $99.99 pro Jahr. Da die Preise für Spracherkennung und kurze Textglättung je nach Anbieter, Modell und wöchentlicher Diktierzeit schwanken, behaupten wir nicht pauschal, dass BYOK immer am günstigsten ist. In der Praxis bevorzugen Menschen mit vorhandenem API-Konto, Firmen-Schlüssel oder mehrjähriger Nutzung häufig die Einmallizenz; wer null Überraschungen und null Einrichtung will, fährt mit Verwalteter KI entspannter.",
+      "**Hinweis für Entwickler mit Codex oder Claude Code:** Auf dem Mac kann MeerKatta Lifetime installierte Codex- und Claude Code-CLIs für die Textglättung automatisch erkennen. Die Erkennung prüft nur das installierte Werkzeug – du benötigst weiterhin ein angemeldetes, berechtigtes Abo beim jeweiligen Anbieter, und dessen Limits und Bedingungen gelten unverändert. [Kompletten Leitfaden für Claude Code & Codex CLI lesen →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
+    ]
+  },
+  "privacy": {
+    "title": "Datenschutz-Realität: Warum ein eigener API-Schlüssel kein Offline-Modus ist",
+    "lead": "**Ein eigener Schlüssel ist keine pauschale Datenschutz-Garantie.** Sobald du einen persönlichen API-Schlüssel mit einem Cloud-KI-Dienst verbindest, wandern deine Diktatanfragen weiterhin übers Netz zu diesem Cloud-Anbieter. Du selbst prüfst dessen Speicherfristen, sicherst deinen Schlüssel und hältst die Vorgaben deiner Organisation für Arbeitsmaterial ein.",
+    "sublead": "Was BYOK *tatsächlich* ändert, sind Datenweg und Kontrolle:",
+    "bullets": [
+      "**Direkt an deinen gewählten Anbieter:** Audio und Text für die Cloud-Verarbeitung gehen an den von dir konfigurierten unterstützten Anbieter statt über den verwalteten KI-Proxy von MeerKatta.",
+      "**Lokale Bibliothek als Standard:** Gespeicherte Aufnahmen liegen in deiner Geräte-Bibliothek, mit optionaler iCloud-Synchronisierung nur auf Wunsch. Genaue Angaben findest du in der [Datenschutzerklärung](/privacy/).",
+      "**Echtes Offline-Fallback ist getrennt:** Im Flugzeug, ohne Empfang oder für grobe Rohnotizen ohne Cloud-Glättung funktioniert einfache Rohtranskription ganz ohne Cloud-KI."
+    ]
+  },
+  "choice": {
+    "title": "Für wen BYOK passt – und wer es einfach auslassen sollte",
+    "byokHeading": "Wähle BYOK Lifetime ($33), wenn …",
+    "byokItems": [
+      "Du bereits ein Konto bei einem unterstützten KI-Anbieter nutzt oder API-Schlüssel über den Arbeitgeber erhältst.",
+      "Du Mac-Software lieber einmal bezahlst, statt ein weiteres ~$10/Monat-Abo zu stapeln.",
+      "Du Anbieterkonto, Modellauswahl und Nutzungslimits direkt selbst steuern möchtest – auch wenn Tempo und Ergebnis je nach Anbieter variieren.",
+      "Du auf dem Mac im Alltag ohnehin ein berechtigtes Codex- oder Claude Code-CLI nutzt."
+    ],
+    "managedHeading": "Wähle das Verwaltete Abo, wenn …",
+    "managedItems": [
+      "Konstant schnelles Diktat und Glättung (mit dem schnellsten Anbieter aus unseren Tests) in zwei Minuten ohne Entwicklerkonten laufen sollen.",
+      "Du keine Lust hast, separate API-Rechnungen, Schlüssel oder Rate-Limits im Blick zu behalten.",
+      "Dir eine tägliche Diktiergewohnheit wichtiger ist als das Konfigurieren des KI-Stacks.",
+      "Du einen einzelnen planbaren Monats- ($9.99) oder Jahrestarif ($99.99) bevorzugst, den du jederzeit kündigen kannst."
+    ],
+    "checkFirst": "**Prüfe unterstützte Anbieter zuerst direkt in der App.** Statt jedes LLM am Markt zu versprechen, konzentriert sich MeerKatta auf verlässlich unterstützte Kombinationen, die direkt in den Mac-Anbietereinstellungen stehen. Starte mit der Testphase, schau dir die verfügbaren Anbieter an und prüfe die [aktuellen Tarifdetails](/pricing/) vor dem Kauf.",
+    "platformNote": "Plattformhinweis: Die obige Beschreibung der Anbietereinstellungen gilt für Mac. Auf iPhone, iPad und Apple Watch zeigt der [App Store](appStore) vor dem Kauf lokale Preise, Einmalkauf MeerKatta + Deine KI oder Abo-Optionen sowie die Testberechtigung."
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "items": [
+      {
+        "question": "Sind in der $33 MeerKatta Lifetime-Lizenz KI-API-Kosten enthalten?",
+        "answer": "Nein. Die einmalige Lifetime-Lizenz ($33 Einführungspreis, regulär $49) deckt die MeerKatta-Software ab. Wenn du deinen eigenen API-Schlüssel verbindest, rechnet dein KI-Anbieter die anfallende Nutzung separat über dein Konto ab."
+      },
+      {
+        "question": "Welche KI-Anbieter funktionieren mit MeerKatta BYOK?",
+        "answer": "Auf dem Mac trennt **Anbieter & Schlüssel** die Transkription (integriertes Offline Apple Speech und Whisper auf dem Gerät sowie Cloud-APIs wie Groq und OpenRouter) von der Überarbeitung (Codex CLI, Claude Code, OpenRouter, Groq und Cerebras). Unterstützte Anbieter können sich weiterentwickeln und stehen immer direkt in der App; CLI-Glättung erfordert ein angemeldetes, berechtigtes Abo beim jeweiligen Anbieter."
+      },
+      {
+        "question": "Ist Diktieren mit eigenem Schlüssel komplett offline?",
+        "answer": "Nein. Ein eigener API-Schlüssel oder ein CLI für einen Cloud-Dienst nutzt weiterhin Cloud-Verarbeitung nach den Richtlinien dieses Anbieters. Getrennt von der Cloud-Glättung bietet MeerKatta auf dem Mac zwei integrierte Offline-Transkribierer – **Apple Speech** und **Whisper auf dem Gerät** –, damit du auch ohne Internet (z. B. im Flugzeug) weiterdiktieren kannst."
+      },
+      {
+        "question": "Kann ich MeerKatta testen, bevor ich zwischen BYOK und Abo wähle?",
+        "answer": "Ja. Auf dem Mac umfasst MeerKatta 7 Tage kostenlose Testzeit ohne Kreditkarte. Sprich erst eine echte E-Mail oder Notiz ein und entscheide dich dann auf der [Preisseite](/pricing/) für Lifetime oder Abo. Auf iPhone und iPad zeigt Apple lokale Preise und Testbedingungen im [App Store](appStore)."
+      },
+      {
+        "question": "Schaltet ein Kauf MeerKatta auf Mac, iPhone, iPad und Apple Watch frei?",
+        "answer": "Ja. Nach dem Anmelden schaltet ein berechtigter Kauf auf dem Mac oder im [App Store](appStore) MeerKatta auch auf deinen anderen Geräten frei. Abrechnung, Kündigung und Erstattung folgen den Regeln der jeweiligen Kaufplattform (siehe [Nutzungsbedingungen](/terms/) und [Erstattungsrichtlinie](/refund/))."
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "Erst MeerKatta testen",
+    "title": "Teste den Ablauf, bevor du dich für einen Tarif entscheidest.",
+    "body": "Sprich eine Nachricht oder grobe Notiz ein, die du ohnehin schreiben musst. Schau, ob Sprachdiktat und Ideenaufnahme in deinen Alltag passen – und entscheide dann, wie viel KI-Setup du selbst übernehmen möchtest.",
+    "primaryCta": "Für Mac laden",
+    "pricingCta": "Tarife & Preise vergleichen",
+    "iosCta": "Für iPhone & iPad laden",
+    "trialNote": "Mac: 7 Tage kostenlos, ohne Kreditkarte. Preise und Testberechtigung für iPhone, iPad und Apple Watch findest du im [App Store](appStore)."
+  },
+  "related": {
+    "label": "Weiterlesen",
+    "title": "KI-Diktat für Mac: Spracheingabe per Kurzbefehl",
+    "titleHref": "/use-cases/ai-dictation-for-mac/",
+    "body": "Sieh dir an, wie Gedrückthalten und Einfügen am Cursor auf dem Mac funktioniert, oder lies, [wie du deinen eigenen Schreibstil beim KI-Diktat behältst](/journal/keep-the-words-you-would-use/)."
+  }
+}

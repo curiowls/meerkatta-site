@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "Dictée IA BYOK : Votre propre clé API vs Offre gérée | MeerKatta",
+    "description": "Comparez la dictée IA BYOK (33 $ à vie avec clés API ou Claude Code / Codex CLI) et l’IA gérée (9,99 $/mois). Inclut transcription hors ligne intégrée et coûts.",
+    "ogImageAlt": "Guide de choix MeerKatta pour la dictée IA avec votre propre clé API (BYOK).",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbJournal": "Notes de terrain",
+    "breadcrumbCurrent": "Dictée IA BYOK : Clé API personnelle vs IA gérée"
+  },
+  "schema": {
+    "blogName": "Notes de terrain MeerKatta"
+  },
+  "hero": {
+    "dateLabel": "Guide de choix · 26 novembre 2026",
+    "eyebrow": "BYOK vs IA gérée",
+    "title": "Dictée IA avec votre propre clé API : le BYOK vaut-il le coup ?",
+    "lede": "Une clé API vous donne plus de choix et vous évite un abonnement logiciel mensuel de plus. C’est aussi un compte supplémentaire à configurer et suivre."
+  },
+  "shortAnswer": {
+    "label": "La réponse courte",
+    "title": "Choisissez la responsabilité que vous voulez porter, pas seulement l’étiquette.",
+    "paragraphs": [
+      "**Choisissez BYOK (MeerKatta Lifetime, $33 lancement / $49 normal)** si vous voulez une licence en achat unique et disposez déjà d’une clé API cloud prise en charge — ou souhaitez **réutiliser votre abonnement Claude Code ou Codex CLI existant pour l’étape de polissage sur Mac** au lieu de payer un nouvel abonnement mensuel de dictée.",
+      "**Choisissez l’IA gérée (Abonnement MeerKatta, $9.99/mois ou $99.99/an)** si vous voulez une transcription cloud et un polissage IA constamment rapides — grâce au fournisseur le plus rapide selon nos tests — prêts sans configuration, sans clé ni CLI à gérer, avec une seule facture prévisible.",
+      "**Secours hors ligne dans les deux formules :** le Mac embarque deux moteurs locaux sur l’appareil — **Apple Speech** et **Whisper sur l’appareil**. Leur précision reste en dessous d’un grand modèle cloud (la transcription cloud garde donc l’avantage en ligne), mais ils vous permettent de continuer à dicter sans réseau, par exemple en avion."
+    ],
+    "limit": "Aucune des deux formules n’est plus sérieuse ou plus technique. Les deux incluent exactement les mêmes flux essentiels de capture et de dictée."
+  },
+  "intro": "La plupart des applications de dictée IA vous enferment dans un abonnement mensuel, même si vous payez déjà des services d’IA ailleurs. Si vous gérez déjà une clé API pour le travail ou vos projets personnels, payer une deuxième marge récurrente simplement pour nettoyer des brouillons parlés peut sembler superflu. À l’inverse, si vous voulez juste maintenir une touche, dicter un e-mail et passer à la suite, créer un compte développeur et surveiller des factures de jetons ressemble vite à du travail avant le travail.",
+  "stages": {
+    "title": "Comment fonctionne la dictée BYOK : deux tâches séparées",
+    "lead": "Dans MeerKatta, transformer la voix en texte clair s’effectue en deux étapes distinctes : la **Transcription** convertit votre voix en texte brut, et le **Polissage** retire les hésitations, intègre les reprises et met en forme le brouillon tout en respectant votre intention. Sur Mac, **Fournisseurs & Clés** vous permet de combiner librement un fournisseur différent pour chaque étape.",
+    "listAria": "Flux de dictée avec votre propre clé API",
+    "steps": [
+      {
+        "title": "1. Parler",
+        "summary": "MeerKatta capture et transcrit votre voix.",
+        "detail": "Choisissez une API cloud pour une meilleure précision, ou passez aux moteurs hors ligne intégrés **Apple Speech** ou **Whisper sur l’appareil** sans connexion."
+      },
+      {
+        "title": "2. Polir",
+        "summary": "Le fournisseur de polissage choisi nettoie et structure le texte.",
+        "detail": "Utilisez une clé API cloud (comme Groq, OpenRouter ou Cerebras) ou passez sur Mac par votre abonnement **Codex CLI** ou **Claude Code** déjà installé."
+      },
+      {
+        "title": "3. Relire",
+        "summary": "Un texte modifiable arrive à votre curseur ou dans votre **Bibliothèque**.",
+        "detail": "Vérifiez noms propres, dates, chiffres et engagements avant d’envoyer ou d’enregistrer."
+      }
+    ],
+    "imageAria": "Afficher l’écran Fournisseurs et Clés de MeerKatta sur Mac en grand format",
+    "imageAlt": "Réglages Fournisseurs & Clés de MeerKatta sur Mac présentant les options de transcription (Apple Speech, Whisper sur l’appareil, Groq, OpenRouter) et de polissage (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Véritable écran Fournisseurs & Clés sur Mac :** la transcription et le polissage se règlent séparément — avec deux moteurs hors ligne intégrés et le polissage direct Codex CLI / Claude Code aux côtés des clés API cloud.",
+    "afterParagraphs": [
+      "**Deux moteurs hors ligne intégrés, présentés sans fard.** **Apple Speech** et **Whisper sur l’appareil** (Whisper Small) tournent localement sans réseau. La transcription locale reste moins précise qu’un grand modèle cloud, surtout sur des noms rares ou dans un lieu bruyant ; en ligne, la transcription cloud + polissage IA demeure donc le meilleur choix au quotidien. Disposer de ces deux options locales assure toutefois que votre flux continue de tourner en avion ou en zone blanche.",
+      "**Réutiliser Claude Code ou Codex CLI pour le polissage.** La majorité des outils de dictée BYOK n’acceptent que des clés API développeur brutes. Sur Mac, MeerKatta Lifetime détecte automatiquement les outils **Codex CLI** et **Claude Code** installés dans le panneau de polissage, permettant aux développeurs qui paient déjà un abonnement de codage éligible de l’utiliser pour le nettoyage de texte plutôt que de gérer une facture API séparée. La détection repère seulement la CLI installée : il faut toujours un abonnement authentifié et éligible, soumis aux limites et conditions du fournisseur."
+    ]
+  },
+  "costSplit": {
+    "title": "Vraie répartition des coûts : licence unique $33 vs abonnement géré",
+    "lead": "**Distinguez le prix du logiciel et le coût d’usage de l’IA.** La licence BYOK en achat unique vous donne accès à l’application MeerKatta ; elle n’inclut pas d’inférence gratuite ni illimitée chez des fournisseurs tiers. Votre fournisseur vous facture séparément les appels API consommés par vos dictées (selon ses tarifs et plafonds en vigueur).",
+    "colPoint": "Point de comparaison",
+    "colByok": "MeerKatta Lifetime (BYOK)",
+    "colManaged": "Abonnement MeerKatta (IA gérée)",
+    "rows": [
+      {
+        "label": "Prix logiciel Mac & web",
+        "byok": "**$33 en achat unique** tarif de lancement (normalement $49)",
+        "managed": "**$9.99/mois** ou **$99.99/an** (soit $8.33/mois, $19.89 économisés)"
+      },
+      {
+        "label": "Coût du traitement IA",
+        "byok": "Réglé directement à votre fournisseur compatible — ou via votre abonnement éligible Claude Code / Codex CLI sur Mac",
+        "managed": "Inclus pour la transcription et le polissage gérés courants"
+      },
+      {
+        "label": "Mise en route",
+        "byok": "Choisissez un moteur de transcription et un moteur de polissage dans Fournisseurs & Clés sur Mac (clé API ou CLI Codex / Claude Code détectée)",
+        "managed": "Aucune — prêt immédiatement sans clé API ni compte fournisseur"
+      },
+      {
+        "label": "Vitesse & constance",
+        "byok": "La qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis",
+        "managed": "Réactivité constante — MeerKatta sélectionne le fournisseur le plus rapide selon nos tests"
+      },
+      {
+        "label": "Transcription hors ligne intégrée",
+        "byok": "Incluse sur Mac : Apple Speech & Whisper sur l’appareil (moins précise que les grands modèles cloud, fonctionne sans réseau)",
+        "managed": "Incluse sur Mac : Apple Speech & Whisper sur l’appareil (moins précise que les grands modèles cloud, fonctionne sans réseau)"
+      },
+      {
+        "label": "Essai gratuit",
+        "byok": "7 jours gratuits sur Mac, sans carte bancaire",
+        "managed": "7 jours gratuits sur Mac, sans carte bancaire ; l’[App Store](appStore) affiche l’éligibilité locale iOS/iPadOS"
+      },
+      {
+        "label": "Remboursements & résiliation",
+        "byok": "Remboursement sans condition sous 14 jours pour les achats Mac/web éligibles",
+        "managed": "Résiliable à tout moment ; remboursement au prorata sous 14 jours sur achats Mac/web éligibles"
+      }
+    ],
+    "afterParagraphs": [
+      "**Quand le BYOK fait-il vraiment économiser ?** Comparez $33 une fois plus votre consommation réelle chez votre fournisseur face à $99.99 par an. Comme le coût de la transcription et du court polissage varie selon le fournisseur, le modèle et le nombre de minutes dictées chaque semaine, nous n’affirmons pas de façon absolue que le BYOK est toujours le moins cher. En pratique, les personnes qui paient déjà un fournisseur API, disposent d’un accès professionnel ou comptent utiliser l’app plusieurs années préfèrent souvent l’achat unique ; celles qui souhaitent zéro configuration et zéro surprise préfèrent en général l’IA gérée.",
+      "**Note pour les développeurs sur Codex ou Claude Code :** sur Mac, MeerKatta Lifetime peut aussi détecter les CLI Codex et Claude Code installées pour l’étape de polissage. La détection automatique trouve uniquement l’outil installé — un abonnement authentifié et éligible reste requis, et les limites et conditions du fournisseur s’appliquent. [Lire le guide complet de nettoyage avec Claude Code et Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
+    ]
+  },
+  "privacy": {
+    "title": "Réalité vie privée : pourquoi votre propre clé API n’est pas un mode hors ligne",
+    "lead": "**Apporter votre propre clé n’est pas une garantie de confidentialité universelle.** Lorsque vous reliez une clé API personnelle à un service cloud d’IA, votre dictée transite toujours sur le réseau vers ce fournisseur cloud. Il vous revient de vérifier sa politique de rétention des données, de sécuriser votre clé et de respecter les règles de votre entreprise.",
+    "sublead": "Ce que le BYOK change *réellement*, c’est le chemin et le contrôle :",
+    "bullets": [
+      "**Directement vers votre fournisseur :** l’audio et le texte destinés au cloud partent chez le fournisseur compatible que vous configurez, sans passer par le proxy d’IA gérée de MeerKatta.",
+      "**Bibliothèque locale par défaut :** vos captures enregistrées restent dans la bibliothèque de votre appareil, avec synchronisation iCloud optionnelle si vous l’activez. Consultez la [Politique de confidentialité](/privacy/) pour le détail exact.",
+      "**Le vrai secours hors ligne est séparé :** en avion, hors réseau ou pour capturer des mots bruts sans polissage cloud, la transcription brute de base fonctionne sans IA cloud."
+    ]
+  },
+  "choice": {
+    "title": "Qui devrait choisir BYOK — et qui peut s’en passer",
+    "byokHeading": "Choisissez BYOK Lifetime ($33) si…",
+    "byokItems": [
+      "Vous gérez déjà un compte chez un fournisseur IA compatible ou recevez des clés API au travail.",
+      "Vous préférez payer une fois votre logiciel Mac plutôt que d’empiler un abonnement à ~$10/mois.",
+      "Vous voulez garder la main directement sur votre compte fournisseur, le choix des modèles et vos limites — même si vitesse et rendu varient selon le fournisseur.",
+      "Vous utilisez déjà au quotidien une CLI éligible Codex ou Claude Code sur Mac."
+    ],
+    "managedHeading": "Choisissez l’Abonnement géré si…",
+    "managedItems": [
+      "Vous voulez une dictée et un polissage constamment rapides (avec le fournisseur le plus rapide de nos tests) en deux minutes, sans compte développeur.",
+      "Vous ne voulez pas suivre de factures API séparées, de clés ni de quotas de requêtes.",
+      "Vous préférez installer une habitude quotidienne de capture plutôt que de régler une pile IA.",
+      "Vous préférez un forfait unique prévisible mensuel ($9.99) ou annuel ($99.99), résiliable à tout moment."
+    ],
+    "checkFirst": "**Vérifiez d’abord les fournisseurs pris en charge dans l’application.** Plutôt que de promettre tous les LLM du marché, MeerKatta se concentre sur des configurations fiables affichées directement dans les réglages Mac. Commencez par l’essai gratuit, vérifiez les fournisseurs disponibles et consultez les [détails des offres actuelles](/pricing/) avant d’acheter.",
+    "platformNote": "Note plateforme : la description des réglages ci-dessus concerne le Mac. Sur iPhone, iPad et Apple Watch, l’[App Store](appStore) affiche les prix locaux, les options d’achat unique MeerKatta + Votre IA ou d’abonnement et l’éligibilité à l’essai avant achat."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "La licence MeerKatta Lifetime à $33 inclut-elle la consommation API IA ?",
+        "answer": "Non. La licence unique Lifetime ($33 tarif de lancement, habituellement $49) couvre uniquement le logiciel MeerKatta. Lorsque vous connectez votre propre clé API, les frais d’usage sont facturés séparément par votre fournisseur sur votre compte."
+      },
+      {
+        "question": "Quels fournisseurs IA fonctionnent avec MeerKatta BYOK ?",
+        "answer": "Sur Mac, **Fournisseurs & Clés** sépare la Transcription (moteurs locaux hors ligne Apple Speech et Whisper sur l’appareil, plus des API cloud comme Groq et OpenRouter) du Polissage (Codex CLI, Claude Code, OpenRouter, Groq et Cerebras). Les fournisseurs pris en charge peuvent évoluer et figurent toujours dans l’application ; le nettoyage via CLI demande un abonnement authentifié et éligible chez ce fournisseur."
+      },
+      {
+        "question": "La dictée avec sa propre clé fonctionne-t-elle entièrement hors ligne ?",
+        "answer": "Non. Relier votre clé API ou une CLI à un service cloud utilise toujours un traitement cloud selon la politique de données de ce fournisseur. Indépendamment du polissage cloud, MeerKatta sur Mac inclut deux moteurs de transcription hors ligne — **Apple Speech** et **Whisper sur l’appareil** — pour continuer à dicter sans réseau, par exemple en avion."
+      },
+      {
+        "question": "Puis-je essayer MeerKatta avant de choisir entre BYOK et Abonnement ?",
+        "answer": "Oui. Sur Mac, MeerKatta offre 7 jours d’essai gratuit sans carte bancaire. Testez d’abord sur un vrai e-mail ou une idée brute, puis choisissez Lifetime ou Abonnement sur la [page Tarifs](/pricing/). Sur iPhone et iPad, Apple affiche le tarif local et l’essai sur l’[App Store](appStore)."
+      },
+      {
+        "question": "Un seul achat débloque-t-il MeerKatta sur Mac, iPhone, iPad et Apple Watch ?",
+        "answer": "Oui. Connectez-vous et un achat éligible effectué sur Mac ou dans l’[App Store](appStore) débloque aussi MeerKatta sur vos autres appareils. Facturation, résiliation et remboursements suivent les règles de la plateforme d’achat (voir [Conditions](/terms/) et [Politique de remboursement](/refund/))."
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "Essayez MeerKatta d’abord",
+    "title": "Testez le flux avant de choisir votre formule.",
+    "body": "Dictez un message ou un brouillon que vous devez déjà écrire. Voyez si la dictée et la capture vocale s’intègrent à votre journée, puis décidez quelle part de la configuration IA vous voulez gérer.",
+    "primaryCta": "Télécharger pour Mac",
+    "pricingCta": "Comparer les formules",
+    "iosCta": "Obtenir pour iPhone et iPad",
+    "trialNote": "Mac : 7 jours gratuits, sans carte bancaire. Sur iPhone, iPad et Apple Watch, consultez les tarifs et l’essai sur l’[App Store](appStore)."
+  },
+  "related": {
+    "label": "Continuer l’exploration",
+    "title": "Dictée IA pour Mac : saisie vocale par raccourci",
+    "titleHref": "/use-cases/ai-dictation-for-mac/",
+    "body": "Découvrez comment fonctionne l’insertion au curseur sur Mac, ou lisez [comment garder votre propre style d’écriture en dictée IA](/journal/keep-the-words-you-would-use/)."
+  }
+}

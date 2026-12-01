@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "自備 API 金鑰 AI 聽寫：BYOK 終身版 vs. 託管訂閱比較 | MeerKatta",
+    "description": "比較自備 API 金鑰 AI 聽寫（$33 終身買斷，支援 API 金鑰或 Claude Code / Codex CLI）與託管 AI（$9.99/月），含內建離線轉寫與真實成本分析。",
+    "ogImageAlt": "MeerKatta 自備 API 金鑰（BYOK）AI 聽寫決策指南。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbJournal": "產品隨筆",
+    "breadcrumbCurrent": "自備 API 金鑰 AI 聽寫：BYOK vs. 託管訂閱"
+  },
+  "schema": {
+    "blogName": "MeerKatta 產品隨筆"
+  },
+  "hero": {
+    "dateLabel": "決策指南 · 2026年11月26日",
+    "eyebrow": "BYOK vs. 託管 AI",
+    "title": "自備 API 金鑰 AI 聽寫：BYOK 值得嗎？",
+    "lede": "自備 API 金鑰給你更多彈性，也能省去多付一份月費訂閱。但同時，它也代表你需要多設定與維護一個服務供應商帳號。"
+  },
+  "shortAnswer": {
+    "label": "簡短結論",
+    "title": "挑選你願意接手的管理責任，而不只看方案名稱。",
+    "paragraphs": [
+      "**選 BYOK（MeerKatta 終身版，首發 $33 / 原價 $49）：** 如果你想一次買斷軟體，手邊已有受支援的雲端 API 金鑰——或想**在 Mac 上直接沿用既有的 Claude Code 或 Codex CLI 訂閱來完成文字潤飾**，不必為聽寫再加一筆月費。",
+      "**選託管 AI（MeerKatta 訂閱版，$9.99/月或 $99.99/年）：** 如果你希望雲端語音轉寫與 AI 整理潤飾穩定又迅速——採用我們實測最快的服務供應商組合——零設定、免管金鑰與 CLI，帳單單一清楚。",
+      "**兩種方案都有離線備援：** Mac 版內建兩款本機裝置端轉寫引擎——**Apple Speech** 與**裝置端 Whisper**。它們的準確率不如大型雲端模型，有網路時雲端轉寫仍更準確；但內建離線轉寫讓你在搭機或無訊號環境裡照樣能聽寫。"
+    ],
+    "limit": "兩種方案沒有高下之分，也不是專業與入門的區別；兩者包含完全相同的核心捕捉與聽寫流程。"
+  },
+  "intro": "多數 AI 聽寫 App 無論你在別處是否早已付費使用 AI，都把你綁在月費訂閱裡。若你因為工作或個人專案本來就在管理 API 金鑰，只為了整理潤飾口述草稿再付一份加價月費，往往顯得多餘。反之，若你只想按住快捷鍵說完一封信就接著忙，跑去註冊開發者帳號、盯著 token 帳單，反而成了正事之前的額外工作。",
+  "stages": {
+    "title": "BYOK 聽寫如何運作：拆成兩項獨立工作",
+    "lead": "在 MeerKatta 中，把口說變成清晰文字分成兩個獨立階段：**轉寫**將聲音轉成原始文字，**潤飾**則去除語助詞、整合中途改口並梳理排版，同時保留原意。在 Mac 的**服務供應商與密鑰**設定裡，你可以替這兩個階段各自搭配不同服務。",
+    "listAria": "自備金鑰聽寫流程",
+    "steps": [
+      {
+        "title": "1. 開口說",
+        "summary": "MeerKatta 錄音並轉寫你的語音。",
+        "detail": "連線時可選雲端轉寫 API 取得更高準確率；離線時可改用內建的 **Apple Speech** 或**裝置端 Whisper**。"
+      },
+      {
+        "title": "2. 整理潤飾",
+        "summary": "由你選定的潤飾服務整理並理順文字。",
+        "detail": "可用雲端 API 金鑰（如 Groq、OpenRouter 或 Cerebras），或在 Mac 上透過已安裝的 **Codex CLI** 或 **Claude Code** 訂閱執行潤飾。"
+      },
+      {
+        "title": "3. 檢視使用",
+        "summary": "可編輯的文字直接落到游標處或存進**記錄**。",
+        "detail": "送出或儲存前，快速核對人名、日期、數字與承諾事項。"
+      }
+    ],
+    "imageAria": "全螢幕檢視 Mac 版 MeerKatta 服務供應商與密鑰畫面",
+    "imageAlt": "Mac 版 MeerKatta 服務供應商與密鑰設定，顯示轉寫選項（Apple Speech、裝置端 Whisper、Groq、OpenRouter）與潤飾選項（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",
+    "imageCaption": "**Mac 端真實「服務供應商與密鑰」畫面：** 轉寫與潤飾分開設定——包含兩款內建離線轉寫引擎，以及與雲端 API 金鑰並存的 Codex CLI / Claude Code 本機潤飾。",
+    "afterParagraphs": [
+      "**誠實說明兩款內建離線轉寫引擎。** 內建的 **Apple Speech** 與**裝置端 Whisper**（Whisper Small）完全於本機運行，無需連網。裝置端轉寫的準確率不如大型雲端模型，尤其碰到冷門名稱或吵雜環境時差距更明顯，因此連網時「雲端轉寫 + AI 潤飾」仍是日常首選。同時內建兩款離線選項，是為了確保你在飛機上或網路不穩的地方依然能順暢記下想法。",
+      "**沿用 Claude Code 或 Codex CLI 進行整理潤飾。** 多數 BYOK 聽寫工具只接受開發者 API 金鑰。在 Mac 上，MeerKatta 終身版能在潤飾面板自動偵測本機已安裝的 **Codex CLI** 與 **Claude Code**，讓原本就持有合資格程式工具訂閱的開發者直接沿用這套設定來潤飾文字，不必再單獨管理一份潤飾 API 帳單。自動偵測僅識別已安裝的 CLI——你仍須具備已登入且符合資格的訂閱，並適用該供應商的用量上限與條款。"
+    ]
+  },
+  "costSplit": {
+    "title": "真實成本拆解：$33 一次買斷 vs. 託管訂閱",
+    "lead": "**軟體費用與 AI 用量費用要分開計算。** 一次性 BYOK 授權涵蓋 MeerKatta App 本身，不包含第三方服務的免費或無限推論額度。聽寫使用的 API 呼叫由你的 AI 供應商在你的帳號下另外計費（依供應商當時費率與額度為準）。",
+    "colPoint": "比較項目",
+    "colByok": "MeerKatta 終身版（BYOK）",
+    "colManaged": "MeerKatta 訂閱版（託管 AI）",
+    "rows": [
+      {
+        "label": "Mac 與官網軟體價格",
+        "byok": "**$33 一次買斷**首發價（原價 $49）",
+        "managed": "**$9.99/月**，或 **$99.99/年**（約 $8.33/月，現省 $19.89）"
+      },
+      {
+        "label": "AI 處理費用",
+        "byok": "直接付給受支援供應商——或在 Mac 潤飾步驟沿用既有的合資格 Claude Code / Codex CLI 訂閱",
+        "managed": "一般託管轉寫與潤飾皆已包含"
+      },
+      {
+        "label": "初始設定",
+        "byok": "在 Mac「服務供應商與密鑰」挑選轉寫與潤飾服務（API 金鑰或自動偵測 Codex / Claude Code CLI）",
+        "managed": "免設定——無需 API 金鑰或第三方帳號，立即可用"
+      },
+      {
+        "label": "速度與穩定度",
+        "byok": "效果會略有差異，回應速度的落差則可能很大，取決於你挑選的服務供應商與模型",
+        "managed": "回應更穩定流暢——由 MeerKatta 依實測挑選速度最快的服務供應商組合"
+      },
+      {
+        "label": "內建離線轉寫",
+        "byok": "Mac 內建：Apple Speech 與裝置端 Whisper（準確率低於大型雲端模型，離線可用）",
+        "managed": "Mac 內建：Apple Speech 與裝置端 Whisper（準確率低於大型雲端模型，離線可用）"
+      },
+      {
+        "label": "免費試用",
+        "byok": "Mac 免費試用 7 天，無需信用卡",
+        "managed": "Mac 免費試用 7 天，無需信用卡；[App Store](appStore) 顯示 iOS/iPadOS 當地試用資格"
+      },
+      {
+        "label": "退款與取消",
+        "byok": "符合資格的 Mac／官網購買享 14 天無條件退款期",
+        "managed": "隨時取消；符合資格的 Mac／官網購買適用 14 天按比例退款政策"
+      }
+    ],
+    "afterParagraphs": [
+      "**BYOK 什麼時候真的更省？** 把「一次 $33 加上實際供應商用量費」與「每年 $99.99」相比即可。由於語音轉文字與短文潤飾的費用會依供應商、模型及每週口述分鐘數而變，我們不會一概宣稱 BYOK 永遠最便宜。實務上，早已付費使用 API、公司提供金鑰或預計跨年長期使用的人多半偏好一次買斷；重視帳單穩定、不想花時間設定的人通常偏好託管 AI。",
+      "**給使用 Codex 或 Claude Code 的開發者：** 在 Mac 上，MeerKatta 終身版也能自動偵測本機安裝的 Codex 與 Claude Code CLI 來執行潤飾步驟。自動偵測只會找到已安裝工具——你仍需要該供應商已驗證且符合資格的訂閱，並遵守其用量限制與條款。[閱讀完整 Claude Code 與 Codex CLI 潤飾指南 →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
+    ]
+  },
+  "privacy": {
+    "title": "隱私實況：為何自備 API 金鑰不等於離線模式",
+    "lead": "**自備金鑰並不是萬能隱私保證。** 當你將個人 API 金鑰連接至雲端 AI 服務，聽寫請求仍會透過網路傳送至該雲端供應商。你需要自行檢視對方資料保留條款、妥善保護金鑰，並遵守組織對工作資料的規範。",
+    "sublead": "BYOK *確實*改變的是路徑與控制權：",
+    "bullets": [
+      "**直連你選的供應商：** 需要雲端處理的音訊與文字會送到你設定的受支援供應商，而不經由 MeerKatta 的託管 AI 代理。",
+      "**預設本機資料庫：** 你儲存的記錄保存在裝置本機資料庫，僅在你開啟 iCloud 同步時才會跨裝置同步。詳情請參閱[隱私權政策](/privacy/)。",
+      "**真正的離線備援是獨立機制：** 在飛機上、無訊號環境或只想留下原始文字不做雲端潤飾時，基礎原始轉寫可不依賴雲端 AI 運行。"
+    ]
+  },
+  "choice": {
+    "title": "誰適合選 BYOK——誰可以直接跳過",
+    "byokHeading": "選 BYOK 終身版（$33），如果……",
+    "byokItems": [
+      "你已持有受支援 AI 供應商帳號，或能透過公司取得 API 金鑰。",
+      "你偏好一次買斷 Mac 軟體，不想再多背一份近 $10/月的訂閱。",
+      "你想直接掌握自己的供應商帳號、模型選擇與用量上限，且能接受不同供應商在速度與表現上的差異。",
+      "你日常已在 Mac 上執行合資格的 Codex 或 Claude Code CLI。"
+    ],
+    "managedHeading": "選託管訂閱版，如果……",
+    "managedItems": [
+      "你想兩分鐘就開始穩定快速的聽寫與潤飾（採用我們實測最快的供應商），不必另外申請開發者帳號。",
+      "你不想分心追蹤額外的 API 帳單、金鑰或速率限制。",
+      "比起配置 AI 工具鏈，你更在意先建立每天開口記錄的習慣。",
+      "你喜歡單一可預期、隨時可取消的月付（$9.99）或年付（$99.99）方案。"
+    ],
+    "checkFirst": "**先在 App 裡查看目前支援的服務商。** MeerKatta 不誇口涵蓋市面上所有模型，而是專注於 Mac 服務商設定中明確顯示的可靠組合。先從 7 天試用起步，實際檢視可用服務商，再參考[現行方案詳情](/pricing/)後購買。",
+    "platformNote": "平台說明：上述服務商設定介面針對 Mac。在 iPhone、iPad 與 Apple Watch 上，[App Store](appStore) 會於購買前顯示當地價格、一次買斷 MeerKatta + Your AI 或訂閱選項，以及試用資格。"
+  },
+  "faq": {
+    "title": "常見問題",
+    "items": [
+      {
+        "question": "$33 的 MeerKatta 終身版包含 AI API 用量嗎？",
+        "answer": "不包含。一次性終身版授權（首發價 $33，原價 $49）涵蓋 MeerKatta 軟體本身。連接自備 API 金鑰後，供應商用量費用由你的 AI 供應商於你名下帳號另外計費。"
+      },
+      {
+        "question": "哪些 AI 服務商支援 MeerKatta BYOK？",
+        "answer": "在 Mac 上，**服務供應商與密鑰**將轉寫（內建離線的 Apple Speech 與裝置端 Whisper，以及 Groq、OpenRouter 等雲端 API）與潤飾（Codex CLI、Claude Code、OpenRouter、Groq 與 Cerebras）分開管理。支援清單會隨時間調整，一律以 App 內顯示為準；CLI 潤飾需持有該供應商已驗證且合資格的訂閱。"
+      },
+      {
+        "question": "自備金鑰聽寫是完全離線的嗎？",
+        "answer": "不是。將自備 API 金鑰或 CLI 連往雲端服務仍屬於雲端處理，並受該供應商資料政策規範。在雲端 AI 潤飾之外，Mac 版 MeerKatta 內建兩款本機離線轉寫引擎——**Apple Speech** 與**裝置端 Whisper**——讓你在無網路環境（如搭機時）仍可繼續聽寫。"
+      },
+      {
+        "question": "在決定 BYOK 或訂閱版之前，可以先試用 MeerKatta 嗎？",
+        "answer": "可以。Mac 版 MeerKatta 提供 7 天免費試用，無需信用卡。先試著口述一封真實郵件或隨手念頭，再到[價格頁面](/pricing/)挑選終身版或訂閱版。在 iPhone 與 iPad 上，Apple 會於 [App Store](appStore) 顯示當地價格與試用資格。"
+      },
+      {
+        "question": "購買一次就能在 Mac、iPhone、iPad 與 Apple Watch 上解鎖嗎？",
+        "answer": "可以。登入帳號後，在 Mac 或 [App Store](appStore) 完成的合資格購買也能解鎖你其他裝置上的 MeerKatta。扣款、取消與退款規則依購買平台為準（請見[服務條款](/terms/)與[退款政策](/refund/)）。"
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "先試再決定",
+    "title": "先測試流程，再挑選方案。",
+    "body": "直接說出你本來就要寫的一則訊息或草稿。先確認語音聽寫與想法捕捉是否契合你的日常，再決定自己想掌控多少 AI 設定。",
+    "primaryCta": "下載 Mac 版",
+    "pricingCta": "比較方案與價格",
+    "iosCta": "取得 iPhone 與 iPad 版",
+    "trialNote": "Mac：免費試用 7 天，無需信用卡。iPhone、iPad 與 Apple Watch 的價格與試用資格請見 [App Store](appStore)。"
+  },
+  "related": {
+    "label": "繼續探索",
+    "title": "Mac AI 聽寫：按住快捷鍵語音輸入",
+    "titleHref": "/use-cases/ai-dictation-for-mac/",
+    "body": "了解 Mac 上按住說話、放手插入游標的流程，或閱讀[如何在 AI 聽寫中保有自己的書寫風格](/journal/keep-the-words-you-would-use/)。"
+  }
+}

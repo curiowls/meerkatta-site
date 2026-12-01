@@ -1,4 +1,54 @@
 /* Scoped styles for /use-cases/voice-notes-apple-watch/. Uses --type-* tokens only. */
+:lang(ko) .watch-page,
+:lang(ko) .watch-page p,
+:lang(ko) .watch-page li,
+:lang(ko) .watch-page h1,
+:lang(ko) .watch-page h2,
+:lang(ko) .watch-page h3 {
+  word-break: keep-all;
+}
+
+.watch-page h1,
+.watch-page h2,
+.watch-page h3 {
+  text-wrap: balance;
+}
+
+:lang(ja) .watch-page h1,
+:lang(ja) .watch-page h2,
+:lang(ja) .watch-page h3,
+:lang(zh-Hans) .watch-page h1,
+:lang(zh-Hans) .watch-page h2,
+:lang(zh-Hans) .watch-page h3,
+:lang(zh-Hant) .watch-page h1,
+:lang(zh-Hant) .watch-page h2,
+:lang(zh-Hant) .watch-page h3 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+.watch-page .eyebrow,
+.watch-page .watch-summary .summary-label,
+.watch-page .watch-moment-tag,
+.watch-page .watch-step-card .step-badge,
+.watch-page .watch-complication-card .step-badge {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .watch-page .eyebrow,
+:lang(ko) .watch-page .eyebrow,
+:lang(zh-Hans) .watch-page .eyebrow,
+:lang(zh-Hant) .watch-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+:lang(zh-Hans) .watch-hero-copy h1,
+:lang(zh-Hant) .watch-hero-copy h1 {
+  max-width: 11.8em;
+}
+
 .watch-page .use-case-hero-inner {
   max-width: none;
 }
@@ -151,8 +201,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .watch-summary ul {
   margin: 0;
@@ -189,8 +238,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .watch-moment-card h3 {
@@ -230,8 +278,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .watch-step-card h3 {
   margin: 18px 0 8px;
@@ -391,8 +438,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 .watch-complication-card .watch-frame {
   width: 176px;

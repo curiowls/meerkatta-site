@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "App de dictée et notes vocales pour Apple Watch — MeerKatta",
+    "description": "App de dictée et de notes vocales sur Apple Watch en un toucher. Capturez un rêve, un rappel en cuisine ou la liste de courses d’un seul doigt libre — mis au propre sans effort.",
+    "ogImageAlt": "App de dictée et notes vocales MeerKatta sur Apple Watch pour capturer une pensée d’un seul toucher au poignet.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbUseCases": "Cas d’usage",
+    "breadcrumbCurrent": "Dictée et notes vocales sur Apple Watch"
+  },
+  "schema": {
+    "featureList": [
+      "Complication sur le cadran Apple Watch pour ouvrir la capture vocale d’un toucher",
+      "Enregistrement et réécoute en local sur la montre même sans iPhone à portée",
+      "Nettoyage IA, vocabulaire personnalisé et polissage fidèle à votre voix",
+      "Bibliothèque recherchable avec étiquettes optionnelles (Tâche, Journal, Rêve, Idée)",
+      "Synchronisation iCloud optionnelle sur iPhone, iPad et Mac",
+      "Choix entre IA gérée ou vos propres clés API (BYOK)"
+    ],
+    "offerDescription": "Téléchargement gratuit sur l’App Store avec abonnement IA gérée optionnel ou achat unique MeerKatta + Votre IA (BYOK)."
+  },
+  "hero": {
+    "eyebrow": "Dictée et notes vocales sur Apple Watch",
+    "title": "Un doigt libre sur votre Watch. Zéro distance pour capturer.",
+    "lead": "Au réveil avec un rêve qui s’efface, les mains prises en cuisine ou le téléphone au fond d’un sac pendant que les enfants dictent les courses : dès qu’un seul doigt propre est libre, touchez votre Apple Watch et la mascotte attentive de MeerKatta est prête à vous écouter.",
+    "primaryCta": "Obtenir pour iPhone et Apple Watch",
+    "secondaryCta": "Voir les moments à un doigt",
+    "visualAria": "Afficher le cadran Apple Watch avec la complication MeerKatta en grand format",
+    "visualAlt": "Cadran Apple Watch avec la complication circulaire de la mascotte MeerKatta en bas à droite, prête pour un appui d’un seul doigt.",
+    "visualCaption": "**Un toucher sur le cadran de votre Watch** ouvre MeerKatta aussitôt.",
+    "summaryAria": "Résumé rapide",
+    "summaryLabel": "Dictée et notes vocales Apple Watch en un coup d’œil",
+    "summaryItems": [
+      "**Complication en un toucher sur le cadran :** une app dédiée de dictée et notes vocales directement au poignet — sans déverrouiller ni chercher votre téléphone.",
+      "**Mise au propre IA fluide quand l’iPhone est proche :** poche, sac ou pièce voisine — touchez, parlez et votre note nettoyée avec titre revient vite, avec synchronisation iCloud optionnelle sur iPhone, iPad et Mac.",
+      "**Fonctionne même si le téléphone reste à la maison :** enregistrez et réécoutez en local au poignet sans iPhone (*Safe on your Watch*), puis tout se traite automatiquement dès que vous revenez à portée."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Sur cette page",
+    "label": "Sur cette page",
+    "items": [
+      {"id": "moments", "label": "Moments"},
+      {"id": "screens", "label": "Écrans Watch"},
+      {"id": "handoff", "label": "Fonctionnement"},
+      {"id": "setup", "label": "Installation"},
+      {"id": "comparison", "label": "Comparaison"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "moments": {
+    "eyebrow": "Pourquoi au poignet",
+    "title": "Quand un seul doigt libre bat la course au téléphone.",
+    "lead": "MeerKatta sur Apple Watch ne sert pas à éditer sur un minuscule écran : il réduit à un seul toucher la distance entre une idée soudaine et le moment où elle est en sécurité.",
+    "cards": [
+      {
+        "tag": "Tout juste réveillé",
+        "title": "Attrapez un rêve avant qu’il ne s’efface",
+        "body": "Vous êtes encore à moitié endormi et un rêve précis commence déjà à glisser. Plutôt que de saisir un écran lumineux qui vous réveille complètement, touchez votre poignet, chuchotez ce qui reste et gardez le fil intact."
+      },
+      {
+        "tag": "Mains occupées en cuisine",
+        "title": "Gardez une idée d’un seul doigt propre",
+        "body": "De la farine sur les paumes, le dîner qui mijote, et voilà la formulation ou le rappel qu’il vous fallait. Pas besoin de tout rincer, essuyer et déverrouiller le téléphone : un doigt propre sur la Watch appelle MeerKatta aussitôt."
+      },
+      {
+        "tag": "Courses et famille en route",
+        "title": "Notez la liste pendant que les enfants la dictent",
+        "body": "Le téléphone reste rangé dans le sac ou le manteau pendant que tout le monde énumère quoi acheter sur le chemin du retour. Un geste au poignet capture chaque article d’une traite — et avec l’iPhone à proximité, la liste propre revient prête avant même d’entrer au magasin."
+      },
+      {
+        "tag": "Marche et sport",
+        "title": "Gardez votre rythme sans couper l’élan",
+        "body": "Sur le stepper, en promenant le chien ou sorti sans téléphone du tout, la complication reste à un toucher pour qu’une étincelle ne devienne plus jamais « je m’en souviendrai plus tard »."
+      }
+    ]
+  },
+  "screens": {
+    "eyebrow": "Véritables écrans Apple Watch",
+    "title": "Quatre écrans calmes. Une écoute attentive.",
+    "lead": "Tant qu’un doigt peut toucher votre poignet, la mascotte MeerKatta est là pour recueillir vos mots — sans dossiers, sans clavier, sans interrompre ce que vous faites.",
+    "cards": [
+      {
+        "badge": "01 · Capture",
+        "imageAria": "Afficher l’écran d’enregistrement Apple Watch en grand format",
+        "imageAlt": "Écran d’enregistrement MeerKatta sur Apple Watch montrant un minuteur 0:14, la mascotte attentive, la forme d’onde et le bouton d’arrêt.",
+        "title": "Touchez et parlez",
+        "body": "Touchez MeerKatta au poignet, parlez naturellement pendant que la mascotte écoute, puis touchez arrêter quand vous avez fini."
+      },
+      {
+        "badge": "02 · Sauvé aussitôt",
+        "imageAria": "Afficher l’écran de confirmation Apple Watch en grand format",
+        "imageAlt": "Confirmation MeerKatta sur Apple Watch indiquant 14 secondes enregistrées, Safe on your Watch, avec boutons fermer et lire.",
+        "title": "En sécurité sur votre Watch",
+        "body": "Votre idée est enregistrée immédiatement au poignet afin de ne rien perdre, que l’iPhone soit dans votre poche ou à des kilomètres."
+      },
+      {
+        "badge": "03 · Vite de retour",
+        "imageAria": "Afficher l’écran des pensées récentes Apple Watch en grand format",
+        "imageAlt": "Liste Récents de MeerKatta sur Apple Watch affichant An idea for the weekend, 0:42, Ready on iPhone.",
+        "title": "Titrée et prête rapidement",
+        "body": "Lorsque votre iPhone est à portée, la liste sur la montre se met vite à jour avec un titre reconnaissable et le statut *Ready on iPhone*."
+      },
+      {
+        "badge": "04 · Réécoute",
+        "imageAria": "Afficher l’écran de lecture Apple Watch en grand format",
+        "imageAlt": "Écran d’écoute MeerKatta sur Apple Watch avec sauts de 15 secondes et commandes de lecture.",
+        "title": "Réécoutez quand vous voulez",
+        "body": "Réécoutez toute idée récente directement depuis la montre avec sauts de 15 secondes dès que vous souhaitez y revenir."
+      }
+    ]
+  },
+  "handoff": {
+    "eyebrow": "Fonctionnement",
+    "title": "Fluide à proximité. Fiable si le téléphone reste à la maison.",
+    "lead": "Gardez l’iPhone dans la poche, le sac ou la pièce d’à côté et la capture sur Watch semble presque instantanée : touchez, parlez, et votre note nettoyée revient aussitôt. Laissez le téléphone derrière vous et la Watch la conserve jusqu’à la reconnexion.",
+    "visualAria": "Capture sur Apple Watch arrivant fluidement dans la Bibliothèque",
+    "leftImageAria": "Afficher l’écran Récents de la Watch en grand format",
+    "leftImageAlt": "Liste Récents sur Apple Watch affichant An idea for the weekend avec le statut Ready on iPhone.",
+    "leftCaption": "Watch : **An idea for the weekend** (0:42 · Ready on iPhone)",
+    "rightImageAria": "Afficher l’écran Bibliothèque iPhone en grand format",
+    "rightImageAlt": "Bibliothèque MeerKatta sur iPhone affichant An idea for the weekend retranscrite au propre avec l’étiquette Idea, la recherche et les filtres.",
+    "rightCaption": "Bibliothèque : propre, titrée, recherchable et prête au bon moment",
+    "copyTitle": "Sans effort près de vous, robuste à distance",
+    "paragraphs": [
+      "**1. À portée : aller-retour fluide.** Quand votre iPhone jumelé est proche — sac, poche ou pièce voisine — l’enregistrement se transfère discrètement en arrière-plan, passe par votre configuration choisie (**IA gérée** ou BYOK) et renvoie vite un titre clair tout en rangeant la note nettoyée dans votre **Bibliothèque**.",
+      "**2. Téléphone laissé derrière : sauvé d’abord au poignet.** Sorti marcher sans téléphone ou laissé au rez-de-chaussée ? Chaque capture reste sur votre Watch (*Safe on your Watch*) avec réécoute immédiate au poignet, puis se transfère et se traite automatiquement dès la reconnexion.",
+      "**3. Prête pour la suite.** Quand vous avez besoin de la note — en entrant au magasin, devant un café ou sur votre Mac — elle est déjà nettoyée, recherchable et prête à copier, partager, étiqueter (*Tâche*, *Journal*, *Rêve*, *Idée*) ou poursuivre."
+    ],
+    "callout": "**Pourquoi la batterie de la Watch reste légère :** l’Apple Watch se concentre sur l’enregistrement instantané et la lecture locale, pendant que l’iPhone jumelé assure la transcription et le polissage IA via le service de votre choix — votre montre reste réactive et n’écoute jamais en continu."
+  },
+  "setup": {
+    "eyebrow": "Accès rapide et installation",
+    "title": "Gardez MeerKatta à un toucher sur votre cadran.",
+    "lead": "Placez la complication MeerKatta sur votre cadran quotidien ou de sport pour qu’un rêve, un rappel en cuisine ou une liste prenne un seul doigt — pas un aller-retour jusqu’au téléphone.",
+    "cardBadge": "Complication sur le cadran",
+    "imageAria": "Afficher le cadran Apple Watch avec la complication MeerKatta en grand format",
+    "imageAlt": "Cadran Apple Watch affichant un entraînement stepper avec la complication circulaire MeerKatta en bas à droite.",
+    "imageCaption": "**Coin inférieur droit :** la complication MeerKatta reste sur votre cadran afin qu’un seul doigt propre ouvre la capture sans fouiller dans les apps.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Configurez MeerKatta une fois sur iPhone",
+        "body": "Installez MeerKatta depuis l’[App Store](appStore), autorisez le micro et choisissez **IA gérée** ou votre propre clé API afin que les captures de la Watch s’enchaînent dès le départ."
+      },
+      {
+        "index": "02",
+        "title": "Ajoutez la complication MeerKatta sur la Watch",
+        "body": "Maintenez votre cadran, touchez **Modifier**, balayez vers **Complications** et placez **MeerKatta** dans un coin ou un cercle (appuyez sur la **Digital Crown** pour valider). Un toucher ouvre l’écran de capture — jamais d’écoute permanente."
+      },
+      {
+        "index": "03",
+        "title": "Essayez une capture de 10 secondes au poignet",
+        "body": "Touchez la complication, dites un rappel ou un article de courses, et voyez comme il se sauvegarde puis revient titré et mis au propre."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Comparaison honnête",
+    "title": "Dictée intégrée Apple Watch vs Dictaphone vs MeerKatta",
+    "lead": "L’Apple Watch inclut déjà la Dictée intégrée pour les réponses rapides et Dictaphone pour l’audio brut. MeerKatta est pensé pour les moments à un doigt où vous voulez qu’un rêve, un rappel de cuisine ou une liste de courses revienne aussitôt sous forme de note propre.",
+    "colWorkflow": "Usage",
+    "colDictation": "Dictée intégrée Apple Watch",
+    "colVoiceMemos": "Dictaphone sur Apple Watch",
+    "colMeerkatta": "MeerKatta sur Apple Watch",
+    "rows": [
+      {
+        "label": "Comment démarrer",
+        "dictation": "Ouvrez Messages, Mail ou un champ texte, touchez le micro (*Réglages > Général > Dictée*) et dictez une courte réponse",
+        "voiceMemos": "Ouvrez Dictaphone et lancez l’enregistrement d’un clip audio brut",
+        "meerkatta": "**Un toucher sur la complication du cadran :** parlez naturellement tout de suite, mains occupées ou loin du téléphone"
+      },
+      {
+        "label": "Note propre vs parole brute",
+        "dictation": "Transcription littérale mot à mot ; s’interrompt vite aux pauses et conserve les reprises telles quelles",
+        "voiceMemos": "Archive centrée sur l’audio ; les transcriptions intégrées gardent hésitations et faux départs",
+        "meerkatta": "**Transforme listes orales, rêves et reprises en notes propres** respectant votre vocabulaire personnalisé et votre ton"
+      },
+      {
+        "label": "Loin de l’iPhone",
+        "dictation": "Fonctionne dans les champs compatibles lorsque la dictée est disponible",
+        "voiceMemos": "Oui — enregistre en local sur la montre et synchronise l’audio ensuite",
+        "meerkatta": "**Oui — sauve en local sur la Watch (*Safe on your Watch*)**, réécoute au poignet et traitement automatique via iPhone"
+      },
+      {
+        "label": "Retrouver et réutiliser",
+        "dictation": "Reste enfermé dans la seule app ou conversation où vous avez touché le micro",
+        "voiceMemos": "Classé surtout comme clips audio chronologiques à parcourir",
+        "meerkatta": "**Revient titré sur la Watch et rangé dans votre Bibliothèque recherchable** avec étiquettes (*Tâche*, *Journal*, *Rêve*, *Idée*), copie, partage, suite et iCloud optionnel"
+      },
+      {
+        "label": "Choix de l’IA",
+        "dictation": "Comportement intégré Apple uniquement",
+        "voiceMemos": "Comportement intégré Apple uniquement",
+        "meerkatta": "**Choisissez IA gérée ou achat unique *MeerKatta + Votre IA* (BYOK)** sur l’[App Store](appStore)"
+      }
+    ],
+    "note": "Références : [Assistance Apple : saisir du texte sur l’Apple Watch](https://support.apple.com/fr-fr/guide/watch/enter-text-apd9aa982908/watchos) et [Enregistrer et écouter des mémos vocaux sur l’Apple Watch](https://support.apple.com/fr-fr/guide/watch/record-and-play-voice-memos-apd441786282/watchos). Utilisez la Dictée intégrée pour des réponses éclair et Dictaphone pour les longs audios bruts ; choisissez MeerKatta pour que vos idées au poignet reviennent en notes propres prêtes à l’emploi."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions sur la dictée et les notes vocales Apple Watch.",
+    "items": [
+      {
+        "question": "En quoi MeerKatta diffère-t-il de la Dictée intégrée sur Apple Watch ?",
+        "answer": "La Dictée intégrée de l’Apple Watch (activée dans **Réglages > Général > Dictée**) dépanne bien pour une réponse courte dans Messages ou un champ texte, mais elle transcrit littéralement et coupe facilement lors des pauses. MeerKatta reste à un toucher sur votre cadran comme app dédiée de dictée et notes vocales : elle attrape des pensées plus longues, des rêves ou des listes de courses sans téléphone en main, nettoie les hésitations et range des notes recherchables dans votre **Bibliothèque**."
+      },
+      {
+        "question": "À quelle vitesse une note vocale Apple Watch est-elle traitée ?",
+        "answer": "Lorsque votre iPhone jumelé est à portée habituelle — poche, sac ou pièce voisine — l’enregistrement se transmet discrètement en arrière-plan, est traité avec votre configuration IA et renvoie rapidement une note titrée prête presque aussitôt."
+      },
+      {
+        "question": "Puis-je enregistrer sur Apple Watch quand mon iPhone n’est pas à côté ?",
+        "answer": "Oui. MeerKatta enregistre et stocke l’audio directement sur votre Apple Watch même si votre iPhone est resté derrière vous, avec réécoute au poignet à tout moment. Dès que la montre retrouve l’iPhone jumelé, elle rattrape automatiquement le transfert et transforme l’enregistrement en note propre."
+      },
+      {
+        "question": "Toucher la complication MeerKatta démarre-t-il l’enregistrement automatiquement ?",
+        "answer": "Non. La complication MeerKatta ouvre en un toucher l’écran de capture depuis votre cadran ; vous touchez ensuite pour démarrer et arrêter l’enregistrement. MeerKatta n’est jamais en écoute permanente."
+      },
+      {
+        "question": "Comment obtenir MeerKatta sur Apple Watch et quel est son tarif ?",
+        "answer": "Téléchargez MeerKatta pour iPhone, iPad et Apple Watch sur l’[App Store](appStore). Apple affiche les prix locaux, l’abonnement géré ou l’achat unique *MeerKatta + Votre IA* (BYOK) et l’éligibilité à l’essai avant l’achat. Consultez [Tarifs](pricing) ou notre [guide BYOK vs IA gérée](/journal/dictation-with-your-own-api-key/) pour comparer."
+      },
+      {
+        "question": "Puis-je retrouver mes captures Apple Watch sur Mac et iPad ?",
+        "answer": "Oui. Les enregistrements de la montre arrivent dans la **Bibliothèque** de votre iPhone jumelé ; avec la synchronisation iCloud optionnelle et un achat éligible lié entre appareils, vous poursuivez sur iPhone, iPad et Mac. Voir [Aide](help) pour les achats sans compte et la restauration sur l’[App Store](appStore)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Directement au poignet",
+    "title": "Un seul doigt propre suffit pour garder l’idée.",
+    "lead": "Installez MeerKatta pour iPhone, iPad et Apple Watch sur l’[App Store](appStore), ajoutez la complication sur votre cadran et gardez la suricate attentive à un toucher dès que le téléphone n’est pas à portée.",
+    "relatedLabel": "Guides associés :",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=watch&intent=capture#finder-title", "label": "Usages Apple Watch"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "Dictée sur iPhone et iPad"},
+      {"href": "/use-cases/thought-capture/", "label": "Capture d’idées et notes vocales"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs IA gérée"},
+      {"href": "/journal/leave-yourself-a-question/", "label": "Reprendre des notes inachevées"},
+      {"href": "/help/", "label": "Aide Watch et App Store"}
+    ],
+    "primaryCta": "Obtenir pour iPhone et Apple Watch",
+    "secondaryCta": "Télécharger pour Mac",
+    "tertiaryCta": "Tous les cas d’usage"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "Apple Watch Diktier- & Sprachnotizen-App — MeerKatta",
+    "description": "Apple Watch Diktier- und Sprachnotizen-App mit einem Tipp. Fang Träume, Küchenideen oder Einkaufslisten mit einem freien Finger auf – nahtlos als saubere Notiz.",
+    "ogImageAlt": "MeerKatta Apple Watch Diktier- und Sprachnotizen-App zum mühelosen Festhalten von Gedanken mit einem Tipp am Handgelenk.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "Apple Watch Diktat & Sprachnotizen"
+  },
+  "schema": {
+    "featureList": [
+      "Komplikation auf dem Apple-Watch-Zifferblatt für Sprachaufnahme mit einem Tipp",
+      "Lokale Aufnahme und Wiedergabe direkt auf der Watch – auch ohne iPhone in der Nähe",
+      "KI-Bereinigung, eigener Wortschatz und persönlicher Stil",
+      "Durchsuchbare Bibliothek mit optionalen Labels (Aufgabe, Tagebuch, Traum, Idee)",
+      "Optionaler iCloud-Sync über iPhone, iPad und Mac",
+      "Wahl zwischen Verwalteter KI oder eigenem API-Schlüssel (BYOK)"
+    ],
+    "offerDescription": "Kostenloser Download im App Store mit optionalem Abo für Verwaltete KI oder dem Einmalkauf MeerKatta + Deine KI (BYOK)."
+  },
+  "hero": {
+    "eyebrow": "Apple Watch Diktat & Sprachnotizen",
+    "title": "Ein freier Finger auf deiner Watch. Null Distanz zum Festhalten.",
+    "lead": "Halb wach mit einem verblassenden Traum, Teig an den Händen in der Küche oder das iPhone tief in der Tasche, während die Kinder die Einkaufsliste rufen – immer wenn nur ein sauberer Finger frei ist, tippe auf deine Apple Watch und das aufmerksame MeerKatta-Erdmännchen hört sofort zu.",
+    "primaryCta": "Für iPhone & Apple Watch laden",
+    "secondaryCta": "Ein-Finger-Momente ansehen",
+    "visualAria": "Apple-Watch-Zifferblatt mit MeerKatta-Komplikation in voller Größe ansehen",
+    "visualAlt": "Apple-Watch-Zifferblatt mit der runden MeerKatta-Komplikation unten rechts, bereit für einen Tipp mit einem Finger.",
+    "visualCaption": "**Ein Tipp auf dein Watch-Zifferblatt** öffnet MeerKatta sofort.",
+    "summaryAria": "Kurzübersicht",
+    "summaryLabel": "Apple Watch Diktat & Sprachnotizen auf einen Blick",
+    "summaryItems": [
+      "**Zifferblatt-Komplikation für einen Tipp:** eine eigene Diktier- und Sprachnotizen-App direkt am Handgelenk – ohne Entsperren oder Suchen nach dem iPhone.",
+      "**Nahtlose KI-Aufbereitung bei iPhone in Reichweite:** Tasche, Jacke oder Nebenraum – tippen, sprechen, und deine bereinigte, betitelte Notiz ist rasch wieder da, auf Wunsch per iCloud auf iPhone, iPad und Mac.",
+      "**Läuft auch, wenn das iPhone zu Hause bleibt:** lokal am Handgelenk aufnehmen und abspielen (*Safe on your Watch*), und sobald ihr wieder verbunden seid, wird alles automatisch verarbeitet."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "moments", "label": "Momente"},
+      {"id": "screens", "label": "Watch-Ansichten"},
+      {"id": "handoff", "label": "Ablauf"},
+      {"id": "setup", "label": "Einrichtung"},
+      {"id": "comparison", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "moments": {
+    "eyebrow": "Warum am Handgelenk",
+    "title": "Wenn ein freier Finger schneller ist als das Griff zum Handy.",
+    "lead": "Bei MeerKatta auf der Apple Watch geht es nicht ums Bearbeiten auf einem winzigen Bildschirm – sondern darum, den Weg von einem plötzlichen Gedanken bis zur sicheren Notiz auf einen einzigen Tipp zu verkürzen.",
+    "cards": [
+      {
+        "tag": "Gerade aufgewacht",
+        "title": "Fang einen Traum auf, bevor er zerfällt",
+        "body": "Du bist noch halb im Schlaf und ein lebhafter Traum verblasst schon. Statt nach einem grellen Handybildschirm zu greifen, der dich ganz wach macht, tippst du kurz ans Handgelenk, flüsterst deine Erinnerung und behältst den ganzen Faden."
+      },
+      {
+        "tag": "Hände voll in der Küche",
+        "title": "Rette einen Gedanken mit einem sauberen Finger",
+        "body": "Mehl an den Händen, das Essen köchelt, und genau jetzt fällt dir der fehlende Satz oder Termin ein. Kein Händewaschen, Abtrocknen und Entsperren – eine freie Fingerspitze auf der Watch holt MeerKatta sofort zum Zuhören."
+      },
+      {
+        "tag": "Unterwegs mit Familie & Besorgungen",
+        "title": "Sammle die Einkaufsliste, während die Kinder rufen",
+        "body": "Das iPhone steckt in der Tasche oder Jacke, während alle auf dem Heimweg zurufen, was noch fehlt. Ein kurzer Tipp ans Handgelenk hält jeden Punkt in einem Atemzug fest – und mit dem iPhone in der Nähe ist die aufgeräumte Liste beim Betreten des Ladens schon fertig."
+      },
+      {
+        "tag": "Spaziergang & Workout",
+        "title": "Bleib in Bewegung, ohne aus dem Takt zu kommen",
+        "body": "Auf dem Stepper, beim Gassigehen oder komplett ohne Handy unterwegs: Die Watch-Komplikation liegt einen Tipp entfernt, damit aus einem guten Einfall kein „Merk ich mir später“ mehr wird."
+      }
+    ]
+  },
+  "screens": {
+    "eyebrow": "Echte Apple-Watch-Ansichten",
+    "title": "Vier ruhige Bildschirme. Ein aufmerksamer Zuhörer.",
+    "lead": "Solange ein Finger dein Handgelenk antippen kann, fängt das MeerKatta-Maskottchen auf, was du sagst – ohne Ordner, ohne Tippen, ohne Unterbrechung.",
+    "cards": [
+      {
+        "badge": "01 · Aufnahme",
+        "imageAria": "Apple-Watch-Aufnahmebildschirm in voller Größe ansehen",
+        "imageAlt": "MeerKatta-Aufnahmebildschirm auf der Apple Watch mit 0:14-Timer, aufmerksamem Maskottchen, Wellenform und Stopp-Taste.",
+        "title": "Tippen und sprechen",
+        "body": "Tippe am Handgelenk auf MeerKatta, sprich natürlich, während das Erdmännchen zuhört, und tippe am Ende auf Stopp."
+      },
+      {
+        "badge": "02 · Sofort gesichert",
+        "imageAria": "Apple-Watch-Bestätigungsbildschirm in voller Größe ansehen",
+        "imageAlt": "MeerKatta-Bestätigung auf der Apple Watch mit 14 Sekunden gespeichert, Safe on your Watch, Schließen- und Abspielen-Taste.",
+        "title": "Sicher auf deiner Watch",
+        "body": "Dein Gedanke wird sofort lokal am Handgelenk gesichert, damit nichts verloren geht – ob das iPhone in der Tasche oder kilometerweit weg ist."
+      },
+      {
+        "badge": "03 · Schnell zurück",
+        "imageAria": "Apple-Watch-Liste letzter Gedanken in voller Größe ansehen",
+        "imageAlt": "MeerKatta-Liste Letzte auf der Apple Watch mit An idea for the weekend, 0:42, Ready on iPhone.",
+        "title": "Schnell betitelt & bereit",
+        "body": "Ist dein iPhone in Reichweite, aktualisiert sich die Watch-Liste rasch mit einem klaren Titel und dem Hinweis *Ready on iPhone*."
+      },
+      {
+        "badge": "04 · Wiedergabe",
+        "imageAria": "Apple-Watch-Wiedergabebildschirm in voller Größe ansehen",
+        "imageAlt": "MeerKatta-Wiedergabebildschirm auf der Apple Watch mit 15-Sekunden-Sprungtasten und Wiedergabe.",
+        "title": "Jederzeit anhören",
+        "body": "Hör dir jede aktuelle Aufnahme direkt auf der Watch mit 15-Sekunden-Sprüngen noch einmal an, wann immer du möchtest."
+      }
+    ]
+  },
+  "handoff": {
+    "eyebrow": "So läuft es ab",
+    "title": "Nahtlos in der Nähe. Verlässlich, wenn das Handy zu Hause bleibt.",
+    "lead": "Bleibt das iPhone in der Tasche, Handtasche oder im Nebenzimmer, fühlt sich die Watch-Aufnahme fast unmittelbar an – tippen, sprechen, und deine bereinigte Notiz kommt zügig zurück. Lässt du das Handy ganz daheim, bewahrt deine Watch alles sicher bis zur Rückkehr auf.",
+    "visualAria": "Watch-Aufnahme erscheint nahtlos in der Bibliothek",
+    "leftImageAria": "Watch-Liste Letzte in voller Größe ansehen",
+    "leftImageAlt": "Apple-Watch-Liste mit An idea for the weekend und Status Ready on iPhone.",
+    "leftCaption": "Watch: **An idea for the weekend** (0:42 · Ready on iPhone)",
+    "rightImageAria": "iPhone-Bibliothek in voller Größe ansehen",
+    "rightImageAlt": "MeerKatta iPhone-Bibliothek mit bereinigtem Text für An idea for the weekend, Label Idea, Suchleiste und Filtern.",
+    "rightCaption": "Bibliothek: bereinigt, betitelt, durchsuchbar und sofort griffbereit",
+    "copyTitle": "Mühelos in Reichweite, stark auch ohne Verbindung",
+    "paragraphs": [
+      "**1. In Reichweite: nahtloser Rücklauf.** Ist dein gekoppeltes iPhone in der Nähe – Tasche, Hosentasche oder Nebenraum –, übergibt die Watch deine Aufnahme leise im Hintergrund, verarbeitet sie mit deinem Setup (**Verwaltete KI** oder BYOK) und schickt schnell einen klaren Titel zurück, während die bereinigte Notiz in deiner **Bibliothek** landet.",
+      "**2. Ohne iPhone: zuerst sicher am Handgelenk.** Auf einem handyfreien Spaziergang oder das iPhone unten vergessen? Jede Aufnahme landet lokal auf der Watch (*Safe on your Watch*) samt direkter Wiedergabe – und wird automatisch übertragen und aufbereitet, sobald die Geräte sich wieder finden.",
+      "**3. Später direkt einsatzbereit.** Sobald du die Notiz brauchst – beim Betreten des Supermarkts, beim Kaffee oder am Mac – ist sie bereits sauber formuliert, durchsuchbar und bereit zum Kopieren, Teilen, Labeln (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*) oder Weiterführen."
+    ],
+    "callout": "**Warum der Watch-Akku geschont bleibt:** Die Apple Watch übernimmt sofortiges Ein-Tipp-Aufnehmen und lokales Abspielen, während dein gekoppeltes iPhone KI-Transkription und Glättung über deinen gewählten Dienst erledigt – so bleibt die Uhr flott und braucht kein dauerhaftes Mithören."
+  },
+  "setup": {
+    "eyebrow": "Schneller Start & Einrichtung",
+    "title": "Leg MeerKatta mit einem Tipp auf dein Watch-Zifferblatt.",
+    "lead": "Setz die MeerKatta-Komplikation auf dein Alltags- oder Trainings-Zifferblatt, damit ein Traum, eine Küchennotiz oder eine Einkaufsliste nur einen Finger braucht – keinen Gang quer durch die Wohnung zum Handy.",
+    "cardBadge": "Zifferblatt-Komplikation",
+    "imageAria": "Apple-Watch-Zifferblatt mit MeerKatta-Komplikation in voller Größe ansehen",
+    "imageAlt": "Apple-Watch-Zifferblatt mit Stepper-Training und runder MeerKatta-Komplikation in der rechten unteren Ecke.",
+    "imageCaption": "**Ecke unten rechts:** Die MeerKatta-Komplikation sitzt direkt auf dem Zifferblatt, sodass ein sauberer Finger sofort die Aufnahme öffnet.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "MeerKatta einmal auf dem iPhone einrichten",
+        "body": "Installiere MeerKatta aus dem [App Store](appStore), erlaube das Mikrofon und wähle **Verwaltete KI** oder deinen eigenen API-Schlüssel, damit Watch-Aufnahmen von Beginn an reibungslos durchlaufen."
+      },
+      {
+        "index": "02",
+        "title": "MeerKatta-Komplikation auf der Watch hinzufügen",
+        "body": "Halte dein Zifferblatt gedrückt, tippe auf **Bearbeiten**, wische zu **Komplikationen**, platziere **MeerKatta** in einer Ecke oder runden Position und drücke die **Digital Crown**. Ein Tipp öffnet die Aufnahme – Start und Stopp steuerst immer du."
+      },
+      {
+        "index": "03",
+        "title": "Eine 10-Sekunden-Aufnahme am Handgelenk testen",
+        "body": "Tippe auf die Komplikation, sprich eine kurze Erinnerung oder Einkaufsliste und erlebe, wie mühelos sie gesichert wird und bereinigt mit Titel zurückkommt."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Fairer Vergleich",
+    "title": "Integriertes Apple-Watch-Diktat vs. Sprachmemos vs. MeerKatta",
+    "lead": "Die Apple Watch bringt bereits ein integriertes Diktat für kurze Antworten und Sprachmemos für rohe Audioclips mit. MeerKatta ist für die Ein-Finger-Momente gebaut, in denen ein Traum, eine Küchenerinnerung oder eine Einkaufsliste direkt als saubere, nutzbare Notiz zurückkommen soll.",
+    "colWorkflow": "Ablauf",
+    "colDictation": "Integriertes Apple-Watch-Diktat",
+    "colVoiceMemos": "Apple Watch Sprachmemos",
+    "colMeerkatta": "MeerKatta auf der Apple Watch",
+    "rows": [
+      {
+        "label": "Wie du startest",
+        "dictation": "Nachrichten, Mail oder Textfeld öffnen, Mikrofon tippen (*Einstellungen > Allgemein > Diktat*) und kurz antworten",
+        "voiceMemos": "Sprachmemos öffnen und auf Aufnahme tippen, um einen rohen Audioclip zu sichern",
+        "meerkatta": "**Ein Tipp auf die Zifferblatt-Komplikation** – sofort natürlich sprechen, selbst mit vollen Händen oder ohne Handy"
+      },
+      {
+        "label": "Saubere Notiz vs. Rohsprache",
+        "dictation": "Wortwörtliche Umschrift; bricht bei Pausen schnell ab und übernimmt Versprecher unverändert",
+        "voiceMemos": "Audio-Archiv zuerst; eingebaute Transkripte belassen Füllwörter und Neuanfänge roh",
+        "meerkatta": "**Verwandelt gesprochene Listen, Träume und Umformulierungen in saubere Notizen** mit deinem Wortschatz und Stil"
+      },
+      {
+        "label": "Ohne iPhone in der Nähe",
+        "dictation": "Funktioniert in unterstützten Textfeldern, sofern Diktat verfügbar ist",
+        "voiceMemos": "Ja – nimmt lokal auf der Watch auf und synchronisiert Audio später",
+        "meerkatta": "**Ja – speichert lokal auf der Watch (*Safe on your Watch*)**, spielt am Handgelenk ab und verarbeitet automatisch übers iPhone"
+      },
+      {
+        "label": "Später finden & weiter nutzen",
+        "dictation": "Bleibt ausschließlich in dem Chat oder Feld, in dem du das Mikrofon angetippt hast",
+        "voiceMemos": "Vor allem zeitlich sortierte Audioclips, durch die du spulen musst",
+        "meerkatta": "**Kommt betitelt auf die Watch zurück und liegt in der durchsuchbaren Bibliothek** mit Labels (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*), Kopieren, Teilen, Fortsetzen und optionalem iCloud-Sync"
+      },
+      {
+        "label": "KI-Auswahl",
+        "dictation": "Nur integriertes Apple-Verhalten",
+        "voiceMemos": "Nur integriertes Apple-Verhalten",
+        "meerkatta": "**Wähle Verwaltete KI oder den Einmalkauf *MeerKatta + Deine KI* (BYOK)** im [App Store](appStore)"
+      }
+    ],
+    "note": "Referenzen: [Apple Support: Text auf der Apple Watch eingeben](https://support.apple.com/de-de/guide/watch/enter-text-apd9aa982908/watchos) und [Sprachmemos auf der Apple Watch aufnehmen und wiedergeben](https://support.apple.com/de-de/guide/watch/record-and-play-voice-memos-apd441786282/watchos). Nutze das integrierte Diktat für flotte Kurzantworten und Sprachmemos für lange Rohaufnahmen – und MeerKatta, wenn spontane Gedanken vom Handgelenk als saubere, fertige Notizen zurückkommen sollen."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Häufige Fragen zu Diktat & Sprachnotizen auf der Apple Watch.",
+    "items": [
+      {
+        "question": "Worin unterscheidet sich MeerKatta vom integrierten Apple-Watch-Diktat?",
+        "answer": "Das integrierte Apple-Watch-Diktat (unter **Einstellungen > Allgemein > Diktat**) ist praktisch für schnelle Antworten in Nachrichten oder einem einzelnen Textfeld, transkribiert aber wortwörtlich und bricht bei Pausen rasch ab. MeerKatta liegt einen Tipp entfernt auf dem Zifferblatt als eigene Diktier- und Sprachnotizen-App: Sie fängt längere Gedanken, Träume oder Einkaufslisten auch ohne iPhone in der Hand auf, glättet Abschweifungen und Selbstkorrekturen und legt durchsuchbare Notizen in deiner **Bibliothek** ab."
+      },
+      {
+        "question": "Wie schnell wird eine Apple-Watch-Sprachnotiz verarbeitet?",
+        "answer": "Wenn dein gekoppeltes iPhone in normaler Reichweite ist – in der Tasche, im Rucksack oder im Nebenraum – wird die Aufnahme leise im Hintergrund übergeben, mit deinem KI-Setup verarbeitet und kommt rasch als betitelte Notiz zurück."
+      },
+      {
+        "question": "Kann ich auf der Apple Watch aufnehmen, wenn mein iPhone nicht in der Nähe ist?",
+        "answer": "Ja. MeerKatta nimmt Audio direkt auf der Apple Watch auf und speichert es dort, auch wenn dein iPhone zu Hause bleibt – und du kannst es jederzeit am Handgelenk abspielen. Sobald die Watch wieder Kontakt zum gekoppelten iPhone hat, holt sie die Übertragung automatisch nach und erstellt eine saubere Notiz."
+      },
+      {
+        "question": "Startet ein Tipp auf die MeerKatta-Komplikation automatisch die Aufnahme?",
+        "answer": "Nein. Die MeerKatta-Komplikation bringt dich mit einem Tipp vom Zifferblatt direkt in den Aufnahmebildschirm; Start und Stopp tippst weiterhin du. MeerKatta hört niemals dauerhaft mit."
+      },
+      {
+        "question": "Wie bekomme ich MeerKatta auf die Apple Watch und was kostet es?",
+        "answer": "Hol dir MeerKatta für iPhone, iPad und Apple Watch im [App Store](appStore). Apple zeigt vor dem Kauf lokale Preise, verwaltetes Abo oder den Einmalkauf *MeerKatta + Deine KI* (BYOK) sowie Testberechtigungen an. Vergleiche die Optionen auf [Preise](pricing) oder im [Leitfaden BYOK vs. Verwaltete KI](/journal/dictation-with-your-own-api-key/)."
+      },
+      {
+        "question": "Kann ich meine Apple-Watch-Aufnahmen auch auf Mac und iPad öffnen?",
+        "answer": "Ja. Watch-Aufnahmen landen in der **Bibliothek** auf deinem gekoppelten iPhone; mit optionalem iCloud-Sync und verknüpftem Kauf arbeitest du nahtlos auf iPhone, iPad und Mac weiter. Siehe [Hilfe](help) für kontofreie Käufe und Wiederherstellung über den [App Store](appStore)."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Direkt am Handgelenk",
+    "title": "Ein sauberer Finger reicht, um den Gedanken festzuhalten.",
+    "lead": "Installiere MeerKatta für iPhone, iPad und Apple Watch aus dem [App Store](appStore), leg die Komplikation auf dein Zifferblatt und halte das aufmerksame Erdmännchen immer einen Tipp entfernt bereit.",
+    "relatedLabel": "Weitere Anleitungen:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=watch&intent=capture#finder-title", "label": "Anwendungen für Apple Watch"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "Spracheingabe auf iPhone & iPad"},
+      {"href": "/use-cases/thought-capture/", "label": "Gedanken festhalten & Sprachnotizen"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs. Verwaltete KI"},
+      {"href": "/journal/leave-yourself-a-question/", "label": "Offene Notizen wieder aufgreifen"},
+      {"href": "/help/", "label": "Hilfe zu Watch & App Store"}
+    ],
+    "primaryCta": "Für iPhone & Apple Watch laden",
+    "secondaryCta": "Für Mac laden",
+    "tertiaryCta": "Alle Anwendungen"
+  }
+}

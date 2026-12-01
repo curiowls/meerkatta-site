@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "Apple Watch 听写与语音笔记 App — MeerKatta",
+    "description": "Apple Watch 一键听写与语音笔记 App。腾出一根干净的手指轻点手表，留住刚醒时的梦境、厨房里的提醒或购物清单，自动整理成清爽笔记。",
+    "ogImageAlt": "MeerKatta Apple Watch 听写与语音笔记 App，抬腕一指即可记录想法。",
+    "breadcrumbHome": "首页",
+    "breadcrumbUseCases": "使用场景",
+    "breadcrumbCurrent": "Apple Watch 听写与语音笔记"
+  },
+  "schema": {
+    "featureList": [
+      "Apple Watch 表盘一键复杂功能，抬腕轻点即可开始语音记录",
+      "即使 iPhone 不在身边，也能在手表本地录制与随时回放",
+      "AI 自动清理口语停顿、保留自定义词库并贴合你的表达语气",
+      "支持全文搜索与可选标签（任务、日记、梦境、想法）的记录库",
+      "可选 iCloud 同步，跨 iPhone、iPad 与 Mac 无缝衔接",
+      "自由选择托管 AI 或自有 API 密钥（BYOK）服务商"
+    ],
+    "offerDescription": "在 App Store 免费下载，可选托管 AI 订阅或一次性买断 MeerKatta + Your AI（BYOK）。"
+  },
+  "hero": {
+    "eyebrow": "Apple Watch 听写与语音笔记",
+    "title": "一指轻点 Apple Watch，零距离留住每个想法。",
+    "lead": "刚睡醒梦境正在消散、在厨房里满手面粉，或手机装在包里、孩子正一路报着采购清单——只要你能腾出一根干净的手指轻点 Apple Watch，贴心的 MeerKatta 小狐獴就在手腕上等你开口。",
+    "primaryCta": "获取 iPhone 与 Apple Watch 版",
+    "secondaryCta": "看看一指记录时刻",
+    "visualAria": "全屏查看带有 MeerKatta 复杂功能的 Apple Watch 表盘",
+    "visualAlt": "右下角配有圆形 MeerKatta 小狐獴复杂功能的 Apple Watch 表盘，随时可一指轻点。",
+    "visualCaption": "**表盘上轻点一下**，立即打开 MeerKatta。",
+    "summaryAria": "快速概览",
+    "summaryLabel": "Apple Watch 听写与语音笔记一览",
+    "summaryItems": [
+      "**表盘一键复杂功能：** 专属于手腕的 Apple Watch 听写与语音笔记 App——不必解锁，也不用满屋找手机。",
+      "**手机在附近时丝滑回传：** 无论手机在兜里、包里还是隔壁房间，点一下说完，整理好并带标题的文字很快就会回来，还可通过可选 iCloud 同步到 iPhone、iPad 与 Mac。",
+      "**不带手机出门照样可靠：** 远离 iPhone 也能在手表本地录制与回放（*Safe on your Watch*），回到连接范围后自动完成整理。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "本页目录",
+    "label": "本页目录",
+    "items": [
+      {"id": "moments", "label": "一指时刻"},
+      {"id": "screens", "label": "手表界面"},
+      {"id": "handoff", "label": "流畅衔接"},
+      {"id": "setup", "label": "表盘设置"},
+      {"id": "comparison", "label": "功能对比"},
+      {"id": "faq", "label": "常见问题"}
+    ]
+  },
+  "moments": {
+    "eyebrow": "为什么放在手腕上",
+    "title": "当腾出一根手指，比翻手机轻松得多。",
+    "lead": "Apple Watch 上的 MeerKatta 不是为了让你在小屏幕上编辑文字，而是把“闪过念头”到“稳妥存下”的距离压缩成一次轻点。",
+    "cards": [
+      {
+        "tag": "刚醒来时",
+        "title": "在梦境消散前留住画面",
+        "body": "半梦半醒间，一个清晰的梦正飞快淡去。不必摸起刺眼的手机屏幕把自己彻底晃醒，轻点手腕、小声说出记得的片段，整段思绪就留了下来。"
+      },
+      {
+        "tag": "厨房里腾不开手",
+        "title": "一根干净的手指就够了",
+        "body": "手上沾着面粉、锅里正在炖菜，偏偏此刻想起了要紧的提醒或一句绝佳措辞。不用洗手擦干再解锁手机，一根干净的指尖轻点手表，MeerKatta 马上开始倾听。"
+      },
+      {
+        "tag": "顺路采买与全家出行",
+        "title": "孩子一路报清单，抬手一口气记下",
+        "body": "手机塞在包里或外套口袋里，家人正七嘴八舌报着顺路要去超市买的东西。手腕上点一下全记进去——只要 iPhone 在身旁，走进超市前整理好的清单就已经就位。"
+      },
+      {
+        "tag": "散步与运动",
+        "title": "脚步不停，灵感不丢",
+        "body": "踩着爬楼机、遛狗，或者干脆不带手机出门，表盘复杂功能始终一触即达，再也不会因为“回头再记”把好点子弄丢。"
+      }
+    ]
+  },
+  "screens": {
+    "eyebrow": "Apple Watch 真实界面",
+    "title": "四个安静界面，一只随时倾听的小狐獴。",
+    "lead": "只要还有一根手指能点到表盘，MeerKatta 小狐獴就在那里替你接住每一句话——没有文件夹，不用打字，不打断眼前的事。",
+    "cards": [
+      {
+        "badge": "01 · 录制",
+        "imageAria": "全屏查看 Apple Watch 录制界面",
+        "imageAlt": "MeerKatta Apple Watch 录制界面，显示 0:14 计时器、专注倾听的小狐獴、实时波形和停止按钮。",
+        "title": "点一下直接说",
+        "body": "轻点手腕上的 MeerKatta，像平时聊天一样自然开口，说完点停止即可。"
+      },
+      {
+        "badge": "02 · 即刻存妥",
+        "imageAria": "全屏查看 Apple Watch 已保存确认界面",
+        "imageAlt": "MeerKatta Apple Watch 确认界面，提示已保存 14 秒想法、Safe on your Watch，并带有关闭与播放按钮。",
+        "title": "稳稳留在手表上",
+        "body": "说完立刻落盘到手表本地，无论手机就在兜里还是远在几公里外，绝不丢失。"
+      },
+      {
+        "badge": "03 · 快速回传",
+        "imageAria": "全屏查看 Apple Watch 最近想法列表",
+        "imageAlt": "MeerKatta Apple Watch 最近列表，显示 An idea for the weekend、0:42 与 Ready on iPhone 状态。",
+        "title": "自动起标题，很快就好",
+        "body": "当 iPhone 在身边，手表列表会很快刷新出易辨认的标题与 *Ready on iPhone* 状态。"
+      },
+      {
+        "badge": "04 · 随时回放",
+        "imageAria": "全屏查看 Apple Watch 回放界面",
+        "imageAlt": "MeerKatta Apple Watch 播放界面，显示进度、15 秒快退快进与播放按钮。",
+        "title": "抬腕就能重听",
+        "body": "任何近期记录都能直接在手表上回放，支持 15 秒快进快退，想核对原话随时听。"
+      }
+    ]
+  },
+  "handoff": {
+    "eyebrow": "流畅衔接",
+    "title": "手机在旁几乎无感，没带手机照样安心。",
+    "lead": "把手机揣在兜里、包里或放在隔壁房间，手表记录几乎像瞬间完成——点一下说完，整理干净的笔记马上就绪。就算把手机留在家里，手表也会替你妥善保存直到重新连上。",
+    "visualAria": "手表记录丝滑出现在记录库中",
+    "leftImageAria": "全屏查看手表最近列表界面",
+    "leftImageAlt": "Apple Watch 最近列表显示 An idea for the weekend，状态为 Ready on iPhone。",
+    "leftCaption": "Watch：**An idea for the weekend**（0:42 · Ready on iPhone）",
+    "rightImageAria": "全屏查看 iPhone 记录界面",
+    "rightImageAlt": "MeerKatta iPhone 记录界面，显示已整理好的 An idea for the weekend 笔记、Idea 标签、搜索栏与筛选器。",
+    "rightCaption": "记录：整理干净、带标题、可搜索，随时可用",
+    "copyTitle": "近在身边行云流水，离开手机依然可靠",
+    "paragraphs": [
+      "**1. 手机在附近：静默往返。** 当配对的 iPhone 在包里、兜里或隔壁房间时，手表录音会在后台悄然传给手机，按你选定的方案（**托管 AI** 或 BYOK）处理完毕，很快把清晰标题回传到手表，并将完整整理好的文字存入**记录**。",
+      "**2. 没带手机：先在手腕留稳。** 不带手机出门散步，或者手机忘在楼下？每次录音都会直接保存在手表本地（*Safe on your Watch*），支持当场回放；等两台设备重新连上后，自动同步并整理成文。",
+      "**3. 需要时伸手就用。** 不论是走进超市、坐下喝咖啡，还是打开 Mac 继续写，这条笔记都已经整理干净、可全文搜索，随时复制、分享、加标签（*任务*、*日记*、*梦境*、*想法*）或继续补充。"
+    ],
+    "callout": "**为何对手表续航友好：** Apple Watch 专注一指即录与本地回放，而配对的 iPhone 通过你选择的服务完成 AI 转写与润色——手表始终轻快，也绝不需要持续后台监听。"
+  },
+  "setup": {
+    "eyebrow": "快捷入口与设置",
+    "title": "把 MeerKatta 留在表盘上，抬手就能点。",
+    "lead": "把 MeerKatta 复杂功能放到日常表盘或运动表盘的角落里，这样记下梦境、厨房提醒或清单只需一根手指——不必专门起身去找手机。",
+    "cardBadge": "表盘复杂功能",
+    "imageAria": "全屏查看配有 MeerKatta 复杂功能的 Apple Watch 表盘",
+    "imageAlt": "显示爬楼机训练与右下角圆形 MeerKatta 复杂功能的 Apple Watch 表盘。",
+    "imageCaption": "**表盘右下角：** MeerKatta 复杂功能常驻表盘，一根干净的手指即可立刻打开录制，无需翻找应用列表。",
+    "steps": [
+      {
+        "index": "01",
+        "title": "先在 iPhone 上完成一次初始设置",
+        "body": "从 [App Store](appStore) 安装 MeerKatta，允许麦克风权限，选好**托管 AI** 或你自己的 API 密钥，手表端记录便能从第一次起顺畅流转。"
+      },
+      {
+        "index": "02",
+        "title": "添加 MeerKatta 表盘复杂功能",
+        "body": "长按当前表盘，点**编辑**，轻扫到**复杂功能**，在角落或圆形位置选 **MeerKatta** 并按**数码表冠**保存。轻点直达录制页，仍需你手动开始与停止，绝非全天候监听。"
+      },
+      {
+        "index": "03",
+        "title": "抬腕试录一条 10 秒语音",
+        "body": "点一下复杂功能，随口说条提醒或采购项，感受它稳妥存下并迅速整理好带标题返回的体验。"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "客观对比",
+    "title": "Apple Watch 自带听写 vs. 语音备忘录 vs. MeerKatta",
+    "lead": "Apple Watch 原生自带听写适合快速回一句话，语音备忘录适合保存原始音频。MeerKatta 则面向那些只能腾出一根手指的瞬间，让你随口留下的梦境、提醒或购物清单直接变成拿来就能用的整洁笔记。",
+    "colWorkflow": "使用环节",
+    "colDictation": "Apple Watch 自带听写",
+    "colVoiceMemos": "Apple Watch 语音备忘录",
+    "colMeerkatta": "Apple Watch 版 MeerKatta",
+    "rows": [
+      {
+        "label": "如何开始",
+        "dictation": "打开信息、邮件或文本框，点麦克风（*设置 > 通用 > 听写*）回复简短消息",
+        "voiceMemos": "打开语音备忘录，点击录制保存一段原始音频",
+        "meerkatta": "**轻点表盘复杂功能一步直达**——腾不开手或手机不在手边也能立刻开口"
+      },
+      {
+        "label": "整洁笔记 vs. 原始口语",
+        "dictation": "逐字直出；停顿稍久容易自动中断，口误与重说原样保留",
+        "voiceMemos": "以音频文件为主；部分系统转写仍保留大量口头禅与断句",
+        "meerkatta": "**把零散清单、梦境与中途改口整理成干净笔记**，并尊重你的自定义词库与语气"
+      },
+      {
+        "label": "离开 iPhone 时",
+        "dictation": "在支持的文本框且听写可用时生效",
+        "voiceMemos": "支持——在手表本地录音，稍后同步音频",
+        "meerkatta": "**支持——先在手表本地存稳（*Safe on your Watch*）**，抬腕随时回放，连回 iPhone 后自动整理"
+      },
+      {
+        "label": "事后查找与复用",
+        "dictation": "只留在当时点击麦克风的单个聊天或输入栏里",
+        "voiceMemos": "主要按时间排列音频片段，想找内容得来回拖进度条",
+        "meerkatta": "**很快回传清晰标题并进入可搜索的“记录”**，支持可选标签（*任务*、*日记*、*梦境*、*想法*）、复制、分享、继续说与 iCloud 同步"
+      },
+      {
+        "label": "AI 方案选择",
+        "dictation": "仅限 Apple 内置引擎",
+        "voiceMemos": "仅限 Apple 内置引擎",
+        "meerkatta": "在 [App Store](appStore) 自选**托管 AI** 或一次性买断 *MeerKatta + Your AI*（BYOK）"
+      }
+    ],
+    "note": "参考资料：[Apple 支持：在 Apple Watch 上输入文本](https://support.apple.com/zh-cn/guide/watch/enter-text-apd9aa982908/watchos) 与 [在 Apple Watch 上录制和播放语音备忘录](https://support.apple.com/zh-cn/guide/watch/record-and-play-voice-memos-apd441786282/watchos)。快速回消息用自带听写，留长段原声用语音备忘录；想让手腕上的灵光一现直接变成整洁好用的笔记，选 MeerKatta。"
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "title": "Apple Watch 听写与语音笔记常见问题。",
+    "items": [
+      {
+        "question": "MeerKatta 和 Apple Watch 自带听写有什么区别？",
+        "answer": "Apple Watch 自带听写（在**设置 > 通用 > 听写**中开启）适合在信息或单个输入框里快速回复，但它是逐字直出、停顿一下就容易截断。MeerKatta 作为常驻表盘一键直达的听写与语音笔记 App，即使手机不在手边也能接住较长想法、梦境或购物清单，自动清理啰嗦与中途改口，并将可搜索的整洁笔记存入你的**记录**。"
+      },
+      {
+        "question": "Apple Watch 录下的语音笔记多久能整理好？",
+        "answer": "只要配对的 iPhone 在正常连接范围内——兜里、包里或隔壁房间——录音会在后台顺滑交接，按你的 AI 配置处理完毕并很快回传带标题的笔记，几乎转眼就能用。"
+      },
+      {
+        "question": "iPhone 不在身边时，能在 Apple Watch 上直接录音吗？",
+        "answer": "可以。即使没带 iPhone，MeerKatta 也会把录音直接保存在 Apple Watch 本地，且随时能在手腕上回放。等手表重新连上配对的 iPhone 后，它会自动补同步并整理成干净笔记。"
+      },
+      {
+        "question": "点击表盘上的 MeerKatta 复杂功能会自动开始录音吗？",
+        "answer": "不会。表盘复杂功能让你一键直达录制页面，但开始与停止仍由你主动点击。MeerKatta 绝不会全天候监听。"
+      },
+      {
+        "question": "怎么在 Apple Watch 上获取 MeerKatta？如何收费？",
+        "answer": "请在 [App Store](appStore) 获取适用于 iPhone、iPad 与 Apple Watch 的 MeerKatta。购买前 Apple 会展示本地价格、托管订阅或一次性买断 *MeerKatta + Your AI*（BYOK）选项及试用资格。也可查看[价格](pricing)或[自有 API 密钥与托管 AI 对比指南](/journal/dictation-with-your-own-api-key/)。"
+      },
+      {
+        "question": "在 Apple Watch 上录的笔记也能在 Mac 和 iPad 上看吗？",
+        "answer": "可以。手表录音会先汇入配对 iPhone 的**记录**；开启可选 iCloud 同步并关联有效购买后，即可在 iPhone、iPad 与 Mac 间继续处理。关于免注册购买及恢复购买，请参阅[帮助](help)与 [App Store](appStore)。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "就在手腕上",
+    "title": "一根干净的手指，就足够接住这个念头。",
+    "lead": "前往 [App Store](appStore) 安装适用于 iPhone、iPad 与 Apple Watch 的 MeerKatta，把复杂功能放上表盘，手机不在手边时也有贴心小狐獴一触即听。",
+    "relatedLabel": "相关指南：",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=watch&intent=capture#finder-title", "label": "Apple Watch 使用场景"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "iPhone 与 iPad 语音输入"},
+      {"href": "/use-cases/thought-capture/", "label": "随手记录想法与语音笔记"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "自有 API 密钥与托管 AI 对比"},
+      {"href": "/journal/leave-yourself-a-question/", "label": "回看未完成的灵感"},
+      {"href": "/help/", "label": "Watch 与 App Store 帮助"}
+    ],
+    "primaryCta": "获取 iPhone 与 Apple Watch 版",
+    "secondaryCta": "下载 Mac 版",
+    "tertiaryCta": "查看全部使用场景"
+  }
+}

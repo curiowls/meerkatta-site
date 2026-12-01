@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "Apple Watch 받아쓰기 및 음성 메모 앱 — MeerKatta",
+    "description": "원탭 Apple Watch 받아쓰기·음성 메모 앱. 깨끗한 손가락 하나만 있으면 꿈, 주방 메모, 장보기 목록까지 손목에서 바로 깔끔한 노트로 정리됩니다.",
+    "ogImageAlt": "손목에서 원탭으로 생각을 남기는 MeerKatta Apple Watch 받아쓰기 및 음성 메모 앱.",
+    "breadcrumbHome": "홈",
+    "breadcrumbUseCases": "활용 사례",
+    "breadcrumbCurrent": "Apple Watch 받아쓰기·음성 메모"
+  },
+  "schema": {
+    "featureList": [
+      "시계 페이스에서 한 번에 여는 Apple Watch 컴플리케이션",
+      "iPhone이 곁에 없어도 Watch 기기 내 로컬 녹음 및 손목 재생 지원",
+      "AI 문장 다듬기, 사용자 어휘 및 내 말투에 맞춘 정리",
+      "선택형 라벨(할 일, 일기, 꿈, 아이디어)과 검색을 지원하는 라이브러리",
+      "선택형 iCloud 동기화로 iPhone·iPad·Mac 연결",
+      "관리형 AI 또는 내 API 키(BYOK) 자유 선택"
+    ],
+    "offerDescription": "App Store 무료 다운로드. 선택형 관리형 AI 구독 또는 평생 소장 MeerKatta + 당신의 AI(BYOK) 지원."
+  },
+  "hero": {
+    "eyebrow": "Apple Watch 받아쓰기 및 음성 메모",
+    "title": "Watch에 손가락 하나. 기록까지 거리 제로.",
+    "lead": "막 깨어나 흐려지는 꿈, 요리로 양손이 바쁜 주방, 가방 속에 휴대폰이 들어 있고 아이들이 장볼 것을 불러 주는 순간까지—깨끗한 손가락 하나만 비어 있다면 Apple Watch를 탭하세요. 귀 기울이는 MeerKatta 미어캣이 바로 듣고 있습니다.",
+    "primaryCta": "iPhone·Apple Watch용 받기",
+    "secondaryCta": "손가락 하나 순간 보기",
+    "visualAria": "MeerKatta 컴플리케이션이 배치된 Apple Watch 페이스 크게 보기",
+    "visualAlt": "오른쪽 아래 모서리에 원형 MeerKatta 마스코트 컴플리케이션이 놓여 한 손가락으로 바로 탭할 수 있는 Apple Watch 페이스.",
+    "visualCaption": "**시계 페이스에서 한 번 탭**하면 MeerKatta가 바로 열립니다.",
+    "summaryAria": "핵심 요약",
+    "summaryLabel": "Apple Watch 받아쓰기·음성 메모 한눈에 보기",
+    "summaryItems": [
+      "**시계 페이스 원탭 컴플리케이션:** 휴대폰을 찾거나 잠금 해제할 필요 없이 손목에서 바로 여는 전용 Apple Watch 받아쓰기·음성 메모 앱.",
+      "**iPhone이 가까울 때 매끄러운 AI 정리:** 주머니, 가방, 옆방 어디에 있든 탭하고 말하면 제목이 붙은 깔끔한 메모가 빠르게 돌아오며, 선택형 iCloud로 iPhone·iPad·Mac까지 동기화됩니다.",
+      "**휴대폰을 집에 두고 나와도 안심:** iPhone 없이도 손목에 로컬 녹음·재생(*Safe on your Watch*)하고, 다시 연결되면 자동으로 정리됩니다."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "이 페이지 목차",
+    "label": "이 페이지 목차",
+    "items": [
+      {"id": "moments", "label": "활용 순간"},
+      {"id": "screens", "label": "Watch 화면"},
+      {"id": "handoff", "label": "작동 흐름"},
+      {"id": "setup", "label": "Watch 설정"},
+      {"id": "comparison", "label": "비교"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "moments": {
+    "eyebrow": "손목에 두는 이유",
+    "title": "휴대폰을 찾는 것보다 손가락 하나가 더 빠른 순간.",
+    "lead": "Apple Watch의 MeerKatta는 작은 화면에서 글을 고치기 위한 앱이 아닙니다. 문득 떠오른 생각과 안전하게 저장하기까지의 거리를 단 한 번의 탭으로 줄여 줍니다.",
+    "cards": [
+      {
+        "tag": "막 잠에서 깼을 때",
+        "title": "꿈이 사라지기 전에 그대로 붙잡기",
+        "body": "아직 반쯤 졸린 상태인데 생생한 꿈이 벌써 흐려지고 있습니다. 눈부신 휴대폰 화면을 켜서 잠이 확 깨는 대신, 손목을 톡 누르고 기억나는 장면을 속삭여 흐름을 온전히 남기세요."
+      },
+      {
+        "tag": "요리로 손이 바쁜 주방",
+        "title": "깨끗한 손가락 하나로 생각 저장",
+        "body": "손에 밀가루가 묻고 요리가 끓고 있는데 딱 필요한 문장이나 할 일이 떠오를 때. 손을 씻고 닦아 휴대폰 잠금을 풀 필요 없이, 깨끗한 손끝 하나로 Watch를 탭하면 MeerKatta가 바로 받아 적습니다."
+      },
+      {
+        "tag": "장보기와 가족 이동 중",
+        "title": "아이들이 불러 주는 장보기 목록을 한 번에",
+        "body": "휴대폰은 가방이나 외투 주머니에 들어 있는데 집에 가는 길에 마트에서 살 것들이 쏟아질 때. 손목에서 한 번 탭해 한 호흡에 담아 두면, iPhone이 가까이 있을 때 정리된 목록이 마트에 들어가기 전에 준비됩니다."
+      },
+      {
+        "tag": "산책과 운동 중",
+        "title": "발걸음을 멈추지 않고 흐름 유지",
+        "body": "스텝밀 위에서도, 반려견 산책 중에도, 휴대폰 없이 나간 날에도 컴플리케이션이 원탭 거리에 있어 반짝이는 아이디어가 “나중에 기억해야지”로 사라지지 않습니다."
+      }
+    ]
+  },
+  "screens": {
+    "eyebrow": "실제 Apple Watch 화면",
+    "title": "차분한 네 화면, 언제나 귀 기울이는 친구.",
+    "lead": "손가락 하나로 손목을 탭할 수만 있다면 MeerKatta 마스코트가 그 자리에서 받아 줍니다. 폴더도, 타이핑도, 하던 일을 멈출 필요도 없습니다.",
+    "cards": [
+      {
+        "badge": "01 · 녹음",
+        "imageAria": "Apple Watch 녹음 화면 크게 보기",
+        "imageAlt": "0:14 타이머, 귀 기울이는 마스코트, 실시간 파형, 중지 버튼이 보이는 MeerKatta Apple Watch 녹음 화면.",
+        "title": "탭하고 말하기",
+        "body": "손목에서 MeerKatta를 탭하고 마스코트가 듣는 동안 자연스럽게 말한 뒤 끝나면 중지를 누르세요."
+      },
+      {
+        "badge": "02 · 즉시 보관",
+        "imageAria": "Apple Watch 저장 확인 화면 크게 보기",
+        "imageAlt": "14초 생각 저장됨, Safe on your Watch 안내와 닫기·재생 버튼이 보이는 Apple Watch 확인 화면.",
+        "title": "Watch에 즉시 안전 보관",
+        "body": "말을 마치자마자 손목에 로컬 저장되므로 휴대폰이 주머니에 있든 멀리 떨어져 있든 절대 잃어버리지 않습니다."
+      },
+      {
+        "badge": "03 · 빠른 반영",
+        "imageAria": "Apple Watch 최근 생각 목록 크게 보기",
+        "imageAlt": "An idea for the weekend, 0:42, Ready on iPhone 상태가 표시된 MeerKatta Apple Watch 최근 목록.",
+        "title": "제목과 함께 빠르게 준비",
+        "body": "iPhone이 닿는 거리에 있으면 알아보기 쉬운 제목과 *Ready on iPhone* 상태가 Watch 목록에 곧바로 업데이트됩니다."
+      },
+      {
+        "badge": "04 · 다시 듣기",
+        "imageAria": "Apple Watch 재생 화면 크게 보기",
+        "imageAlt": "15초 건너뛰기와 재생 컨트롤이 있는 MeerKatta Apple Watch 듣기 화면.",
+        "title": "언제든 손목에서 재생",
+        "body": "최근 기록은 15초 건너뛰기 컨트롤과 함께 Watch에서 바로 다시 들을 수 있어 원할 때 언제든 확인할 수 있습니다."
+      }
+    ]
+  },
+  "handoff": {
+    "eyebrow": "작동 흐름",
+    "title": "가까울 땐 막힘없이, 휴대폰을 두고 와도 안전하게.",
+    "lead": "iPhone이 주머니, 가방, 옆방에 있으면 Watch 기록이 거의 즉시 정리되어 돌아옵니다. 휴대폰을 아예 집에 두고 나와도 다시 연결될 때까지 Watch가 안전하게 지켜 줍니다.",
+    "visualAria": "Watch 기록이 라이브러리로 자연스럽게 이어지는 흐름",
+    "leftImageAria": "Watch 최근 화면 크게 보기",
+    "leftImageAlt": "Ready on iPhone 상태의 An idea for the weekend가 보이는 Apple Watch 최근 목록.",
+    "leftCaption": "Watch: **An idea for the weekend** (0:42 · Ready on iPhone)",
+    "rightImageAria": "iPhone 라이브러리 화면 크게 보기",
+    "rightImageAlt": "Idea 라벨과 검색창, 필터와 함께 깔끔하게 정리된 An idea for the weekend를 보여 주는 iPhone MeerKatta 라이브러리.",
+    "rightCaption": "라이브러리: 깔끔하게 정리되고 제목이 붙어 언제든 검색 가능",
+    "copyTitle": "곁에 있을 땐 매끄럽게, 떨어져 있어도 든든하게",
+    "paragraphs": [
+      "**1. 가까운 거리: 매끄러운 왕복.** 연결된 iPhone이 가방·주머니·옆방에 있으면 Watch 녹음이 백그라운드에서 조용히 전달되어 선택한 설정(**관리형 AI** 또는 BYOK)으로 처리되고, 깔끔한 제목이 곧바로 돌아오며 전체 메모가 **라이브러리**에 저장됩니다.",
+      "**2. 휴대폰 없이 외출: 먼저 손목에 저장.** 휴대폰 없는 산책 중이거나 아래층에 두고 왔나요? 모든 기록은 Watch에 로컬 저장(*Safe on your Watch*)되어 손목에서 바로 들을 수 있고, 기기가 다시 연결되면 자동으로 전송·정리됩니다.",
+      "**3. 필요할 때 바로 활용.** 마트에 들어설 때, 커피를 마시며 앉았을 때, Mac을 열었을 때—메모는 이미 다듬어져 검색·복사·공유·라벨(*할 일*, *일기*, *꿈*, *아이디어*)·이어 말하기가 바로 가능합니다."
+    ],
+    "callout": "**Watch 배터리에 부담 없는 이유:** Apple Watch는 원탭 녹음과 로컬 재생에 집중하고, AI 전사와 문장 다듬기는 연결된 iPhone이 선택한 서비스를 통해 처리합니다. 덕분에 Watch는 늘 가볍고 상시 대기 녹음도 필요 없습니다."
+  },
+  "setup": {
+    "eyebrow": "빠른 실행 및 설정",
+    "title": "시계 페이스에 두면 언제든 원탭.",
+    "lead": "일상이나 운동용 시계 페이스에 MeerKatta 컴플리케이션을 올려 두면, 꿈 메모나 주방 알림, 장보기 목록을 휴대폰 찾으러 가지 않고 손가락 하나로 남길 수 있습니다.",
+    "cardBadge": "시계 페이스 컴플리케이션",
+    "imageAria": "MeerKatta 컴플리케이션이 있는 Apple Watch 페이스 크게 보기",
+    "imageAlt": "스텝밀 운동 정보와 오른쪽 아래 원형 MeerKatta 컴플리케이션이 표시된 Apple Watch 페이스.",
+    "imageCaption": "**오른쪽 아래 모서리:** 시계 페이스에 MeerKatta를 두면 앱을 찾을 필요 없이 깨끗한 손가락 하나로 바로 녹음을 열 수 있습니다.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "iPhone에서 MeerKatta 한 번 설정하기",
+        "body": "[App Store](appStore)에서 MeerKatta를 설치하고 마이크 권한을 허용한 뒤 **관리형 AI** 또는 내 API 키를 선택하면, Watch 기록이 처음부터 매끄럽게 이어집니다."
+      },
+      {
+        "index": "02",
+        "title": "Watch 페이스에 MeerKatta 컴플리케이션 추가",
+        "body": "시계 페이스를 길게 눌러 **편집** → **컴플리케이션**으로 이동해 모서리나 원형 슬롯에 **MeerKatta**를 두고 **Digital Crown**을 눌러 저장하세요. 탭하면 기록 화면이 열리며 시작·중지는 직접 제어합니다."
+      },
+      {
+        "index": "03",
+        "title": "손목에서 10초만 시험해 보기",
+        "body": "컴플리케이션을 탭해 짧은 알림이나 장볼 품목을 말해 보세요. 손목에 안전하게 담기고 곧 제목과 함께 깔끔하게 정리되는 흐름을 바로 느낄 수 있습니다."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "공정한 비교",
+    "title": "Apple Watch 기본 받아쓰기 vs. 음성 메모 vs. MeerKatta",
+    "lead": "Apple Watch에는 짧은 답장용 기본 받아쓰기와 원본 음성용 음성 메모가 들어 있습니다. MeerKatta는 꿈, 주방 메모, 장보기 목록처럼 손가락 하나만 비어 있는 순간의 생각을 바로 쓸 수 있는 깔끔한 노트로 바꾸고 싶을 때 빛납니다.",
+    "colWorkflow": "항목",
+    "colDictation": "Apple Watch 기본 받아쓰기",
+    "colVoiceMemos": "Apple Watch 음성 메모",
+    "colMeerkatta": "Apple Watch용 MeerKatta",
+    "rows": [
+      {
+        "label": "시작 방법",
+        "dictation": "메시지·Mail 등 입력란을 열고 마이크 아이콘 탭(*설정 > 일반 > 받아쓰기*) 후 짧게 답장",
+        "voiceMemos": "음성 메모를 열어 녹음을 눌러 원본 오디오 클립 저장",
+        "meerkatta": "**시계 페이스 컴플리케이션 원탭**—손이 바쁘거나 휴대폰이 멀어도 바로 자연스럽게 말하기"
+      },
+      {
+        "label": "정리된 노트 vs. 날것의 말",
+        "dictation": "축어적 그대로 전사. 잠시 멈추면 쉽게 끊기고 말 바꾸기도 그대로 남음",
+        "voiceMemos": "오디오 아카이브 중심. 기본 전사가 있어도 군말과 말꼬임이 그대로 남음",
+        "meerkatta": "**말로 읊은 목록, 꿈, 중간 수정까지 깔끔한 노트로 정리**하며 사용자 어휘와 말투 유지"
+      },
+      {
+        "label": "iPhone과 떨어져 있을 때",
+        "dictation": "받아쓰기가 가능한 지원 입력란 내부에서만 작동",
+        "voiceMemos": "지원 — Watch에 로컬 녹음 후 오디오 동기화",
+        "meerkatta": "**지원 — Watch에 로컬 저장(*Safe on your Watch*)**, 손목 재생 후 iPhone 재연결 시 자동 정리"
+      },
+      {
+        "label": "나중에 찾고 활용하기",
+        "dictation": "마이크를 눌렀던 그 대화방이나 앱 안에만 머무름",
+        "voiceMemos": "시간순 오디오 클립 위주라 직접 탐색해야 함",
+        "meerkatta": "**Watch에 제목이 바로 돌아오고 검색 가능한 라이브러리에 저장**—선택형 라벨(*할 일*, *일기*, *꿈*, *아이디어*), 복사, 공유, 이어 말하기, iCloud 동기화 지원"
+      },
+      {
+        "label": "AI 선택",
+        "dictation": "Apple 기본 동작만 지원",
+        "voiceMemos": "Apple 기본 동작만 지원",
+        "meerkatta": "[App Store](appStore)에서 **관리형 AI** 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 선택"
+      }
+    ],
+    "note": "참고: [Apple 지원: Apple Watch에서 텍스트 입력하기](https://support.apple.com/ko-kr/guide/watch/enter-text-apd9aa982908/watchos) 및 [Apple Watch에서 음성 메모 녹음 및 재생하기](https://support.apple.com/ko-kr/guide/watch/record-and-play-voice-memos-apd441786282/watchos). 빠른 답장은 기본 받아쓰기, 긴 원본 오디오는 음성 메모를 쓰고, 손목의 번뜩임을 바로 쓸 수 있는 깔끔한 노트로 받고 싶다면 MeerKatta를 선택하세요."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Apple Watch 받아쓰기 및 음성 메모 FAQ.",
+    "items": [
+      {
+        "question": "MeerKatta는 Apple Watch 기본 받아쓰기와 어떻게 다른가요?",
+        "answer": "Apple Watch 기본 받아쓰기(**설정 > 일반 > 받아쓰기**에서 활성화)는 메시지나 단일 입력란의 짧은 답장에 편리하지만, 말한 그대로 적히고 잠시 멈추면 쉽게 끊어집니다. MeerKatta는 시계 페이스에서 원탭으로 여는 전용 받아쓰기·음성 메모 앱으로, 휴대폰이 손에 없어도 긴 생각·꿈·장보기 목록을 담아 군말과 말 바꾸기를 깔끔하게 정리하고 검색 가능한 **라이브러리**에 저장합니다."
+      },
+      {
+        "question": "Apple Watch 음성 메모는 얼마나 빨리 처리되나요?",
+        "answer": "연결된 iPhone이 주머니·가방·옆방 등 정상 범위 안에 있으면 녹음이 백그라운드에서 부드럽게 전달되어 선택한 AI 설정으로 처리되고, 제목이 붙은 메모가 금방 돌아옵니다."
+      },
+      {
+        "question": "iPhone이 근처에 없을 때도 Apple Watch에서 녹음할 수 있나요?",
+        "answer": "네. iPhone을 두고 나온 상태에서도 Apple Watch 기기에 직접 녹음·저장되며 손목에서 언제든 다시 들을 수 있습니다. Watch가 연결된 iPhone과 다시 닿으면 자동으로 동기화되어 깔끔한 노트로 정리됩니다."
+      },
+      {
+        "question": "시계 페이스의 MeerKatta 컴플리케이션을 탭하면 바로 녹음이 시작되나요?",
+        "answer": "아니요. 컴플리케이션은 시계 페이스에서 원탭으로 기록 화면을 열어 주는 진입점이며, 녹음 시작과 중지는 직접 탭합니다. MeerKatta는 절대 상시 대기 녹음을 하지 않습니다."
+      },
+      {
+        "question": "Apple Watch에서 MeerKatta를 받으려면 어떻게 하며 요금은 얼마인가요?",
+        "answer": "iPhone, iPad, Apple Watch용 MeerKatta를 [App Store](appStore)에서 받으세요. 결제 전 Apple이 현지 가격, 관리형 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 옵션, 무료 체험 자격을 표시합니다. 자세한 비교는 [요금](pricing) 또는 [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/)를 참고하세요."
+      },
+      {
+        "question": "Apple Watch로 기록한 내용을 Mac과 iPad에서도 볼 수 있나요?",
+        "answer": "네. Watch 녹음은 연결된 iPhone의 **라이브러리**에 도착하며, 선택형 iCloud 동기화와 적격 구매 연동을 켜면 iPhone, iPad, Mac에서 이어서 작업할 수 있습니다. 계정 없는 [App Store](appStore) 구매와 복원은 [도움말](help)을 참고하세요."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "바로 손목 위에서",
+    "title": "깨끗한 손가락 하나면 생각을 붙잡기에 충분합니다.",
+    "lead": "[App Store](appStore)에서 iPhone, iPad, Apple Watch용 MeerKatta를 설치하고 시계 페이스에 컴플리케이션을 올려 두세요. 휴대폰이 손에 닿지 않을 때도 귀 기울이는 미어캣이 원탭 거리에 있습니다.",
+    "relatedLabel": "관련 가이드:",
+    "relatedLinks": [
+      {"href": "/use-cases/?device=watch&intent=capture#finder-title", "label": "Apple Watch 활용 사례"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "iPhone·iPad 음성 입력"},
+      {"href": "/use-cases/thought-capture/", "label": "생각 기록 및 음성 메모"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs. 관리형 AI"},
+      {"href": "/journal/leave-yourself-a-question/", "label": "미완성 메모로 돌아오기"},
+      {"href": "/help/", "label": "Watch 및 App Store 도움말"}
+    ],
+    "primaryCta": "iPhone·Apple Watch용 받기",
+    "secondaryCta": "Mac용 다운로드",
+    "tertiaryCta": "모든 활용 사례"
+  }
+}

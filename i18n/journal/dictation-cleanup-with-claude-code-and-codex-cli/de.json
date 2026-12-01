@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "Diktat-Glättung mit Claude Code & Codex CLI auf dem Mac | MeerKatta",
+    "description": "Nutze installiertes Claude Code oder Codex CLI auf dem Mac zur Textglättung mit MeerKatta Lifetime ($33). Nur Text, getrennte Transkription, 7 Tage Mac-Test.",
+    "ogImageAlt": "Entwickler-Leitfaden für MeerKatta Mac-Diktatglättung mit Claude Code und Codex CLI.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbJournal": "Notizen aus der Praxis",
+    "breadcrumbCurrent": "Diktat-Glättung mit Claude Code & Codex CLI"
+  },
+  "schema": {
+    "blogName": "MeerKatta Notizen aus der Praxis"
+  },
+  "hero": {
+    "dateLabel": "Entwickler-Leitfaden · 26. November 2026",
+    "eyebrow": "Mac BYOK & Coding-Workflows",
+    "title": "Claude Code oder Codex CLI für Mac-Diktatglättung nutzen",
+    "lede": "Wenn du auf dem Mac bereits ein Coding-Abo bezahlst, muss aus gesprochenen Entwürfen klarer Text werden können – ohne noch ein monatliches Diktier-Abo oder einen extra API-Schlüssel fürs Glätten."
+  },
+  "shortAnswer": {
+    "label": "Die kurze Antwort",
+    "title": "Nutze dein installiertes CLI zum Glätten – halte die Transkription getrennt.",
+    "paragraphs": [
+      "**Was MeerKatta auf dem Mac macht:** Unter **Einstellungen → Anbieter & Schlüssel** trennt MeerKatta **Transkription** (Sprache zu Rohtext) von **Überarbeitung** (Füllwörter, Selbstkorrekturen und Struktur). Mit **MeerKatta Lifetime ($33 Einführungspreis / $49 regulär)** – und während der 7-tägigen Mac-Testphase – erkennt MeerKatta installierte **Claude Code**- und **Codex CLI**-Binaries für den Glättungsschritt automatisch.",
+      "**Für reine Textglättung isoliert, nicht für Coding-Aufgaben:** MeerKatta ruft beide CLIs aus einem temporären Arbeitsverzeichnis rein für Textbearbeitung auf – auf Claude Code sind eingebaute Tools und MCP-Server deaktiviert, auf Codex CLI greifen Read-only-Sandbox und deaktivierte Sitzungsspeicherung. Ein diktierter Prompt landet als geprüfter Text am Cursor, statt einen Workspace-Task zu starten."
+    ],
+    "limit": "**Ehrliche Grenzen:** Eine erkannte Binary ersetzt kein berechtigtes, angemeldetes Abo. CLI-Glättung nutzt weiterhin die Cloud-Server und geteilten Limits deines Anbieters, das Tempo hängt von CLI und Anbieter-Auslastung ab (während Verwaltete KI den schnellsten Anbieter aus unseren Tests nutzt) – und CLI-Glättung gilt **nur für Mac**."
+  },
+  "intro": "Entwickler, die Prompts, PR-Kommentare, Slack-Antworten oder Design-Notizen diktieren, stoßen oft auf eine seltsame Reibung: Sie zahlen längst jeden Monat für Claude oder ChatGPT als Coding-Agent, doch die meisten KI-Diktier-Apps verlangen entweder ein zweites Monatsabo oder einen frisch aufgeladenen Entwickler-API-Schlüssel nur fürs Glätten kurzer Sprachnotizen. MeerKattas Mac-Pipeline trennt Transkription und Überarbeitung, damit du dein vorhandenes Coding-CLI direkt einklinken kannst.",
+  "pipeline": {
+    "title": "Zwei getrennte Aufgaben: Spracherkennung vs. KI-Glättung",
+    "lead": "**Dein CLI erhält Text, kein Audio.** Zuerst wandelt dein gewählter Transkriptions-Anbieter Sprache in Rohtext um. Anschließend übergibt MeerKatta dieses Transkript samt relevanter Personalisierung und Kontext – wie deinem Wortschatz, Stilpräferenzen (Ton, Stil oder freigegebene Stilnotizen), aktivem App-Namen und ggf. vorherigem Text – an Claude Code oder Codex CLI, damit der geglättete Entwurf exakt zu deiner aktuellen Arbeit passt.",
+    "listAria": "Mac-Diktat-Pipeline mit CLI-Glättung",
+    "steps": [
+      {
+        "title": "1. Transkribieren",
+        "summary": "Wandelt gesprochene Sprache auf dem Mac in Rohtext um.",
+        "detail": "Nutze eine Cloud-Transkriptions-API (wie **Groq**, **OpenRouter** oder **DeepInfra**) für höhere Genauigkeit oder wähle integriertes lokales **Apple Speech** bzw. **Whisper auf dem Gerät**, wenn du gar keine API-Schlüssel willst oder offline bist."
+      },
+      {
+        "title": "2. Per CLI glätten",
+        "summary": "Dein installiertes **Claude Code** oder **Codex CLI** bereinigt das Transkript.",
+        "detail": "Entfernt Füllwörter, löst Satzneustarts auf und bewahrt Vorgaben sowie Fachbegriffe – gestartet aus einem temporären Verzeichnis rein für Textglättung statt einer interaktiven Coding-Sitzung."
+      },
+      {
+        "title": "3. Prüfen & einfügen",
+        "summary": "Bearbeitbarer Text landet direkt am Cursor oder in deiner **Bibliothek**.",
+        "detail": "Funktioniert in Claude Code, Codex, deinem Editor, Slack oder Mail. Prüfe Dateipfade, Flags, Zahlen und Zusagen immer vor dem Absenden."
+      }
+    ],
+    "imageAria": "MeerKatta Mac Anbieter und Schlüssel in voller Größe ansehen",
+    "imageAlt": "MeerKatta Mac Ansicht Anbieter & Schlüssel mit Transkriptions-Anbietern (Apple Speech, Whisper auf dem Gerät, Groq, OpenRouter) über Überarbeitungs-Anbietern (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Echte Mac-Ansicht „Anbieter & Schlüssel“:** Transkription und Überarbeitung werden unabhängig gewählt – so kombinierst du Offline-Transkription oder eine Cloud-Sprach-API direkt mit automatisch erkanntem Codex CLI oder Claude Code."
+  },
+  "isolation": {
+    "title": "Wie MeerKatta CLI-Glättung strikt auf Text beschränkt",
+    "lead": "**Ein Coding-Agent darf beim Glätten eines Satzes nicht wie ein Agent handeln.** Wenn du *„Refaktoriere die Retry-Middleware und lösche den ungenutzten Helper“* ins Terminal diktierst, willst du einen sauberen Prompt zum Prüfen – keinen interaktiven Agenten, der Projektdateien ändert oder deine Coding-Regeln lädt. So konfiguriert MeerKatta beide CLIs:",
+    "colDetail": "Detail",
+    "colClaude": "Claude Code (`claude`)",
+    "colCodex": "Codex CLI (`codex`)",
+    "rows": [
+      {
+        "label": "Automatisch erkannte Pfade",
+        "claude": "`/usr/local/bin/claude`, `/opt/homebrew/bin/claude`, `~/.npm-global/bin/claude`, `~/.local/bin/claude`, `CLAUDE_CLI_PATH` oder `PATH`",
+        "codex": "Mitgelieferte `ChatGPT.app`- / `Codex.app`-CLI-Pfade, `/opt/homebrew/bin/codex`, `/usr/local/bin/codex`, `~/.npm-global/bin/codex`, `~/.local/bin/codex`, `CODEX_CLI_PATH` oder `PATH`"
+      },
+      {
+        "label": "Ausführungsmodell",
+        "claude": "Persistenter Hintergrund-`stream-json`-Prozess wird über mehrere Diktate wiederverwendet, um Kaltstarts zu sparen; Sitzungsdateien werden nicht auf Platte geschrieben (der warme Prozess bleibt bis zum Beenden/Neustart im Arbeitsspeicher)",
+        "codex": "Einmaliger nicht-interaktiver `codex exec`, der den Prompt über `stdin` liest und das Ergebnis über eine sofort danach gelöschte temporäre Datei zurückgibt"
+      },
+      {
+        "label": "Text-Schutzplanken",
+        "claude": "Läuft im macOS-Temp-Verzeichnis mit deaktivierten Tools (`--tools \"\"`), leerer strikter MCP-Config, `--max-turns 1`, `--disable-slash-commands`, `--no-chrome` und `--no-session-persistence`",
+        "codex": "Läuft im macOS-Temp-Verzeichnis mit `--sandbox read-only`, `--ask-for-approval never`, `--ephemeral` (keine Sitzungsdateien), `--skip-git-repo-check`, `--ignore-user-config`, `--ignore-rules` und niedrigem Reasoning-Aufwand"
+      },
+      {
+        "label": "Auth- & Abrechnungsprüfung",
+        "claude": "Prüft `claude auth status --json` und warnt, falls `ANTHROPIC_API_KEY` oder `ANTHROPIC_AUTH_TOKEN` gesetzt ist (was separate API-Kosten auslösen kann)",
+        "codex": "Prüft `codex login status` und verlangt ChatGPT-Konto-Login; der API-Key-Modus wird auf diesem Weg blockiert, damit nicht versehentlich über einen API-Schlüssel abgerechnet wird"
+      },
+      {
+        "label": "Fallback bei CLI-Fehler",
+        "claude": "Fällt sauber auf das Rohtranskript zurück, falls nicht installiert, abgemeldet, Zeitüberschreitung oder Fehlerzeile",
+        "codex": "Fällt sauber auf das Rohtranskript zurück, falls nicht installiert, abgemeldet, Zeitüberschreitung, fehlgeschlagene Prüfung oder Fehler"
+      }
+    ],
+    "example": {
+      "ariaLabel": "Beispiel eines diktierten Coding-Prompts vor und nach der Glättung",
+      "rawTitle": "1. Ins Prompt-Feld gesprochen",
+      "rawMeta": "Rohe Sprache mit Neustart und Randbedingung",
+      "rawQuote": "„In der auth middleware, ähm, schreib nicht den token parser neu, sondern füg einfach nur ein 5-Sekunden-Timeout beim refresh-Aufruf hinzu und gib den bestehenden error type zurück, damit die Caller-Tests nicht kaputtgehen.“",
+      "cleanTitle": "2. Geglätteter Text am Cursor",
+      "cleanMeta": "Bereit zum Prüfen vor dem Drücken von Enter",
+      "cleanQuote": "Schreib in der auth middleware nicht den token parser neu. Füg beim refresh-Aufruf einfach ein 5-Sekunden-Timeout hinzu und gib den bestehenden error type zurück, damit die Caller-Tests grün bleiben.",
+      "note": "Anschauliches Beispiel, keine aufgezeichnete App-Ausgabe. MeerKatta glättet den gesprochenen Prompt; es führt keine Code-Änderungen aus und prüft keine technische Korrektheit."
+    }
+  },
+  "setup": {
+    "title": "Claude Code oder Codex CLI auf dem Mac einrichten",
+    "lead": "**Zugangsdaten bleiben in deinem CLI, niemals in MeerKatta.** MeerKatta fordert weder OAuth-Tokens noch eine Anmeldung bei Anthropic oder OpenAI in der App an. Du meldest dich im CLI an und prüfst die Verbindung in MeerKatta.",
+    "codeBoxes": [
+      {
+        "title": "Claude Code",
+        "commands": "claude auth login\nclaude auth status"
+      },
+      {
+        "title": "Codex CLI (ChatGPT-Konto)",
+        "commands": "codex login\ncodex login status"
+      }
+    ],
+    "steps": [
+      {
+        "title": "CLI im Terminal installieren und Anmeldung prüfen",
+        "body": "Stelle sicher, dass das CLI für sich läuft, und prüfe vor dem Öffnen von MeerKatta, welches Konto bzw. welche Abrechnungsart es meldet.",
+        "afterCode": "Wähle bei Codex CLI **Sign in with ChatGPT** statt eines OpenAI-API-Schlüssels – MeerKattas Codex-CLI-Route nutzt ausschließlich ChatGPT-Kontozugang."
+      },
+      {
+        "title": "In MeerKatta Einstellungen → Anbieter & Schlüssel öffnen",
+        "body": "Installierte **Codex CLI**- und **Claude Code**-Binaries erscheinen automatisch unter **Überarbeitung**. Falls du ein CLI bei geöffnetem MeerKatta installiert hast, starte MeerKatta neu oder klicke auf **+ Anbieter hinzufügen**.",
+        "afterCode": ""
+      },
+      {
+        "title": "Test ausführen, erkannten Auth-Modus prüfen und speichern",
+        "body": "Klicke auf die Kachel **Claude Code** oder **Codex CLI**, um die Einstellungen zu öffnen. MeerKatta zeigt den erkannten Anmeldestatus und führt bei **Test** eine echte kurze Glättung aus. Nach bestandenem Test auf **Speichern** klicken und die Kachel als primären Überarbeitungs-Anbieter wählen.",
+        "afterCode": ""
+      },
+      {
+        "title": "Darüber deinen Transkriptions-Anbieter wählen",
+        "body": "Wähle integriertes lokales **Apple Speech** oder **Whisper auf dem Gerät**, wenn du ganz ohne API-Schlüssel auskommen möchtest – oder hinterlege einen Cloud-Schlüssel (wie **Groq**, **OpenRouter** oder **DeepInfra**) für präzisere Roherkennung online.",
+        "afterCode": ""
+      }
+    ]
+  },
+  "pairings": {
+    "title": "Drei praxisnahe Mac-Kombinationen",
+    "lead": "Da Transkription und Überarbeitung unabhängig sind, passt du das Setup an bestehende Abos an und wechselst die Transkription jederzeit, ohne die Glättung anzufassen.",
+    "cards": [
+      {
+        "tag": "Null API-Schlüssel",
+        "title": "Lokale Transkription + CLI-Glättung",
+        "body": "Kombiniere **Apple Speech** oder **Whisper auf dem Gerät** mit Claude Code oder Codex CLI. Kein weiteres Konto nötig – beachte nur, dass On-Device-Spracherkennung bei seltenen Namen oder Lärm ungenauer ist als große Cloud-Modelle."
+      },
+      {
+        "tag": "Beste Online-Genauigkeit",
+        "title": "Cloud-Sprach-API + CLI-Glättung",
+        "body": "Nutze einen Cloud-Transkriptions-Schlüssel (wie **Groq** oder **OpenRouter**) für treffsichere Rohtranskripte, während dein vorhandenes Claude Code oder Codex CLI glättet."
+      },
+      {
+        "tag": "Ohne Netz",
+        "title": "Offline-Rohdiktat",
+        "body": "Im Flugzeug oder ohne Internet erreicht die CLI-Glättung weder Anthropic noch OpenAI – MeerKatta fällt dann sauber auf Rohtext von **Apple Speech** oder **Whisper auf dem Gerät** zurück, oder du schaltest die Glättung kurz ab."
+      }
+    ]
+  },
+  "boundaries": {
+    "title": "Nutzungslimits, Abrechnungshinweise & ehrliche Grenzen",
+    "items": [
+      "**Geteiltes Abo-Kontingent, niemals „unbegrenzt“:** Nicht-interaktive Aufrufe über `claude -p` oder `codex exec` zählen gegen das Kontingent deines bestehenden Plans (z. B. Sitzungs-/Wochenlimits bei Claude oder geteilte Token-Kontingente bei ChatGPT/Codex) zu den aktuellen Bedingungen des Anbieters. Kurze Diktatglättungen sind klein im Vergleich zu langen Coding-Sessions, werden aber trotzdem mitgezählt.",
+      "**Umgebungsvariablen bei Claude Code prüfen:** Wenn `ANTHROPIC_API_KEY` oder `ANTHROPIC_AUTH_TOKEN` in deiner Umgebung exportiert ist, leitet Claude Code Anfragen eventuell über API-Abrechnung statt dein Claude-Abo. MeerKattas Einrichtungsdialog erkennt solche Variablen und weist darauf hin; prüfe im Zweifel mit `claude auth status`.",
+      "**Es bleibt Cloud-Verarbeitung:** Der Aufruf eines lokal installierten CLI macht KI-Glättung nicht offline. Dein Transkript samt relevantem Kontext (App-Name, Wortschatz, Stilvorgaben oder ggf. Vortext) geht unter den Bedingungen deines bestehenden Kontos an Anthropic oder OpenAI.",
+      "**CLI-Glättung gilt nur auf dem Mac:** Lokale CLI-Tools laufen unter macOS, daher sind Codex CLI und Claude Code reine Mac-Funktionen. Ein berechtigter Kauf schaltet MeerKatta trotzdem auf iPhone, iPad und Apple Watch frei – dort mit Verwalteter KI oder unterstützten Cloud-API-Schlüsseln.",
+      "**Keine Dauergarantie für jeden Tarif:** Planberechtigungen, Rate-Limits und CLI-Auth-Regeln liegen bei Anthropic und OpenAI und können sich ändern. Prüfe dein Setup immer mit dem eingebauten **Test**-Button während deiner 7-tägigen Mac-Testphase vor dem Lifetime-Kauf."
+    ]
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "items": [
+      {
+        "question": "Speichert MeerKatta meine Claude- oder ChatGPT-Zugangsdaten?",
+        "answer": "Nein. Die CLI-Authentifizierung bleibt vollständig in Claude Code oder Codex CLI. MeerKatta prüft bei der Einrichtung lediglich den Auth-Status und ruft die lokale Binary auf – es speichert oder zeigt niemals deine Zugangsdaten oder OAuth-Tokens."
+      },
+      {
+        "question": "Führen Claude Code oder Codex CLI Coding-Aufgaben aus oder speichern Sitzungen auf der Festplatte?",
+        "answer": "Nein. MeerKatta ruft beide CLIs nur aus dem macOS-Temp-Verzeichnis für Textglättung auf und deaktiviert Sitzungsdateien auf der Festplatte. Bei Claude Code sind eingebaute Tools (`--tools \"\"`), MCP-Server und Slash-Befehle ausdrücklich deaktiviert (der warme Hintergrundprozess bleibt bis zum Beenden/Neustart im Speicher). Bei Codex CLI startet MeerKatta nicht-interaktives `codex exec` mit `--sandbox read-only`, `--ephemeral`, `--ask-for-approval never` und ignorierten Nutzer-Configs und -Regeln."
+      },
+      {
+        "question": "Zählt CLI-Glättung gegen mein Abo-Limit?",
+        "answer": "Ja. Diktatglättung über Claude Code oder Codex CLI nutzt das Kontingent deines bestehenden Plans und unterliegt den aktuellen Bedingungen und Limits von Anthropic bzw. OpenAI. Sie ist keine zusätzliche kostenlose oder unbegrenzte Inferenz."
+      },
+      {
+        "question": "Brauche ich trotzdem einen separaten Transkriptions-Anbieter?",
+        "answer": "Ja. Spracherkennung und Textglättung sind getrennte Schritte. Auf dem Mac kombinierst du CLI-Glättung entweder mit integriertem lokalem **Apple Speech** oder **Whisper auf dem Gerät** (keine API-Schlüssel nötig) oder mit einer Cloud-Sprach-API wie Groq, OpenRouter oder DeepInfra für höhere Rohgenauigkeit."
+      },
+      {
+        "question": "Funktioniert CLI-Glättung auf iPhone, iPad oder Apple Watch?",
+        "answer": "Nein. CLI-Glättung setzt lokale macOS-CLI-Binaries voraus und ist daher nur auf dem Mac verfügbar. Ein berechtigter Kauf schaltet MeerKatta dennoch auf allen Apple-Geräten frei, wobei iPhone, iPad und Apple Watch Verwaltete KI oder unterstützte Cloud-API-Schlüssel nutzen."
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "Mit deinem bestehenden CLI testen",
+    "title": "Teste CLI-Glättung zuerst 7 Tage kostenlos auf dem Mac.",
+    "body": "Lade MeerKatta für Mac herunter, öffne **Anbieter & Schlüssel**, klicke bei deinem installierten Claude Code oder Codex CLI auf **Test** und diktiere einen echten Prompt oder eine Antwort, bevor du dich zwischen Lifetime ($33 Einführungspreis / $49 regulär) und Verwaltetem Abo entscheidest.",
+    "primaryCta": "Für Mac laden",
+    "pricingCta": "Tarife & Preise vergleichen",
+    "iosCta": "Für iPhone & iPad laden",
+    "trialNote": "Mac: 7 Tage kostenlos, ohne Kreditkarte. Preise und Testberechtigung für iPhone, iPad und Apple Watch findest du im [App Store](appStore)."
+  },
+  "related": {
+    "label": "Weiterlesen",
+    "title": "KI-Diktat mit eigenem API-Schlüssel: Lohnt sich BYOK?",
+    "titleHref": "/journal/dictation-with-your-own-api-key/",
+    "body": "Vergleiche die gesamte $33 BYOK Lifetime-Lizenz mit dem Verwalteten Abo ($9.99/Monat oder $99.99/Jahr) oder sieh dir an, [wie Entwickler Prompts für Claude Code, Codex und KI-Workflows diktieren](/use-cases/ai-workflows/)."
+  }
+}

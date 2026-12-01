@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "Claude Code・Codex CLI で Mac の AI 音声入力を文章整理 | MeerKatta",
+    "description": "Mac に導入済みの Claude Code や Codex CLI を MeerKatta 買い切り版（$33）の文章整理に活用。文字起こしと分離設計、Mac 7日間無料トライアル。",
+    "ogImageAlt": "Claude Code と Codex CLI を使った MeerKatta Mac 音声入力の文章整理ガイド。",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbJournal": "開発ノート",
+    "breadcrumbCurrent": "Claude Code・Codex CLI での音声入力整理"
+  },
+  "schema": {
+    "blogName": "MeerKatta 開発ノート"
+  },
+  "hero": {
+    "dateLabel": "開発者ガイド · 2026年11月26日",
+    "eyebrow": "Mac BYOK・コーディングワークフロー",
+    "title": "Mac 音声入力の文章整理：Claude\u00A0Code / Codex\u00A0CLI",
+    "lede": "Mac ですでにコーディングツールのサブスクリプションに課金しているなら、話し言葉を整ったテキストに変えるためだけに別の月額課金や整理用 API キーを増やす必要はありません。"
+  },
+  "shortAnswer": {
+    "label": "結論から",
+    "title": "文章整理に導入済み CLI を再利用し、文字起こしは別に選ぶ。",
+    "paragraphs": [
+      "**Mac 版 MeerKatta の仕組み：** **設定 → プロバイダーとキー**で、**文字起こし**（音声から生テキスト）と**文章整理（ポリッシュ）**（フィラー除去・言い直し整理・構成調整）を分離しています。**MeerKatta 買い切り版（発売記念 $33 / 通常 $49）**および Mac 7日間無料トライアルでは、インストール済みの **Claude Code** と **Codex CLI** を文章整理用に自動検出します。",
+      "**コーディング作業ではなく文章整理専用に隔離：** MeerKatta は両 CLI を一時作業ディレクトリからプレーンテキスト整形専用で呼び出します。Claude Code では内蔵ツールと MCP サーバーを無効化し、Codex CLI では読み取り専用サンドボックスかつセッション保存オフで実行するため、プロンプトを音声入力してもワークスペースのタスクが勝手に動き出すことはありません。"
+    ],
+    "limit": "**率直な前提：** バイナリが検出されることと、対象サブスクリプションで認証済みであることは別です。CLI 整理もプロバイダーのクラウドと既存プランの利用枠を使い、処理速度は CLI や提供元の負荷に左右されます（マネージド AI は自社テストで最速のプロバイダーを採用）。また CLI 整理は **Mac 専用**です。"
+  },
+  "intro": "プロンプト、PR コメント、Slack 返信、設計メモを声で入力する開発者はよく妙な壁にぶつかります。コーディングエージェント用に毎月 Claude や ChatGPT へ課金しているのに、ほとんどの AI 音声入力アプリは短い口語を整えるためだけに2つ目の月額サブスクリプションか別途チャージした API キーを求めてきます。MeerKatta の Mac パイプラインは文字起こしと文章整理を分けているため、すでに使っているコーディング CLI をそのまま整理ステップに組み込めます。",
+  "pipeline": {
+    "title": "2つの独立した工程：音声認識 vs. AI 文章整理",
+    "lead": "**CLI に送られるのは音声ではなくテキストです。** 音声から文字への変換は、まず選んだ文字起こしプロバイダーが行います。その後 MeerKatta が、カスタム語彙・文体設定（トーンや承認済みサンプル要点）・アクティブなアプリ名・必要に応じた直前の文脈と一緒にテキストを Claude Code または Codex CLI へ渡し、作業場所に合った下書きに整えます。",
+    "listAria": "CLI 整理を使った Mac 音声入力パイプライン",
+    "steps": [
+      {
+        "title": "1. 文字起こし",
+        "summary": "Mac 上で音声を生テキストに変換します。",
+        "detail": "高精度を求めるならクラウド文字起こし API（**Groq**、**OpenRouter**、**DeepInfra** など）を、追加の API キー不要またはオフラインで使いたいなら内蔵の **Apple Speech** や**オンデバイス Whisper** を選べます。"
+      },
+      {
+        "title": "2. CLI で文章整理",
+        "summary": "導入済みの **Claude Code** または **Codex CLI** がテキストを整えます。",
+        "detail": "フィラーを省き、途中の言い直しを整理し、制約条件や専門用語を保持。対話型コーディングセッションではなく一時作業ディレクトリから純粋なテキスト整理として実行されます。"
+      },
+      {
+        "title": "3. 確認して挿入",
+        "summary": "編集可能なテキストがカーソル位置または**ライブラリ**に入ります。",
+        "detail": "Claude Code、Codex、エディタ、Slack、メールで利用可能。Enter を押す前にファイルパス・フラグ・数値・約束事を必ず確認してください。"
+      }
+    ],
+    "imageAria": "MeerKatta Mac プロバイダーとキー画面を拡大表示",
+    "imageAlt": "文字起こし（Apple Speech、オンデバイス Whisper、Groq、OpenRouter）の下に文章整理（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）を表示した MeerKatta Mac プロバイダーとキー画面。",
+    "imageCaption": "**実際の Mac「プロバイダーとキー」画面：** 文字起こしと文章整理を独立して選択できるため、内蔵オフライン文字起こしやクラウド音声 API と自動検出された Codex CLI / Claude Code を自在に組み合わせられます。"
+  },
+  "isolation": {
+    "title": "CLI 整理を純粋なテキスト編集に留める仕組み",
+    "lead": "**1文を整える最中に、コーディングエージェントがエージェントとして動いてはいけません。** ターミナルに*「リトライ用ミドルウェアをリファクタリングして未使用ヘルパーを消して」*と声で入力したとき、ほしいのは確認用の整ったプロンプト文であって、プロジェクトファイルを編集し始めるエージェントではありません。MeerKatta の各 CLI 設定は次のとおりです：",
+    "colDetail": "項目",
+    "colClaude": "Claude Code (`claude`)",
+    "colCodex": "Codex CLI (`codex`)",
+    "rows": [
+      {
+        "label": "自動検出パス",
+        "claude": "`/usr/local/bin/claude`、`/opt/homebrew/bin/claude`、`~/.npm-global/bin/claude`、`~/.local/bin/claude`、`CLAUDE_CLI_PATH`、または `PATH`",
+        "codex": "`ChatGPT.app` / `Codex.app` 同梱 CLI パス、`/opt/homebrew/bin/codex`、`/usr/local/bin/codex`、`~/.npm-global/bin/codex`、`~/.local/bin/codex`、`CODEX_CLI_PATH`、または `PATH`"
+      },
+      {
+        "label": "実行モデル",
+        "claude": "バックグラウンドの常駐 `stream-json` プロセスを複数回の音声入力で再利用しコールドスタートを回避。セッションファイルはディスクに保存されません（ウォームプロセスは終了・再起動までメモリ上に保持）",
+        "codex": "単発・非対話の `codex exec` で `stdin` からプロンプトを読み込み、最終メッセージを一時ファイル経由で受け取った直後に削除"
+      },
+      {
+        "label": "整理用ガードレール",
+        "claude": "macOS の一時ディレクトリで起動し、内蔵ツール無効（`--tools \"\"`）、空の厳格 MCP 設定、`--max-turns 1`、`--disable-slash-commands`、`--no-chrome`、`--no-session-persistence` を指定",
+        "codex": "macOS の一時ディレクトリで起動し、`--sandbox read-only`、`--ask-for-approval never`、`--ephemeral`（セッション非保存）、`--skip-git-repo-check`、`--ignore-user-config`、`--ignore-rules`、低推論コストを指定"
+      },
+      {
+        "label": "認証と課金チェック",
+        "claude": "`claude auth status --json` を確認し、`ANTHROPIC_API_KEY` または `ANTHROPIC_AUTH_TOKEN` が設定されている場合は別途 API 課金の可能性を警告",
+        "codex": "`codex login status` を確認し ChatGPT アカウントログインを必須化。誤って API キー課金されないようこの経路では API キーモードをブロック"
+      },
+      {
+        "label": "CLI 失敗時のフォールバック",
+        "claude": "未導入・未ログイン・タイムアウト・エラー応答時は生の文字起こしテキストへ安全にフォールバック",
+        "codex": "未導入・未ログイン・タイムアウト・検証失敗・エラー時は生の文字起こしテキストへ安全にフォールバック"
+      }
+    ],
+    "example": {
+      "ariaLabel": "口述したコーディングプロンプトの整理前後イメージ",
+      "rawTitle": "1. プロンプト欄に話した内容",
+      "rawMeta": "言い直しと制約が混ざった生の発話",
+      "rawQuote": "「auth middleware のところ、えー、token parser は書き直さなくてよくて、というか refresh 呼び出しに5秒のタイムアウトを足して既存の error type を返すだけにして、呼び出し側テストが壊れないように。」",
+      "cleanTitle": "2. カーソルに入った整理後テキスト",
+      "cleanMeta": "Enter を押す前にさっと確認",
+      "cleanQuote": "auth middleware では token parser を書き直さず、refresh 呼び出しに 5 秒のタイムアウトを追加し、呼び出し側テストが壊れないよう既存の error type を返してください。",
+      "note": "仕組みを示すための比較例であり、実アプリの出力記録ではありません。MeerKatta は口述プロンプトを整えるだけで、コード変更の実行や技術的妥当性の検証は行いません。"
+    }
+  },
+  "setup": {
+    "title": "Mac で Claude Code・Codex CLI 整理を設定する手順",
+    "lead": "**認証情報は CLI 側に留まり、MeerKatta には入りません。** OAuth トークンの貼り付けやアプリ内での Anthropic / OpenAI ログインは不要です。CLI 側でサインインし、MeerKatta 側で接続テストを行うだけです。",
+    "codeBoxes": [
+      {
+        "title": "Claude Code",
+        "commands": "claude auth login\nclaude auth status"
+      },
+      {
+        "title": "Codex CLI（ChatGPT アカウント）",
+        "commands": "codex login\ncodex login status"
+      }
+    ],
+    "steps": [
+      {
+        "title": "ターミナルでインストールとログイン状態を確認",
+        "body": "MeerKatta を開く前に、CLI が単体で動くことと、どのアカウント／課金方式で認証されているかを確認します。",
+        "afterCode": "Codex CLI では OpenAI API キーではなく **Sign in with ChatGPT** を選んでください。MeerKatta の Codex CLI 経路は ChatGPT アカウント接続のみ対応しています。"
+      },
+      {
+        "title": "MeerKatta で設定 → プロバイダーとキーを開く",
+        "body": "導入済みの **Codex CLI** と **Claude Code** は**文章整理**の下に自動表示されます。MeerKatta 起動中にインストールした場合は再起動するか **+ プロバイダーを追加** を押してください。",
+        "afterCode": ""
+      },
+      {
+        "title": "テストを実行し、検出された認証モードを確認して保存",
+        "body": "**Claude Code** または **Codex CLI** タイルをクリックして設定シートを開きます。検出された認証状態を確認し、**テスト**を押して短い実整理テストを実行。成功したら**保存**し、タイルにカーソルを合わせてメインの整理プロバイダーに指定します。",
+        "afterCode": ""
+      },
+      {
+        "title": "その上で文字起こしプロバイダーを選択",
+        "body": "API キーを一切使いたくない場合は内蔵オフラインの **Apple Speech** または**オンデバイス Whisper** を、オンライン時の認識精度を高めたい場合は **Groq**・**OpenRouter**・**DeepInfra** などのクラウド音声 API キーを追加してください。",
+        "afterCode": ""
+      }
+    ]
+  },
+  "pairings": {
+    "title": "実践的な Mac 構成 3 パターン",
+    "lead": "文字起こしと文章整理が独立しているため、すでに契約している構成に合わせられ、整理設定に触れずに文字起こしだけ切り替えることもできます。",
+    "cards": [
+      {
+        "tag": "API キー不要",
+        "title": "ローカル文字起こし＋CLI 整理",
+        "body": "**Apple Speech** または**オンデバイス Whisper** と Claude Code / Codex CLI を組み合わせ。追加契約ゼロですが、珍しい固有名詞や騒音下では大規模クラウドモデルより精度が控えめな点だけ押さえておきましょう。"
+      },
+      {
+        "tag": "オンライン最高精度",
+        "title": "クラウド音声 API＋CLI 整理",
+        "body": "**Groq** や **OpenRouter** などのクラウド文字起こしキーで正確な生テキストを得つつ、文章整理は既存の Claude Code または Codex CLI に任せます。"
+      },
+      {
+        "tag": "オフライン環境",
+        "title": "オフライン生テキスト入力",
+        "body": "機内やオフライン Wi-Fi では CLI 整理が Anthropic / OpenAI に届かないため、**Apple Speech** または**オンデバイス Whisper** の生テキストへフォールバックするか、一時的に文章整理をオフにできます。"
+      }
+    ]
+  },
+  "boundaries": {
+    "title": "利用上限・課金の注意点・率直な境界",
+    "items": [
+      "**既存プランの共有枠であり「無制限」ではありません：** `claude -p` や `codex exec` 経由の非対話呼び出しは、契約中プランの利用枠（Claude のセッション／週間上限や ChatGPT/Codex の共有トークン枠など）を消費します。複数ステップのコーディング作業に比べれば軽量ですが、プロバイダーの現行規約のもとで計量されます。",
+      "**Claude Code の環境変数を確認：** 環境に `ANTHROPIC_API_KEY` や `ANTHROPIC_AUTH_TOKEN` が設定されていると、Claude サブスクリプションではなく API 課金へルーティングされる場合があります。MeerKatta の設定シートでも検出時に警告しますが、`claude auth status` でも確認してください。",
+      "**クラウド処理は引き続き発生します：** ローカル導入済みの CLI を呼ぶことはオフライン処理を意味しません。文字起こしテキストと必要な整理コンテキスト（アプリ名・語彙・文体設定・該当時の直前文脈など）は、既存アカウントの規約・データ方針のもと Anthropic または OpenAI へ送信されます。",
+      "**CLI 整理は Mac 限定：** ローカルの macOS CLI バイナリに依存するため、Codex CLI と Claude Code 整理は Mac 専用です。適格な購入1回で iPhone・iPad・Apple Watch 版も解放され、モバイルではマネージド AI または対応クラウド API キーを使用します。",
+      "**全プランへの恒久保証はできません：** 対象プラン、レート制限、CLI 認証仕様は Anthropic および OpenAI が管理しており変更される可能性があります。買い切り購入前に、必ず Mac 7日間無料トライアル中の**テスト**ボタンで動作確認してください。"
+    ]
+  },
+  "faq": {
+    "title": "よくある質問",
+    "items": [
+      {
+        "question": "MeerKatta は Claude や ChatGPT のログイン認証情報を保存しますか？",
+        "answer": "いいえ。CLI 認証は完全に Claude Code / Codex CLI 側に留まります。MeerKatta は設定時に認証状態を確認してローカル CLI を呼び出すだけで、認証情報や OAuth トークンを保存・表示しません。"
+      },
+      {
+        "question": "Claude Code や Codex CLI がコーディング作業を走らせたり、セッションをディスク保存したりしませんか？",
+        "answer": "しません。MeerKatta は両 CLI を macOS の一時作業ディレクトリから純粋な文章整理専用で実行し、セッションファイル保存も無効にします。Claude Code では内蔵ツール（`--tools \"\"`）、MCP サーバー、スラッシュコマンドを明示的に無効化（ウォームプロセスは終了・再起動までメモリ常駐）。Codex CLI では非対話 `codex exec` に `--sandbox read-only`、`--ephemeral`、`--ask-for-approval never`、ユーザー設定とルールの無視を付けて実行します。"
+      },
+      {
+        "question": "CLI での文章整理はサブスクリプションの利用枠にカウントされますか？",
+        "answer": "はい。Claude Code や Codex CLI 経由の整理は既存プランの利用枠を消費し、Anthropic / OpenAI の最新規約と上限が適用されます。別枠の無料・無制限推論ではありません。"
+      },
+      {
+        "question": "文字起こしプロバイダーは別途必要ですか？",
+        "answer": "はい。音声認識と文章整理は別工程です。Mac では CLI 整理に内蔵オフラインの **Apple Speech** または**オンデバイス Whisper**（追加 API キー不要）を組み合わせるか、より高い生テキスト精度のために Groq・OpenRouter・DeepInfra などのクラウド音声 API を組み合わせられます。"
+      },
+      {
+        "question": "iPhone・iPad・Apple Watch でも CLI 整理は使えますか？",
+        "answer": "いいえ。CLI 整理は macOS ローカルの CLI バイナリに依存するため Mac 専用です。ただし適格な購入で他の Apple デバイス版も解放され、iPhone・iPad・Apple Watch ではマネージド AI または対応クラウド API キーを使えます。"
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "導入済みの CLI で試す",
+    "title": "まずは Mac 7日間無料トライアルで CLI 整理をテスト。",
+    "body": "Mac 版 MeerKatta をダウンロードし、**プロバイダーとキー**で導入済みの Claude Code または Codex CLI に**テスト**を実行。実際のプロンプトや返信を声で入力してから、買い切り版（発売記念 $33 / 通常 $49）かマネージド購読かを選べます。",
+    "primaryCta": "Mac 版をダウンロード",
+    "pricingCta": "プランと料金を比較",
+    "iosCta": "iPhone・iPad 版を入手",
+    "trialNote": "Mac：7日間無料、クレジットカード不要。iPhone・iPad・Apple Watch の価格とトライアル条件は [App Store](appStore) をご確認ください。"
+  },
+  "related": {
+    "label": "関連ガイド",
+    "title": "BYOK AI 音声入力：自分の API キーは選ぶべき？",
+    "titleHref": "/journal/dictation-with-your-own-api-key/",
+    "body": "$33 BYOK 買い切りライセンスとマネージド購読（$9.99/月または $99.99/年）を詳しく比較するか、[Claude Code・Codex など AI ワークフロー向け音声プロンプト活用法](/use-cases/ai-workflows/)もご覧ください。"
+  }
+}

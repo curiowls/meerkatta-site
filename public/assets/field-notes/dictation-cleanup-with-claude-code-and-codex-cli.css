@@ -185,8 +185,8 @@
   margin: 0;
   font-size: var(--type-caption);
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  text-transform: none;
+  letter-spacing: 0.02em;
   color: #254c43;
 }
 .cli-combo h3 { margin: 0; font-size: var(--type-body-large); color: var(--ink); }
@@ -220,4 +220,35 @@
   .cli-pipeline > li,
   .cli-example-seq > li { grid-template-columns: 1fr; gap: 10px; }
   .cli-steps > li { grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+}
+
+/* Multilingual typography & casing protection */
+.field-note .eyebrow { text-transform: none; letter-spacing: 0.02em; }
+:lang(ja) .field-note .eyebrow,
+:lang(ko) .field-note .eyebrow,
+:lang(zh-Hans) .field-note .eyebrow,
+:lang(zh-Hant) .field-note .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+:lang(ja) .field-note h1,
+:lang(ja) .field-note h2,
+:lang(zh-Hans) .field-note h1,
+:lang(zh-Hans) .field-note h2,
+:lang(zh-Hant) .field-note h1,
+:lang(zh-Hant) .field-note h2 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+:lang(ko) .field-note h1,
+:lang(ko) .field-note h2,
+:lang(ko) .field-note h3,
+:lang(ko) .field-note p,
+:lang(ko) .field-note li,
+:lang(ko) .field-note th,
+:lang(ko) .field-note td,
+:lang(ko) .field-note summary {
+  word-break: keep-all;
 }

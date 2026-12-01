@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "Claude Code·Codex CLI로 Mac 받아쓰기 다듬기 | MeerKatta",
+    "description": "Mac에 설치된 Claude Code 또는 Codex CLI를 MeerKatta 평생 소장($33)의 받아쓰기 문장 다듬기에 연결하세요. 텍스트 전용 정리, 전사 분리, Mac 7일 무료 체험.",
+    "ogImageAlt": "Claude Code와 Codex CLI를 활용한 MeerKatta Mac 받아쓰기 정리 개발자 가이드.",
+    "breadcrumbHome": "홈",
+    "breadcrumbJournal": "제품 이야기",
+    "breadcrumbCurrent": "Claude Code·Codex CLI 받아쓰기 다듬기"
+  },
+  "schema": {
+    "blogName": "MeerKatta 제품 이야기"
+  },
+  "hero": {
+    "dateLabel": "개발자 가이드 · 2026년 11월 26일",
+    "eyebrow": "Mac BYOK 및 코딩 워크플로",
+    "title": "Claude Code·Codex CLI로 Mac 받아쓰기 다듬기",
+    "lede": "Mac에서 이미 코딩 도구 구독료를 내고 있다면, 말로 뱉은 초안을 깔끔한 글로 다듬기 위해 또 하나의 월간 받아쓰기 구독이나 별도 다듬기 API 키를 추가할 필요가 없습니다."
+  },
+  "shortAnswer": {
+    "label": "한눈에 결론",
+    "title": "문장 다듬기는 설치된 CLI를 재활용하고, 음성 전사는 따로 선택하세요.",
+    "paragraphs": [
+      "**Mac에서 MeerKatta가 하는 일:** **설정 → 제공자 및 키**에서 **전사**(음성을 원문 텍스트로 변환)와 **다듬기**(군말 제거, 말 바꾸기 정리, 구조화)를 분리합니다. **MeerKatta 평생 라이선스(출시가 $33 / 정가 $49)**와 Mac 7일 무료 체험 기간 동안, MeerKatta는 Mac에 설치된 **Claude Code**와 **Codex CLI** 바이너리를 다듬기 단계에서 자동 감지합니다.",
+      "**코딩 작업이 아닌 텍스트 정리 전용으로 격리:** MeerKatta는 두 CLI를 임시 작업 디렉터리에서 순수 텍스트 편집용으로만 호출합니다. Claude Code에서는 내장 도구와 MCP 서버를 끄고, Codex CLI에서는 읽기 전용 샌드박스와 세션 저장 비활성화로 실행합니다. 프롬프트를 말하면 작업 공간 태스크가 실행되는 대신 커서에 검토용 정리 텍스트만 들어갑니다."
+    ],
+    "limit": "**정직한 경계:** 설치된 바이너리가 감지된다고 해서 적격 로그인 구독이 자동으로 보장되지는 않습니다. CLI 다듬기도 해당 제공자의 클라우드 서버와 기존 요금제 공유 한도를 사용하며, 처리 속도는 CLI와 제공자 부하에 따라 달라집니다(반면 관리형 AI는 자체 테스트 최속 제공자 사용). CLI 다듬기는 **Mac 전용**입니다."
+  },
+  "intro": "프롬프트, PR 코멘트, Slack 답장, 설계 메모를 말로 입력하는 개발자들은 흔히 어색한 마찰을 겪습니다. 코딩 에이전트 때문에 매달 Claude나 ChatGPT 비용을 내고 있는데도, 대부분의 AI 받아쓰기 앱은 짧은 말을 정리하는 데 두 번째 월 구독이나 별도 충전된 개발자 API 키를 요구하기 때문입니다. MeerKatta의 Mac 파이프라인은 전사와 다듬기를 분리해, 이미 쓰는 코딩 CLI를 정리 단계에 바로 연결할 수 있게 합니다.",
+  "pipeline": {
+    "title": "두 가지 분리된 단계: 음성 인식 vs. AI 다듬기",
+    "lead": "**CLI가 받는 것은 오디오가 아니라 텍스트입니다.** 먼저 선택한 전사 제공자가 음성을 텍스트로 바꿉니다. 그다음 MeerKatta가 해당 전사문과 필요한 개인화·문맥 정보(사용자 어휘, 말투·문체 설정 또는 승인된 글 샘플 요약, 현재 활성 앱 이름, 해당 시 이전 텍스트)를 Claude Code 또는 Codex CLI로 전달해 작업 맥락에 맞게 정돈합니다.",
+    "listAria": "CLI 다듬기를 결합한 Mac 받아쓰기 파이프라인",
+    "steps": [
+      {
+        "title": "1. 음성 전사",
+        "summary": "Mac에서 말한 음성을 원문 텍스트로 바꿉니다.",
+        "detail": "더 높은 정확도가 필요하면 클라우드 전사 API(**Groq**, **OpenRouter**, **DeepInfra** 등)를 쓰고, 추가 API 키 없이 쓰거나 오프라인일 때는 내장된 **Apple Speech** 또는 **온디바이스 Whisper**를 선택하세요."
+      },
+      {
+        "title": "2. CLI로 다듬기",
+        "summary": "설치된 **Claude Code** 또는 **Codex CLI**가 전사문을 정리합니다.",
+        "detail": "군말을 덜어 내고 문장 중간의 말 바꾸기를 정리하며 제약 조건과 고유 용어를 살립니다. 대화형 코딩 세션이 아닌 임시 작업 디렉터리에서 텍스트 전용으로 호출됩니다."
+      },
+      {
+        "title": "3. 검토 후 입력",
+        "summary": "편집 가능한 텍스트가 커서 위치 또는 **라이브러리**에 들어갑니다.",
+        "detail": "Claude Code, Codex, 코드 에디터, Slack, 이메일 어디서나 작동합니다. Enter를 누르기 전에 파일 경로, 플래그, 숫자, 약속 사항을 꼭 확인하세요."
+      }
+    ],
+    "imageAria": "MeerKatta Mac 제공자 및 키 화면 크게 보기",
+    "imageAlt": "위쪽 전사 제공자(Apple Speech, 온디바이스 Whisper, Groq, OpenRouter)와 아래쪽 다듬기 제공자(Codex CLI, Claude Code, OpenRouter, Groq, Cerebras)를 보여 주는 MeerKatta Mac 제공자 및 키 화면.",
+    "imageCaption": "**실제 Mac ‘제공자 및 키’ 화면:** 전사와 다듬기를 독립적으로 선택할 수 있어, 내장 오프라인 전사나 클라우드 음성 API를 자동 감지된 Codex CLI 또는 Claude Code와 자유롭게 조합할 수 있습니다."
+  },
+  "isolation": {
+    "title": "CLI 다듬기를 순수 텍스트에만 집중시키는 격리 설계",
+    "lead": "**문장 하나를 다듬는 동안 코딩 에이전트가 에이전트처럼 행동해서는 안 됩니다.** 터미널에 *“재시도 미들웨어 리팩터링하고 안 쓰는 헬퍼 지워 줘”*라고 말할 때 원하는 것은 검토할 깔끔한 프롬프트 텍스트이지, 프로젝트 파일을 수정하거나 코딩 규칙을 불러오는 에이전트가 아닙니다. MeerKatta는 각 CLI를 이렇게 설정합니다.",
+    "colDetail": "항목",
+    "colClaude": "Claude Code (`claude`)",
+    "colCodex": "Codex CLI (`codex`)",
+    "rows": [
+      {
+        "label": "자동 감지 위치",
+        "claude": "`/usr/local/bin/claude`, `/opt/homebrew/bin/claude`, `~/.npm-global/bin/claude`, `~/.local/bin/claude`, `CLAUDE_CLI_PATH` 또는 `PATH`",
+        "codex": "`ChatGPT.app` / `Codex.app` 내장 CLI 경로, `/opt/homebrew/bin/codex`, `/usr/local/bin/codex`, `~/.npm-global/bin/codex`, `~/.local/bin/codex`, `CODEX_CLI_PATH` 또는 `PATH`"
+      },
+      {
+        "label": "실행 모델",
+        "claude": "백그라운드 상주 `stream-json` 프로세스를 여러 받아쓰기에 재사용해 반복 콜드 스타트를 건너뜀; 세션 파일은 디스크에 저장하지 않음(웜 프로세스는 종료·재시작까지 메모리에 유지)",
+        "codex": "단발성 비대화형 `codex exec`로 `stdin`에서 프롬프트를 읽고 임시 파일로 최종 결과를 받은 직후 즉시 삭제"
+      },
+      {
+        "label": "텍스트 전용 안전장치",
+        "claude": "macOS 임시 디렉터리에서 실행, 내장 도구 비활성화(`--tools \"\"`), 빈 엄격 MCP 설정, `--max-turns 1`, `--disable-slash-commands`, `--no-chrome`, `--no-session-persistence`",
+        "codex": "macOS 임시 디렉터리에서 실행, `--sandbox read-only`, `--ask-for-approval never`, `--ephemeral`(세션 파일 미저장), `--skip-git-repo-check`, `--ignore-user-config`, `--ignore-rules`, 낮은 추론 강도"
+      },
+      {
+        "label": "인증 및 과금 확인",
+        "claude": "`claude auth status --json`을 조회하며, `ANTHROPIC_API_KEY` 또는 `ANTHROPIC_AUTH_TOKEN`이 설정돼 있으면 별도 API 과금 가능성을 경고",
+        "codex": "`codex login status`를 조회해 ChatGPT 계정 로그인을 요구하며, 실수로 API 키 과금이 발생하지 않도록 이 경로에서 API 키 모드를 차단"
+      },
+      {
+        "label": "CLI 실패 시 대비",
+        "claude": "미설치, 로그아웃, 시간 초과 또는 오류 응답 시 원문 전사 텍스트로 안전하게 폴백",
+        "codex": "미설치, 로그아웃, 시간 초과, 검증 실패 또는 오류 시 원문 전사 텍스트로 안전하게 폴백"
+      }
+    ],
+    "example": {
+      "ariaLabel": "말로 입력한 코딩 프롬프트 정리 전후 예시",
+      "rawTitle": "1. 프롬프트 창에 말한 내용",
+      "rawMeta": "말 바꾸기와 제약 조건이 섞인 원문 발화",
+      "rawQuote": "“auth middleware에서, 어, token parser는 다시 쓰지 말고, 그냥 refresh 호출에 5초 타임아웃만 추가하고 기존 error type 그대로 반환해서 호출 측 테스트 안 깨지게 해 줘.”",
+      "cleanTitle": "2. 커서에 들어간 정리된 텍스트",
+      "cleanMeta": "Enter를 누르기 전 검토 준비 완료",
+      "cleanQuote": "auth middleware에서 token parser는 다시 작성하지 마세요. refresh 호출에 5초 타임아웃만 추가하고, 호출 측 테스트가 깨지지 않도록 기존 error type을 그대로 반환해 주세요.",
+      "note": "동작을 설명하기 위한 예시이며 실제 앱 녹화 출력이 아닙니다. MeerKatta는 말한 프롬프트를 다듬기만 하며 코드 변경을 실행하거나 기술적 정확성을 검증하지 않습니다."
+    }
+  },
+  "setup": {
+    "title": "Mac에서 Claude Code 또는 Codex CLI 다듬기 설정하기",
+    "lead": "**로그인 자격 증명은 CLI에만 남고 MeerKatta에 저장되지 않습니다.** MeerKatta는 OAuth 토큰을 붙여 넣거나 앱 안에서 Anthropic·OpenAI에 로그인하라고 요구하지 않습니다. CLI 자체에서 로그인한 뒤 MeerKatta에서 연결만 확인하면 됩니다.",
+    "codeBoxes": [
+      {
+        "title": "Claude Code",
+        "commands": "claude auth login\nclaude auth status"
+      },
+      {
+        "title": "Codex CLI(ChatGPT 계정)",
+        "commands": "codex login\ncodex login status"
+      }
+    ],
+    "steps": [
+      {
+        "title": "터미널에서 설치 및 로그인 상태 확인",
+        "body": "MeerKatta를 열기 전에 CLI가 단독으로 정상 동작하는지, 어떤 계정 또는 과금 방식으로 연결되어 있는지 확인하세요.",
+        "afterCode": "Codex CLI에서는 OpenAI API 키가 아니라 **Sign in with ChatGPT**를 선택하세요. MeerKatta의 Codex CLI 경로는 ChatGPT 계정 로그인만 사용합니다."
+      },
+      {
+        "title": "MeerKatta에서 설정 → 제공자 및 키 열기",
+        "body": "설치된 **Codex CLI**와 **Claude Code**는 **다듬기** 아래에 자동으로 나타납니다. MeerKatta가 열린 상태에서 막 설치했다면 앱을 재시작하거나 **+ 제공자 추가**를 누르세요.",
+        "afterCode": ""
+      },
+      {
+        "title": "테스트 실행, 감지된 인증 모드 확인 후 저장",
+        "body": "**Claude Code** 또는 **Codex CLI** 타일을 클릭해 설정 시트를 엽니다. 감지된 인증 상태를 확인한 뒤 **테스트**를 눌러 실제 짧은 다듬기 테스트를 실행하세요. 성공하면 **저장**을 누르고 타일에 마우스를 올려 기본 다듬기 제공자로 지정합니다.",
+        "afterCode": ""
+      },
+      {
+        "title": "위쪽에서 전사 제공자 고르기",
+        "body": "API 키를 아예 쓰고 싶지 않다면 내장 오프라인 **Apple Speech** 또는 **온디바이스 Whisper**를 고르고, 온라인에서 더 높은 원문 인식 정확도를 원하면 **Groq**, **OpenRouter**, **DeepInfra** 같은 클라우드 전사 키를 추가하세요.",
+        "afterCode": ""
+      }
+    ]
+  },
+  "pairings": {
+    "title": "실용적인 Mac 조합 3가지",
+    "lead": "전사와 다듬기가 독립적이므로 이미 쓰는 구독에 맞춰 구성할 수 있으며, 다듬기 설정을 건드리지 않고 언제든 전사 엔진만 바꿀 수 있습니다.",
+    "cards": [
+      {
+        "tag": "API 키 제로",
+        "title": "로컬 전사 + CLI 다듬기",
+        "body": "**Apple Speech** 또는 **온디바이스 Whisper**에 Claude Code나 Codex CLI를 조합합니다. 새로 가입할 서비스가 없지만, 낯선 이름이나 시끄러운 환경에서는 온디바이스 인식이 대형 클라우드 모델보다 정확도가 낮다는 점만 기억하세요."
+      },
+      {
+        "tag": "온라인 최고 정확도",
+        "title": "클라우드 음성 API + CLI 다듬기",
+        "body": "**Groq**나 **OpenRouter** 같은 클라우드 전사 키로 또렷한 원문을 얻고, 문장 정리는 기존 Claude Code 또는 Codex CLI에 맡깁니다."
+      },
+      {
+        "tag": "네트워크 없음",
+        "title": "오프라인 원문 받아쓰기",
+        "body": "비행기 안이나 오프라인 Wi-Fi에서는 CLI 다듬기가 Anthropic이나 OpenAI에 연결할 수 없으므로 **Apple Speech** 또는 **온디바이스 Whisper** 원문으로 폴백하거나, 다듬기를 잠시 끌 수 있습니다."
+      }
+    ]
+  },
+  "boundaries": {
+    "title": "사용량 한도, 과금 주의사항 및 정직한 경계",
+    "items": [
+      "**공유 구독 한도이며 ‘무제한’이 아닙니다:** `claude -p` 또는 `codex exec` 비대화형 호출은 기존 요금제의 사용량 한도(Claude의 세션/주간 한도, ChatGPT/Codex의 공유 토큰 한도 등)에 포함되며 해당 제공자의 현행 약관이 적용됩니다. 다단계 코딩 세션보다 부담은 작지만 여전히 계량됩니다.",
+      "**Claude Code 환경 변수 확인:** 환경에 `ANTHROPIC_API_KEY` 또는 `ANTHROPIC_AUTH_TOKEN`이 내보내져 있으면 Claude 구독이 아닌 API 과금으로 연결될 수 있습니다. MeerKatta 설정 시트가 API 자격 증명을 감지하면 경고를 띄우며, `claude auth status`로도 직접 확인할 수 있습니다.",
+      "**클라우드 처리는 그대로 적용됩니다:** 로컬에 설치된 CLI를 호출한다고 AI 다듬기가 오프라인이 되는 것은 아닙니다. 전사 텍스트와 정리 문맥(활성 앱 이름, 어휘, 문체 선호, 해당 시 이전 텍스트 등)은 기존 계정 약관과 데이터 정책에 따라 Anthropic 또는 OpenAI로 전송됩니다.",
+      "**CLI 다듬기는 Mac 전용:** 로컬 macOS CLI 바이너리에 의존하므로 Codex CLI와 Claude Code 다듬기는 Mac에서만 지원됩니다. 적격 구매 한 번으로 iPhone, iPad, Apple Watch에서도 MeerKatta가 잠금 해제되며 모바일에서는 관리형 AI 또는 지원 클라우드 API 키를 사용합니다.",
+      "**모든 요금제에 대한 영구 보장은 불가:** 요금제 자격, 요청 제한, CLI 인증 규칙은 Anthropic과 OpenAI가 관리하며 바뀔 수 있습니다. 평생 라이선스를 구매하기 전에 7일 Mac 무료 체험 기간 중 내장 **테스트** 버튼으로 꼭 확인하세요."
+    ]
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "items": [
+      {
+        "question": "MeerKatta가 내 Claude 또는 ChatGPT 로그인 자격 증명을 저장하나요?",
+        "answer": "아니요. CLI 인증은 전적으로 Claude Code나 Codex CLI 내부에 머뭅니다. MeerKatta는 설정 시 인증 상태만 확인하고 로컬 CLI 바이너리를 호출할 뿐, 원본 자격 증명이나 OAuth 토큰을 저장하거나 표시하지 않습니다."
+      },
+      {
+        "question": "Claude Code나 Codex CLI가 코딩 작업을 실행하거나 받아쓰기 세션을 디스크에 저장하나요?",
+        "answer": "아니요. MeerKatta는 macOS 임시 작업 디렉터리에서 오직 텍스트 정리용으로만 호출하며 세션 파일 저장을 끕니다. Claude Code에서는 내장 도구(`--tools \"\"`), MCP 서버, 슬래시 명령을 명시적으로 끄고(백그라운드 웜 프로세스는 종료·재시작까지 메모리에 유지), Codex CLI에서는 비대화형 `codex exec`에 `--sandbox read-only`, `--ephemeral`, `--ask-for-approval never`와 사용자 설정·규칙 무시를 적용합니다."
+      },
+      {
+        "question": "CLI 다듬기가 내 구독 사용량 한도에 포함되나요?",
+        "answer": "네. Claude Code 또는 Codex CLI를 통한 받아쓰기 다듬기는 기존 요금제 한도를 사용하며 Anthropic 또는 OpenAI의 현행 약관과 제한을 따릅니다. 별도의 무료·무제한 추론이 아닙니다."
+      },
+      {
+        "question": "전사 제공자를 따로 선택해야 하나요?",
+        "answer": "네. 음성 인식과 텍스트 정리는 분리된 단계입니다. Mac에서는 CLI 다듬기에 내장 오프라인 **Apple Speech**나 **온디바이스 Whisper**(추가 API 키 없음)를 조합하거나, 더 높은 원문 정확도를 위해 Groq, OpenRouter, DeepInfra 같은 클라우드 음성 API를 조합할 수 있습니다."
+      },
+      {
+        "question": "iPhone, iPad, Apple Watch에서도 CLI 다듬기가 되나요?",
+        "answer": "아니요. CLI 다듬기는 로컬 macOS CLI 바이너리에 의존하므로 Mac 전용입니다. 다만 적격 구매 한 번으로 다른 Apple 기기의 MeerKatta도 잠금 해제되며 iPhone, iPad, Apple Watch에서는 관리형 AI 또는 지원 클라우드 API 키를 사용합니다."
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "기존 CLI로 먼저 써 보기",
+    "title": "Mac 7일 무료 체험에서 CLI 다듬기부터 테스트해 보세요.",
+    "body": "Mac용 MeerKatta를 내려받아 **제공자 및 키**를 열고, 설치된 Claude Code 또는 Codex CLI에 **테스트**를 실행한 뒤 실제 프롬프트나 답장을 말해 보세요. 그다음 평생 소장(출시가 $33 / 정가 $49)이나 관리형 구독을 고르면 됩니다.",
+    "primaryCta": "Mac용 다운로드",
+    "pricingCta": "요금제 비교하기",
+    "iosCta": "iPhone·iPad용 받기",
+    "trialNote": "Mac: 신용카드 없이 7일 무료. iPhone, iPad, Apple Watch 가격과 체험 자격은 [App Store](appStore)에서 확인하세요."
+  },
+  "related": {
+    "label": "이어서 보기",
+    "title": "내 API 키로 쓰는 AI 받아쓰기: BYOK가 나에게 맞을까?",
+    "titleHref": "/journal/dictation-with-your-own-api-key/",
+    "body": "$33 BYOK 평생 라이선스와 관리형 구독(월 $9.99 또는 연 $99.99)의 전체 비교를 보거나, [개발자들이 Claude Code·Codex·AI 워크플로 프롬프트를 음성으로 입력하는 방법](/use-cases/ai-workflows/)을 확인해 보세요."
+  }
+}

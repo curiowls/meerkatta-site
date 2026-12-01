@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "用 Claude Code 與 Codex CLI 做 Mac 聽寫潤飾 | MeerKatta",
+    "description": "在 Mac 上使用已安裝的 Claude Code 或 Codex CLI 為 MeerKatta 終身版（$33）執行純文字聽寫潤飾。轉寫獨立設定，提供 7 天 Mac 免費試用。",
+    "ogImageAlt": "使用 Claude Code 與 Codex CLI 進行 MeerKatta Mac 聽寫潤飾的開發者指南。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbJournal": "產品隨筆",
+    "breadcrumbCurrent": "用 Claude Code 與 Codex CLI 做聽寫潤飾"
+  },
+  "schema": {
+    "blogName": "MeerKatta 產品隨筆"
+  },
+  "hero": {
+    "dateLabel": "開發者指南 · 2026年11月26日",
+    "eyebrow": "Mac BYOK 與程式工作流",
+    "title": "Mac 語音聽寫潤飾：Claude\u00A0Code / Codex\u00A0CLI",
+    "lede": "如果你已經在 Mac 上付費訂閱程式工具，把隨口說出的草稿整理潤飾成清晰文字，不必再多添一份按月扣費的聽寫訂閱，也不必額外管理一份潤飾 API 金鑰。"
+  },
+  "shortAnswer": {
+    "label": "簡短結論",
+    "title": "潤飾步驟沿用本機已安裝的 CLI——轉寫維持獨立挑選。",
+    "paragraphs": [
+      "**MeerKatta 在 Mac 上怎麼做：** 在**設定 → 服務供應商與密鑰**中，MeerKatta 將**轉寫**（語音轉原始文字）與**潤飾**（去除語助詞、整合中途改口與結構）拆為兩步。在 **MeerKatta 終身版（首發 $33 / 原價 $49）** 以及 7 天 Mac 試用期間，MeerKatta 會自動偵測本機已安裝的 **Claude Code** 與 **Codex CLI**，直接接入潤飾階段。",
+      "**專為文字潤飾隔離，絕不執行程式任務：** MeerKatta 會在暫存工作目錄呼叫這兩個 CLI，僅用於純文字整理——對 Claude Code 明確停用內建工具與 MCP 伺服器，對 Codex CLI 啟用唯讀沙箱並關閉工作階段存檔。口述程式提示詞後，游標處出現的是待你檢視的清楚文字，絕不會擅自更動專案檔案。"
+    ],
+    "limit": "**誠實邊界：** 偵測到已安裝的執行檔，不等於你具備已登入且合資格的訂閱。CLI 潤飾仍透過供應商雲端處理並計入現有方案共享額度，回應速度取決於所選 CLI 與供應商負載（而託管 AI 採用我們實測最快的供應商），且 CLI 潤飾**僅限 Mac**。"
+  },
+  "intro": "習慣用語音口述提示詞、PR 評論、Slack 回覆或設計筆記的開發者，常會碰到一種彆扭的落差：每個月明明已經為 Claude 或 ChatGPT 程式代理付費，但多數 AI 聽寫 App 仍要你再訂一份月費方案，或另外儲值一張開發者 API 金鑰，只為了整理潤飾幾句簡短口述。MeerKatta 的 Mac 管線將轉寫與潤飾分開，讓你直接把手邊現成的程式 CLI 接進潤飾步驟。",
+  "pipeline": {
+    "title": "兩項獨立工作：語音辨識 vs. AI 整理潤飾",
+    "lead": "**你的 CLI 收到的是文字，不是音訊。** 語音轉文字先由你指定的轉寫供應商完成；接著 MeerKatta 會把轉寫文字連同相關個人化與情境資訊——如自訂詞彙、寫作偏好（語氣、風格或核可的寫作樣本要點）、目前使用中的 App 名稱，以及適用時的前文——交給 Claude Code 或 Codex CLI，讓整理潤飾後的草稿貼合當下工作。",
+    "listAria": "結合 CLI 潤飾的 Mac 聽寫流程",
+    "steps": [
+      {
+        "title": "1. 語音轉寫",
+        "summary": "在 Mac 上將語音轉為原始文字。",
+        "detail": "追求更高準確率可選雲端轉寫 API（如 **Groq**、**OpenRouter** 或 **DeepInfra**）；不想多管 API 金鑰或處於無網路環境時，可選內建離線的 **Apple Speech** 或**裝置端 Whisper**。"
+      },
+      {
+        "title": "2. 透過 CLI 潤飾",
+        "summary": "由本機已安裝的 **Claude Code** 或 **Codex CLI** 整理潤飾文字。",
+        "detail": "移除語助詞、整合中途改口，並保留條件限制與專有術語——於暫存工作目錄以純文字整理呼叫，而非互動式程式工作階段。"
+      },
+      {
+        "title": "3. 檢視並插入",
+        "summary": "可編輯的文字直接落到游標處或存進**記錄**。",
+        "detail": "適用於 Claude Code、Codex、編輯器、Slack 或郵件。按下 Enter 前，請務必核對檔案路徑、參數旗標、數字與重要約定。"
+      }
+    ],
+    "imageAria": "全螢幕檢視 Mac 版 MeerKatta 服務供應商與密鑰畫面",
+    "imageAlt": "Mac 版 MeerKatta 服務供應商與密鑰畫面，上方列出轉寫供應商（Apple Speech、裝置端 Whisper、Groq、OpenRouter），下方列出潤飾供應商（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",
+    "imageCaption": "**Mac 端真實「服務供應商與密鑰」畫面：** 轉寫與潤飾各自獨立選擇，你可以將內建離線轉寫或雲端語音 API，自由搭配自動偵測到的 Codex CLI 或 Claude Code 潤飾。"
+  },
+  "isolation": {
+    "title": "MeerKatta 如何把 CLI 潤飾牢牢限定在純文字範圍",
+    "lead": "**整理一句話時，程式代理絕不該像代理那樣行動。** 當你在終端機口述*「重構一下重試中介層，順便刪掉沒用到的輔助函式」*時，你要的是放在游標裡待確認的清楚提示詞，而不是讓互動式代理直接動手改專案檔案或載入你的開發規則。以下是 MeerKatta 對兩個 CLI 的隔離配置：",
+    "colDetail": "項目",
+    "colClaude": "Claude Code (`claude`)",
+    "colCodex": "Codex CLI (`codex`)",
+    "rows": [
+      {
+        "label": "自動偵測位置",
+        "claude": "`/usr/local/bin/claude`、`/opt/homebrew/bin/claude`、`~/.npm-global/bin/claude`、`~/.local/bin/claude`、`CLAUDE_CLI_PATH` 或 `PATH`",
+        "codex": "`ChatGPT.app` / `Codex.app` 內附 CLI 路徑、`/opt/homebrew/bin/codex`、`/usr/local/bin/codex`、`~/.npm-global/bin/codex`、`~/.local/bin/codex`、`CODEX_CLI_PATH` 或 `PATH`"
+      },
+      {
+        "label": "執行模式",
+        "claude": "背景常駐 `stream-json` 程序跨次重用，避免重複冷啟動；不寫入磁碟工作階段檔（熱程序僅留於記憶體，關閉或重啟即釋放）",
+        "codex": "單次非互動 `codex exec`，從 `stdin` 讀入提示詞，透過暫存檔取回最終訊息並立即刪除"
+      },
+      {
+        "label": "純文字隔離護欄",
+        "claude": "於 macOS 暫存目錄執行，停用所有內建工具（`--tools \"\"`）、嚴格空白 MCP 設定、`--max-turns 1`、`--disable-slash-commands`、`--no-chrome` 與 `--no-session-persistence`",
+        "codex": "於 macOS 暫存目錄執行，搭配 `--sandbox read-only`、`--ask-for-approval never`、`--ephemeral`（不留存工作階段檔）、`--skip-git-repo-check`、`--ignore-user-config`、`--ignore-rules` 與低推理強度"
+      },
+      {
+        "label": "認證與計費檢查",
+        "claude": "檢查 `claude auth status --json`，若偵測到環境變數 `ANTHROPIC_API_KEY` 或 `ANTHROPIC_AUTH_TOKEN` 會顯示警示（可能產生額外 API 費用）",
+        "codex": "檢查 `codex login status` 並要求登入 ChatGPT 帳號；此路徑封鎖 API 金鑰模式，避免誤觸 API 計費"
+      },
+      {
+        "label": "CLI 失敗時備援",
+        "claude": "若未安裝、未登入、逾時或回傳錯誤行，平滑退回原始轉寫文字",
+        "codex": "若未安裝、未登入、逾時、驗證失敗或回傳錯誤，平滑退回原始轉寫文字"
+      }
+    ],
+    "example": {
+      "ariaLabel": "口述程式提示詞潤飾前後示意",
+      "rawTitle": "1. 隨口說進提示詞欄",
+      "rawMeta": "帶有改口與條件限制的原始語音",
+      "rawQuote": "「在 auth middleware 裡，呃，先別重寫 token parser，其實只要幫 refresh 呼叫加上 5 秒逾時，回傳原本的 error type，才不會弄壞呼叫端測試。」",
+      "cleanTitle": "2. 落到游標處的潤飾文字",
+      "cleanMeta": "按 Enter 前隨時檢視",
+      "cleanQuote": "在 auth middleware 中，不要重寫 token parser。只需為 refresh 呼叫加上 5 秒逾時，並回傳現有的 error type，避免破壞呼叫端測試。",
+      "note": "以上為示意範例，並非實際錄製的 App 輸出。MeerKatta 僅整理潤飾你口述的提示詞，不會執行程式碼修改或驗證技術正確性。"
+    }
+  },
+  "setup": {
+    "title": "如何在 Mac 上設定 Claude Code 或 Codex CLI 潤飾",
+    "lead": "**登入憑證始終留在你的 CLI 中，絕不存進 MeerKatta。** MeerKatta 不會要求你貼上 OAuth 權杖，也不會在 App 內登入 Anthropic 或 OpenAI。你只需透過 CLI 本身完成登入，再於 MeerKatta 驗證連線即可。",
+    "codeBoxes": [
+      {
+        "title": "Claude Code",
+        "commands": "claude auth login\nclaude auth status"
+      },
+      {
+        "title": "Codex CLI（ChatGPT 帳號）",
+        "commands": "codex login\ncodex login status"
+      }
+    ],
+    "steps": [
+      {
+        "title": "在終端機安裝並確認登入狀態",
+        "body": "先確認 CLI 能獨立正常運作，並在開啟 MeerKatta 前確認其回報的帳號與計費方式。",
+        "afterCode": "使用 Codex CLI 時，請選 **Sign in with ChatGPT** 而非 OpenAI API 金鑰——MeerKatta 的 Codex CLI 通道僅使用 ChatGPT 帳號登入。"
+      },
+      {
+        "title": "在 MeerKatta 開啟設定 → 服務供應商與密鑰",
+        "body": "已安裝的 **Codex CLI** 與 **Claude Code** 會自動顯示於**潤飾**欄位下。若你是在開啟 MeerKatta 時才剛安裝 CLI，請重啟 App 或點按 **+ 新增服務供應商**。",
+        "afterCode": ""
+      },
+      {
+        "title": "執行測試、檢視認證模式，然後儲存",
+        "body": "點擊 **Claude Code** 或 **Codex CLI** 卡片開啟設定表單。MeerKatta 會顯示偵測到的認證狀態，點按**測試**後會實際跑一次短文潤飾測試。通過後按**儲存**，再將游標移到卡片上將它設為主要潤飾供應商。",
+        "afterCode": ""
+      },
+      {
+        "title": "在上方挑選你的轉寫供應商",
+        "body": "想完全不用 API 金鑰，就選內建離線的 **Apple Speech** 或**裝置端 Whisper**；想在連線時獲得更精準的原始辨識，可加入雲端轉寫金鑰（如 **Groq**、**OpenRouter** 或 **DeepInfra**）。",
+        "afterCode": ""
+      }
+    ]
+  },
+  "pairings": {
+    "title": "三種實用的 Mac 搭配方式",
+    "lead": "因為轉寫與潤飾彼此獨立，你可以依照手邊既有的訂閱自由搭配，日後也能隨時替換轉寫引擎而不影響潤飾設定。",
+    "cards": [
+      {
+        "tag": "零 API 金鑰",
+        "title": "本機轉寫 + CLI 潤飾",
+        "body": "用 **Apple Speech** 或**裝置端 Whisper** 搭配 Claude Code 或 Codex CLI。不用另外註冊任何服務——只需留意，遇到少見名稱或吵雜環境時，裝置端語音辨識準確率不如大型雲端模型。"
+      },
+      {
+        "tag": "連線高準確度",
+        "title": "雲端語音 API + CLI 潤飾",
+        "body": "使用雲端轉寫金鑰（如 **Groq** 或 **OpenRouter**）取得更俐落的原始轉寫，同時讓既有的 Claude Code 或 Codex CLI 處理整理潤飾。"
+      },
+      {
+        "tag": "無網路環境",
+        "title": "離線原始聽寫",
+        "body": "在飛機上或無網路 Wi-Fi 時，CLI 潤飾無法連線到 Anthropic 或 OpenAI——MeerKatta 會退回 **Apple Speech** 或**裝置端 Whisper** 的原始文字，你也可以暫時關閉潤飾。"
+      }
+    ]
+  },
+  "boundaries": {
+    "title": "用量上限、計費提醒與誠實邊界",
+    "items": [
+      "**共享訂閱額度，絕非「無限免費」：** 透過 `claude -p` 或 `codex exec` 執行的非互動呼叫會計入你既有方案的使用額度（如 Claude 的滾動工作階段／每週上限，或 ChatGPT／Codex 共享 token 額度），依供應商現行條款計算。短句聽寫潤飾雖遠比多步驟程式工作階段輕量，但仍由供應商計量。",
+      "**檢查 Claude Code 的環境變數：** 若環境中匯出了 `ANTHROPIC_API_KEY` 或 `ANTHROPIC_AUTH_TOKEN`，Claude Code 可能會改走 API 計費而非你的 Claude 訂閱。MeerKatta 設定表單會檢查 API 憑證並在偵測到時提醒，也可用 `claude auth status` 自行確認。",
+      "**仍屬雲端處理：** 呼叫本機安裝的 CLI 並不會讓 AI 潤飾變成離線。你的轉寫文字與相關情境（如目前 App 名稱、自訂詞彙、寫作偏好或適用時的前文）仍會送往 Anthropic 或 OpenAI，受你現有帳號條款與資料政策規範。",
+      "**CLI 潤飾僅支援 Mac：** 本機 CLI 工具運行於 macOS，因此 Codex CLI 與 Claude Code 潤飾為 Mac 專屬功能。一次合資格購買同樣會解鎖 iPhone、iPad 與 Apple Watch 上的 MeerKatta，行動裝置則使用託管 AI 或受支援的雲端 API 金鑰。",
+      "**不對第三方方案做永久保證：** 方案資格、速率限制與 CLI 認證規則均由 Anthropic 與 OpenAI 控制且可能變動。購買終身版前，請務必於 7 天 Mac 試用期間用內建的**測試**按鈕實際驗證。"
+    ]
+  },
+  "faq": {
+    "title": "常見問題",
+    "items": [
+      {
+        "question": "MeerKatta 會保存我的 Claude 或 ChatGPT 登入憑證嗎？",
+        "answer": "不會。CLI 認證完全留在 Claude Code 或 Codex CLI 內部。MeerKatta 只在設定時檢查登入狀態並呼叫本機 CLI 執行檔，絕不儲存或顯示你的原始憑證或 OAuth 權杖。"
+      },
+      {
+        "question": "Claude Code 或 Codex CLI 會執行程式任務，或把聽寫記錄存成磁碟工作階段嗎？",
+        "answer": "不會。MeerKatta 僅從 macOS 暫存目錄呼叫兩者進行純文字潤飾，並停用工作階段存檔，避免聽寫記錄堆積在磁碟中。Claude Code 明確停用內建工具（`--tools \"\"`）、MCP 伺服器與斜線指令（背景程序僅於記憶體保持熱啟動直到關閉或重啟）；Codex CLI 則以非互動 `codex exec` 加上 `--sandbox read-only`、`--ephemeral`、`--ask-for-approval never`，並忽略使用者設定與規則。"
+      },
+      {
+        "question": "CLI 聽寫潤飾會計入我的訂閱額度嗎？",
+        "answer": "會。透過 Claude Code 或 Codex CLI 執行的聽寫潤飾會使用既有方案額度，並受 Anthropic 或 OpenAI 現行條款與限制約束，並非額外的免費或無限推論。"
+      },
+      {
+        "question": "我還需要另外挑選轉寫供應商嗎？",
+        "answer": "需要。語音轉文字與文字潤飾是分開的兩個階段。在 Mac 上，你可以把 CLI 潤飾搭配內建離線的 **Apple Speech** 或**裝置端 Whisper**（免額外 API 金鑰），或搭配 Groq、OpenRouter、DeepInfra 等雲端語音 API 取得更高原始辨識準確率。"
+      },
+      {
+        "question": "iPhone、iPad 或 Apple Watch 上能使用 CLI 潤飾嗎？",
+        "answer": "不行。CLI 潤飾仰賴 macOS 本機 CLI 執行檔，因此僅提供於 Mac。一次合資格購買仍會跨 Apple 裝置解鎖 MeerKatta，iPhone、iPad 與 Apple Watch 上會使用託管 AI 或受支援的雲端 API 金鑰。"
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "用你既有的 CLI 試試看",
+    "title": "先在 7 天 Mac 試用期實測 CLI 潤飾。",
+    "body": "下載 Mac 版 MeerKatta，開啟**服務供應商與密鑰**，對已安裝的 Claude Code 或 Codex CLI 按下**測試**，實際口述一則提示詞或回覆，再決定選擇終身版（首發 $33 / 原價 $49）或託管訂閱。",
+    "primaryCta": "下載 Mac 版",
+    "pricingCta": "比較方案與價格",
+    "iosCta": "取得 iPhone 與 iPad 版",
+    "trialNote": "Mac：免費試用 7 天，無需信用卡。iPhone、iPad 與 Apple Watch 的價格與試用資格請見 [App Store](appStore)。"
+  },
+  "related": {
+    "label": "繼續探索",
+    "title": "自備 API 金鑰 AI 聽寫：BYOK 值得嗎？",
+    "titleHref": "/journal/dictation-with-your-own-api-key/",
+    "body": "比較完整的 $33 BYOK 終身版與託管訂閱（$9.99/月或 $99.99/年），或查看[開發者如何為 Claude Code、Codex 與 AI 工作流程口述提示詞](/use-cases/ai-workflows/)。"
+  }
+}

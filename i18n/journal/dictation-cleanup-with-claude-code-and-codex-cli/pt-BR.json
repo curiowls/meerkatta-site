@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "Revisão de ditado com Claude Code e Codex CLI no Mac | MeerKatta",
+    "description": "Use seu Claude Code ou Codex CLI instalado no Mac para revisão de texto no MeerKatta Lifetime ($33). Só texto, transcrição separada, 7 dias grátis no Mac.",
+    "ogImageAlt": "Guia para desenvolvedores sobre revisão de ditado no Mac com Claude Code e Codex CLI no MeerKatta.",
+    "breadcrumbHome": "Início",
+    "breadcrumbJournal": "Notas de campo",
+    "breadcrumbCurrent": "Revisão de ditado com Claude Code e Codex CLI"
+  },
+  "schema": {
+    "blogName": "Notas de campo do MeerKatta"
+  },
+  "hero": {
+    "dateLabel": "Guia para desenvolvedores · 26 de novembro de 2026",
+    "eyebrow": "BYOK no Mac e fluxos de código",
+    "title": "Use Claude Code ou Codex CLI na revisão de ditado no Mac",
+    "lede": "Se você já paga uma assinatura de ferramenta de programação no Mac, transformar fala solta em texto claro não precisa significar outra assinatura mensal de ditado nem gerenciar uma chave API separada só para revisão."
+  },
+  "shortAnswer": {
+    "label": "A resposta curta",
+    "title": "Reaproveite sua CLI instalada na etapa de revisão — mantenha a transcrição separada.",
+    "paragraphs": [
+      "**O que o MeerKatta faz no Mac:** Em **Ajustes → Providers & Keys**, o MeerKatta separa **Transcrição** (fala para texto bruto) de **Revisão** (remover vícios, resolver autocorreções e estruturar). No **MeerKatta Lifetime ($33 lançamento / $49 normal)** — e durante os 7 dias grátis no Mac — o MeerKatta detecta automaticamente os binários instalados do **Claude Code** e do **Codex CLI** para a etapa de revisão.",
+      "**Isolado para texto, nunca tarefas de código:** O MeerKatta invoca cada CLI a partir de um diretório temporário apenas para edição de texto simples — desativando ferramentas internas e servidores MCP no Claude Code e rodando o Codex CLI em sandbox somente leitura sem salvar sessões em disco. Ditar um prompt devolve texto limpo no cursor para revisar, sem disparar tarefas no seu projeto."
+    ],
+    "limit": "**Limites honestos:** Detectar um binário instalado não equivale a ter uma assinatura elegível autenticada. A revisão via CLI continua usando servidores em nuvem e os limites compartilhados do seu plano, o tempo de resposta varia conforme a CLI e a carga do provedor (enquanto a IA gerenciada usa o provedor mais rápido nos nossos testes), e a revisão por CLI é **exclusiva do Mac**."
+  },
+  "intro": "Desenvolvedores que ditam prompts, comentários de PR, respostas no Slack ou notas técnicas costumam enfrentar um atrito curioso: já pagam Claude ou ChatGPT todo mês para agentes de código, mas quase todos os apps de ditado com IA pedem uma segunda assinatura mensal ou uma chave API de desenvolvedor recém-carregada só para limpar frases curtas. O pipeline do MeerKatta no Mac separa transcrição e revisão para você encaixar a CLI que já usa direto na etapa de limpeza.",
+  "pipeline": {
+    "title": "Duas etapas separadas: reconhecimento de voz vs. revisão com IA",
+    "lead": "**Sua CLI recebe texto, não áudio.** Primeiro a fala vira texto com o provedor de transcrição escolhido. Depois o MeerKatta envia esse rascunho ao Claude Code ou Codex CLI junto com personalização e contexto relevantes — como vocabulário, preferências de escrita (tom, estilo ou resumo de amostra aprovado), nome do app ativo e texto anterior quando aplicável — para o texto revisado combinar com o lugar onde você trabalha.",
+    "listAria": "Pipeline de ditado no Mac com revisão por CLI",
+    "steps": [
+      {
+        "title": "1. Transcrever",
+        "summary": "Transforma áudio falado em texto bruto no Mac.",
+        "detail": "Use uma API de transcrição em nuvem (**Groq**, **OpenRouter** ou **DeepInfra**) para maior precisão, ou escolha **Apple Speech** ou **Local Whisper** offline integrados quando quiser zero chaves API extras ou estiver sem rede."
+      },
+      {
+        "title": "2. Revisar via CLI",
+        "summary": "Seu **Claude Code** ou **Codex CLI** instalado limpa a transcrição.",
+        "detail": "Remove vícios de fala, resolve recomeços no meio da frase e preserva restrições e termos próprios — invocado de um diretório temporário para texto simples, não como sessão interativa de código."
+      },
+      {
+        "title": "3. Conferir e inserir",
+        "summary": "O texto editável chega ao cursor ou à sua **Biblioteca**.",
+        "detail": "Funciona no Claude Code, Codex, editor de código, Slack ou e-mail. Sempre confira caminhos de arquivos, flags, números e compromissos antes de apertar Enter."
+      }
+    ],
+    "imageAria": "Ver a tela Providers and Keys do MeerKatta no Mac em tamanho real",
+    "imageAlt": "Tela Providers & Keys do MeerKatta no Mac mostrando provedores de transcrição (Apple Speech, Local Whisper, Groq, OpenRouter) acima dos provedores de revisão (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "**Tela real de Providers & Keys no Mac:** Transcrição e Revisão são independentes, permitindo combinar transcrição offline integrada ou API de voz em nuvem com Codex CLI ou Claude Code detectados automaticamente."
+  },
+  "isolation": {
+    "title": "Como o MeerKatta mantém a revisão por CLI focada só em texto",
+    "lead": "**Um agente de código não deve agir como agente ao limpar uma frase.** Se você ditar *“refatore o middleware de retry e remova o helper sem uso”* no terminal, quer um prompt limpo para revisar — não um agente editando arquivos do projeto nem carregando suas regras de código. Veja como o MeerKatta configura cada CLI:",
+    "colDetail": "Detalhe",
+    "colClaude": "Claude Code (`claude`)",
+    "colCodex": "Codex CLI (`codex`)",
+    "rows": [
+      {
+        "label": "Locais detectados",
+        "claude": "`/usr/local/bin/claude`, `/opt/homebrew/bin/claude`, `~/.npm-global/bin/claude`, `~/.local/bin/claude`, `CLAUDE_CLI_PATH` ou `PATH`",
+        "codex": "Caminhos de CLI embutidos no `ChatGPT.app` / `Codex.app`, `/opt/homebrew/bin/codex`, `/usr/local/bin/codex`, `~/.npm-global/bin/codex`, `~/.local/bin/codex`, `CODEX_CLI_PATH` ou `PATH`"
+      },
+      {
+        "label": "Modelo de execução",
+        "claude": "Processo persistente `stream-json` em segundo plano reutilizado entre ditados para evitar cold starts repetidos; arquivos de sessão não são salvos em disco (o processo aquecido fica na memória até encerrar ou reiniciar)",
+        "codex": "Chamada única não interativa `codex exec` lendo o prompt via `stdin` e devolvendo a mensagem final por um arquivo temporário apagado logo em seguida"
+      },
+      {
+        "label": "Travas de limpeza",
+        "claude": "Roda no diretório temporário do macOS com ferramentas internas desativadas (`--tools \"\"`), config MCP estrita vazia, `--max-turns 1`, `--disable-slash-commands`, `--no-chrome` e `--no-session-persistence`",
+        "codex": "Roda no diretório temporário do macOS com `--sandbox read-only`, `--ask-for-approval never`, `--ephemeral` (sem sessões salvas), `--skip-git-repo-check`, `--ignore-user-config`, `--ignore-rules` e baixo esforço de raciocínio"
+      },
+      {
+        "label": "Checagem de login e cobrança",
+        "claude": "Consulta `claude auth status --json` e avisa se `ANTHROPIC_API_KEY` ou `ANTHROPIC_AUTH_TOKEN` estiver definida (o que pode gerar cobrança separada de API)",
+        "codex": "Consulta `codex login status` e exige login de conta ChatGPT; o modo de chave API é bloqueado nesta rota para evitar cobrança acidental na API"
+      },
+      {
+        "label": "Fallback se a CLI falhar",
+        "claude": "Retorna com segurança à transcrição bruta se faltar, deslogar, der timeout ou retornar erro",
+        "codex": "Retorna com segurança à transcrição bruta se faltar, deslogar, der timeout, falhar validação ou retornar erro"
+      }
+    ],
+    "example": {
+      "ariaLabel": "Exemplo ilustrativo de prompt de código falado antes e depois da revisão",
+      "rawTitle": "1. Falado na caixa de prompt",
+      "rawMeta": "Fala bruta com recomeço e restrição",
+      "rawQuote": "“No auth middleware, é, não reescreve o token parser, na real só adiciona um timeout de cinco segundos na chamada de refresh e devolve o error type atual pros testes de quem chama não quebrarem.”",
+      "cleanTitle": "2. Texto revisado no cursor",
+      "cleanMeta": "Pronto para revisar antes de apertar Enter",
+      "cleanQuote": "No auth middleware, não reescreva o token parser. Apenas adicione um timeout de 5 segundos na chamada de refresh e retorne o error type existente para não quebrar os testes dos chamadores.",
+      "note": "Exemplo ilustrativo, não saída gravada do app. O MeerKatta limpa o prompt falado; não executa alterações de código nem valida precisão técnica."
+    }
+  },
+  "setup": {
+    "title": "Como configurar a revisão com Claude Code ou Codex CLI no Mac",
+    "lead": "**Suas credenciais ficam na CLI, nunca dentro do MeerKatta.** O MeerKatta não pede que você cole tokens OAuth nem faça login na Anthropic ou OpenAI dentro do app. Você faz login pela própria CLI e valida a conexão no MeerKatta.",
+    "codeBoxes": [
+      {
+        "title": "Claude Code",
+        "commands": "claude auth login\nclaude auth status"
+      },
+      {
+        "title": "Codex CLI (conta ChatGPT)",
+        "commands": "codex login\ncodex login status"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Instale e confirme o login no Terminal",
+        "body": "Garanta que a CLI funciona sozinha e verifique qual conta ou modo de cobrança ela informa antes de abrir o MeerKatta.",
+        "afterCode": "No Codex CLI, escolha **Sign in with ChatGPT** em vez de uma chave API da OpenAI — a rota Codex CLI do MeerKatta usa apenas acesso por conta ChatGPT."
+      },
+      {
+        "title": "Abra Ajustes → Providers & Keys no MeerKatta",
+        "body": "Os binários instalados de **Codex CLI** e **Claude Code** aparecem automaticamente em **Polishing**. Se acabou de instalar uma CLI com o MeerKatta aberto, reinicie o app ou clique em **+ Add provider**.",
+        "afterCode": ""
+      },
+      {
+        "title": "Clique em Test, confira o modo detectado e Salve",
+        "body": "Clique no card do **Claude Code** ou **Codex CLI** para abrir a tela de configuração. O MeerKatta exibe o estado de autenticação detectado e executa um teste real curto ao clicar em **Test**. Quando passar, clique em **Save** e passe o mouse no card para defini-lo como provedor principal de revisão.",
+        "afterCode": ""
+      },
+      {
+        "title": "Escolha seu provedor de Transcrição acima",
+        "body": "Escolha **Apple Speech** ou **Local Whisper** offline integrados se não quiser nenhuma chave API, ou adicione uma chave de transcrição em nuvem (**Groq**, **OpenRouter** ou **DeepInfra**) para maior precisão online.",
+        "afterCode": ""
+      }
+    ]
+  },
+  "pairings": {
+    "title": "Três combinações práticas no Mac",
+    "lead": "Como Transcrição e Revisão são independentes, você monta a pilha com base no que já paga e troca o transcritor quando quiser sem mexer na revisão.",
+    "cards": [
+      {
+        "tag": "Zero chaves API",
+        "title": "Transcrição local + revisão CLI",
+        "body": "Combine **Apple Speech** ou **Local Whisper** com Claude Code ou Codex CLI. Nenhuma conta extra — apenas lembre que o reconhecimento no dispositivo é menos preciso que grandes modelos em nuvem com nomes incomuns ou ruído."
+      },
+      {
+        "tag": "Melhor precisão online",
+        "title": "API de voz em nuvem + revisão CLI",
+        "body": "Use uma chave de transcrição em nuvem (**Groq** ou **OpenRouter**) para transcrições brutas mais nítidas enquanto seu Claude Code ou Codex CLI existente cuida da revisão."
+      },
+      {
+        "tag": "Sem internet",
+        "title": "Ditado bruto offline",
+        "body": "Em um voo ou Wi-Fi sem internet, a revisão por CLI não alcança Anthropic nem OpenAI — o MeerKatta cai de volta para o texto bruto do **Apple Speech** ou **Local Whisper**, ou você pode desativar a revisão temporariamente."
+      }
+    ]
+  },
+  "boundaries": {
+    "title": "Limites de uso, avisos de cobrança e limites honestos",
+    "items": [
+      "**Cota compartilhada da assinatura, nunca “ilimitado”:** Chamadas não interativas via `claude -p` ou `codex exec` consomem a franquia do seu plano atual (como limites por sessão/semana no Claude ou cotas compartilhadas de tokens no ChatGPT/Codex) sob os termos vigentes do provedor. São bem mais leves que sessões de código, mas continuam contabilizadas.",
+      "**Verifique variáveis de ambiente no Claude Code:** Se `ANTHROPIC_API_KEY` ou `ANTHROPIC_AUTH_TOKEN` estiver exportada no ambiente, o Claude Code pode rotear para cobrança por API em vez da sua assinatura Claude. A tela de configuração do MeerKatta avisa se detectar credenciais API; confirme também com `claude auth status`.",
+      "**Continua sendo processamento em nuvem:** Chamar uma CLI instalada localmente não torna a revisão IA offline. Sua transcrição e o contexto relevante (nome do app ativo, vocabulário, preferências de escrita ou texto anterior quando aplicável) ainda vão para a Anthropic ou OpenAI sob os termos e a política de dados da sua conta.",
+      "**Exclusivo do Mac:** Ferramentas CLI locais rodam no macOS, portanto a revisão via Codex CLI e Claude Code existe apenas no Mac. Uma compra elegível continua desbloqueando o MeerKatta no iPhone, iPad e Apple Watch, onde os dispositivos móveis usam IA gerenciada ou chaves API em nuvem compatíveis.",
+      "**Sem garantia universal para todo plano:** Elegibilidade, limites de taxa e regras de autenticação das CLIs pertencem à Anthropic e à OpenAI e podem mudar. Sempre confirme com o botão **Test** durante os 7 dias grátis no Mac antes de comprar o Lifetime."
+    ]
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O MeerKatta armazena minhas credenciais de login do Claude ou ChatGPT?",
+        "answer": "Não. A autenticação fica inteiramente dentro do Claude Code ou Codex CLI. O MeerKatta apenas verifica o status de login durante a configuração e executa o binário local — nunca guarda nem exibe credenciais ou tokens OAuth."
+      },
+      {
+        "question": "O Claude Code ou Codex CLI vai executar tarefas de código ou salvar sessões no disco?",
+        "answer": "Não. O MeerKatta invoca ambas as CLIs a partir do diretório temporário do macOS exclusivamente para limpeza de texto, com persistência de sessões desligada. No Claude Code, ferramentas integradas (`--tools \"\"`), servidores MCP e comandos slash são desativados explicitamente (o processo aquecido fica na memória até encerrar ou reiniciar). No Codex CLI, roda `codex exec` não interativo com `--sandbox read-only`, `--ephemeral`, `--ask-for-approval never` e ignorando configs e regras do usuário."
+      },
+      {
+        "question": "A revisão por CLI conta nos limites da minha assinatura?",
+        "answer": "Sim. A revisão de ditado via Claude Code ou Codex CLI usa a franquia do seu plano atual e segue os termos e limites vigentes da Anthropic ou OpenAI; não é inferência gratuita ou ilimitada à parte."
+      },
+      {
+        "question": "Ainda preciso de um provedor de transcrição separado?",
+        "answer": "Sim. Reconhecimento de fala e limpeza de texto são etapas distintas. No Mac você pode combinar a revisão por CLI com **Apple Speech** ou **Local Whisper** offline integrados (zero chaves API), ou com uma API de voz em nuvem como Groq, OpenRouter ou DeepInfra para maior precisão bruta."
+      },
+      {
+        "question": "A revisão por CLI funciona no iPhone, iPad ou Apple Watch?",
+        "answer": "Não. Ela depende de binários CLI locais do macOS, ficando restrita ao Mac. Uma compra elegível ainda desbloqueia o MeerKatta nos seus outros dispositivos Apple, onde iPhone, iPad e Apple Watch usam IA gerenciada ou chaves API em nuvem compatíveis."
+      }
+    ]
+  },
+  "tryCta": {
+    "label": "Experimente com sua CLI atual",
+    "title": "Teste a revisão por CLI primeiro nos 7 dias grátis no Mac.",
+    "body": "Baixe o MeerKatta no Mac, abra **Providers & Keys**, clique em **Test** no seu Claude Code ou Codex CLI instalado e dite um prompt ou resposta real antes de decidir entre Lifetime ($33 lançamento / $49 normal) ou Assinatura gerenciada.",
+    "primaryCta": "Baixar para Mac",
+    "pricingCta": "Comparar planos e preços",
+    "iosCta": "Baixar para iPhone e iPad",
+    "trialNote": "Mac: 7 dias grátis, sem cartão. No iPhone, iPad e Apple Watch, veja preços e teste na [App Store](appStore)."
+  },
+  "related": {
+    "label": "Continuar explorando",
+    "title": "Ditado com IA usando sua própria chave API: BYOK vale a pena?",
+    "titleHref": "/journal/dictation-with-your-own-api-key/",
+    "body": "Compare a licença BYOK Lifetime de $33 com a Assinatura gerenciada ($9.99/mês ou $99.99/ano), ou veja [como desenvolvedores ditam prompts para Claude Code, Codex e fluxos de IA](/use-cases/ai-workflows/)."
+  }
+}

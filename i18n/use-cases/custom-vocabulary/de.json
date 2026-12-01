@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "KI-Diktat mit eigenem Wortschatz & persönlichem Stil — MeerKatta",
+    "description": "Bring deinem Diktat eigene Namen, Kürzel, Hörhinweise sowie leichte, ausgewogene oder starke Überarbeitung bei – und steuere Füllwörter, damit alles nach dir klingt.",
+    "ogImageAlt": "Das MeerKatta-Erdmännchen mit Brille vor einem Notizbuch und einer Sprechblase – Symbol für eigenen Wortschatz und Stimmprofil.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "Eigener Wortschatz & Stil"
+  },
+  "schema": {
+    "featureList": [
+      "Bis zu 200 Spezielle Wörter samt phonetischen Hörhinweisen und optionalen Kontextregeln",
+      "Korrekturen direkt aus bearbeiteten Notizen ins eigene Vokabular übernehmen",
+      "Leichte, ausgewogene oder starke Überarbeitung mit persönlichem Stimmprofil und klaren Stilgrenzen",
+      "Private Textproben-Analyse, die nur eine knappe Stilnotiz statt des Textes speichert",
+      "Getrennte Listen für Zu behaltende Wörter und Phrasen, die normalerweise entfernt werden sollen",
+      "Optionale Normalisierung auf vereinfachtes oder traditionelles Chinesisch"
+    ],
+    "offerDescription": "7 Tage kostenlos auf dem Mac ohne Kreditkarte; Verwaltete KI ($9.99/Monat oder $99.99/Jahr) oder einmalig MeerKatta + Deine KI (BYOK) zum Einführungspreis ($33)."
+  },
+  "hero": {
+    "eyebrow": "Eigener Wortschatz & persönlicher Stil",
+    "title": "Saubere Sprachnotizen, die weiter nach dir klingen.",
+    "lead": "Standard-Diktat zerpflückt deine Produktnamen und Kürzel; generisches KI-Umschreiben schleift deinen Ton ab, bis jede Notiz wie ein Konzern-Memo klingt. MeerKatta trennt **eigenen Wortschatz**, **Überarbeitungsgrad** und **Füllwort-Steuerung**, damit du Schreibweise und Ton gezielt lenkst.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Für iPhone, iPad & Watch laden",
+    "trialNote": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte. iPhone, iPad und Apple Watch über den [App Store](appStore).",
+    "summaryAria": "Kernfunktionen",
+    "summaryLabel": "Drei getrennte Stellschrauben unter Stimme",
+    "summaryItems": [
+      "**Bis zu 200 Spezielle Wörter + Hörhinweise:** hinterlege Namen, Kürzel und Projektbegriffe – samt typischen Fehlverstehern der Spracherkennung und optionalen Kontextregeln.",
+      "**Leicht, Ausgewogen oder Stark + Dein Stimmprofil:** wähle Tonmerkmale, unerwünschte Stile (wie „zu förmlich“ oder „Konzernsprech“), Formatierung oder analysiere eine kurze Textprobe, ohne den Text zu speichern.",
+      "**Füllwörter behalten vs. streichen:** entscheide, welche Sprechgewohnheiten verschwinden und welche alltagstypischen Wörter bleiben – selbst bei stärkerer Glättung."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "preview", "label": "Interaktive Vorschau"},
+      {"id": "vocabulary", "label": "Eigener Wortschatz"},
+      {"id": "polish-tone", "label": "Glättung & Ton"},
+      {"id": "fillers", "label": "Füllwörter"},
+      {"id": "compare", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "preview": {
+    "eyebrow": "Alle Regler im Zusammenspiel",
+    "title": "Vergleiche Leicht, Ausgewogen und Stark – mit oder ohne deinen Wortschatz.",
+    "lead": "Schalte unten Glättungsgrad und eigenen Wortschatz um und sieh, wie sich derselbe gesprochene Rohentwurf verändert, wenn MeerKatta deine Namen, Schreibweisen und Lieblingswörter kennt.",
+    "polishGroupAria": "Überarbeitungsstil",
+    "polishGroupLabel": "Überarbeitung",
+    "levelLight": "Leicht",
+    "levelBalanced": "Ausgewogen (Standard)",
+    "levelHeavy": "Stark",
+    "vocabOnLabel": "Eigener Wortschatz & behaltene Wörter: Ein",
+    "vocabOffLabel": "Eigener Wortschatz & behaltene Wörter: Aus",
+    "rawLabel": "Gesprochener Rohentwurf",
+    "rawMeta": "Entwurf mit Stockern & Markennamen",
+    "rawQuote": "„Ähm, für die Launch-Notiz zu Curio owls, ehrlich gesagt lassen wir dem ersten Screen etwas Luft, etwas Luft. Prüf vor Freitag, ob old alarm dieselben Willkommens-Tipps braucht wie mere cotta.“",
+    "chipsAria": "Hinterlegte Wortschatz-Hinweise",
+    "chips": [
+      {"term": "Curiowls", "hint": "← Curio owls"},
+      {"term": "[Ohlalarm](ohlalarm)", "hint": "← old alarm"},
+      {"term": "MeerKatta", "hint": "← mere cotta"},
+      {"term": "Behalten: ehrlich gesagt", "hint": ""}
+    ],
+    "panels": {
+      "light-on": {
+        "label": "Leichte Überarbeitung · Wortschatz ein",
+        "meta": "Minimaler Eingriff",
+        "quote": "Für die Launch-Notiz zu {{term:Curiowls}}, {{keep:ehrlich gesagt}} lassen wir dem ersten Screen etwas Luft. Prüf vor Freitag, ob {{term:[Ohlalarm](ohlalarm)}} dieselben Willkommens-Tipps braucht wie {{term:MeerKatta}}.",
+        "note": "**Was geändert wurde:** Das „Ähm“ und die Dopplung „etwas Luft“ entfernt, deine drei **Speziellen Wörter** angewendet und deinen Wortlaut unangetastet gelassen."
+      },
+      "light-off": {
+        "label": "Leichte Überarbeitung · Wortschatz aus",
+        "meta": "Minimaler Eingriff",
+        "quote": "Für die Launch-Notiz zu {{miss:Curio owls}} lassen wir dem ersten Screen etwas Luft. Prüf vor Freitag, ob {{miss:old alarm}} dieselben Willkommens-Tipps braucht wie {{miss:mere cotta}}.",
+        "note": "**Was geändert wurde:** Zeichensetzung und Wiederholung bereinigt, doch ohne Wortschatz-Hinweise landen seltene Produktnamen bei Standard-Wörterbuchtreffern."
+      },
+      "balanced-on": {
+        "label": "Ausgewogene Überarbeitung · Wortschatz ein",
+        "meta": "Standard",
+        "quote": "Für die Launch-Notiz zu {{term:Curiowls}} sollten wir dem ersten Screen {{keep:ehrlich gesagt}} etwas Luft lassen. Prüf außerdem vor Freitag, ob {{term:[Ohlalarm](ohlalarm)}} dieselben Willkommens-Tipps braucht wie {{term:MeerKatta}}.",
+        "note": "**Was geändert wurde:** Satzfluss geglättet, deine lockere Formulierung („etwas Luft lassen“) und dein behaltenes Wort („ehrlich gesagt“) bewahrt und alle drei Markennamen exakt geschrieben."
+      },
+      "balanced-off": {
+        "label": "Ausgewogene Überarbeitung · Wortschatz aus",
+        "meta": "Standard",
+        "quote": "Für die Launch-Notiz zu {{miss:Curio owls}} sollten wir dem ersten Screen mehr Raum geben. Prüf außerdem vor Freitag, ob {{miss:old alarm}} dieselben Willkommens-Tipps braucht wie {{miss:mere cotta}}.",
+        "note": "**Was geändert wurde:** Sauber geglättet, aber „ehrlich gesagt“ gestrichen und die drei unbekannten Markennamen ohne Hinweise verfehlt."
+      },
+      "heavy-on": {
+        "label": "Starke Überarbeitung · Wortschatz ein",
+        "meta": "Ausführlichere Glättung",
+        "quote": "Für die Launch-Notiz zu {{term:Curiowls}} sollten wir dem ersten Screen {{keep:ehrlich gesagt}} mehr Freiraum geben, damit er ruhig wirkt. Bitte prüf vor Freitag, ob {{term:[Ohlalarm](ohlalarm)}} dieselben Einstiegs-Tipps erhalten sollte wie {{term:MeerKatta}}.",
+        "note": "**Was geändert wurde:** Zu volleren Sätzen gestrafft und dennoch deine **Speziellen Wörter** und **Zu behaltenden Wörter** respektiert – selbst bei starker Überarbeitung."
+      },
+      "heavy-off": {
+        "label": "Starke Überarbeitung · Wortschatz aus",
+        "meta": "Ausführlichere Glättung",
+        "quote": "Hinsichtlich der Launch-Mitteilung zu {{miss:Curio owls}} sollte dem initialen Bildschirm zusätzlicher visueller Spielraum zugewiesen werden. Bitte verifizieren Sie vor Freitag, ob {{miss:old alarm}} analoge Einführungshinweise benötigt wie {{miss:mere cotta}}.",
+        "note": "**Was geändert wurde:** Ohne Stilvorgaben oder Wortschatz-Hinweise rutscht starkes Umschreiben in steifes Amtsdeutsch ab und lässt verhörte Namen stehen."
+      }
+    },
+    "disclosure": "Anschaulicher Vergleich zur Wirkung der Stimme-Einstellungen von MeerKatta, kein gemessener Benchmark. Ergebnisse hängen von Mikrofon, Aussprache und gewähltem KI- oder Transkriptionsmodell ab."
+  },
+  "vocabulary": {
+    "eyebrow": "Eigener Wortschatz",
+    "title": "Bring MeerKatta die Wörter bei, die Spracherkennung sonst verfehlt.",
+    "lead": "Namen im Team, Indie-Produkte, interne Codenamen, medizinische oder technische Kürzel und zweisprachige Fachbegriffe sind der Punkt, an dem du sonst zur Tastatur greifst. MeerKatta bietet strukturierte Werkzeuge statt nur einer starren Liste.",
+    "cards": [
+      {
+        "tag": "Bis zu 200 Begriffe",
+        "title": "Spezielle Wörter & Hörhinweise",
+        "body": "Tippe oder füge seltene Namen und Begriffe unter **Spezielle Wörter** ein. Klicke auf einen Eintrag, um typische Fehlversteher per Komma oder Zeilenumbruch zu hinterlegen – damit MeerKatta immer auf deine Schreibweise abbildet."
+      },
+      {
+        "tag": "Kontextbewusst",
+        "title": "Kontextbegriff & exakte Ersetzung",
+        "body": "Sorge, dass ein Produktname wie **[Ohlalarm](ohlalarm)** eine normale Alltagsphrase überschreibt? Hinterlege eine optionale Kontextphrase, damit die Regel nur im Zusammenhang greift, oder aktiviere exakte Ersetzungen (Links und E-Mail-Adressen bleiben geschützt)."
+      },
+      {
+        "tag": "Beim Korrigieren lernen",
+        "title": "Korrektur direkt aus der Notiz lehren",
+        "body": "Du musst am ersten Tag kein riesiges Lexikon anlegen. Wenn du in einer Aufnahme ein falsch geschriebenes Wort ausbesserst, übernimm die korrekte Schreibweise direkt in deinen Wortschatz – so korrigierst du denselben Namen nicht zweimal."
+      }
+    ],
+    "callout": "**Zweisprachigkeit & chinesische Schrift:** Wenn Chinesisch zu deinen bevorzugten Sprachen zählt, lässt sich die Ausgabe unter **Stimme** auch auf **Vereinfacht · 简体**, **Traditionell · 繁體** oder unverändert belassen einstellen."
+  },
+  "polishTone": {
+    "eyebrow": "Dein Stimmprofil",
+    "title": "Bestimme, wie viel Hilfe du willst – ohne deinen Ton glattzubügeln.",
+    "lead": "Eigener Wortschatz löst die Schreibweise. **Dein Stimmprofil** steuert Tonfall, Struktur und Eingriffstiefe. Alles sind klare Einstellungen in deiner Hand – keine Blackbox, die deine Persönlichkeit errät.",
+    "bannerAlt": "Illustration des MeerKatta-Erdmännchens mit Brille vor einem Notizbuch und einer Sprechblase.",
+    "bannerCaption": "Vorgaben, die du direkt unter Stimme wählst – Tonmerkmale, Glättungsgrad und Format – statt eines einzigen KI-Einheitstons.",
+    "polishCard": {
+      "tag": "Überarbeitungsstil",
+      "title": "Leicht, Ausgewogen oder Stark",
+      "items": [
+        "**Leicht:** korrigiert klare Fehler, Grammatik, Zeichensetzung und offensichtliche Sprechreste – ohne Umformulierung außer bei Bedarf.",
+        "**Ausgewogen (Standard):** glättet und bereinigt, während deine natürliche Wortwahl erhalten bleibt.",
+        "**Stark:** formuliert aktiver in vollständigere Sätze und klarere Struktur um, wo es hilft."
+      ]
+    },
+    "toneCard": {
+      "tag": "Ton & Leitplanken",
+      "title": "Was du anstrebst – und was nicht",
+      "body": "Wähle Merkmale, die zu dir passen (wie **direkt**, **warm**, **locker**, **knapp** oder **bodenständig**), und schließe unerwünschte Muster ausdrücklich aus – etwa *zu förmlich*, *Konzernsprech*, *übertrieben euphorisch*, *zu viele Stichpunkte* oder *künstliche Grußformeln*."
+    },
+    "sampleCard": {
+      "tag": "Private Stilnotiz",
+      "title": "Kurze Textprobe analysieren",
+      "body": "Füge ein paar eigene Sätze ein und starte die Analyse. MeerKatta speichert nur die knappe Stilnotiz in deinem Profil – nicht die Textprobe selbst – zusammen mit deinem Formatwunsch (Absätze, Aufzählungen, gut überfliegbar oder lockere Notizen)."
+    }
+  },
+  "fillers": {
+    "eyebrow": "Füllwörter & Sprechgewohnheiten",
+    "title": "Menschliche Wörter behalten. Verbales Rauschen streichen.",
+    "lead": "Die meisten Diktier-Tools kennen bei Füllwörtern nur An oder Aus. Doch jedes Gesprächswort zu tilgen lässt freundliche Nachrichten schnell schroff wirken. MeerKatta trennt bewusst in zwei Listen.",
+    "cards": [
+      {
+        "tag": "Ton bewahren",
+        "title": "Zu behaltende Wörter",
+        "body": "Ergänze Wörter, die deinen Ton tragen – wie *ehrlich gesagt*, *eigentlich* oder *wirklich* –, damit MeerKatta sie selbst bei **starker** Überarbeitung nicht als Füllwort streicht.",
+        "linkText": "Lesen: Behalte die Wörter, die du wirklich nutzt",
+        "linkHref": "/journal/keep-the-words-you-would-use/"
+      },
+      {
+        "tag": "Kontextabhängiges Entfernen",
+        "title": "Phrasen, die normalerweise entfernt werden sollen",
+        "body": "Hinterlege persönliche Sprechgewohnheiten – wie *sozusagen*, *halt* oder *weißt du* –. MeerKatta entfernt sie als Füllsel, behält sie aber, wenn der Satz sie inhaltlich braucht.",
+        "linkText": "Lesen: Selbstkorrekturen ohne Sinnverlust bereinigen",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "Im Vergleich",
+    "title": "System-Diktat vs. generisches KI-Umschreiben vs. MeerKatta Stimme.",
+    "lead": "Das eingebaute System-Diktat reicht für kurze, simple Sätze. MeerKattas **Stimme**-Einstellungen spielen ihre Stärke bei wiederkehrenden Fach- oder Markennamen und echtem eigenem Schreibstil aus.",
+    "colCapability": "Funktion",
+    "colOs": "System-Diktat",
+    "colGeneric": "Generisches KI-Umschreiben",
+    "colMeerkatta": "MeerKatta Stimme",
+    "rows": [
+      {
+        "label": "Seltene Namen & Kürzel",
+        "os": "Verlässt sich fast nur auf Systemwörterbuch & Kontakte; rät oft klangähnliche Wörter",
+        "generic": "Keine dauerhafte Begriffsliste, außer du wiederholst Anweisungen in jedem Prompt",
+        "meerkatta": "**Bis zu 200 Spezielle Wörter**, Hörhinweise und direktes Lernen aus Korrekturen"
+      },
+      {
+        "label": "Tonfall erhalten",
+        "os": "Wortwörtlich – behält jeden Neustart, Versprecher und jedes Füllwort",
+        "generic": "Rutscht oft ins Förmliche, Ausschweifende oder hängt Standard-Floskeln an",
+        "meerkatta": "**Leicht / Ausgewogen / Stark**, Tonmerkmale, klare Stilgrenzen und optionale Textproben-Notiz"
+      },
+      {
+        "label": "Füllwort-Steuerung",
+        "os": "Keine – übernimmt Sprechgewohnheiten unverändert",
+        "generic": "Streicht meist sämtliche Gesprächswörter pauschal",
+        "meerkatta": "Getrennte Listen für **Zu behaltende Wörter** und **Phrasen, die normalerweise entfernt werden sollen**"
+      },
+      {
+        "label": "Ehrliche Grenze",
+        "os": "Null Einrichtung oder Zusatzkosten; direkt in macOS und iOS enthalten",
+        "generic": "Gut für einmalige, tiefgreifende Umschreibungen im Chatfenster",
+        "meerkatta": "Wichtige Namen und Zahlen vor dem Absenden kurz prüfen; Ergebnis hängt von Modell und Audio ab"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen zu eigenem Wortschatz & Stimme.",
+    "items": [
+      {
+        "question": "Wie viele eigene Wörter kann ich in MeerKatta anlegen?",
+        "answer": "Du kannst bis zu **200 Spezielle Wörter** in den **Stimme**-Einstellungen hinterlegen – Produktnamen, Personen, Kürzel und Fachbegriffe – plus phonetische Hörhinweise und optionale Kontextregeln."
+      },
+      {
+        "question": "Speichert MeerKatta meine Textprobe bei der Stilanalyse?",
+        "answer": "Nein. Wenn du eine kurze Probe zur Analyse einfügst, behält MeerKatta ausschließlich die knappe Stilnotiz in deinem Stimmprofil – nicht den eingefügten Text. Hinweis: Die Textproben-Analyse erfordert **Verwaltete KI** oder einen unterstützten Cloud-/Lokal-KI-Anbieter (CLI-Routen analysieren keine Textproben)."
+      },
+      {
+        "question": "Kann ich bestimmte Füllwörter behalten statt pauschal alle zu entfernen?",
+        "answer": "Ja. Trag bewusst verwendete Wörter unter **Zu behaltende Wörter** ein, damit MeerKatta sie selbst bei **starker** Überarbeitung schont. Wiederkehrende Sprechgewohnheiten kommen unter **Phrasen, die normalerweise entfernt werden sollen** – weg als Füllsel, erhalten bei echter Bedeutung."
+      },
+      {
+        "question": "Was unterscheidet Leichte, Ausgewogene und Starke Überarbeitung?",
+        "answer": "**Leicht** behebt klare Fehler, Grammatik, Zeichensetzung und offensichtliche Sprechreste ohne Umformulierung außer bei Bedarf. **Ausgewogen** (Standard) glättet und bereinigt, während deine natürliche Formulierung bleibt. **Stark** schreibt aktiver in vollere Sätze und klarere Struktur um."
+      },
+      {
+        "question": "Garantiert eigener Wortschatz 100 % Schreibgenauigkeit bei jedem Anbieter?",
+        "answer": "Kein Diktierwerkzeug kann über jedes Mikrofon, jeden Akzent und jedes KI-Modell 100 % versprechen. Wiederkehrende Namen, Hörhinweise und gelernte Korrekturen reduzieren ständiges Nachbessern jedoch deutlich, während der kurze Abschlussblick bei dir bleibt."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Nach dem ersten Tag",
+    "title": "Bring ihm die Wörter bei, die du nie zweimal korrigieren willst.",
+    "lead": "Starte erst mit einer echten Aufnahme – öffne dann **Stimme** in MeerKatta, hinterlege deine ersten fünf Produkt- oder Teamnamen und wähle deinen bevorzugten Glättungsgrad.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Stimme-Einrichtung unter Erste Schritte",
+    "relatedLabel": "Weitere Anleitungen:",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "KI-Diktat für Mac"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "Spracheingabe auf iPhone & iPad"},
+      {"href": "/use-cases/ai-workflows/", "label": "Sprach-Prompts für KI-Workflows"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "Leitfaden für eigene API-Schlüssel (BYOK)"}
+    ]
+  }
+}

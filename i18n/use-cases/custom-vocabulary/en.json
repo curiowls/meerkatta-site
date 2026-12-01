@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "AI Dictation with Custom Vocabulary & Personal Voice — MeerKatta",
+    "description": "Teach AI dictation your names, acronyms, mishearing hints, and Light, Balanced, or Heavy polish—plus choose which filler words to remove or keep so voice notes still sound like you.",
+    "ogImageAlt": "MeerKatta mascot reading a notebook beside a speech bubble, representing custom vocabulary and personal voice settings.",
+    "breadcrumbHome": "Home",
+    "breadcrumbUseCases": "Use Cases",
+    "breadcrumbCurrent": "Custom Vocabulary & Voice"
+  },
+  "schema": {
+    "featureList": [
+      "Up to 200 Special words with Usually heard as phonetic mishearing hints and optional Nearby phrase context rules",
+      "Teach correction directly from any edited capture",
+      "Light, Balanced, or Heavy polish styles with Your Voice Profile tone traits and Don’t make it guardrails",
+      "Private writing sample analysis that keeps only a concise style insight, not the sample text",
+      "Separate Words to keep and Phrases to usually remove filler controls",
+      "Optional Simplified and Traditional Chinese script normalization"
+    ],
+    "offerDescription": "7-day free trial on Mac with no card required; Managed AI ($9.99/month or $99.99/year) or one-time MeerKatta + Your AI (BYOK) launch license ($33)."
+  },
+  "hero": {
+    "eyebrow": "Custom vocabulary & personal voice",
+    "title": "Clean voice notes that still sound like you.",
+    "lead": "Generic dictation mangles your product names and acronyms; generic AI rewriting sands off your phrasing until every note reads like a corporate memo. MeerKatta separates **Custom Vocabulary**, **Polish style**, and **filler control** so you guide spelling and tone directly.",
+    "primaryCta": "Download for Mac",
+    "secondaryCta": "Get for iPhone, iPad & Watch",
+    "trialNote": "Mac includes a 7-day free trial with no card required. iPhone, iPad, and Apple Watch download from the [App Store](appStore).",
+    "summaryAria": "Key capabilities",
+    "summaryLabel": "Three separate controls in Voice settings",
+    "summaryItems": [
+      "**Up to 200 Special words + mishearing hints:** add names, acronyms, and project shorthand—plus what speech recognition usually mishears them as, and optional nearby-phrase rules.",
+      "**Light, Balanced, or Heavy polish + Your Voice Profile:** pick tone traits, anti-patterns to avoid (like “corporate” or “too formal”), formatting style, or analyze a short writing sample without saving the sample text.",
+      "**Keep vs. remove filler words:** choose which speech habits to strip and which everyday expressions to keep, even under heavier cleanup."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "On this page",
+    "label": "On this page",
+    "items": [
+      {"id": "preview", "label": "Interactive preview"},
+      {"id": "vocabulary", "label": "Custom vocabulary"},
+      {"id": "polish-tone", "label": "Polish & tone"},
+      {"id": "fillers", "label": "Filler control"},
+      {"id": "compare", "label": "Compare"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "preview": {
+    "eyebrow": "See the controls together",
+    "title": "Compare Light, Balanced, and Heavy polish—with or without your vocabulary.",
+    "lead": "Toggle polish depth and custom vocabulary below to see how the same rough spoken note shifts when MeerKatta knows your names, preferred spelling, and expressions to keep.",
+    "polishGroupAria": "Polish style",
+    "polishGroupLabel": "Polish style",
+    "levelLight": "Light",
+    "levelBalanced": "Balanced (default)",
+    "levelHeavy": "Heavy",
+    "vocabOnLabel": "Custom vocabulary & kept words: On",
+    "vocabOffLabel": "Custom vocabulary & kept words: Off",
+    "rawLabel": "Raw spoken thought",
+    "rawMeta": "Rough draft with stutters & brand names",
+    "rawQuote": "“Um, for the Curio owls launch note, honestly let’s give the first screen a little room, a little room. Check whether old alarm needs the same welcome tips as mere cotta before Friday.”",
+    "chipsAria": "Configured custom vocabulary hints",
+    "chips": [
+      {"term": "Curiowls", "hint": "← Curio owls"},
+      {"term": "[Ohlalarm](ohlalarm)", "hint": "← old alarm"},
+      {"term": "MeerKatta", "hint": "← mere cotta"},
+      {"term": "Keep: honestly", "hint": ""}
+    ],
+    "panels": {
+      "light-on": {
+        "label": "Light polish · Vocabulary on",
+        "meta": "Minimal edit",
+        "quote": "For the {{term:Curiowls}} launch note, {{keep:honestly}} let’s give the first screen a little room. Check whether {{term:[Ohlalarm](ohlalarm)}} needs the same welcome tips as {{term:MeerKatta}} before Friday.",
+        "note": "**What changed:** Removed the opening “Um” and repeated “a little room,” applied your three **Special words**, and left your exact phrasing untouched."
+      },
+      "light-off": {
+        "label": "Light polish · Vocabulary off",
+        "meta": "Minimal edit",
+        "quote": "For the {{miss:Curio owls}} launch note, let’s give the first screen a little room. Check whether {{miss:old alarm}} needs the same welcome tips as {{miss:mere cotta}} before Friday.",
+        "note": "**What changed:** Fixed punctuation and repetition, but without custom vocabulary hints, uncommon product names fall back to common dictionary guesses."
+      },
+      "balanced-on": {
+        "label": "Balanced polish · Vocabulary on",
+        "meta": "Default",
+        "quote": "For the {{term:Curiowls}} launch note, {{keep:honestly}}, let’s give the first screen a little room. Also check whether {{term:[Ohlalarm](ohlalarm)}} needs the same welcome tips as {{term:MeerKatta}} before Friday.",
+        "note": "**What changed:** Smoothed sentence rhythm, kept your informal phrasing (“give the first screen a little room”) and kept word (“honestly”), and spelled all three brand names accurately."
+      },
+      "balanced-off": {
+        "label": "Balanced polish · Vocabulary off",
+        "meta": "Default",
+        "quote": "For the {{miss:Curio owls}} launch note, let’s give the first screen some breathing room. Also check whether {{miss:old alarm}} needs the same welcome tips as {{miss:mere cotta}} before Friday.",
+        "note": "**What changed:** Cleaned smoothly, yet dropped “honestly” and missed the three unfamiliar brand names because no vocabulary hints were provided."
+      },
+      "heavy-on": {
+        "label": "Heavy polish · Vocabulary on",
+        "meta": "Fuller rewrite",
+        "quote": "For the {{term:Curiowls}} launch note, {{keep:honestly}}, let’s give the first screen more space so it feels uncrowded. Before Friday, please check whether {{term:[Ohlalarm](ohlalarm)}} should share the same onboarding tips as {{term:MeerKatta}}.",
+        "note": "**What changed:** Tightened into fuller sentences while still respecting your **Special words** and **Words to keep**—even under heavier polish."
+      },
+      "heavy-off": {
+        "label": "Heavy polish · Vocabulary off",
+        "meta": "Fuller rewrite",
+        "quote": "Regarding the {{miss:Curio owls}} launch announcement, we should allocate additional visual space to the initial screen. Prior to Friday, please verify whether {{miss:old alarm}} requires the same onboarding guidance as {{miss:mere cotta}}.",
+        "note": "**What changed:** Without voice preferences or vocabulary hints, aggressive rewriting drifts toward formal corporate wording and leaves misheard names behind."
+      }
+    },
+    "disclosure": "Illustrative comparison showing how MeerKatta’s Voice settings guide cleanup, not a measured benchmark. Actual phrasing and recognition accuracy depend on your microphone, accent, and chosen AI or transcription model."
+  },
+  "vocabulary": {
+    "eyebrow": "Custom vocabulary",
+    "title": "Teach the words generic speech recognition gets wrong.",
+    "lead": "Names of teammates, indie products, internal codenames, medical or engineering acronyms, and bilingual shorthand are where generic dictation makes you reach for the keyboard. MeerKatta gives you structured vocabulary tools instead of one blunt list.",
+    "cards": [
+      {
+        "tag": "Up to 200 terms",
+        "title": "Special words & mishearing hints",
+        "body": "Type or paste uncommon names and terms into **Special words**. Click any word to add **Usually heard as** hints—separated by commas or line breaks—so MeerKatta knows what phonetic mishearings map back to your preferred spelling."
+      },
+      {
+        "tag": "Context-aware",
+        "title": "Nearby phrase & exact replacement",
+        "body": "Worried a product name like **[Ohlalarm](ohlalarm)** might accidentally rewrite an everyday phrase like “old alarm”? Add an optional **Nearby phrase** so a rule only triggers in context, or enable **Always replace exact matches** (which automatically skips links and email addresses)."
+      },
+      {
+        "tag": "Learn as you edit",
+        "title": "Teach correction from any capture",
+        "body": "You don’t need to build a giant dictionary on day one. When you fix a misspelled word inside a capture, use **Teach correction** to save the preferred spelling directly into your vocabulary—so you stop correcting the same name twice."
+      }
+    ],
+    "callout": "**Bilingual & Chinese script normalization:** When Chinese is in your preferred languages, MeerKatta’s Voice settings also let you normalize output to **Simplified · 简体**, **Traditional · 繁體**, or leave raw transcription script unchanged."
+  },
+  "polishTone": {
+    "eyebrow": "Your Voice Profile",
+    "title": "Guide how much help you want—without flattening your voice.",
+    "lead": "Custom vocabulary solves spelling. **Your Voice Profile** solves tone, structure, and how actively MeerKatta edits what you say. These are explicit preferences you control—not a black box guessing your personality.",
+    "bannerAlt": "Illustration of the MeerKatta mascot adjusting glasses beside a notebook and speech bubble.",
+    "bannerCaption": "Context you choose directly in Voice settings—tone traits, polish depth, and formatting rules—rather than one default AI tone for everyone.",
+    "polishCard": {
+      "tag": "Polish style",
+      "title": "Light, Balanced, or Heavy",
+      "items": [
+        "**Light:** fix clear mistakes, grammar, punctuation, and obvious artifacts; no rewording unless needed for correctness.",
+        "**Balanced (default):** clean and polish while keeping your natural phrasing.",
+        "**Heavy:** rewrite more actively into fuller sentences and clearer wording when helpful."
+      ]
+    },
+    "toneCard": {
+      "tag": "Tone & guardrails",
+      "title": "What to aim for—and what to avoid",
+      "body": "Pick words that feel like you (such as **direct**, **warm**, **casual**, **concise**, or **plainspoken**) and explicitly block habits you dislike under **Don’t make it:**—like *too formal*, *corporate*, *too enthusiastic*, *too many bullets*, or *extra openings/closings*."
+    },
+    "sampleCard": {
+      "tag": "Private style insight",
+      "title": "Analyze a short writing sample",
+      "body": "Paste a few sentences you’ve already written and click **Analyze writing sample**. MeerKatta saves only the concise **Writing sample insight** in your profile—not the sample text itself—alongside your formatting choice (paragraphs, bullets for lists, skimmable structure, or loose rough notes)."
+    }
+  },
+  "fillers": {
+    "eyebrow": "Filler & habit control",
+    "title": "Keep the human words. Drop the verbal static.",
+    "lead": "Most dictation tools treat filler cleanup as an all-or-nothing switch. Sometimes removing every conversational word makes a friendly message sound blunt. MeerKatta splits filler handling into two intentional lists.",
+    "cards": [
+      {
+        "tag": "Preserve voice",
+        "title": "Words to keep",
+        "body": "Add words that carry your tone—like *honestly*, *actually*, or *literally*—so MeerKatta avoids stripping them as filler, even when you switch to **Heavy** polish.",
+        "linkText": "Read: Keep the words you would actually use",
+        "linkHref": "/journal/keep-the-words-you-would-use/"
+      },
+      {
+        "tag": "Context-sensitive removal",
+        "title": "Phrases to usually remove",
+        "body": "Add personal speech habits—like *you know*, *sort of*, or *I mean*. MeerKatta removes them when they act as verbal filler, yet keeps them when they are genuinely needed for the sentence’s meaning.",
+        "linkText": "Read: Clean up self-corrections without losing meaning",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "How it compares",
+    "title": "Built-in dictation vs. generic AI rewrite vs. MeerKatta Voice.",
+    "lead": "Built-in OS dictation is great for quick, simple phrases. Where MeerKatta’s Voice settings earn their keep is recurring technical/brand terms and keeping cleanup aligned with how you actually write.",
+    "colCapability": "Capability",
+    "colOs": "Built-in OS Dictation",
+    "colGeneric": "Generic AI Rewrite",
+    "colMeerkatta": "MeerKatta Voice",
+    "rows": [
+      {
+        "label": "Uncommon names & acronyms",
+        "os": "Relies mostly on OS dictionary & Contacts; often guesses phonetic near-matches",
+        "generic": "No persistent term list unless you repeat instructions every prompt",
+        "meerkatta": "**Up to 200 Special words**, mishearing hints (*Usually heard as*), and *Teach correction*"
+      },
+      {
+        "label": "Tone preservation",
+        "os": "Literal verbatim—keeps every false start, stutter, and filler",
+        "generic": "Often drifts formal, wordy, or adds generic openings/closings",
+        "meerkatta": "**Light / Balanced / Heavy** polish, tone traits, explicit *Don’t make it* guardrails, and optional writing-sample insight"
+      },
+      {
+        "label": "Filler word control",
+        "os": "None—transcribes speech habits verbatim",
+        "generic": "Usually strips all conversational words indiscriminately",
+        "meerkatta": "Separate **Words to keep** and **Phrases to usually remove**"
+      },
+      {
+        "label": "Honest limit",
+        "os": "Zero extra setup or cost; works directly in macOS and iOS",
+        "generic": "Good for heavy one-off rewriting inside a chat window",
+        "meerkatta": "Still review critical names and numbers before sending; output varies by model and audio quality"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Custom vocabulary & voice questions.",
+    "items": [
+      {
+        "question": "How many custom vocabulary words can I add in MeerKatta?",
+        "answer": "You can store up to **200 Special words** in MeerKatta’s **Voice** settings—including product names, people, acronyms, and project shorthand—plus mishearing hints (**Usually heard as**) and optional **Nearby phrase** rules."
+      },
+      {
+        "question": "Does MeerKatta save my writing sample when analyzing my style?",
+        "answer": "No. When you paste a short sample and run **Analyze writing sample**, MeerKatta keeps only the concise style insight displayed in your Voice Profile—not the original pasted text. Note that writing-sample analysis requires Managed AI or a supported cloud/local AI provider (CLI routes do not analyze writing samples)."
+      },
+      {
+        "question": "Can I keep certain filler words instead of stripping every single one?",
+        "answer": "Yes. Add words you intentionally use to **Words to keep** and MeerKatta will avoid treating them as filler even with **Heavy** polish. Put recurring verbal habits in **Phrases to usually remove** so they are cleaned when unnecessary and preserved when required for meaning."
+      },
+      {
+        "question": "What is the difference between Light, Balanced, and Heavy polish?",
+        "answer": "**Light** fixes clear mistakes, grammar, punctuation, and obvious speech artifacts without rewording unless needed for correctness. **Balanced** (the default) cleans and polishes while preserving your natural phrasing. **Heavy** rewrites more actively for fuller sentences and clearer structure."
+      },
+      {
+        "question": "Does custom vocabulary guarantee 100% spelling accuracy on every provider?",
+        "answer": "No dictation tool can promise 100% accuracy across every microphone, accent, and AI model. Adding your recurring names, mishearing hints, and **Teach correction** rules meaningfully cuts down repeat fixes, while keeping you in charge of a quick final glance before sending."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Start after day one",
+    "title": "Teach the words you never want to correct twice.",
+    "lead": "Start with one real capture first—then open **Voice** in MeerKatta to add your first five product or teammate names and pick your preferred polish level.",
+    "primaryCta": "Download for Mac",
+    "secondaryCta": "See Voice setup in Getting Started",
+    "relatedLabel": "Related guides:",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "AI dictation for Mac"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "iPhone & iPad voice typing"},
+      {"href": "/use-cases/ai-workflows/", "label": "Voice prompts for AI workflows"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK API key guide"}
+    ]
+  }
+}

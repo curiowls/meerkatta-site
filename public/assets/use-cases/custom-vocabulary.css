@@ -1,5 +1,49 @@
 /* Scoped styles for /use-cases/custom-vocabulary/. Uses --type-* tokens only. */
 
+:lang(ko) .cv-page,
+:lang(ko) .cv-page p,
+:lang(ko) .cv-page li,
+:lang(ko) .cv-page h1,
+:lang(ko) .cv-page h2,
+:lang(ko) .cv-page h3 {
+  word-break: keep-all;
+}
+
+:lang(ja) .cv-page h1,
+:lang(ja) .cv-page h2,
+:lang(ja) .cv-page h3,
+:lang(zh-Hans) .cv-page h1,
+:lang(zh-Hans) .cv-page h2,
+:lang(zh-Hans) .cv-page h3,
+:lang(zh-Hant) .cv-page h1,
+:lang(zh-Hant) .cv-page h2,
+:lang(zh-Hant) .cv-page h3 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+.cv-page .eyebrow,
+.cv-page .cv-summary-label,
+.cv-page .cv-demo-group-label,
+.cv-page .cv-pane-label,
+.cv-page .cv-card-tag {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .cv-page .eyebrow,
+:lang(ko) .cv-page .eyebrow,
+:lang(zh-Hans) .cv-page .eyebrow,
+:lang(zh-Hant) .cv-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+:lang(zh-Hans) .cv-hero h1,
+:lang(zh-Hant) .cv-hero h1 {
+  max-width: 9.2em;
+}
+
 .cv-page {
   overflow-wrap: break-word;
 }
@@ -100,8 +144,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .cv-summary ul {
@@ -182,8 +225,7 @@
   color: var(--ink-dim);
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .cv-pill-btn {
@@ -266,8 +308,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .cv-pane-meta {
@@ -394,8 +435,7 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .cv-card h3 {

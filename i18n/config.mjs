@@ -9,7 +9,7 @@ export const languages = [
   {code: 'ko', name: '한국어'},
   {code: 'pt-BR', name: 'Português'},
 ];
-export const pages = ['', 'about', 'pricing', 'use-cases', 'use-cases/ai-dictation-for-mac', 'use-cases/voice-typing-iphone-ipad', 'use-cases/voice-notes-apple-watch', 'welcome', 'help'];
+export const pages = ['', 'about', 'pricing', 'use-cases', 'use-cases/ai-dictation-for-mac', 'use-cases/voice-typing-iphone-ipad', 'use-cases/voice-notes-apple-watch', 'use-cases/custom-vocabulary', 'welcome', 'help'];
 export const origin = 'https://meerkatta.com';
 export const appStore = 'https://apps.apple.com/app/meerkatta/id6766122029';
 export const openGraphLocales = {en:'en_US', es:'es_ES', 'zh-Hans':'zh_CN', 'zh-Hant':'zh_TW', ja:'ja_JP', de:'de_DE', fr:'fr_FR', ko:'ko_KR', 'pt-BR':'pt_BR'};

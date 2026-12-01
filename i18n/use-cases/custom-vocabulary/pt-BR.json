@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "Ditado com IA, vocabulário personalizado e voz própria — MeerKatta",
+    "description": "Ensine ao ditado seus nomes, siglas, pistas fonéticas e revisão Leve, Equilibrada ou Intensa — e escolha quais vícios remover ou manter para continuar soando como você.",
+    "ogImageAlt": "O suricato do MeerKatta lendo um caderno ao lado de um balão de fala, representando vocabulário personalizado e perfil de voz.",
+    "breadcrumbHome": "Início",
+    "breadcrumbUseCases": "Casos de uso",
+    "breadcrumbCurrent": "Vocabulário personalizado e voz"
+  },
+  "schema": {
+    "featureList": [
+      "Até 200 Special Words com pistas fonéticas e regras opcionais de contexto próximo",
+      "Ensinar correção diretamente a partir de qualquer captura editada",
+      "Estilos de revisão Leve, Equilibrado ou Intenso com perfil de voz e limites claros de tom",
+      "Análise privada de um trecho curto de escrita que salva apenas um resumo de estilo, não o texto",
+      "Listas separadas Words to Keep e Phrases to Usually Remove",
+      "Normalização opcional para chinês simplificado ou tradicional"
+    ],
+    "offerDescription": "7 dias grátis no Mac sem cartão; IA gerenciada ($9.99/mês ou $99.99/ano) ou compra única MeerKatta + Your AI (BYOK) no preço de lançamento ($33)."
+  },
+  "hero": {
+    "eyebrow": "Vocabulário personalizado e voz própria",
+    "title": "Notas de voz limpas que continuam soando como você.",
+    "lead": "O ditado genérico distorce seus nomes de produto e siglas; a reescrita genérica com IA lixa suas frases até tudo parecer um comunicado corporativo. O MeerKatta separa **Vocabulário personalizado**, **Estilo de revisão** e **controle de vícios de fala** para você guiar ortografia e tom.",
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Baixar para iPhone, iPad e Watch",
+    "trialNote": "O Mac inclui 7 dias grátis sem cartão. iPhone, iPad e Apple Watch estão disponíveis na [App Store](appStore).",
+    "summaryAria": "Recursos principais",
+    "summaryLabel": "Três controles separados nos ajustes de Voice",
+    "summaryItems": [
+      "**Até 200 Special Words + pistas fonéticas:** adicione nomes, siglas e jargões de projeto — além de como o reconhecimento costuma errar e regras opcionais de frase próxima.",
+      "**Revisão Leve, Equilibrada ou Intensa + seu Perfil de Voz:** escolha traços de tom, o que evitar (como “corporativo” ou “formal demais”), formato preferido ou analise um trecho curto seu sem salvar o texto.",
+      "**Manter vs. remover vícios de fala:** decida quais hábitos cortar e quais expressões humanas preservar, mesmo em uma revisão mais intensa."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Nesta página",
+    "label": "Nesta página",
+    "items": [
+      {"id": "preview", "label": "Prévia interativa"},
+      {"id": "vocabulary", "label": "Vocabulário"},
+      {"id": "polish-tone", "label": "Revisão e tom"},
+      {"id": "fillers", "label": "Vícios de fala"},
+      {"id": "compare", "label": "Comparação"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "preview": {
+    "eyebrow": "Veja os controles juntos",
+    "title": "Compare a revisão Leve, Equilibrada e Intensa — com ou sem seu vocabulário.",
+    "lead": "Alterne abaixo o nível de revisão e o vocabulário personalizado para ver como o mesmo rascunho falado muda quando o MeerKatta conhece seus nomes, grafia preferida e palavras a preservar.",
+    "polishGroupAria": "Estilo de revisão",
+    "polishGroupLabel": "Estilo de revisão",
+    "levelLight": "Leve",
+    "levelBalanced": "Equilibrado (padrão)",
+    "levelHeavy": "Intenso",
+    "vocabOnLabel": "Vocabulário e palavras mantidas: Ligado",
+    "vocabOffLabel": "Vocabulário e palavras mantidas: Desligado",
+    "rawLabel": "Pensamento falado bruto",
+    "rawMeta": "Rascunho com gaguejos e nomes de marca",
+    "rawQuote": "“É, para a nota de lançamento da Curio owls, sinceramente vamos dar um respiro para a primeira tela, um respiro. Confere antes de sexta se old alarm precisa das mesmas dicas iniciais que mere cotta.”",
+    "chipsAria": "Pistas de vocabulário personalizado configuradas",
+    "chips": [
+      {"term": "Curiowls", "hint": "← Curio owls"},
+      {"term": "[Ohlalarm](ohlalarm)", "hint": "← old alarm"},
+      {"term": "MeerKatta", "hint": "← mere cotta"},
+      {"term": "Manter: sinceramente", "hint": ""}
+    ],
+    "panels": {
+      "light-on": {
+        "label": "Revisão leve · Vocabulário ligado",
+        "meta": "Edição mínima",
+        "quote": "Para a nota de lançamento da {{term:Curiowls}}, {{keep:sinceramente}} vamos dar um respiro para a primeira tela. Confere antes de sexta se {{term:[Ohlalarm](ohlalarm)}} precisa das mesmas dicas iniciais que {{term:MeerKatta}}.",
+        "note": "**O que mudou:** removeu o “É” inicial e a repetição “um respiro”, aplicou suas três **Special Words** e deixou seu fraseado intacto."
+      },
+      "light-off": {
+        "label": "Revisão leve · Vocabulário desligado",
+        "meta": "Edição mínima",
+        "quote": "Para a nota de lançamento da {{miss:Curio owls}}, vamos dar um respiro para a primeira tela. Confere antes de sexta se {{miss:old alarm}} precisa das mesmas dicas iniciais que {{miss:mere cotta}}.",
+        "note": "**O que mudou:** acertou pontuação e repetição, mas sem pistas de vocabulário nomes incomuns viram palpites comuns do dicionário."
+      },
+      "balanced-on": {
+        "label": "Revisão equilibrada · Vocabulário ligado",
+        "meta": "Padrão",
+        "quote": "Para a nota de lançamento da {{term:Curiowls}}, {{keep:sinceramente}}, vamos dar um respiro para a primeira tela. Confere também antes de sexta se {{term:[Ohlalarm](ohlalarm)}} precisa das mesmas dicas iniciais que {{term:MeerKatta}}.",
+        "note": "**O que mudou:** suavizou o ritmo, preservou sua expressão natural (“dar um respiro”) e sua palavra mantida (“sinceramente”), e grafou corretamente as três marcas."
+      },
+      "balanced-off": {
+        "label": "Revisão equilibrada · Vocabulário desligado",
+        "meta": "Padrão",
+        "quote": "Para a nota de lançamento da {{miss:Curio owls}}, vale dar mais espaço para a primeira tela. Confere também antes de sexta se {{miss:old alarm}} precisa das mesmas dicas iniciais que {{miss:mere cotta}}.",
+        "note": "**O que mudou:** ficou limpo, mas cortou “sinceramente” e errou os três nomes pouco familiares por falta de pistas."
+      },
+      "heavy-on": {
+        "label": "Revisão intensa · Vocabulário ligado",
+        "meta": "Reescrita mais completa",
+        "quote": "Para a nota de lançamento da {{term:Curiowls}}, {{keep:sinceramente}}, vamos dar mais espaço à primeira tela para deixá-la mais leve. Antes de sexta, confirme se {{term:[Ohlalarm](ohlalarm)}} deve compartilhar as mesmas dicas de boas-vindas do {{term:MeerKatta}}.",
+        "note": "**O que mudou:** estruturou frases mais completas continuando fiel às suas **Special Words** e **Words to Keep** — mesmo em revisão intensa."
+      },
+      "heavy-off": {
+        "label": "Revisão intensa · Vocabulário desligado",
+        "meta": "Reescrita mais completa",
+        "quote": "Referente ao comunicado de lançamento de {{miss:Curio owls}}, recomenda-se alocar espaço visual adicional à tela inicial. Previamente a sexta-feira, favor verificar se {{miss:old alarm}} requer as mesmas orientações iniciais de {{miss:mere cotta}}.",
+        "note": "**O que mudou:** sem preferências de voz nem pistas, uma reescrita pesada escorrega para o corporativês formal e mantém nomes errados."
+      }
+    },
+    "disclosure": "Comparação ilustrativa mostrando como os ajustes de Voice do MeerKatta orientam a limpeza, não um benchmark medido. O resultado real depende do microfone, sotaque e modelo escolhido."
+  },
+  "vocabulary": {
+    "eyebrow": "Vocabulário personalizado",
+    "title": "Ensine as palavras em que o ditado comum erra.",
+    "lead": "Nomes de colegas, produtos independentes, codinomes internos, siglas médicas ou técnicas e termos bilíngues são onde o ditado comum faz você voltar ao teclado. O MeerKatta oferece ferramentas estruturadas em vez de uma lista rígida.",
+    "cards": [
+      {
+        "tag": "Até 200 termos",
+        "title": "Special Words e pistas fonéticas",
+        "body": "Digite ou cole nomes e termos incomuns em **Special Words**. Clique em qualquer palavra para adicionar como costuma ser ouvida errado — separando por vírgula ou quebra de linha — para o MeerKatta sempre devolver sua grafia exata."
+      },
+      {
+        "tag": "Com contexto",
+        "title": "Frase próxima e substituição exata",
+        "body": "Receio de um nome como **[Ohlalarm](ohlalarm)** trocar por engano uma frase comum? Adicione uma frase próxima opcional para a regra valer só em contexto, ou ative a substituição exata (que pula links e e-mails automaticamente)."
+      },
+      {
+        "tag": "Aprende ao editar",
+        "title": "Ensinar correção direto de qualquer captura",
+        "body": "Você não precisa montar um dicionário gigante no primeiro dia. Quando corrigir um termo errado dentro de uma captura, salve a grafia certa direto no vocabulário para não corrigir o mesmo nome duas vezes."
+      }
+    ],
+    "callout": "**Uso bilíngue e escrita em chinês:** quando chinês está entre seus idiomas preferidos, os ajustes de **Voice** também permitem normalizar para **Simplificado · 简体**, **Tradicional · 繁體** ou manter a escrita original."
+  },
+  "polishTone": {
+    "eyebrow": "Seu Perfil de Voz",
+    "title": "Defina quanta ajuda você quer — sem achatar seu estilo.",
+    "lead": "O vocabulário personalizado resolve a ortografia. **Seu Perfil de Voz** resolve o tom, o formato e o quanto o MeerKatta mexe no que você disse. São preferências claras sob seu controle — não uma caixa-preta.",
+    "bannerAlt": "Ilustração do suricato do MeerKatta ajeitando os óculos ao lado de um caderno e um balão de fala.",
+    "bannerCaption": "Contexto escolhido direto em Voice — traços de tom, intensidade da revisão e formato — em vez de um tom padrão de IA igual para todos.",
+    "polishCard": {
+      "tag": "Estilo de revisão",
+      "title": "Leve, Equilibrado ou Intenso",
+      "items": [
+        "**Leve:** corrige erros claros, gramática, pontuação e tropeços óbvios; sem reformular salvo quando preciso.",
+        "**Equilibrado (padrão):** limpa e ajusta mantendo seu jeito natural de falar.",
+        "**Intenso:** reescreve mais ativamente para frases completas e estrutura mais clara quando ajuda."
+      ]
+    },
+    "toneCard": {
+      "tag": "Tom e limites",
+      "title": "No que mirar — e o que evitar",
+      "body": "Escolha traços com a sua cara (como **direto**, **caloroso**, **informal**, **conciso** ou **simples**) e bloqueie explicitamente hábitos que você não curte — como *formal demais*, *corporativo*, *entusiasmado demais*, *muitos tópicos* ou *saudações/despedidas extras*."
+    },
+    "sampleCard": {
+      "tag": "Resumo privado de estilo",
+      "title": "Analise um trecho curto da sua escrita",
+      "body": "Cole algumas frases que você já escreveu para analisar seu estilo. O MeerKatta salva apenas um resumo curto de estilo no perfil — nunca o texto colado — junto da sua preferência de formato (parágrafos, listas, texto escaneável ou notas soltas)."
+    }
+  },
+  "fillers": {
+    "eyebrow": "Controle de vícios de fala",
+    "title": "Mantenha as palavras humanas. Tire o ruído verbal.",
+    "lead": "A maioria das ferramentas trata vícios de fala como um botão de tudo ou nada. Às vezes cortar toda palavra coloquial deixa uma mensagem simpática seca. O MeerKatta divide isso em duas listas intencionais.",
+    "cards": [
+      {
+        "tag": "Preservar sua voz",
+        "title": "Words to Keep",
+        "body": "Adicione palavras que carregam seu tom — como *sinceramente*, *na verdade* ou *literalmente* — para o MeerKatta evitar cortá-las, mesmo na revisão **Intensa**.",
+        "linkText": "Ler: Mantenha as palavras que você realmente usa",
+        "linkHref": "/journal/keep-the-words-you-would-use/"
+      },
+      {
+        "tag": "Remoção contextual",
+        "title": "Phrases to Usually Remove",
+        "body": "Adicione hábitos pessoais — como *tipo assim*, *sabe* ou *então* —. O MeerKatta remove quando funcionam como preenchimento, mas mantém quando fazem falta ao sentido da frase.",
+        "linkText": "Ler: Limpe autocorreções sem perder o sentido",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "Como se compara",
+    "title": "Ditado do sistema vs. reescrita genérica com IA vs. MeerKatta Voice.",
+    "lead": "O ditado nativo do sistema é ótimo para frases curtas e simples. Os ajustes de **Voice** do MeerKatta se destacam com nomes técnicos/de marca recorrentes e limpeza fiel à forma como você escreve.",
+    "colCapability": "Recurso",
+    "colOs": "Ditado do sistema",
+    "colGeneric": "Reescrita genérica com IA",
+    "colMeerkatta": "MeerKatta Voice",
+    "rows": [
+      {
+        "label": "Nomes incomuns e siglas",
+        "os": "Depende quase só do dicionário e Contatos; costuma chutar sons parecidos",
+        "generic": "Sem lista persistente, a menos que você repita instruções em todo prompt",
+        "meerkatta": "**Até 200 Special Words**, pistas fonéticas e aprendizado direto de correções"
+      },
+      {
+        "label": "Preservação do tom",
+        "os": "Literal ao pé da letra — mantém cada gaguejo, recomeço e vício de fala",
+        "generic": "Costuma ficar formal, prolixo ou adicionar aberturas e fechos genéricos",
+        "meerkatta": "Revisão **Leve / Equilibrada / Intensa**, traços de tom, limites explícitos e resumo opcional de amostra"
+      },
+      {
+        "label": "Controle de vícios",
+        "os": "Nenhum — transcreve os hábitos falados tal qual",
+        "generic": "Costuma remover toda palavra conversacional sem critério",
+        "meerkatta": "Listas separadas **Words to Keep** e **Phrases to Usually Remove**"
+      },
+      {
+        "label": "Limite honesto",
+        "os": "Zero configuração ou custo extra; já vem no macOS e iOS",
+        "generic": "Bom para reescritas pesadas pontuais em uma janela de chat",
+        "meerkatta": "Sempre revise nomes e números críticos antes de enviar; o resultado varia conforme modelo e áudio"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Dúvidas sobre vocabulário personalizado e voz.",
+    "items": [
+      {
+        "question": "Quantas palavras personalizadas posso adicionar no MeerKatta?",
+        "answer": "Você pode guardar até **200 Special Words** nos ajustes de **Voice** — incluindo nomes de produtos, pessoas, siglas e termos de projeto — além de pistas fonéticas e regras opcionais de frase próxima."
+      },
+      {
+        "question": "O MeerKatta salva meu trecho de escrita ao analisar meu estilo?",
+        "answer": "Não. Quando você cola uma amostra curta para analisar seu estilo, o MeerKatta guarda apenas o resumo conciso exibido no seu Perfil de Voz — nunca o texto original. A análise de amostra requer **IA gerenciada** ou um provedor de IA na nuvem/local compatível (rotas CLI não analisam amostras)."
+      },
+      {
+        "question": "Posso manter certas palavras coloquiais em vez de remover todas?",
+        "answer": "Sim. Adicione palavras que você usa de propósito em **Words to Keep** para evitar que sejam cortadas mesmo na revisão **Intensa**. Coloque hábitos recorrentes em **Phrases to Usually Remove** para remover quando sobrarem e manter quando forem necessários ao sentido."
+      },
+      {
+        "question": "Qual é a diferença entre revisão Leve, Equilibrada e Intensa?",
+        "answer": "**Leve** corrige erros claros, gramática, pontuação e tropeços evidentes sem reformular salvo quando necessário. **Equilibrada** (padrão) limpa e melhora preservando seu jeito natural. **Intensa** reescreve com mais liberdade para frases completas e estrutura mais clara."
+      },
+      {
+        "question": "O vocabulário personalizado garante 100% de acerto ortográfico em todo provedor?",
+        "answer": "Nenhuma ferramenta de ditado pode prometer 100% em todo microfone, sotaque e modelo de IA. Adicionar nomes recorrentes, pistas fonéticas e correções aprendidas reduz muito os ajustes repetidos, mantendo você no controle com uma rápida conferência final."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Depois do primeiro dia",
+    "title": "Ensine as palavras que você nunca mais quer corrigir duas vezes.",
+    "lead": "Comece com uma captura real primeiro — depois abra **Voice** no MeerKatta para adicionar seus cinco primeiros nomes de produto ou equipe e escolher seu nível de revisão.",
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Ver ajustes de Voice em Primeiros passos",
+    "relatedLabel": "Guias relacionados:",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Ditado com IA para Mac"},
+      {"href": "/use-cases/voice-typing-iphone-ipad/", "label": "Digitação por voz no iPhone e iPad"},
+      {"href": "/use-cases/ai-workflows/", "label": "Prompts por voz para fluxos de IA"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "Guia de chave API própria (BYOK)"}
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "Sprachnotizen & Gedanken festhalten für Apple — MeerKatta",
+    "description": "Halte flüchtige Ideen über iPhone-Sperrbildschirm, Apple Watch, iPad oder Mac fest, bevor sie verfliegen. Aus freiem Sprechen werden lesbare Notizen zum Weiterführen.",
+    "ogImageAlt": "MeerKatta Live-Aktivität auf dem iPhone-Sperrbildschirm und in der Dynamic Island mit Buttons zum Fortsetzen und für neue Gedanken.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "Gedanken festhalten"
+  },
+  "schema": {
+    "featureList": [
+      "Mit einem Tipp starten: iPhone-Sperrbildschirm-Schnellaufnahme-Widget, Live-Aktivität, Apple Watch-Komplikation, iPad oder Mac-Aufnahmemodus",
+      "Macht aus freien Sprachnotizen und Korrekturen mitten im Satz klare, durchsuchbare Texte in deiner Bibliothek",
+      "Jede gespeicherte Notiz später per Weiterdiktieren ergänzen – oder direkt aus der Sperrbildschirm-Live-Aktivität fortsetzen",
+      "Optionale Labels (Aufgabe, Tagebuch, Traum, Idee) ganz ohne Ordnerpflege",
+      "Bis zu 7 Tage lokales Sicherungs-Audio auf dem iPhone plus optionale iCloud-Synchronisierung zwischen iPhone, iPad und Mac"
+    ],
+    "offerDescription": "MeerKatta + Deine KI als Einmalkauf (33 US$ Einführungspreis) oder Verwaltete KI (9,99 US$/Monat bzw. 99,99 US$/Jahr). Auf dem Mac 7 Tage kostenlos ohne Kreditkarte testen."
+  },
+  "hero": {
+    "eyebrow": "Gedanken festhalten & Sprachnotizen",
+    "title": "Fang den Gedanken ein, bevor das Formulieren ihn zerreißt.",
+    "lead": "Die besten Einfälle kommen beim Gehen, Kochen oder abseits des Bildschirms – lange bevor sie Ordner, Titel oder Ziel haben. Sprich zuerst auf iPhone, Apple Watch, iPad oder Mac, und MeerKatta macht aus unfertigem Gerede eine saubere Notiz in deiner Bibliothek, die du überfliegst statt Audio abzuhören.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Für iPhone, iPad & Watch laden",
+    "trialNote": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte. iPhone, iPad und Apple Watch über den [App Store](appStore).",
+    "summaryAria": "Wichtigste Funktionen zum Festhalten von Gedanken",
+    "summaryLabel": "Erst festhalten, später entscheiden, wohin es gehört",
+    "summaryItems": [
+      "**Ein Tipp oder eine Taste auf allen Apple-Geräten:** Starte vom iPhone-Sperrbildschirm-Widget oder der Live-Aktivität, deiner Apple Watch-Komplikation, dem iPad oder über Mac-App und Menüleiste – niemals dauerhaft mithörend.",
+      "**Sprachnotizen zum Überfliegen statt Abhören:** Pausen, Abstecher und spontane Kurswechsel werden zu lesbarem, durchsuchbarem Text in deiner **Bibliothek** mit optionalen Labels (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*).",
+      "**Unfertige Gedanken später weiterführen:** Öffne jede gespeicherte Aufnahme und tippe auf **Weiterdiktieren** (oder mach direkt über die Live-Aktivität am Sperrbildschirm weiter), statt lose Sprachclips zu verstreuen."
+    ],
+    "visual": {
+      "stageAria": "Interaktive Vorschau für Ein-Tipp- und Ein-Tasten-Aufnahme auf iPhone, iPad, Apple Watch und Mac",
+      "kicker": "Ein Tipp oder eine Taste",
+      "hint": "Gerät antippen",
+      "groupAria": "Apple-Gerät zum Ausprobieren wählen",
+      "savedPill": "In Bibliothek gespeichert",
+      "caption": "Startet nur bei Tipp oder Tastendruck – niemals dauerhaft mithörend.",
+      "devices": {
+        "iphone": {
+          "name": "iPhone · iPad",
+          "gesture": "1 Tipp",
+          "action": "Sperrbildschirm-Widget → sprechen",
+          "noteTitle": "Optionales sanftes Einblenden für [Ohlalarm](ohlalarm)",
+          "noteLabel": "Idee",
+          "noteBody": "10 Sekunden sanftes Einblenden vor dem Weckton testen und in den Einstellungen umschaltbar halten."
+        },
+        "watch": {
+          "name": "Apple Watch",
+          "gesture": "1 Tipp",
+          "action": "Watch-Komplikation → sprechen",
+          "noteTitle": "Einkauf vor dem Abendessen",
+          "noteLabel": "Aufgabe",
+          "noteBody": "Auf dem Heimweg Hafermilch, Zitronen und Sauerteigbrot mitnehmen – synchronisiert, sobald das iPhone nah ist."
+        },
+        "mac": {
+          "name": "Mac",
+          "gesture": "fn-Taste",
+          "action": "fn-Taste halten → Aufnahmemodus",
+          "noteTitle": "Inline-Checkliste beim ersten Start",
+          "noteLabel": "Idee",
+          "noteBody": "Onboarding in drei kurzen Inline-Schritten statt als Modal zeigen – ohne Fensterwechsel in der Bibliothek geparkt."
+        }
+      }
+    }
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "examples", "label": "Beispiele"},
+      {"id": "moments", "label": "Vier Einstiege"},
+      {"id": "library", "label": "Weiterführen & finden"},
+      {"id": "compare", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "Vom flüchtigen Funken zur lesbaren Notiz",
+    "title": "Mach aus losem Sprechen eine Notiz, die du in zwei Sekunden erfasst.",
+    "lead": "Wähle unten einen Alltagsmoment und sieh, wie rohes Sprechen – halbe Ideen, Einschränkungen unterwegs und spätere Nachträge – zu einer sauberen Notiz in deiner Bibliothek wird.",
+    "momentGroupAria": "Aufnahmemoment",
+    "momentGroupLabel": "Moment",
+    "scenarios": {
+      "walking": {
+        "button": "Beim Gehen (Watch / iPhone)",
+        "rawLabel": "Unterwegs eingesprochen",
+        "rawMeta": "Apple Watch oder iPhone-Sperrbildschirm",
+        "rawQuote": "„Moment, bevor ich’s vergesse – beim [Ohlalarm](ohlalarm)-Weckton, statt punkt sieben sofort laut loszulegen, was wäre mit zehn Sekunden sanftem Einblenden? {{pivot:Ach nein, lieber optional in den Einstellungen}}, manche wollen sofort wach sein. {{keep:Notiz: an einem ruhigen Morgen ausprobieren, wie sich das anfühlt}}.“",
+        "whyNote": "**Warum es ohne Stimme verloren geht:** Mitten im Gehen anhalten, iPhone entsperren, Ordner wählen und drei Sätze tippen endet fast immer mit „Merk ich mir“ – und die Nuance ist weg.",
+        "outLabel": "In deiner Bibliothek gespeichert",
+        "outMeta": "Sofort lesbar, ohne Audio abzuspielen",
+        "noteTitle": "Optionales sanftes Einblenden für [Ohlalarm](ohlalarm)",
+        "noteLabel": "Idee",
+        "noteBody": "Ein optionales 10-sekündiges sanftes Einblenden vor dem eigentlichen [Ohlalarm](ohlalarm)-Weckton testen statt direkt mit voller Lautstärke zu starten. In den Einstellungen umschaltbar halten für alle, die sofort geweckt werden möchten, und an einem ruhigen Morgen prüfen, wie es wirkt.",
+        "changedNote": "**Was passiert ist:** Kernidee, den Einschub mitten im Satz (optional machen) und deinen Prüfpunkt in zwei klare Sätze gebracht – sofort bereit zum Kopieren oder Teilen."
+      },
+      "continue": {
+        "button": "Idee weiterführen (Live-Aktivität)",
+        "rawLabel": "Zwei Einfälle im Abstand von 13 Minuten",
+        "rawMeta": "Erste Aufnahme + Gedanken fortsetzen",
+        "turns": [
+          {
+            "stamp": "10:15 · Erste Aufnahme",
+            "quote": "„Ich hab heute überall auf X und Reddit KI-Agenten gesehen und will am Rechner tiefer einsteigen – schauen, wofür Leute sie wirklich im Alltag nutzen, nicht nur die Demos.“"
+          },
+          {
+            "stamp": "10:28 · „Gedanken fortsetzen“ getippt",
+            "quote": "„Ach, und gezielt notieren, wo gesprochenes Erklären schneller ist als Tippen und wo Leute doch wieder zu Tastaturbefehlen greifen.“"
+          }
+        ],
+        "whyNote": "**Warum das hilft:** Die zweite Hälfte einer Idee kommt fast immer zehn Minuten später. Beides in einer Notiz zu halten verhindert verstreute Clips.",
+        "outLabel": "Eine gemeinsame Notiz in der Bibliothek",
+        "outMeta": "Fortgesetzt statt neu angefangen",
+        "noteTitle": "KI-Agenten im echten Arbeitsalltag",
+        "noteLabel": "Idee",
+        "noteBody": "Recherchieren, wie Menschen KI-Agenten abseits von Demovideos tatsächlich in der täglichen Arbeit einsetzen. Besonders darauf achten, wo das Aussprechen von Absichten Tippen schlägt – und wo Tastaturbefehle überlegen bleiben.",
+        "changedNote": "**Was passiert ist:** Dein Nachtrag wurde per **Weiterdiktieren** direkt an die ursprüngliche Notiz gehängt, statt zwei Memos von Hand zusammenzuführen."
+      },
+      "reading": {
+        "button": "Lesen abseits vom Schreibtisch (iPad / Mac)",
+        "rawLabel": "Zwischen zwei Kapiteln gesprochen",
+        "rawMeta": "iPad oder Mac-Aufnahmemodus",
+        "rawQuote": "„Hab gerade das Kapitel über reibungslose Gewohnheiten beendet – boah, der Satz über {{keep:den ersten Schritt kleiner machen als die Ausrede}} trifft es so genau. Vielleicht ein kurzer Beitrag für den Freitags-Newsletter, oder zumindest erst mal zwei konkrete Beispiele aus unserem eigenen Setup sammeln.“",
+        "whyNote": "**Noch kein Ziel nötig:** Du musst mitten beim Lesen weder den Newsletter-Editor öffnen noch Titel oder Ordner erfinden.",
+        "outLabel": "In deiner Bibliothek gespeichert",
+        "outMeta": "Bereit, sobald du zum Schreiben kommst",
+        "noteTitle": "Den ersten Schritt kleiner machen als die Ausrede",
+        "noteLabel": "Tagebuch",
+        "noteBody": "Aus der heutigen Lektüre über Gewohnheiten: Den ersten Schritt kleiner machen als die Ausrede. Möglicher Aufhänger für den Freitags-Newsletter – zunächst zwei konkrete Beispiele aus unserem eigenen Ablauf zusammentragen.",
+        "changedNote": "**Was passiert ist:** Aus einer kurzen Lesereaktion wurde ein klarer Keim für spätere Entwürfe, ohne deine Lesezeit zu unterbrechen."
+      }
+    },
+    "disclosure": "Anschauliche Beispiele dafür, wie MeerKatta gesprochene Fragmente in lesbare Bibliotheks-Notizen verwandelt – keine automatische Aufgabenextraktion und keine gemessenen Benchmarks. Das Ergebnis hängt von Überarbeitungsstil, Stimmprofil und gewähltem Anbieter ab."
+  },
+  "moments": {
+    "eyebrow": "Vier ruhige Einstiege",
+    "title": "Wähle die Geste, die zu deinem Moment passt.",
+    "lead": "Eine Notizgewohnheit bleibt nur dann bestehen, wenn Anfangen leichter ist als Loslassen. Starte auf dem Apple-Gerät, das ohnehin griffbereit ist.",
+    "bannerAlt": "Illustration der MeerKatta Live-Aktivität auf dem iPhone-Sperrbildschirm und in der Dynamic Island mit den Aktionen Gedanken fortsetzen und Neuer Gedanke.",
+    "bannerCaption": "**Im Fluss bleiben auf dem iPhone:** Tippe auf das Schnellaufnahme-Widget am Sperrbildschirm, um einen Funken zu sichern, und nutze bei Nachzüglern **Gedanken fortsetzen** oder **+ Neuer Gedanke** in der Live-Aktivität.",
+    "cards": [
+      {
+        "tag": "Abseits vom Schreibtisch",
+        "title": "iPhone-Sperrbildschirm & Live-Aktivität",
+        "body": "Lege das **Schnellaufnahme**-Widget auf deinen Sperr- oder Home-Bildschirm, sodass ein Einfall nur einen Tipp entfernt ist. Danach bleibt die Live-Aktivität still bereit, falls zehn Minuten später ein zweiter Gedanke folgt.",
+        "linkText": "iPhone-Sperrbildschirm-Aufnahme einrichten",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen"
+      },
+      {
+        "tag": "Ein freier Finger genügt",
+        "title": "Apple Watch, wenn das iPhone außer Reichweite ist",
+        "body": "Mit einem Traum aufgewacht, die Hände beim Kochen voll oder das iPhone bei Erledigungen tief in der Tasche? Tippe einmal auf deine Watch-Komplikation und sprich – ist das iPhone in der Nähe, kommt die saubere Notiz direkt zurück; sonst bleibt sie sicher auf dem Handgelenk.",
+        "linkText": "Apple Watch-Sprachnotizen entdecken",
+        "linkHref": "/use-cases/voice-notes-apple-watch/"
+      },
+      {
+        "tag": "Am Mac, noch ohne Zielort",
+        "title": "Mac-Aufnahmemodus",
+        "body": "Nicht jeder Gedanke gehört in den gerade offenen Slack-Thread oder Code-Editor. Nutze den Aufnahmemodus über Mac-App oder Menüleiste, um einen Abstecher sauber in der Bibliothek zu parken, ohne Fenster zu wechseln.",
+        "linkText": "Mac-Kurzbefehle & Aufnahmemodi ansehen",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "Lesen & Planen",
+        "title": "iPad neben Büchern & Dokumenten",
+        "body": "Fang Eindrücke beim Lesen oder Planen auf dem iPad ein und durchstöbere später auf dem größeren Bildschirm deine durchsuchbare Bibliothek, wenn aus Funken Gliederungen, E-Mails oder echte Texte werden.",
+        "linkText": "iPhone- & iPad-Guide lesen",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ]
+  },
+  "library": {
+    "eyebrow": "In deiner Bibliothek",
+    "title": "Gemacht zum Wiederfinden, Weiterführen und Weiterziehen – nicht zum Audio-Horten.",
+    "lead": "Gewöhnliche Sprachmemo-Ordner laufen über, weil niemand zwölf unbenannte Aufnahmen durchspulen will. MeerKatta hält Notizen leicht, schnell erfassbar und einen Tipp entfernt von der App, in die sie gehören.",
+    "stageAria": "Echte Screenshots der iPhone-Aufnahme und der iPad-Bibliothek",
+    "iphoneLinkAria": "iPhone-Aufnahmebildschirm in voller Größe anzeigen",
+    "iphoneAlt": "MeerKatta iPhone-Aufnahmebildschirm mit bereinigter Notiz, Label Idee sowie Aktionen Weiterdiktieren, Kopieren, Teilen und Verwerfen.",
+    "iphoneCaption": "**iPhone-Aufnahme:** Direkt nach dem Speichern *Weiterdiktieren*, *Kopieren* oder *Teilen* antippen.",
+    "ipadLinkAria": "iPad-Bibliothek in voller Größe anzeigen",
+    "ipadAlt": "MeerKatta iPad-Bibliothek mit durchsuchbaren Notizen, Filtern für Alle, Aufnahme und Schnelleingabe sowie optionalen Labels Aufgabe, Tagebuch, Traum und Idee.",
+    "ipadCaption": "**Durchsuchbare Bibliothek:** Titel, Wortzahl und optionale Labels (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*) auf einen Blick.",
+    "points": [
+      {
+        "tag": "Ideen weiterwachsen lassen",
+        "title": "In derselben Notiz weiterdiktieren",
+        "body": "Öffne jede Aufnahme in der Bibliothek wieder und tippe auf **Weiterdiktieren**, sobald das nächste Puzzleteil auftaucht – ob fünf Minuten oder zwei Tage später.",
+        "linkText": "Lesen: Hinterlass dir selbst eine Frage für später",
+        "linkHref": "/journal/leave-yourself-a-question/"
+      },
+      {
+        "tag": "Leichte Ordnung, null Pflege",
+        "title": "Überfliegen, suchen und optional kennzeichnen",
+        "body": "Jede gespeicherte Aufnahme landet als sofort durchsuchbarer, gut lesbarer Text – mit optionalen Labels (*Aufgabe*, *Tagebuch*, *Traum*, *Idee*) für sanfte Ordnung ohne Ordner-System.",
+        "linkText": "Lesen: Sprachnotizen in 5 Minuten durchsehen",
+        "linkHref": "/journal/return-to-what-you-capture/"
+      },
+      {
+        "tag": "Ab in die echte Arbeit",
+        "title": "Kopieren, teilen oder geräteübergreifend synchronisieren",
+        "body": "Übergib eine saubere Notiz per **Kopieren** oder **Teilen** an Apple Notizen, Slack, Mail oder einen KI-Prompt. Mit optionaler **iCloud-Synchronisierung** bleibt deine Bibliothek auf iPhone, iPad und Mac aktuell.",
+        "linkText": "",
+        "linkHref": ""
+      }
+    ],
+    "callout": "**Klare Grenzen – textorientiertes Festhalten, kein automatischer Aufgabenmanager und kein dauerhaftes Audio-Archiv:** MeerKatta legt keine Erinnerungen von selbst an und pflegt keine komplexe Second-Brain-Datenbank. Auf dem iPhone bleibt lokales Sicherungs-Audio bis zu 7 Tage zum Abhören oder Neuverarbeiten erhalten, während dein sauberer Text dauerhaft in der Bibliothek durchsuchbar bleibt."
+  },
+  "compare": {
+    "eyebrow": "Im Vergleich",
+    "title": "Sprachmemos vs. Notizen-App vs. MeerKatta Gedanken festhalten.",
+    "lead": "Apples eigene Apps sind stark bei langen Rohaufnahmen und dauerhaften getippten Dokumenten. MeerKatta füllt den kurzen, flüchtigen Moment direkt davor.",
+    "colMoment": "Moment",
+    "colVoiceMemos": "Apple Sprachmemos",
+    "colAppleNotes": "Apple Notizen",
+    "colMeerkatta": "MeerKatta Gedanken festhalten",
+    "rows": [
+      {
+        "label": "Flüchtigen Funken auffangen",
+        "voiceMemos": "Schneller Aufnahmeknopf, hinterlässt aber eine Audiodatei zum späteren Abhören",
+        "appleNotes": "App öffnen, Notiz anlegen und tippen (oder wörtliches System-Diktat nutzen)",
+        "meerkatta": "**Ein Tipp auf Sperrbildschirm oder Watch-Komplikation, oder eine Mac-Taste** – direkt zu klarem Text"
+      },
+      {
+        "label": "Später schnell durchsehen",
+        "voiceMemos": "Audio-zentriert; verfügbare Transkripte bleiben roh mit Stockern und Fehlstarts",
+        "appleNotes": "Nur so aufgeräumt, wie du sie im Moment selbst getippt und redigiert hast",
+        "meerkatta": "**Bereinigter, schnell lesbarer Text in durchsuchbarer Bibliothek** mit optionalen Labels (*Aufgabe / Tagebuch / Traum / Idee*)"
+      },
+      {
+        "label": "Unfertige Idee ergänzen",
+        "voiceMemos": "Erzeugt jedes Mal eine separate neue Audiodatei",
+        "appleNotes": "Notiz suchen, öffnen und von Hand weitertippen oder anhängen",
+        "meerkatta": "**Weiterdiktieren** in der Bibliothek oder **Gedanken fortsetzen** in der Sperrbildschirm-Live-Aktivität"
+      },
+      {
+        "label": "Wofür es am besten passt (ehrliche Grenze)",
+        "voiceMemos": "Ideal für lange Meetings, Interviews, Musikideen und dauerhafte Roh-Audioarchive",
+        "appleNotes": "Ideal für Ordner, Checklisten, Scans und langfristige Referenzdokumente",
+        "meerkatta": "**Ideal für vergängliche Ideen, die schnell sauberer Text werden sollen** – zum Kopieren, Teilen oder Weiterführen"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen zu Sprachnotizen & Gedanken festhalten.",
+    "items": [
+      {
+        "question": "Was ist ein vergänglicher Gedanke – und warum per Stimme festhalten?",
+        "answer": "Ein vergänglicher Gedanke ist eine Idee, Beobachtung, Formulierung oder grobe Skizze, die verfliegt, sobald Entsperren, Ordnerwahl und Tippen deinen Schwung unterbrechen. Sprechen dauert Sekunden und lässt dich den Gedanken zu Ende bringen, bevor das Redigieren dazwischenfunkt."
+      },
+      {
+        "question": "Kann ich Gedanken auch fern vom Mac festhalten, inklusive Apple Watch?",
+        "answer": "Ja. Lade MeerKatta für iPhone, iPad und Apple Watch im [App Store](appStore). Nutze das Sperrbildschirm-Widget auf dem iPhone oder sprich direkt auf deiner Apple Watch – selbst ohne iPhone in der Nähe: Das Audio wird lokal auf der Watch gesichert und zur Textverarbeitung an dein gekoppeltes iPhone übertragen."
+      },
+      {
+        "question": "Wie führe ich einen unfertigen Gedanken später weiter?",
+        "answer": "Öffne eine gespeicherte Aufnahme in deiner Bibliothek und tippe auf **Weiterdiktieren**, oder tippe direkt in der Live-Aktivität am iPhone-Sperrbildschirm auf **Gedanken fortsetzen**, solange deine aktuelle Aufnahme aktiv ist. MeerKatta hängt den Nachtrag an dieselbe Notiz an."
+      },
+      {
+        "question": "Behält MeerKatta meine Original-Audioaufnahmen für immer?",
+        "answer": "Nein – MeerKatta ist textorientiert statt ein dauerhaftes Audioarchiv. Auf dem iPhone wird lokales Sicherungs-Audio bis zu 7 Tage aufgehoben, falls du eine Aufnahme erneut abspielen oder verarbeiten möchtest; die Apple Watch behält jüngste Aufnahmen lokal zum Anhören am Handgelenk. Dein bereinigter Text bleibt dauerhaft durchsuchbar in der Bibliothek."
+      },
+      {
+        "question": "Kann ich meine festgehaltenen Gedanken auf iPhone, iPad und Mac aufrufen?",
+        "answer": "Ja. Sobald die optionale **iCloud-Synchronisierung** auf Geräten mit verknüpftem Kauf oder Abo aktiv ist, steht deine Bibliothek auf iPhone, iPad und Mac bereit – unterwegs aufnehmen, am Schreibtisch ausarbeiten."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Gewohnheit aufbauen",
+    "title": "Fang den nächsten Gedanken auf, der dir sonst entwischt wäre.",
+    "lead": "Teste MeerKatta 7 Tage kostenlos auf dem Mac (ohne Kreditkarte) oder hol dir die App für iPhone, iPad und Apple Watch im [App Store](appStore).",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Für iPhone, iPad & Watch laden",
+    "relatedLabel": "Weitere Guides:",
+    "relatedLinks": [
+      {"label": "Spracheingabe auf iPhone & iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Apple Watch-Sprachnotizen", "href": "/use-cases/voice-notes-apple-watch/"},
+      {"label": "Eigener Wortschatz & Stimme", "href": "/use-cases/custom-vocabulary/"},
+      {"label": "Einen unfertigen Gedanken auffangen", "href": "/journal/catch-an-unfinished-thought/"},
+      {"label": "Sprachnotizen in 5 Minuten durchsehen", "href": "/journal/return-to-what-you-capture/"}
+    ]
+  }
+}

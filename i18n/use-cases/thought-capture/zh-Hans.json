@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "Apple 全设备语音笔记与随手记录想法 — MeerKatta",
+    "description": "在 iPhone 锁屏、Apple Watch、iPad 或 Mac 上抢先留住稍纵即逝的想法，把零散口语整理润色为一眼可读、随时可续写的笔记。",
+    "ogImageAlt": "MeerKatta 锁屏实时活动与灵动岛界面，展示继续刚才的想法与新想法入口。",
+    "breadcrumbHome": "首页",
+    "breadcrumbUseCases": "使用场景",
+    "breadcrumbCurrent": "随手记录想法"
+  },
+  "schema": {
+    "featureList": [
+      "通过 iPhone 锁屏快速记录小组件、实时活动、Apple Watch 复杂功能、iPad 或 Mac 记录模式一键开记",
+      "将散乱的语音想法与中途改口整理润色为可全文检索的清晰文字，存入记录列表",
+      "随时打开旧笔记继续口述，或在 iPhone 锁屏实时活动上直接接续思路",
+      "支持任务、日记、梦境、想法等可选标签，免去维护文件夹的负担",
+      "iPhone 本地保留最多 7 天恢复音频，并支持可选 iCloud 同步跨设备回看"
+    ],
+    "offerDescription": "MeerKatta + Your AI 一次买断（首发价 US$33），或托管 AI 订阅（US$9.99/月 或 US$99.99/年）。Mac 版提供 7 天免费试用，无需绑卡。"
+  },
+  "hero": {
+    "eyebrow": "随手记录想法与语音笔记",
+    "title": "在推敲打断前，先留住想法。",
+    "lead": "许多好点子都冒在散步、做饭或刚离开屏幕的那一刻——那时它还没有归属的文件夹、标题或去处。先在 iPhone、Apple Watch、iPad 或 Mac 上直接说出来，MeerKatta 会把杂乱的口语整理润色成清晰笔记存进你的记录里，回头一眼扫清，不用重听录音。",
+    "primaryCta": "下载 Mac 版",
+    "secondaryCta": "获取 iPhone、iPad 与 Watch 版",
+    "trialNote": "Mac 免费试用 7 天，无需绑卡。iPhone、iPad 与 Apple Watch 请在 [App Store](appStore) 下载。",
+    "summaryAria": "随手记录核心能力",
+    "summaryLabel": "先说出来留住，稍后再决定放去哪儿",
+    "summaryItems": [
+      "**全 Apple 设备一按或一键开记：** 从 iPhone 锁屏小组件或实时活动、Apple Watch 表盘复杂功能、iPad 或 Mac 应用与菜单栏即刻开始——绝不后台常驻监听。",
+      "**一眼扫清，不必回放录音：** 停顿、跑题和说到一半的转折都会在**记录**里变成条理清晰的文字，支持全文搜索与可选*任务*、*日记*、*梦境*、*想法*标签。",
+      "**未说完的念头稍后接着聊：** 重新打开任意一条记录轻点**继续口述**（或直接从锁屏实时活动接续），把灵感收在同一条笔记里，不再散成一堆零碎音频。"
+    ],
+    "visual": {
+      "stageAria": "跨 Apple 设备轻点一下或按住一秒按键即可开始记录的交互预览",
+      "kicker": "轻点一下，或按住一个键",
+      "hint": "点选任意设备体验",
+      "groupAria": "选择一台 Apple 设备查看触发方式",
+      "savedPill": "已存入记录",
+      "caption": "只有你主动轻点或按键时才开始收音，绝不后台常驻监听。",
+      "devices": {
+        "iphone": {
+          "name": "iPhone · iPad",
+          "gesture": "轻点 1 下",
+          "action": "锁屏小组件 → 直接开口",
+          "noteTitle": "[Ohlalarm](ohlalarm) 可选轻柔渐入起床音",
+          "noteLabel": "想法",
+          "noteBody": "在主起床音前测试 10 秒轻柔渐入，并在设置里保留开关方便切换。"
+        },
+        "watch": {
+          "name": "Apple Watch",
+          "gesture": "一指轻点",
+          "action": "一指轻点表盘 → 直接说",
+          "noteTitle": "晚饭前顺路买菜",
+          "noteLabel": "任务",
+          "noteBody": "回家顺路买燕麦奶、柠檬和酸面包——靠近 iPhone 自动整理并同步。"
+        },
+        "mac": {
+          "name": "Mac",
+          "gesture": "按住 fn 键",
+          "action": "按住 fn 键 → 记录模式",
+          "noteTitle": "内嵌式首次使用清单",
+          "noteLabel": "想法",
+          "noteBody": "引导改为三步内嵌清单而非弹窗——不切窗口，直接存进记录备用。"
+        }
+      }
+    }
+  },
+  "pageNav": {
+    "ariaLabel": "本页导航",
+    "label": "本页目录",
+    "items": [
+      {"id": "examples", "label": "记录示例"},
+      {"id": "moments", "label": "四个入口"},
+      {"id": "library", "label": "续写与回看"},
+      {"id": "compare", "label": "方案对比"},
+      {"id": "faq", "label": "常见问题"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "从转瞬即逝的灵感到可读笔记",
+    "title": "把零散口述变成两秒扫完的清晰笔记。",
+    "lead": "切换下面三个日常瞬间，看看零碎的口语——半成型的念头、走路时的补充条件与稍后的追记——如何变成安静等在记录里的整洁文字。",
+    "momentGroupAria": "记录瞬间",
+    "momentGroupLabel": "场景",
+    "scenarios": {
+      "walking": {
+        "button": "散步途中（Watch / iPhone）",
+        "rawLabel": "散步时随口说出",
+        "rawMeta": "Apple Watch 或 iPhone 锁屏",
+        "rawQuote": "“等等，趁我还没忘——[Ohlalarm](ohlalarm) 的起床提示音，别一到七点就响得很大声，要是前十秒先轻柔渐入呢？{{pivot:算了，还是放到设置里做个开关吧}}，有些人更喜欢一响就醒。{{keep:回头找个安静的早晨亲自试听下感觉}}。”",
+        "whyNote": "**为什么不用语音就容易溜走：** 走路中途停下来解锁手机、选文件夹再敲三句话，十有八九会变成“待会儿再记”，最后连细节一起忘掉。",
+        "outLabel": "已存入你的记录",
+        "outMeta": "无需回放录音，一眼可读",
+        "noteTitle": "[Ohlalarm](ohlalarm) 可选轻柔渐入起床音",
+        "noteLabel": "想法",
+        "noteBody": "测试在 [Ohlalarm](ohlalarm) 主起床提示音前加入可选的 10 秒轻柔渐入，而非一开始直接满音量响起。在设置中保留开关以照顾偏好即刻唤醒的用户，并在安静的早晨实际体验听感。",
+        "changedNote": "**变化说明：** 保留了核心点子、说到一半的补充条件（做成可选项）以及验证提醒，整理润色成两句清晰的文字，随时可复制或分享。"
+      },
+      "continue": {
+        "button": "接续同一想法（实时活动）",
+        "rawLabel": "相隔 13 分钟的两段灵感",
+        "rawMeta": "首次记录 + 继续刚才的想法",
+        "turns": [
+          {
+            "stamp": "10:15 · 首次记录",
+            "quote": "“今天在 X 和 Reddit 上刷到好多 AI Agent 的讨论，回到电脑前想好好研究一下——看看大家平时到底拿它干什么，不只是看演示视频。”"
+          },
+          {
+            "stamp": "10:28 · 轻点“继续刚才的想法”",
+            "quote": "“对了，重点记一下哪些时候直接说清意图比打字快，哪些时候大家还是会切回键盘敲命令。”"
+          }
+        ],
+        "whyNote": "**为什么好用：** 想法的后半段往往在十分钟后才冒出来。接在同一条笔记里，就不用翻找拼凑两条录音。",
+        "outLabel": "记录中的同一条完整笔记",
+        "outMeta": "无缝续写，不必重头说起",
+        "noteTitle": "AI Agent 的真实日常用法",
+        "noteLabel": "想法",
+        "noteBody": "调研人们在真实日常工作里如何使用 AI Agent，而非只停留在演示视频。重点观察哪些场景下口述意图明显胜过打字，以及哪些环节大家依然依赖键盘命令。",
+        "changedNote": "**变化说明：** 通过**继续口述**把后续补充直接并入原笔记，省去手动合并两条语音备忘录的麻烦。"
+      },
+      "reading": {
+        "button": "离桌阅读时（iPad / Mac）",
+        "rawLabel": "章节间隙随口记下",
+        "rawMeta": "iPad 或 Mac 记录模式",
+        "rawQuote": "“刚看完那章讲无摩擦习惯的——天哪，那句{{keep:让起手动作比借口更小}}说得太准了。也许可以写成周五 newsletter 的短文，或者至少先从我们自己的日常流程里挑两个具体例子。”",
+        "whyNote": "**此刻无需决定去处：** 读到一半时，不必切去打开 newsletter 编辑器、绞尽脑汁想标题或挑文件夹。",
+        "outLabel": "已存入你的记录",
+        "outMeta": "坐下动笔时随时取用",
+        "noteTitle": "让起手动作比借口更小",
+        "noteLabel": "日记",
+        "noteBody": "今日习惯阅读摘感：让起手动作比借口更小。可作为周五 newsletter 的切入角度——先从我们自己的日常流程中梳理两个具体案例。",
+        "changedNote": "**变化说明：** 把一段随口读后感变成条理清晰的素材种子，既不打断阅读节奏，坐下写作时也能直接调出来用。"
+      }
+    },
+    "disclosure": "以上为示意示例，用于展示 MeerKatta 如何把口述片段整理润色为可读的记录笔记，并非自动任务提取或实测跑分。实际效果取决于润色风格、声音与表达设置及所选服务商。"
+  },
+  "moments": {
+    "eyebrow": "四个安静的入口",
+    "title": "当下手里有什么设备，就用最顺手的方式起手。",
+    "lead": "随手记的习惯只有在“开始记”比“任它溜走”更省力时才坚持得住。直接从手边最近的 Apple 设备开始。",
+    "bannerAlt": "MeerKatta iPhone 锁屏实时活动与灵动岛示意图，显示保持心流、继续刚才的想法与新想法按钮。",
+    "bannerCaption": "**在 iPhone 上保持思路不断：** 轻点锁屏快速记录小组件留住火花，稍后再有补充时，直接点实时活动上的**继续刚才的想法**或 **+ 新想法**。",
+    "cards": [
+      {
+        "tag": "离开工位时",
+        "title": "iPhone 锁屏与实时活动",
+        "body": "把**快速记录**小组件放到锁屏或主屏幕，留住灵感只需轻点一下。存好之后，实时活动会安静待命，十分钟后冒出第二段想法也能直接接着说。",
+        "linkText": "配置 iPhone 锁屏快速记录",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen"
+      },
+      {
+        "tag": "只要腾出一根手指",
+        "title": "手机不在手边？一指轻点 Apple Watch",
+        "body": "刚醒还记得梦境、做饭腾不开双手，或出门办事时手机塞在包底？抬手轻点手表表盘复杂功能直接开口——iPhone 在身旁时整理润色好的笔记会自动回到腕间；手机不在身边也能稳妥先存在手表本地。",
+        "linkText": "了解 Apple Watch 语音笔记",
+        "linkHref": "/use-cases/voice-notes-apple-watch/"
+      },
+      {
+        "tag": "在 Mac 前，还没想好放哪儿",
+        "title": "Mac 记录模式",
+        "body": "不是每个念头都该塞进眼前正开着的 Slack 窗口或代码编辑器。从 Mac 应用或菜单栏切到记录模式，把跑出来的支线想法安静存进记录，既不切窗口也不打断手头工作。",
+        "linkText": "查看 Mac 快捷键与记录模式",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "阅读与构思",
+        "title": "iPad 陪读与梳理计划",
+        "body": "在 iPad 读书或勾勒方案时随口捕捉感悟；等到真要动笔时，在更大屏幕上浏览可全文检索的记录列表，把零散火花串成大纲、邮件或正式文档。",
+        "linkText": "阅读 iPhone 与 iPad 指南",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ]
+  },
+  "library": {
+    "eyebrow": "走进你的记录",
+    "title": "为回看、续写与落地而生——而不是囤积一堆录音。",
+    "lead": "普通语音备忘录文件夹之所以越积越满，是因为没人愿意挨个拖动十二条没标题的录音。MeerKatta 让每一条记录轻量、易扫读，轻点一下就能送往真正要用它的应用。",
+    "stageAria": "iPhone 记录与 iPad 记录列表实拍截图",
+    "iphoneLinkAria": "查看大图：iPhone 记录界面",
+    "iphoneAlt": "MeerKatta iPhone 记录界面，显示已整理好的 Idea 标签笔记，底部带有继续口述、复制、分享与丢弃按钮。",
+    "iphoneCaption": "**iPhone 记录：** 保存后即可轻点*继续口述*、*复制*或*分享*。",
+    "ipadLinkAria": "查看大图：iPad 记录列表",
+    "ipadAlt": "MeerKatta iPad 记录列表，支持按全部、记录或快捷输入切换，以及任务、日记、梦境、想法可选标签筛选。",
+    "ipadCaption": "**可搜索的记录列表：** 一眼扫清标题、字数与可选*任务*、*日记*、*梦境*、*想法*标签。",
+    "points": [
+      {
+        "tag": "让想法持续生长",
+        "title": "在同一条笔记上继续口述",
+        "body": "无论过了五分钟还是两天，在记录里重新打开任意一条笔记并轻点**继续口述**，新冒出来的补充就会自然接在同一条里。",
+        "linkText": "延伸阅读：给稍后的自己留一个问题",
+        "linkHref": "/journal/leave-yourself-a-question/"
+      },
+      {
+        "tag": "轻量归纳，零维护成本",
+        "title": "扫读、搜索与可选标签筛选",
+        "body": "每一条保存下来的内容都是立即可搜索的整洁文字；需要温和分类时可加上可选标签（*任务*、*日记*、*梦境*、*想法*），无需折腾层级文件夹。",
+        "linkText": "延伸阅读：5 分钟回顾语音笔记的方法",
+        "linkHref": "/journal/return-to-what-you-capture/"
+      },
+      {
+        "tag": "把灵感变成作品",
+        "title": "跨设备复制、分享或同步",
+        "body": "通过**复制**或**分享**，把整理润色后的笔记发往 Apple 备忘录、Slack、邮件或 AI 提示框。开启可选 **iCloud 同步**后，你的记录会在 iPhone、iPad 与 Mac 间保持可用。",
+        "linkText": "",
+        "linkHref": ""
+      }
+    ],
+    "callout": "**如实说明边界——文字优先的记录工具，而非自动待办管家或永久音频档案馆：** MeerKatta 不会自动创建提醒事项，也不是一套沉重的第二大脑数据库。在 iPhone 上，本地恢复音频最多保留 7 天以便随时重听或重新润色，而整理好的文字会长期留在记录中供随时检索。"
+  },
+  "compare": {
+    "eyebrow": "横向对比",
+    "title": "语音备忘录 vs. 备忘录 App vs. MeerKatta 随手记录。",
+    "lead": "Apple 自带应用在超长原始录音和长期归档图文笔记上已经很出色。MeerKatta 专注的，是想法刚冒头、还没准备好放进这两者之前的那几秒脆弱窗口。",
+    "colMoment": "使用瞬间",
+    "colVoiceMemos": "Apple 语音备忘录",
+    "colAppleNotes": "Apple 备忘录",
+    "colMeerkatta": "MeerKatta 随手记录",
+    "rows": [
+      {
+        "label": "接住转瞬即逝的火花",
+        "voiceMemos": "录音按钮很快，但留下的是一段稍后得重听的音频",
+        "appleNotes": "打开应用、新建笔记再手动打字（或用逐字系统听写）",
+        "meerkatta": "**锁屏或 Watch 复杂功能一点，或 Mac 一键**，直接得到整洁文字"
+      },
+      {
+        "label": "事后快速扫读回看",
+        "voiceMemos": "以音频为主；即便带转写也多是夹杂卡顿与口误的原始流水账",
+        "appleNotes": "只有你当时自己亲手敲完并改顺的才够整洁",
+        "meerkatta": "**在可检索的记录里直接看整理润色后的文字**，配可选*任务 / 日记 / 梦境 / 想法*标签"
+      },
+      {
+        "label": "给未完的想法补充内容",
+        "voiceMemos": "每次都会多出一条彼此割裂的新音频",
+        "appleNotes": "找到旧笔记、点进去，再手动打字或粘贴追加",
+        "meerkatta": "在记录里点**继续口述**，或在锁屏实时活动上点**继续刚才的想法**"
+      },
+      {
+        "label": "各自最擅长的边界",
+        "voiceMemos": "适合长会议、访谈、旋律哼唱与永久原始录音归档",
+        "appleNotes": "适合多层文件夹、待办清单、文稿扫描与长期资料库",
+        "meerkatta": "**最适合把易逝念头快速变成干净文字**——再复制、分享或稍后接着说完"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "title": "关于随手记录与语音笔记的疑问。",
+    "items": [
+      {
+        "question": "什么是“易逝的想法”？为什么适合用语音记录？",
+        "answer": "易逝的想法就是那些一经解锁手机、选文件夹、埋头打字就会烟消云散的灵感、观察、金句或粗略计划。开口说只需几秒钟，让你在动手雕琢字句之前先把完整念头留下来。"
+      },
+      {
+        "question": "离开 Mac 也能记录吗？包括 Apple Watch 吗？",
+        "answer": "可以。你可以在 [App Store](appStore) 下载 iPhone、iPad 与 Apple Watch 版 MeerKatta。在 iPhone 上用锁屏小组件快速起手，或在 Apple Watch 上直接录音——即使 iPhone 不在身边，音频也会先安全保存在手表本地，靠近已配对的 iPhone 后再传回进行文字处理。"
+      },
+      {
+        "question": "未说完的想法稍后怎么接着补充？",
+        "answer": "在**记录**里打开任意一条已保存的笔记轻点**继续口述**，或者趁最近的记录还在活跃状态时，直接从 iPhone 锁屏实时活动轻点**继续刚才的想法**。MeerKatta 会把你的后续补充挂在同一条笔记下。"
+      },
+      {
+        "question": "MeerKatta 会永久保存我的原始录音吗？",
+        "answer": "不会——MeerKatta 以文字优先，并非永久录音仓库。在 iPhone 上，本地恢复音频最多保留 7 天，方便你重放或重新处理；Apple Watch 则会在本地保留近期录音供腕间回放。你整理润色好的文字会持续留在记录中供搜索查看。"
+      },
+      {
+        "question": "能在 iPhone、iPad 和 Mac 之间回看记下的想法吗？",
+        "answer": "可以。在关联了有效购买或订阅的设备上开启可选 **iCloud 同步**后，你的记录列表会在 iPhone、iPad 和 Mac 之间保持同步，出门散步时随口记下的灵感，回到书桌前就能接着整理成稿。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "养成留住灵感的习惯",
+    "title": "接住下一个本来会溜走的想法。",
+    "lead": "Mac 版免费试用 7 天（无需绑卡），或在 [App Store](appStore) 获取 iPhone、iPad 与 Apple Watch 应用。",
+    "primaryCta": "下载 Mac 版",
+    "secondaryCta": "获取 iPhone、iPad 与 Watch 版",
+    "relatedLabel": "相关指南：",
+    "relatedLinks": [
+      {"label": "iPhone 与 iPad 语音输入", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Apple Watch 语音笔记", "href": "/use-cases/voice-notes-apple-watch/"},
+      {"label": "自定义词库与个人语气", "href": "/use-cases/custom-vocabulary/"},
+      {"label": "接住未说完的念头", "href": "/journal/catch-an-unfinished-thought/"},
+      {"label": "5 分钟语音笔记回顾法", "href": "/journal/return-to-what-you-capture/"}
+    ]
+  }
+}

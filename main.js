@@ -463,3 +463,86 @@ const initScenarioDemos = (containerAttr, buttonAttr, panelAttr, defaultKey) => 
 
 initScenarioDemos('data-prompt-demo', 'data-prompt-scenario', 'data-prompt-panel', 'data-prompt-default');
 initScenarioDemos('data-capture-demo', 'data-capture-scenario', 'data-capture-panel', 'data-capture-default');
+
+// Interactive "One tap or one key" hero trigger switcher ([data-trigger-demo]).
+document.querySelectorAll('[data-trigger-demo]').forEach(stage => {
+  const buttons = Array.from(stage.querySelectorAll('[data-trigger-device]'));
+  const panels = Array.from(stage.querySelectorAll('[data-trigger-panel]'));
+  if (!buttons.length || !panels.length) return;
+
+  const order = buttons.map(btn => btn.getAttribute('data-trigger-device')).filter(Boolean);
+  const prefersReducedMotion = () =>
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let active = stage.getAttribute('data-trigger-default') || order[0];
+  let userTookControl = false;
+  let cycleTimer = null;
+  let pulseTimer = null;
+
+  const stopCycle = () => {
+    if (cycleTimer) {
+      clearInterval(cycleTimer);
+      cycleTimer = null;
+    }
+  };
+
+  const render = (withPulse = false) => {
+    stage.setAttribute('data-active-device', active);
+    buttons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-trigger-device') === active));
+    });
+    panels.forEach(panel => {
+      panel.hidden = panel.getAttribute('data-trigger-panel') !== active;
+    });
+    if (withPulse && !prefersReducedMotion()) {
+      clearTimeout(pulseTimer);
+      stage.setAttribute('data-trigger-pulse', 'on');
+      pulseTimer = setTimeout(() => {
+        stage.removeAttribute('data-trigger-pulse');
+      }, 280);
+    }
+  };
+
+  const startCycle = () => {
+    stopCycle();
+    if (userTookControl || prefersReducedMotion() || document.hidden) return;
+    cycleTimer = setInterval(() => {
+      const nextIndex = (order.indexOf(active) + 1) % order.length;
+      active = order[nextIndex];
+      render(true);
+    }, 4200);
+  };
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      userTookControl = true;
+      stopCycle();
+      active = button.getAttribute('data-trigger-device') || active;
+      render(true);
+    });
+  });
+
+  stage.addEventListener('mouseenter', stopCycle);
+  stage.addEventListener('mouseleave', startCycle);
+  stage.addEventListener('focusin', stopCycle);
+
+  if (typeof IntersectionObserver === 'function') {
+    const observer = new IntersectionObserver(entries => {
+      const entry = entries[0];
+      if (!entry) return;
+      if (entry.isIntersecting) startCycle();
+      else stopCycle();
+    }, { threshold: 0.25 });
+    observer.observe(stage);
+  } else {
+    startCycle();
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopCycle();
+    else startCycle();
+  });
+
+  render(false);
+});

@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "App de notas de voz e captura de ideias para Apple — MeerKatta",
+    "description": "Capture ideias passageiras na Tela Bloqueada do iPhone, Apple Watch, iPad ou Mac antes que sumam. Transforme fala solta em notas claras para continuar depois.",
+    "ogImageAlt": "Atividade ao Vivo na Tela Bloqueada e Dynamic Island do MeerKatta com botões Continue thought e New thought.",
+    "breadcrumbHome": "Início",
+    "breadcrumbUseCases": "Casos de uso",
+    "breadcrumbCurrent": "Captura de ideias"
+  },
+  "schema": {
+    "featureList": [
+      "Captura em um toque pelo widget de Captura rápida na Tela Bloqueada do iPhone, Atividade ao Vivo, complicação do Apple Watch, iPad ou modo Capture no Mac",
+      "Transforma falas soltas e correções no meio da frase em texto limpo e pesquisável na sua Biblioteca",
+      "Continue ditando na mesma nota salva quando quiser — ou direto pela Atividade ao Vivo na Tela Bloqueada",
+      "Rótulos opcionais (Task, Journal, Dream, Idea) sem precisar manter pastas",
+      "Áudio local de recuperação por até 7 dias no iPhone e sincronização opcional via iCloud entre iPhone, iPad e Mac"
+    ],
+    "offerDescription": "MeerKatta + Your AI em compra única (US$33 no lançamento) ou IA gerenciada (US$9,99/mês ou US$99,99/ano). Mac inclui 7 dias grátis sem cartão."
+  },
+  "hero": {
+    "eyebrow": "Captura de ideias e notas de voz",
+    "title": "Capture a ideia antes que editar a quebre.",
+    "lead": "As melhores ideias quase sempre surgem caminhando, cozinhando ou longe da tela — antes de terem pasta, título ou destino. Fale primeiro no iPhone, Apple Watch, iPad ou Mac, e o MeerKatta transforma uma fala solta em uma nota limpa na sua Biblioteca para você bater o olho em vez de ouvir áudios.",
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Baixar para iPhone, iPad e Watch",
+    "trialNote": "O Mac inclui 7 dias grátis sem cartão. iPhone, iPad e Apple Watch estão disponíveis na [App Store](appStore).",
+    "summaryAria": "Principais recursos de captura de ideias",
+    "summaryLabel": "Capture primeiro, decida o destino depois",
+    "summaryItems": [
+      "**Um toque ou uma tecla nos seus dispositivos Apple:** comece pelo widget ou Atividade ao Vivo na Tela Bloqueada do iPhone, pela complicação do Apple Watch, pelo iPad ou pelo app e barra de menus do Mac — nunca com escuta contínua.",
+      "**Notas de voz para ler de relance, não reouvir:** pausas, desvios e mudanças no meio da frase viram texto legível e pesquisável na sua **Biblioteca**, com rótulos opcionais (*Task*, *Journal*, *Dream*, *Idea*).",
+      "**Continue uma ideia inacabada depois:** reabra qualquer captura salva e toque em **Continue dictating** (ou siga direto da Atividade ao Vivo na Tela Bloqueada) em vez de espalhar áudios desconexos."
+    ],
+    "visual": {
+      "stageAria": "Prévia interativa de captura com um toque ou uma tecla no iPhone, iPad, Apple Watch e Mac",
+      "kicker": "Um toque ou uma tecla",
+      "hint": "Toque em um dispositivo",
+      "groupAria": "Escolha um dispositivo Apple",
+      "savedPill": "Salvo na Biblioteca",
+      "caption": "Começa só quando você toca ou pressiona — nunca com escuta contínua.",
+      "devices": {
+        "iphone": {
+          "name": "iPhone · iPad",
+          "gesture": "1 toque",
+          "action": "Widget na Tela Bloqueada → falar",
+          "noteTitle": "Fade-in suave opcional para o [Ohlalarm](ohlalarm)",
+          "noteLabel": "Idea",
+          "noteBody": "Testar um fade-in suave de 10 segundos antes do toque principal e manter como opção nos ajustes."
+        },
+        "watch": {
+          "name": "Apple Watch",
+          "gesture": "1 toque",
+          "action": "Complicação do Watch → falar",
+          "noteTitle": "Compras antes do jantar",
+          "noteLabel": "Task",
+          "noteBody": "Passar para pegar leite de aveia, limões e pão de fermentação natural — sincronizado quando o iPhone está por perto."
+        },
+        "mac": {
+          "name": "Mac",
+          "gesture": "Tecla fn",
+          "action": "Segurar fn → Modo Capture",
+          "noteTitle": "Checklist inicial em linha",
+          "noteLabel": "Idea",
+          "noteBody": "Manter o guia inicial em três passos curtos em linha em vez de um modal — salvo na Biblioteca sem trocar de janela."
+        }
+      }
+    }
+  },
+  "pageNav": {
+    "ariaLabel": "Nesta página",
+    "label": "Nesta página",
+    "items": [
+      {"id": "examples", "label": "Exemplos de captura"},
+      {"id": "moments", "label": "Quatro pontos de entrada"},
+      {"id": "library", "label": "Continuar e revisitar"},
+      {"id": "compare", "label": "Comparação"},
+      {"id": "faq", "label": "Perguntas frequentes"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "De faísca passageira a nota legível",
+    "title": "Transforme uma fala solta em uma nota que você lê em dois segundos.",
+    "lead": "Escolha um momento do dia abaixo para ver como uma fala crua — ideias pela metade, ressalvas na caminhada e complementos posteriores — vira uma nota limpa esperando na sua Biblioteca.",
+    "momentGroupAria": "Momento de captura",
+    "momentGroupLabel": "Momento",
+    "scenarios": {
+      "walking": {
+        "button": "Caminhando (Watch / iPhone)",
+        "rawLabel": "Falado na caminhada",
+        "rawMeta": "Apple Watch ou Tela Bloqueada do iPhone",
+        "rawQuote": "“Espera, antes que eu esqueça — pro toque de despertar do [Ohlalarm](ohlalarm), em vez de tocar alto de uma vez às sete, e se ele subir bem devagarinho nos primeiros dez segundos? {{pivot:Na verdade deixa opcional nos ajustes}}, tem gente que prefere acordar na hora. {{keep:Anotar pra testar como isso soa numa manhã silenciosa}}.”",
+        "whyNote": "**Por que some sem a voz:** Parar no meio da caminhada para desbloquear o celular, escolher pasta e digitar três frases quase sempre termina em “depois eu lembro” — e o detalhe vai embora.",
+        "outLabel": "Salvo na sua Biblioteca",
+        "outMeta": "Legível sem reouvir o áudio",
+        "noteTitle": "Fade-in suave opcional para o [Ohlalarm](ohlalarm)",
+        "noteLabel": "Idea",
+        "noteBody": "Testar um fade-in suave opcional de 10 segundos antes do toque principal do [Ohlalarm](ohlalarm) em vez de começar direto no volume máximo. Manter como opção nos ajustes para quem prefere acordar na hora e avaliar a sensação em uma manhã silenciosa.",
+        "changedNote": "**O que mudou:** Preservou a ideia central, a ressalva no meio da frase (deixar opcional) e o lembrete de teste em duas frases claras prontas para copiar ou compartilhar depois."
+      },
+      "continue": {
+        "button": "Continuando uma ideia (Atividade ao Vivo)",
+        "rawLabel": "Duas faíscas, com 13 minutos de diferença",
+        "rawMeta": "Captura inicial + Continue thought",
+        "turns": [
+          {
+            "stamp": "10:15 · Captura inicial",
+            "quote": "“Vi agentes de IA por todo lado no X e no Reddit hoje e quero pesquisar mais quando voltar pro computador — ver pro que as pessoas realmente estão usando, não só as demos.”"
+          },
+          {
+            "stamp": "10:28 · Tocou em “Continue thought”",
+            "quote": "“Ah, e anotar especificamente onde falar a intenção ganha de digitar versus onde todo mundo ainda volta pros comandos de teclado.”"
+          }
+        ],
+        "whyNote": "**Por que ajuda:** A segunda metade de uma ideia quase sempre chega dez minutos depois da primeira. Manter as duas juntas na mesma nota evita gravações espalhadas.",
+        "outLabel": "Uma nota unificada na Biblioteca",
+        "outMeta": "Continuada sem recomeçar do zero",
+        "noteTitle": "Fluxos reais com agentes de IA",
+        "noteLabel": "Idea",
+        "noteBody": "Pesquisar como as pessoas realmente usam agentes de IA no trabalho diário além dos vídeos de demonstração. Dar atenção especial aos casos em que falar a intenção supera digitar — e onde os comandos de teclado ainda levam vantagem.",
+        "changedNote": "**O que mudou:** Anexou o complemento direto à nota original com **Continue dictating** em vez de fazer você juntar dois áudios manualmente."
+      },
+      "reading": {
+        "button": "Lendo longe da mesa (iPad / Mac)",
+        "rawLabel": "Falado entre capítulos",
+        "rawMeta": "iPad ou modo Capture no Mac",
+        "rawQuote": "“Acabei de terminar aquele capítulo sobre hábitos sem atrito — nossa, a frase sobre {{keep:deixar o primeiro passo menor do que a desculpa}} é muito real. Talvez transformar isso numa nota curta pra newsletter de sexta, ou pelo menos separar dois exemplos concretos do nosso próprio fluxo primeiro.”",
+        "whyNote": "**Ainda não precisa de destino:** Você não precisa abrir o editor da newsletter, inventar título nem escolher pasta no meio da leitura.",
+        "outLabel": "Salvo na sua Biblioteca",
+        "outMeta": "Pronto quando você sentar para escrever",
+        "noteTitle": "Deixar o primeiro passo menor do que a desculpa",
+        "noteLabel": "Journal",
+        "noteBody": "Da leitura de hoje sobre hábitos: deixar o primeiro passo menor do que a desculpa. Possível ângulo para a newsletter de sexta — começar reunindo dois exemplos concretos do nosso próprio fluxo de trabalho.",
+        "changedNote": "**O que mudou:** Transformou uma reação rápida de leitura em uma semente limpa para puxar num rascunho depois, sem quebrar seu momento de leitura."
+      }
+    },
+    "disclosure": "Exemplos ilustrativos de como o MeerKatta transforma fragmentos falados em notas legíveis na Biblioteca — não extração automática de tarefas nem benchmarks medidos. O resultado varia conforme seu estilo de revisão, perfil Voice e provedor escolhido."
+  },
+  "moments": {
+    "eyebrow": "Quatro pontos de entrada discretos",
+    "title": "Combine o gesto de captura com o momento em que você está.",
+    "lead": "O hábito de capturar só pega quando começar dá menos trabalho do que deixar a ideia escapar. Comece no dispositivo Apple que já está ao alcance.",
+    "bannerAlt": "Ilustração da Atividade ao Vivo na Tela Bloqueada e Dynamic Island do MeerKatta no iPhone mostrando Keep your flow, Continue thought e New thought.",
+    "bannerCaption": "**Mantenha o ritmo no iPhone:** toque no widget de Captura rápida na Tela Bloqueada para salvar uma faísca e use a Atividade ao Vivo para tocar em **Continue thought** ou **+ New thought** quando chegar mais coisa.",
+    "cards": [
+      {
+        "tag": "Longe da sua mesa",
+        "title": "Tela Bloqueada do iPhone e Atividade ao Vivo",
+        "body": "Adicione o widget de **Captura rápida** à Tela Bloqueada ou Tela de Início para salvar uma ideia com um único toque. Depois de salvo, a Atividade ao Vivo fica discretamente disponível caso um segundo pensamento venha dez minutos depois.",
+        "linkText": "Configurar captura na Tela Bloqueada do iPhone",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen"
+      },
+      {
+        "tag": "Só um dedo livre",
+        "title": "Apple Watch quando o celular está fora de alcance",
+        "body": "Acordou lembrando de um sonho, está com as mãos sujas na cozinha ou com o iPhone no fundo da mochila? Toque na complicação do Watch uma vez e fale — a nota limpa volta na hora quando o iPhone está por perto e fica segura no pulso quando não está.",
+        "linkText": "Explorar notas de voz no Apple Watch",
+        "linkHref": "/use-cases/voice-notes-apple-watch/"
+      },
+      {
+        "tag": "No Mac, ainda sem destino",
+        "title": "Modo Capture no Mac",
+        "body": "Nem toda ideia pertence à conversa do Slack ou ao editor de código em foco. Use o modo Capture pelo app do Mac ou pela barra de menus para guardar um desvio limpo na Biblioteca sem trocar de janela nem perder o foco.",
+        "linkText": "Ver atalhos e modos de captura no Mac",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "Leitura e planejamento",
+        "title": "iPad ao lado de livros e documentos",
+        "body": "Capture reações enquanto lê ou rabisca planos no iPad e depois navegue pela sua Biblioteca pesquisável em uma tela maior quando for hora de transformar faíscas em tópicos, e-mails ou texto final.",
+        "linkText": "Explorar o guia de iPhone e iPad",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ]
+  },
+  "library": {
+    "eyebrow": "Dentro da sua Biblioteca",
+    "title": "Feita para revisitar, continuar e seguir em frente — não acumular áudios.",
+    "lead": "Pastas comuns de gravador enchem porque ninguém quer escutar doze gravações sem título. O MeerKatta mantém suas capturas leves, fáceis de escanear e a um toque do app onde a ideia realmente pertence.",
+    "stageAria": "Capturas reais da tela Capture no iPhone e da Biblioteca no iPad",
+    "iphoneLinkAria": "Ver tela Capture do iPhone em tamanho real",
+    "iphoneAlt": "Tela Capture do MeerKatta no iPhone mostrando uma nota limpa com rótulo Idea e os botões Continue dictating, Copiar, Compartilhar e Descartar.",
+    "iphoneCaption": "**Capture no iPhone:** toque em *Continue dictating*, *Copiar* ou *Compartilhar* logo após salvar.",
+    "ipadLinkAria": "Ver tela Biblioteca do iPad em tamanho real",
+    "ipadAlt": "Biblioteca do MeerKatta no iPad mostrando notas pesquisáveis filtradas por All, Capture ou Quick Input e rótulos opcionais Task, Journal, Dream e Idea.",
+    "ipadCaption": "**Biblioteca pesquisável:** veja títulos, contagem de palavras e rótulos opcionais (*Task*, *Journal*, *Dream*, *Idea*) de relance.",
+    "points": [
+      {
+        "tag": "Continue evoluindo uma ideia",
+        "title": "Continue ditando na mesma nota",
+        "body": "Reabra qualquer captura na Biblioteca e toque em **Continue dictating** quando a próxima parte da ideia aparecer — seja cinco minutos ou dois dias depois.",
+        "linkText": "Ler: Deixe uma pergunta para o seu eu do futuro",
+        "linkHref": "/journal/leave-yourself-a-question/"
+      },
+      {
+        "tag": "Estrutura leve, zero manutenção",
+        "title": "Escaneie, pesquise e filtre com rótulos opcionais",
+        "body": "Cada captura salva chega como texto legível que você pesquisa na hora, com rótulos opcionais (*Task*, *Journal*, *Dream*, *Idea*) quando quiser agrupar sem manter pastas.",
+        "linkText": "Ler: Um jeito de revisar notas de voz em 5 minutos",
+        "linkHref": "/journal/return-to-what-you-capture/"
+      },
+      {
+        "tag": "Leve para o trabalho real",
+        "title": "Copie, compartilhe ou sincronize entre dispositivos",
+        "body": "Envie uma captura limpa para Apple Notas, Slack, e-mail ou um prompt de IA via **Copiar** ou **Compartilhar**. Ative a **sincronização opcional com o iCloud** para manter sua Biblioteca disponível no iPhone, iPad e Mac.",
+        "linkText": "",
+        "linkHref": ""
+      }
+    ],
+    "callout": "**Escopo honesto — captura focada em texto, não gerenciador automático de tarefas nem arquivo permanente de áudio:** o MeerKatta não cria lembretes automaticamente nem mantém um banco complexo de “segundo cérebro”. No iPhone, o áudio local de recuperação fica guardado por até 7 dias caso você queira reouvir ou reprocessar uma captura, enquanto seu texto limpo continua pesquisável na Biblioteca."
+  },
+  "compare": {
+    "eyebrow": "Como se compara",
+    "title": "Gravador vs. app Notas vs. captura de ideias no MeerKatta.",
+    "lead": "Os apps nativos da Apple já brilham em gravações longas brutas e notas digitadas permanentes. O MeerKatta foi feito para o instante breve e frágil logo antes de uma ideia estar pronta para qualquer um deles.",
+    "colMoment": "Momento",
+    "colVoiceMemos": "Gravador da Apple",
+    "colAppleNotes": "Apple Notas",
+    "colMeerkatta": "Captura de ideias no MeerKatta",
+    "rows": [
+      {
+        "label": "Pegar uma faísca passageira",
+        "voiceMemos": "Botão rápido de gravação, mas deixa um áudio para ouvir depois",
+        "appleNotes": "Abrir o app, criar nota e digitar (ou usar ditado literal do sistema)",
+        "meerkatta": "**Um toque na Tela Bloqueada ou complicação do Watch, ou uma tecla no Mac**, direto para texto limpo"
+      },
+      {
+        "label": "Bater o olho depois",
+        "voiceMemos": "Focado em áudio; transcrições nativas quando disponíveis continuam brutas, com tropeços",
+        "appleNotes": "Fica limpo apenas se você mesmo digitou e editou na hora",
+        "meerkatta": "**Texto revisado e escaneável em uma Biblioteca pesquisável** com rótulos opcionais (*Task / Journal / Dream / Idea*)"
+      },
+      {
+        "label": "Complementar uma ideia inacabada",
+        "voiceMemos": "Cria um arquivo de áudio separado a cada vez",
+        "appleNotes": "Procurar a nota, abrir e digitar ou acrescentar manualmente",
+        "meerkatta": "Toque em **Continue dictating** na Biblioteca ou **Continue thought** na Atividade ao Vivo"
+      },
+      {
+        "label": "Onde cada um brilha (limite honesto)",
+        "voiceMemos": "Melhor para reuniões longas, entrevistas, ideias musicais e arquivo permanente de áudio bruto",
+        "appleNotes": "Melhor para pastas, checklists, digitalizações e documentos permanentes de referência",
+        "meerkatta": "**Melhor para ideias passageiras que você quer virar texto limpo rápido** — e depois copiar, compartilhar ou continuar"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Perguntas frequentes",
+    "title": "Dúvidas sobre captura de ideias e notas de voz.",
+    "items": [
+      {
+        "question": "O que é uma ideia passageira — e por que capturar por voz?",
+        "answer": "Uma ideia passageira é um insight, observação, frase ou rascunho de plano que evapora quando desbloquear o aparelho, escolher pasta e digitar quebram o seu embalo. Falar leva segundos e deixa você concluir o pensamento antes que a edição atrapalhe."
+      },
+      {
+        "question": "Posso capturar ideias longe do Mac, inclusive no Apple Watch?",
+        "answer": "Sim. Baixe o MeerKatta para iPhone, iPad e Apple Watch na [App Store](appStore). Use o widget da Tela Bloqueada do iPhone para captura rápida ou grave direto no Apple Watch mesmo sem o iPhone por perto — o áudio fica salvo localmente no Watch e é enviado ao iPhone pareado para virar texto."
+      },
+      {
+        "question": "Como continuar uma ideia inacabada mais tarde?",
+        "answer": "Abra qualquer captura salva na sua Biblioteca e toque em **Continue dictating**, ou toque em **Continue thought** direto na Atividade ao Vivo da Tela Bloqueada do iPhone enquanto a captura recente ainda estiver ativa. O MeerKatta mantém o complemento ligado à mesma nota."
+      },
+      {
+        "question": "O MeerKatta guarda minhas gravações de áudio originais para sempre?",
+        "answer": "Não — o MeerKatta prioriza texto em vez de ser um arquivo permanente de áudio. No iPhone, o áudio local de recuperação é mantido por até 7 dias caso você queira reouvir ou reprocessar uma captura, enquanto o Apple Watch guarda gravações recentes localmente para ouvir no pulso. Seu texto limpo continua pesquisável na Biblioteca."
+      },
+      {
+        "question": "Posso revisitar minhas ideias capturadas no iPhone, iPad e Mac?",
+        "answer": "Sim. Ao ativar a **sincronização opcional com o iCloud** em dispositivos com uma compra ou assinatura elegível vinculada, sua Biblioteca fica disponível no iPhone, iPad e Mac para você capturar na caminhada e transformar em rascunho na mesa."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Crie o hábito",
+    "title": "Pegue a próxima ideia que normalmente escaparia.",
+    "lead": "Experimente o MeerKatta grátis por 7 dias no Mac (sem cartão), ou baixe o app para iPhone, iPad e Apple Watch na [App Store](appStore).",
+    "primaryCta": "Baixar para Mac",
+    "secondaryCta": "Baixar para iPhone, iPad e Watch",
+    "relatedLabel": "Guias relacionados:",
+    "relatedLinks": [
+      {"label": "Digitação por voz no iPhone e iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Notas de voz no Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+      {"label": "Vocabulário personalizado e voz", "href": "/use-cases/custom-vocabulary/"},
+      {"label": "Pegue uma ideia inacabada", "href": "/journal/catch-an-unfinished-thought/"},
+      {"label": "Revisão de notas de voz em 5 minutos", "href": "/journal/return-to-what-you-capture/"}
+    ]
+  }
+}

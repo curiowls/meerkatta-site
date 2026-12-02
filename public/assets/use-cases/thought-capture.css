@@ -21,13 +21,530 @@
 
 /* Hero */
 .tc-hero {
-  padding: 122px 0 48px;
+  padding: 116px 0 48px;
   background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
 
+.tc-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(380px, 470px);
+  gap: 44px;
+  align-items: center;
+}
+
 .tc-hero-copy {
-  max-width: 820px;
+  min-width: 0;
+}
+
+/* Tactile Hero Trigger Visual ("One tap or one key") */
+.tc-trigger-stage {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #faf8f4;
+  box-shadow: 0 14px 34px rgba(40, 32, 24, 0.07);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.tc-trigger-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+.tc-trigger-kicker {
+  color: #365c55;
+  font-size: var(--type-caption);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.tc-trigger-hint {
+  color: var(--ink-dim);
+  font-size: var(--type-caption);
+}
+
+.tc-trigger-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tc-trigger-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink);
+  text-align: center;
+  cursor: pointer;
+  min-width: 0;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 160ms ease;
+}
+
+.tc-trigger-card:hover {
+  background: var(--surface);
+  border-color: var(--brand-border);
+}
+
+.tc-trigger-card:active {
+  transform: translateY(1px);
+}
+
+.tc-trigger-card[aria-pressed="true"] {
+  background: var(--surface);
+  border-color: rgba(114, 70, 44, 0.44);
+  box-shadow: 0 8px 20px rgba(114, 70, 44, 0.11);
+}
+
+.tc-trigger-card:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.tc-hw-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 86px;
+}
+
+/* Mini iPhone Lock Screen Quick Capture widget */
+.tc-mini-phone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 48px;
+  height: 84px;
+  padding: 5px 5px 4px;
+  border: 1.5px solid #968e84;
+  border-radius: 9px;
+  background: linear-gradient(160deg, #3c322a 0%, #241d18 58%, #181412 100%);
+  box-shadow: 0 7px 16px rgba(26, 17, 12, 0.16);
+}
+
+.tc-mini-phone::after {
+  content: "";
+  position: absolute;
+  top: 25%;
+  right: -3px;
+  width: 2px;
+  height: 12px;
+  border-radius: 0 2px 2px 0;
+  background: #968e84;
+}
+
+.tc-phone-island {
+  width: 14px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: #0d0b09;
+}
+
+.tc-phone-clock {
+  width: 22px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 248, 240, 0.26);
+}
+
+.tc-phone-widget {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border-radius: 50%;
+  border: 1px solid rgba(240, 198, 154, 0.36);
+  background: rgba(255, 248, 240, 0.12);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.14);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.tc-phone-widget img {
+  display: block;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  filter: brightness(0) invert(88%) sepia(22%) saturate(420%) hue-rotate(344deg) brightness(98%) contrast(92%);
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-phone-widget {
+  background: rgba(240, 198, 154, 0.2);
+  border-color: rgba(240, 198, 154, 0.85);
+}
+
+.tc-trigger-stage[data-trigger-pulse="on"] .tc-trigger-card[aria-pressed="true"] .tc-phone-widget {
+  transform: scale(0.92);
+}
+
+.tc-phone-bar {
+  width: 16px;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(255, 248, 240, 0.34);
+}
+
+/* Mini Apple Watch Complication */
+.tc-mini-watch {
+  position: relative;
+  display: block;
+  width: 64px;
+  height: 78px;
+  padding: 4px;
+  border: 2px solid #9f9990;
+  border-radius: 19px;
+  background: #1f1d1b;
+  box-shadow: 0 7px 16px rgba(26, 17, 12, 0.18);
+}
+
+.tc-mini-watch::after {
+  content: "";
+  position: absolute;
+  top: 25%;
+  right: -5px;
+  width: 4px;
+  height: 15px;
+  border-radius: 0 2px 2px 0;
+  background: #9f9990;
+}
+
+.tc-watch-screen {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.tc-watch-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Shared Tap Ripple Ring (iPhone widget + Watch complication) */
+.tc-tap-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(240, 198, 154, 0.9);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tc-tap-ring-watch {
+  inset: auto;
+  left: 80.6%;
+  top: 83.1%;
+  width: 34%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-tap-ring {
+  opacity: 1;
+  box-shadow: 0 0 0 3px rgba(240, 198, 154, 0.24);
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-tap-ring::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(240, 198, 154, 0.72);
+  animation: tc-tap-ripple 2.4s ease-out infinite;
+}
+
+/* Mini Sculpted Mac fn Keycap */
+.tc-fn-well {
+  position: relative;
+  display: block;
+  width: 66px;
+  height: 66px;
+  padding: 4px 4px 8px;
+  border-radius: 13px;
+  background: #d5cdc2;
+  box-shadow: inset 0 2px 4px rgba(26, 17, 12, 0.16);
+}
+
+.tc-fn-well::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 18px;
+  border: 2px solid rgba(114, 70, 44, 0.34);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-fn-well::before {
+  animation: tc-key-ring 2.4s ease-out infinite;
+}
+
+.tc-fn-keycap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: 6px 8px;
+  border: 1px solid #bfb5a8;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #fffdf9 0%, #f5efe6 100%);
+  box-shadow:
+    0 5px 0 #b8ada0,
+    0 7px 12px rgba(26, 17, 12, 0.14);
+  color: var(--ink);
+  transition:
+    transform 190ms cubic-bezier(0.2, 0.85, 0.3, 1),
+    box-shadow 190ms cubic-bezier(0.2, 0.85, 0.3, 1),
+    background 190ms ease,
+    border-color 190ms ease;
+}
+
+.tc-fn-label {
+  align-self: flex-end;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: var(--type-caption);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.tc-fn-globe {
+  align-self: flex-start;
+  width: 14px;
+  height: 14px;
+  color: var(--ink-muted);
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-fn-keycap {
+  transform: translateY(4px);
+  border-color: var(--brand);
+  background: linear-gradient(180deg, #f9ebd2 0%, #efd6ae 100%);
+  box-shadow:
+    0 1px 0 #9f7c5c,
+    0 2px 6px rgba(114, 70, 44, 0.22);
+  color: var(--brand-strong);
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-fn-globe {
+  color: var(--brand-strong);
+}
+
+.tc-trigger-name {
+  color: var(--ink);
+  font-size: var(--type-caption);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.tc-trigger-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #f1ede6;
+  color: var(--ink-muted);
+  font-size: var(--type-caption);
+  font-weight: 600;
+  line-height: 1.3;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.tc-trigger-card[aria-pressed="true"] .tc-trigger-badge {
+  background: rgba(114, 70, 44, 0.13);
+  color: var(--brand-strong);
+}
+
+/* Voice waveform bridge */
+.tc-trigger-connector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tc-connector-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+}
+
+.tc-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #f3ece2;
+}
+
+.tc-wave i {
+  display: block;
+  width: 3px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--brand);
+  animation: tc-wave-bar 1.35s ease-in-out infinite;
+}
+
+.tc-wave i:nth-child(1) { animation-delay: 0ms; height: 7px; }
+.tc-wave i:nth-child(2) { animation-delay: 140ms; height: 13px; }
+.tc-wave i:nth-child(3) { animation-delay: 280ms; height: 16px; }
+.tc-wave i:nth-child(4) { animation-delay: 420ms; height: 11px; }
+.tc-wave i:nth-child(5) { animation-delay: 560ms; height: 7px; }
+
+/* Live saved-note result card */
+.tc-trigger-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.tc-trigger-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+}
+
+.tc-trigger-source {
+  color: var(--brand-strong);
+  font-size: var(--type-caption);
+  font-weight: 600;
+}
+
+.tc-trigger-saved {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #254c43;
+  font-size: var(--type-caption);
+  font-weight: 600;
+}
+
+.tc-trigger-saved::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.tc-trigger-note {
+  padding: 14px 16px;
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  background: var(--surface);
+  display: grid;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(40, 32, 24, 0.04);
+}
+
+.tc-trigger-note-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tc-trigger-note-title {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Hanken Grotesk", Inter, sans-serif;
+  font-size: var(--type-body);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.tc-trigger-note-body {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--type-caption);
+  line-height: 1.55;
+}
+
+.tc-trigger-caption {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: var(--type-caption);
+  line-height: 1.45;
+  text-align: center;
+}
+
+@keyframes tc-tap-ripple {
+  0%, 15% {
+    transform: scale(0.92);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+@keyframes tc-key-ring {
+  0%, 15% {
+    transform: scale(0.94);
+    opacity: 0.8;
+  }
+  70% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+@keyframes tc-wave-bar {
+  0%, 100% {
+    transform: scaleY(0.55);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scaleY(1.05);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tc-trigger-card[aria-pressed="true"] .tc-tap-ring::after,
+  .tc-trigger-card[aria-pressed="true"] .tc-fn-well::before,
+  .tc-wave i {
+    animation: none;
+  }
 }
 
 .tc-hero h1 {
@@ -100,8 +617,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .tc-summary ul {
@@ -182,8 +699,8 @@
   color: var(--ink-dim);
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .tc-pill-btn {
@@ -261,8 +778,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .tc-pane-meta {
@@ -438,8 +955,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .tc-card h3 {
@@ -759,9 +1276,14 @@
 
 /* Responsive */
 @media (max-width: 1020px) {
+  .tc-hero-grid,
   .tc-demo-grid,
   .tc-library-split {
     grid-template-columns: 1fr;
+  }
+
+  .tc-hero-grid {
+    gap: 28px;
   }
 }
 
@@ -803,8 +1325,17 @@
   .tc-demo,
   .tc-demo-pane,
   .tc-point-card,
-  .tc-device-stage {
-    padding: 18px;
+  .tc-device-stage,
+  .tc-trigger-stage {
+    padding: 16px;
+  }
+
+  .tc-trigger-row {
+    gap: 8px;
+  }
+
+  .tc-trigger-card {
+    padding: 12px 6px 10px;
   }
 
   .tc-card {
@@ -823,4 +1354,63 @@
   .tc-faq-item p {
     padding: 0 18px 18px;
   }
+}
+
+/* Multilingual typography & casing protection */
+.tc-page .eyebrow {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .tc-page .eyebrow,
+:lang(ko) .tc-page .eyebrow,
+:lang(zh-Hans) .tc-page .eyebrow,
+:lang(zh-Hant) .tc-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+:lang(ja) .tc-hero h1 {
+  max-width: 11em;
+}
+
+:lang(zh-Hans) .tc-hero h1,
+:lang(zh-Hant) .tc-hero h1 {
+  max-width: 7.4em;
+}
+
+:lang(ja) .tc-hero h1,
+:lang(ja) .tc-heading h2,
+:lang(ja) .tc-card h3,
+:lang(ja) .tc-point-card h3,
+:lang(ja) .tc-cta-card h2,
+:lang(ja) .tc-note-title,
+:lang(zh-Hans) .tc-hero h1,
+:lang(zh-Hans) .tc-heading h2,
+:lang(zh-Hans) .tc-card h3,
+:lang(zh-Hans) .tc-point-card h3,
+:lang(zh-Hans) .tc-cta-card h2,
+:lang(zh-Hans) .tc-note-title,
+:lang(zh-Hant) .tc-hero h1,
+:lang(zh-Hant) .tc-heading h2,
+:lang(zh-Hant) .tc-card h3,
+:lang(zh-Hant) .tc-point-card h3,
+:lang(zh-Hant) .tc-cta-card h2,
+:lang(zh-Hant) .tc-note-title {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+:lang(ko) .tc-hero h1,
+:lang(ko) .tc-heading h2,
+:lang(ko) .tc-card h3,
+:lang(ko) .tc-point-card h3,
+:lang(ko) .tc-cta-card h2,
+:lang(ko) .tc-note-title,
+:lang(ko) .tc-page p,
+:lang(ko) .tc-page li,
+:lang(ko) .tc-page th,
+:lang(ko) .tc-page td,
+:lang(ko) .tc-page summary {
+  word-break: keep-all;
 }

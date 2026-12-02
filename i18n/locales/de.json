@@ -31,7 +31,7 @@
   },
   "useCases":{
     "title":"Beginne dort, wo Tippen dich unterbricht.","lead":"Du brauchst kein neues Schreibsystem. Finde einen Moment im Alltag, in dem Sprechen deinem Gedanken weiterhilft.",
-    "cards":[["Eine Idee, deren Platz noch offen ist","Beim Spaziergang erkennst du einen Zusammenhang. Halte fest, was dir aufgefallen ist und warum es wichtig ist. Wo es hingehört, entscheidest du später."],["Eine Antwort braucht einen Anfang","Sag den Kern, den Kontext und was du als Nächstes brauchst. Prüfe den Text vor dem Kopieren oder Senden."],["Eine Anweisung für ein KI-Tool","Erkläre die Aufgabe in eigenen Worten, mit Kontext und Rahmenbedingungen. Prüfe den Text, bevor du ihn an dein Programmier- oder Schreibwerkzeug weitergibst."]],"englishGuide":"Ausführliche Anleitungen auf Englisch"
+    "cards":[["Eine Idee, deren Platz noch offen ist","Beim Spaziergang erkennst du einen Zusammenhang. Halte fest, was dir aufgefallen ist und warum es wichtig ist. Wo es hingehört, entscheidest du später."],["Eine Antwort braucht einen Anfang","Sag den Kern, den Kontext und was du als Nächstes brauchst. Prüfe den Text vor dem Kopieren oder Senden."],["Eine Anweisung für ein KI-Tool","Erkläre die Aufgabe in eigenen Worten, mit Kontext und Rahmenbedingungen. Prüfe den Text, bevor du ihn an dein Programmier- oder Schreibwerkzeug weitergibst."]],"englishGuide":"Ausführliche Anleitungen"
   },
   "help":{
     "title":"Etwas Hilfe, damit du beim Gedanken bleiben kannst.","lead":"Beginne mit der Anleitung für die ersten Schritte. Bei Fragen oder Problemen erreichst du uns unter hello@meerkatta.com, auch ohne Konto oder kostenpflichtigen Tarif.",

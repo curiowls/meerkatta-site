@@ -33,7 +33,7 @@
   },
   "useCases":{
     "title":"Comece onde digitar atrapalha.","lead":"Você não precisa de um novo sistema de escrita. Encontre um momento do dia em que falar ajude a ideia a continuar.",
-    "cards":[["Uma ideia ainda sem destino","Você percebe uma conexão durante a caminhada. Registre o que notou e por que importa. Depois decide onde isso se encaixa."],["Uma resposta que precisa sair do zero","Diga o ponto principal, o contexto e o que precisa em seguida. Revise antes de copiar ou enviar."],["Uma instrução para uma ferramenta de IA","Explique a tarefa com suas palavras, incluindo contexto e restrições. Confira o texto antes de passar para sua ferramenta de programação ou escrita."]],"englishGuide":"Guias detalhados em inglês"
+    "cards":[["Uma ideia ainda sem destino","Você percebe uma conexão durante a caminhada. Registre o que notou e por que importa. Depois decide onde isso se encaixa."],["Uma resposta que precisa sair do zero","Diga o ponto principal, o contexto e o que precisa em seguida. Revise antes de copiar ou enviar."],["Uma instrução para uma ferramenta de IA","Explique a tarefa com suas palavras, incluindo contexto e restrições. Confira o texto antes de passar para sua ferramenta de programação ou escrita."]],"englishGuide":"Guias detalhados"
   },
   "help":{
     "title":"Uma ajuda para você voltar à ideia.","lead":"Comece pelo guia de primeiros passos. Se tiver uma dúvida ou problema, escreva para hello@meerkatta.com. Não precisa ter conta nem plano pago para falar com a gente.",

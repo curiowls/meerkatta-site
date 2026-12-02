@@ -31,7 +31,7 @@
   },
   "useCases":{
     "title":"Commencez là où écrire vous coupe le fil.","lead":"Pas besoin d’un nouveau système d’écriture. Trouvez un moment de votre journée où parler permet à l’idée de continuer.",
-    "cards":[["Une idée sans destination précise","Une connexion vous vient en marchant. Gardez ce que vous avez remarqué et pourquoi cela compte. Vous déciderez plus tard où le ranger."],["Une réponse qui a besoin d’un début","Dites l’essentiel, le contexte et ce qu’il vous faut ensuite. Relisez avant de copier ou d’envoyer."],["Une consigne pour un outil d’IA","Expliquez la tâche avec vos mots, son contexte et ses contraintes. Vérifiez le texte avant de le transmettre à votre outil de code ou d’écriture."]],"englishGuide":"Guides détaillés en anglais"
+    "cards":[["Une idée sans destination précise","Une connexion vous vient en marchant. Gardez ce que vous avez remarqué et pourquoi cela compte. Vous déciderez plus tard où le ranger."],["Une réponse qui a besoin d’un début","Dites l’essentiel, le contexte et ce qu’il vous faut ensuite. Relisez avant de copier ou d’envoyer."],["Une consigne pour un outil d’IA","Expliquez la tâche avec vos mots, son contexte et ses contraintes. Vérifiez le texte avant de le transmettre à votre outil de code ou d’écriture."]],"englishGuide":"Guides détaillés"
   },
   "help":{
     "title":"Un peu d’aide pour revenir à votre idée.","lead":"Commencez par le guide de démarrage. Pour une question ou un problème, écrivez à hello@meerkatta.com. Aucun compte ni abonnement payant n’est nécessaire pour nous contacter.",

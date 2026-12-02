@@ -41,7 +41,7 @@
   },
   "useCases": {
     "title": "Begin where typing gets in the way.", "lead": "You do not need a new writing system. Find one moment in your day where speaking helps the thought keep moving.",
-    "cards": [["An idea without a destination", "You notice a connection on a walk. Capture what you noticed and why it matters. Decide where it belongs later."], ["A reply that needs a first draft", "Say the point, the context, and what you need next. Review the result before copying or sending it."], ["An instruction for an AI tool", "Explain the task in your own words, including context and constraints. Review the text before passing it to your coding or writing tool."]], "englishGuide": "Detailed guides in English"
+    "cards": [["An idea without a destination", "You notice a connection on a walk. Capture what you noticed and why it matters. Decide where it belongs later."], ["A reply that needs a first draft", "Say the point, the context, and what you need next. Review the result before copying or sending it."], ["An instruction for an AI tool", "Explain the task in your own words, including context and constraints. Review the text before passing it to your coding or writing tool."]], "englishGuide": "Detailed guides"
   },
   "help": {
     "title": "A little help, so you can get back to the thought.", "lead": "Start with the getting-started guide. For a question or a problem, email hello@meerkatta.com. An account or paid plan is not required to contact us.",

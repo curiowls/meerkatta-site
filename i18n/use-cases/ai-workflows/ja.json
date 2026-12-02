@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Claude Code・Codex・AI ワークフロー向け音声プロンプト — MeerKatta",
+    "description": "要件、トレードオフ、途中の言い直しを Claude Code・Codex・Cursor・ChatGPT へ声で入力。整ったプロンプト文を Mac のカーソル位置へ挿入します。",
+    "ogImageAlt": "Codex CLI と Claude Code を含む文字起こし・文章整理エンジンを表示した MeerKatta Mac プロバイダーとキー設定画面。",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbUseCases": "活用シーン",
+    "breadcrumbCurrent": "AI ワークフロー"
+  },
+  "schema": {
+    "featureList": [
+      "Claude Code、Codex、Cursor、ChatGPT、Windsurf など任意の Mac アプリへ構造化プロンプトを音声入力",
+      "macOS カーソル直接挿入と、ターミナル・カスタム TUI 向けの即時 ⌘V クリップボードフォールバック",
+      "途中の「やっぱり別案で」を整理し、確定した制約条件だけを残す言い直し処理",
+      "最大200語の特殊語と誤認識ヒントでリポジトリ名・ライブラリ名・製品名を正確に表記",
+      "柔軟な整理エンジン：マネージド AI、BYOK API キー、オフライン Apple Speech / オンデバイス Whisper、または Mac の隔離テキスト専用 Claude Code / Codex CLI"
+    ],
+    "offerDescription": "Mac はクレジットカード不要で7日間無料トライアル。マネージド AI（月額 $9.99 / 年額 $99.99）または買い切り MeerKatta + あなたのAI（BYOK）発売記念価格（$33）。"
+  },
+  "hero": {
+    "eyebrow": "AI ワークフローと音声プロンプト",
+    "title": "制約を声で伝え、プロンプトを明快に。",
+    "lead": "頭の中に5つのエッジケースを保ったまま詳細なコーディングプロンプトを打ち込むのは思考を鈍らせます。Mac のホットキーを押しながら目的・トレードオフ・途中の「いや、そっちじゃなくて」をそのまま話せば、Enter を押す前に整った構造化テキストがカーソルへ入ります。",
+    "primaryCta": "Mac 版をダウンロード",
+    "secondaryCta": "iPhone・iPad・Watch 版を入手",
+    "trialNote": "Mac は7日間無料、クレジットカード不要。iPhone・iPad・Apple Watch は [App Store](appStore) から入手できます。",
+    "summaryAria": "主なワークフロー特長",
+    "summaryLabel": "AI ツールへの組み込み方",
+    "summaryItems": [
+      "**Mac のあらゆるプロンプト欄で動作：** Claude Code、Codex、Cursor、ChatGPT、Claude、Windsurf、メールやドキュメントへ音声入力。対応フィールドへ直接挿入し、ターミナルや独自 TUI では {{key:⌘V}} クリップボードで即貼り付けできます。",
+      "**スコープ・トレードオフ・言い直しを保持：** 思いついた順にエッジケースを話しても、矛盾した下書きを残さず一貫した指示へ整えます。",
+      "**常に人が最終確認：** MeerKatta が作るのは編集可能なテキストだけ。リポジトリ接続・コマンド実行・自動送信は一切せず、Enter 前にファイルパス・フラグ・制約を必ず確認できます。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "このページの内容",
+    "label": "このページの内容",
+    "items": [
+      {"id": "examples", "label": "プロンプト例"},
+      {"id": "workflow", "label": "使いどころ"},
+      {"id": "constraints", "label": "制約と用語"},
+      {"id": "engines", "label": "整理エンジン"},
+      {"id": "compare", "label": "比較"},
+      {"id": "faq", "label": "よくある質問"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "話し言葉からプロンプトへ",
+    "title": "ラフな口述意図が、確認しやすいプロンプトに変わる流れ。",
+    "lead": "下のシナリオを選ぶと、言いよどみや制約・途中の軌道修正を含む自然な発話と、MeerKatta が入力欄向けに整えたテキストを見比べられます。",
+    "scenarioGroupAria": "プロンプトシナリオ",
+    "scenarioGroupLabel": "シナリオ",
+    "chipsAria": "語彙とガードレールの手がかり",
+    "scenarios": {
+      "feature": {
+        "button": "機能タスク（Codex / Claude Code）",
+        "rawLabel": "話したそのままの意図",
+        "rawMeta": "Mac ホットキー · ターミナル / IDE 入力欄",
+        "rawQuote": "「[Ohlalarm](ohlalarm) の初回画面で、オンボーディング後にチェックリストを出したいんだけど——{{pivot:やっぱりモーダルはやめよう、押し付けがましいし}}。インラインで3つだけ：朝のキューを選ぶ、テスト鳴動を試す、集中モード権限を確認する。閉じられるようにして、{{keep:既存の AlarmStore スキーマは触らないで}}。」",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "特殊語"},
+          {"term": "AlarmStore", "role": "特殊語"},
+          {"term": "バランス", "role": "整理"}
+        ],
+        "outLabel": "カーソルに入った整理済みプロンプト",
+        "outMeta": "Enter 前に確認可能",
+        "promptBlocks": [
+          "[Ohlalarm](ohlalarm) のオンボーディング後画面に、閉じられるインラインの初回チェックリストを追加してください（モーダルは使わないこと）。",
+          "次の3ステップを含めてください：",
+          [
+            "朝のキューを選ぶ",
+            "短いテスト鳴動を試す",
+            "集中モード権限を確認する"
+          ],
+          "制約：既存の `AlarmStore` スキーマは変更しないこと。"
+        ],
+        "changedNote": "**変わった点：** 「やっぱりモーダルはやめよう」を明示的な制約へ整理し、3ステップを箇条書きにし、**AlarmStore** の変更禁止条件をそのまま残しました。",
+        "checkNote": "**Enter 前のひと目確認：** シンボル名（`AlarmStore`）を確かめ、必要なら対象のビューファイルパスを添えてください。"
+      },
+      "bug": {
+        "button": "バグ調査（IDE / チャット）",
+        "rawLabel": "話したそのままの意図",
+        "rawMeta": "Mac ホットキー · Cursor / Claude Code",
+        "rawQuote": "「えーと、プレビューパネルを開いたままワークスペースを切り替えるとサイドバーのスクロールが一番上に戻っちゃう——{{pivot:いや待って、幅を 1024 ピクセル未満にリサイズしたあとだけ起きるんだ}}。WorkspaceLayout でどこでスクロール状態が落ちてるか追って、{{keep:まず根本原因を説明して、修正を承認するまでコードは編集しないで}}くれる？」",
+        "chips": [
+          {"term": "WorkspaceLayout", "role": "特殊語"},
+          {"term": "控えめ / バランス", "role": "整理"}
+        ],
+        "outLabel": "カーソルに入った整理済みプロンプト",
+        "outMeta": "Enter 前に確認可能",
+        "promptBlocks": [
+          "プレビューパネルを開いた状態でワークスペースを切り替えると（特に幅を `1024px` 未満にリサイズした後）、サイドバーのスクロール位置が先頭へリセットされます。",
+          "`WorkspaceLayout` でスクロール状態が失われる箇所を追跡し、まず根本原因を説明してください。修正方針を確認するまでコードは編集しないでください。"
+        ],
+        "changedNote": "**変わった点：** 途中の条件絞り込み（「幅を 1024 ピクセル未満にリサイズしたあとだけ」）を再現条件へ組み込み、編集保留の制約もそのまま残しました。",
+        "checkNote": "**Enter 前のひと目確認：** 送信前にブレークポイント（`1024px`）とコンポーネント名（`WorkspaceLayout`）だけ確認してください。"
+      },
+      "spec": {
+        "button": "離席中のメモ（iPhone / Watch）",
+        "rawLabel": "話したそのままの意図",
+        "rawMeta": "iPhone ロック画面または Apple Watch → ライブラリ",
+        "rawQuote": "「[Ohlalarm](ohlalarm) の通知リトライ処理なんだけど——{{pivot:権限がオフにされたのに裏でずっと黙って再試行するのはたぶん良くない}}。控えめなバナーを1回出して設定画面へ直接リンクして、診断イベントを1件だけログに残す方がいい。{{keep:ステートマシンを設計する前にエッジケースの質問を3つちょうだい}}。」",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "特殊語"},
+          {"term": "ライブラリ保存", "role": "後で貼り付け"}
+        ],
+        "outLabel": "ライブラリに保存された整理済みメモ",
+        "outMeta": "あとで ChatGPT・Claude・IDE へコピー",
+        "promptBlocks": [
+          "[Ohlalarm](ohlalarm) の通知リトライ処理について：権限が取り消されている場合はサイレントに再試行し続けるのではなく、設定へ直接飛べる控えめな1回限りのバナーを表示し、診断イベントを1件だけ記録する方針にしたい。",
+          "ステートマシンを設計する前に、このフローに関するエッジケースの質問を3つ挙げてください。"
+        ],
+        "changedNote": "**変わった点：** 散歩中にノート PC を開かず記録し、席に戻ってすぐ貼れる整った設計ブリーフとして**ライブラリ**へ保存しました。",
+        "checkNote": "**Enter 前のひと目確認：** チャットスレッドがリポジトリを参照できない場合は、関連コードやイベント名を貼り足してください。"
+      }
+    },
+    "disclosure": "話し言葉の制約を構造化プロンプトへ整えるイメージ例であり、実測ベンチマークや自動プロンプト生成ではありません。実際の文面は文章の整え方・文体プロフィール・選択プロバイダーにより異なります。"
+  },
+  "workflow": {
+    "eyebrow": "どこに馴染むか",
+    "title": "すでに作業しているその場で話す — デスクでも外出先でも。",
+    "lead": "MeerKatta はエディタやターミナル、AI チャットを置き換えようとはしません。そっと隣に待機し、1キーまたは1タップでタスクを言葉にできるようにします。",
+    "cards": [
+      {
+        "tag": "Mac で",
+        "title": "fn を押して話し、カーソル位置で確認",
+        "body": "入力欄にカーソルを置き、**fn** を長押し（長めの仕様はダブルタップでハンズフリー、**権限と制御**で変更可能）して自然に話すだけ。対応する macOS 入力欄へ整理済みテキストが直接入ります。",
+        "linkText": "Mac ホットキーと権限を設定",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "ターミナル・TUI",
+        "title": "直接挿入が制限される欄はクリップボードで即対応",
+        "body": "一部のターミナルエミュレータ、tmux、独自 Electron や Web 入力欄は macOS アクセシビリティによる直接挿入をブロックします。その場合も MeerKatta は整えたプロンプトをクリップボードに用意して即 **⌘V** できるようにし、**ライブラリ**にも控えを残します。",
+        "linkText": "Mac クイック記録の設定を見る",
+        "linkHref": "/welcome/#quick-access"
+      },
+      {
+        "tag": "キーボードから離れたとき",
+        "title": "iPhone や Watch で設計メモを残す",
+        "body": "良いデバッグ案の半分は IDE の前ではなく散歩中に浮かびます。iPhone のロック画面ウィジェットや [Apple Watch](/use-cases/voice-notes-apple-watch/) からラフな仕様を話し、あとで**ライブラリ**からコーディング画面へ貼り付けましょう。",
+        "linkText": "iPhone・iPad の音声入力を見る",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ],
+    "callout": "**率直な境界 — IDE フックも自動実行もなし：** MeerKatta はコードベースの読み取り、ファイルに対するエージェント API 呼び出し、Enter の自動押下を一切行いません。編集可能なテキストを目の前に置くだけなので、実行前にパス・フラグ・数値・スコープを必ず自分で確認できます。"
+  },
+  "constraints": {
+    "eyebrow": "飾らず正確に",
+    "title": "専門用語や「触るな」条件が丸められない工夫。",
+    "lead": "識別子が誤変換されたり、過剰な AI リライトで厳しい要件が曖昧になったりすると音声プロンプトは台無しになります。MeerKatta の3つの設定が技術指示の輪郭を守ります。",
+    "cards": [
+      {
+        "tag": "カスタム語彙",
+        "title": "リポジトリ・ライブラリ・製品名を学習",
+        "body": "フレームワーク、サービス名、社内コードネーム、あるいは自分のアプリ **[Ohlalarm](ohlalarm)** など**最大200語の特殊語**を誤認識ヒント付きで登録。任意の完全一致置換（URL とメールアドレスは自動除外）も使えます。",
+        "linkText": "カスタム語彙と文体を見る",
+        "linkHref": "/use-cases/custom-vocabulary/"
+      },
+      {
+        "tag": "整え方の強さ",
+        "title": "技術プロンプトは「控えめ」か「バランス」",
+        "body": "言い回しを変えず句読点・文法・言いよどみだけ直したいときは**控えめ**。長めの口述仕様を箇条書きや読みやすい流れに整えたいときは初期設定の**バランス**を使えば、言っていない要件を勝手に足されません。",
+        "linkText": "控えめ・バランス・しっかりを比較",
+        "linkHref": "/use-cases/custom-vocabulary/#preview"
+      },
+      {
+        "tag": "言い直し対応",
+        "title": "途中で方針を変えても録り直さない",
+        "body": "エンジニアリングの制約は最初から完璧な順番で出てくるものではありません。「モーダルにして——いや、やっぱりインラインバナーで」と話してもキャンセル不要。更新された判断を残し、取り消した冒頭を省きます。",
+        "linkText": "記事を読む：言い直しも思考の一部",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "engines": {
+    "eyebrow": "プロバイダーとキー",
+    "title": "どの AI ツールへも話せる。整理エンジンは自分で選べる。",
+    "lead": "Claude Code、Codex、Cursor、ChatGPT *へ*プロンプトを音声入力する機能はどのプランでも使えます。それとは別に、MeerKatta 自身が音声を文字起こし・整理するエンジンを自由に選べます。",
+    "items": [
+      {
+        "tag": "設定ゼロまたはオフライン",
+        "title": "マネージド AI（Pro）またはオンデバイス文字起こし",
+        "body": "当社テストで最速のプロバイダー構成による MeerKatta マネージド AI ですぐ始めるか、文字起こしを Mac 内に留めたいときは **Apple Speech** と**オンデバイス Whisper** を選べます。",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "tag": "自分の API キー",
+        "title": "買い切り版（$33）で BYOK API キーを直結",
+        "body": "**プロバイダーとキー**から OpenAI、Anthropic、Gemini、OpenRouter、Groq、Cerebras、Deepgram、ElevenLabs、ローカル Ollama を直接接続。MeerKatta の月額課金は増えません。",
+        "linkText": "読む：BYOK vs. マネージド AI 音声入力",
+        "linkHref": "/journal/dictation-with-your-own-api-key/"
+      },
+      {
+        "tag": "macOS オプション",
+        "title": "Claude Code・Codex CLI をテキスト専用整理に使用",
+        "body": "Mac に Claude Code または Codex CLI が入っているなら、MeerKatta の*文章整理*ステップだけを隔離されたテキスト専用処理としてどちらかの CLI へ委ね、文字起こしには Apple Speech やオンデバイス Whisper を組み合わせられます。",
+        "linkText": "Claude Code・Codex CLI 整理を設定",
+        "linkHref": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"
+      }
+    ],
+    "imageAlt": "文字起こし（Apple Speech、オンデバイス Whisper、Groq、OpenRouter）と文章整理（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）を表示した MeerKatta Mac プロバイダーとキー設定画面。",
+    "imageCaption": "macOS 版 MeerKatta の**プロバイダーとキー**画面：文字起こしと文章整理を分離し、テキスト専用の **Codex CLI**・**Claude Code** 経路も選べます。"
+  },
+  "compare": {
+    "eyebrow": "他方式との比較",
+    "title": "手打ちプロンプト vs. OS 標準音声入力 vs. MeerKatta 音声プロンプト。",
+    "lead": "正確なコードブロック、フラグ、正規表現は手打ちが最速です。背景説明、受け入れ条件、エッジケースを一気に伝える場面では声が圧倒的に軽くなります。",
+    "colAspect": "観点",
+    "colTyping": "手動タイピング",
+    "colRawOs": "OS 標準の音声入力",
+    "colMeerkatta": "MeerKatta 音声プロンプト",
+    "rows": [
+      {
+        "label": "背景と制約",
+        "typing": "正確だが複数段落の説明に時間がかかり、要件不足になりがち",
+        "rawOs": "速く入るが「えーと」や言い直し、冗長な文がそのまま残る",
+        "meerkatta": "**話した意図・エッジケース・境界を確認しやすいプロンプト構造へ整理**"
+      },
+      {
+        "label": "途中の軌道修正",
+        "typing": "バックスペースで消して書き直す",
+        "rawOs": "古い案と撤回後の案の両方が残り、手直しが必要",
+        "meerkatta": "**「いや X ではなく Y で」といった修正を最終指示へ統合**"
+      },
+      {
+        "label": "コードベース・製品名",
+        "typing": "毎回正確に打てる",
+        "rawOs": "独自ライブラリ名、社内コードネーム、製品名を誤変換しがち",
+        "meerkatta": "**最大200語の特殊語＋誤認識ヒント**で同じスペル修正を削減"
+      },
+      {
+        "label": "得意分野（率直な限界）",
+        "typing": "正確なパス、シェルフラグ、正規表現、短い1行コマンドに最適",
+        "rawOs": "短い定型フレーズなら追加設定ゼロで手軽",
+        "meerkatta": "**仕様説明、バグ文脈、レビュー、複合制約プロンプトに最適** — Enter 前に正確なパスとフラグは確認"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "よくある質問",
+    "title": "AI ワークフロー・音声プロンプトに関する FAQ。",
+    "items": [
+      {
+        "question": "Claude Code、Codex、Cursor、ChatGPT に直接プロンプトを音声入力できますか？",
+        "answer": "はい。AI チャット、IDE のプロンプト欄、ターミナルのコーディングツールなど Mac で文字入力できるあらゆるアプリで使えます。標準的な macOS テキスト欄へはカーソル位置へ直接挿入され、アクセシビリティ挿入を制限するターミナルや独自エディタではクリップボードに用意されるため **⌘V** ですぐ貼り付けられます。"
+      },
+      {
+        "question": "MeerKatta がコードベースへ接続したり、プロンプトを自動送信したりしますか？",
+        "answer": "いいえ。リポジトリの読み取り、エージェント API へのフック、Enter キーの自動押下は行いません。話した意図を編集可能な明快なテキストに整えることだけに専念し、実行前のファイルパス・フラグ・制約の確認は常にあなたの手元に残します。"
+      },
+      {
+        "question": "Claude Code・Codex へ「入力する」ことと、MeerKatta の整理エンジンとして「使う」ことの違いは？",
+        "answer": "Claude Code や Codex *へ*入力するとは、それらの入力欄にプロンプトを声で入れることで、マネージド AI・BYOK・オフライン文字起こしなどどの構成でも動作します。これとは別に macOS では、**プロバイダーとキー**で導入済みの Claude Code または Codex CLI を MeerKatta の隔離テキスト専用整理エンジンとして選び、Apple Speech やオンデバイス Whisper と組み合わせることもできます。"
+      },
+      {
+        "question": "AI 整理によって技術制約が弱まったりシンボル名が崩れたりするのを防ぐには？",
+        "answer": "**音声**設定で文章の整え方を**控えめ**または**バランス**にすると、厳しい要件を勝手に書き換えずに口語ノイズだけ除けます。よく使う製品名・リポジトリ名・ライブラリ名は**特殊語**と誤認識ヒントへ登録してください。"
+      },
+      {
+        "question": "正確なファイルパス、フラグ、コード片はやはり手で打つべきですか？",
+        "answer": "多くの場合その方が確実です——または意図を話した直後に貼り付けるのが快適です。声は*なぜそうするか*、受け入れ基準、エッジケースの説明に強く、20秒の音声ブリーフと貼り付けたパスや {{key:@file}} 参照を組み合わせると、打鍵の負担を減らしつつ豊かなコンテキストを渡せます。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "次のプロンプトで試す",
+    "title": "背景を話し、プロンプトを確かめ、そのまま前へ。",
+    "lead": "Mac は7日間無料トライアル（クレジットカード不要）。デスクを離れた設計メモは [App Store](appStore) の iPhone・iPad・Apple Watch 版で残せます。",
+    "primaryCta": "Mac 版をダウンロード",
+    "secondaryCta": "料金と BYOK プランを見る",
+    "relatedLabel": "関連ガイド：",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Mac 向け AI 音声入力"},
+      {"href": "/use-cases/custom-vocabulary/", "label": "カスタム語彙と文体"},
+      {"href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/", "label": "Mac での Claude Code・Codex CLI 整理"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs. マネージド AI 音声入力"},
+      {"href": "/journal/speak-a-useful-first-draft/", "label": "音声メモを構造化プロンプトにする"}
+    ]
+  }
+}

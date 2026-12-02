@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Claude Code、Codex 与 AI 工作流语音提示词 — MeerKatta",
+    "description": "对着 Claude Code、Codex、Cursor 或 ChatGPT 口述需求、权衡与中途修正，整理润色后的清晰提示词直接插入 Mac 光标处。",
+    "ogImageAlt": "Mac 版 MeerKatta 服务商与密钥界面，展示转写引擎与包括 Codex CLI、Claude Code 在内的润色引擎。",
+    "breadcrumbHome": "首页",
+    "breadcrumbUseCases": "使用场景",
+    "breadcrumbCurrent": "AI 工作流"
+  },
+  "schema": {
+    "featureList": [
+      "在 Claude Code、Codex、Cursor、ChatGPT、Windsurf 或任意 Mac 应用中口述结构化提示词",
+      "支持 macOS 光标直接插入，终端与自定义 TUI 自动提供 ⌘V 剪贴板兜底",
+      "自动理顺说到一半的改口修正，保留更新后的约束条件并去掉误起头",
+      "最多 200 个特殊词汇与常见误听提示，稳稳拼准仓库名、库名与产品名",
+      "灵活选择润色引擎：托管 AI、自带 API 密钥、离线 Apple Speech / 设备端 Whisper，或 Mac 隔离纯文本 Claude Code / Codex CLI"
+    ],
+    "offerDescription": "Mac 免费试用 7 天，无需绑卡；可选托管 AI（$9.99/月或 $99.99/年）或一次性买断 MeerKatta + Your AI（BYOK）首发价（$33）。"
+  },
+  "hero": {
+    "eyebrow": "AI 工作流与语音提示词",
+    "title": "说出约束，让提示词一清二楚。",
+    "lead": "脑子里同时挂着五个边界条件时，逐字敲一篇详尽的编程提示词只会拖慢思路。按住 Mac 快捷键，把目标、权衡和说到一半的“算了，别那么做”直接说出来——MeerKatta 会把整理润色好、条理分明的文字插入光标处，等你核对后再按回车。",
+    "primaryCta": "下载 Mac 版",
+    "secondaryCta": "获取 iPhone、iPad 与 Watch 版",
+    "trialNote": "Mac 免费试用 7 天，无需绑卡。iPhone、iPad 与 Apple Watch 请在 [App Store](appStore) 下载。",
+    "summaryAria": "核心工作流亮点",
+    "summaryLabel": "MeerKatta 如何融入你的 AI 工具",
+    "summaryItems": [
+      "**适配 Mac 上任意提示词输入框：** 在 Claude Code、Codex、Cursor、ChatGPT、Claude、Windsurf、邮件或文档中直接口述——受支持输入框直插光标，终端与自定义 TUI 自动备好 {{key:⌘V}} 剪贴板粘贴。",
+      "**留住范围、权衡与中途改口：** 边想边补充边界情况；MeerKatta 会把口语里的改口折返理顺成清晰指令，不会留下前后打架的草稿。",
+      "**始终由你最后把关：** MeerKatta 只生成可编辑文字——绝不读取代码仓库、运行命令或代你发送。按回车前，始终由你确认文件路径、参数与约束。"
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "本页目录",
+    "label": "本页目录",
+    "items": [
+      {"id": "examples", "label": "提示词示例"},
+      {"id": "workflow", "label": "如何衔接"},
+      {"id": "constraints", "label": "约束与术语"},
+      {"id": "engines", "label": "润色引擎"},
+      {"id": "compare", "label": "方式对比"},
+      {"id": "faq", "label": "常见问题"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "从随口说到清晰提示词",
+    "title": "看看粗糙口述如何变成随时可核对的提示词。",
+    "lead": "点击下方场景，对比带停顿、边界限制与中途改口的自然说话，以及 MeerKatta 为你输入框准备好的整理润色文本。",
+    "scenarioGroupAria": "提示词场景",
+    "scenarioGroupLabel": "场景",
+    "chipsAria": "词库与约束提示",
+    "scenarios": {
+      "feature": {
+        "button": "功能需求（Codex / Claude Code）",
+        "rawLabel": "随口说出的意图",
+        "rawMeta": "Mac 快捷键 · 终端 / IDE 提示框",
+        "rawQuote": "“给 [Ohlalarm](ohlalarm) 的首次使用界面，在引导结束后加一个清单——{{pivot:算了，别用弹窗，弹窗太有压迫感了}}。就内嵌三件事：选一个晨间提示音、试响一下、检查专注模式权限。允许随时关闭，而且{{keep:千万别动现有的 AlarmStore schema}}。”",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "特殊词汇"},
+          {"term": "AlarmStore", "role": "特殊词汇"},
+          {"term": "均衡", "role": "润色"}
+        ],
+        "outLabel": "落到光标处的润色提示词",
+        "outMeta": "按回车前随时核对",
+        "promptBlocks": [
+          "在 [Ohlalarm](ohlalarm) 引导结束后的界面中添加一个可关闭的内嵌首次使用清单（不要使用弹窗）。",
+          "包含以下三步：",
+          [
+            "选择晨间提示音",
+            "快速试响测试",
+            "检查专注模式权限"
+          ],
+          "约束：不要修改现有的 `AlarmStore` schema。"
+        ],
+        "changedNote": "**变化说明：** 把“算了，别用弹窗”理顺成明确约束，清晰列出三项步骤，并原样保住了 **AlarmStore** 这条底线要求。",
+        "checkNote": "**按回车前速查：** 核对符号名（`AlarmStore`），或在代理需要时顺手附上精确的视图文件路径。"
+      },
+      "bug": {
+        "button": "Bug 排查（IDE / 对话）",
+        "rawLabel": "随口说出的意图",
+        "rawMeta": "Mac 快捷键 · Cursor / Claude Code",
+        "rawQuote": "“呃，预览面板开着的时候切换工作区，侧边栏滚动位置会跳回顶部——{{pivot:等等，不对，只有窗口缩到 1024 像素以下才会触发}}。帮我追一下 WorkspaceLayout 里滚动状态是在哪儿丢的，{{keep:先讲清楚根因，等我确认方案后再改代码}}？”",
+        "chips": [
+          {"term": "WorkspaceLayout", "role": "特殊词汇"},
+          {"term": "轻度 / 均衡", "role": "润色"}
+        ],
+        "outLabel": "落到光标处的润色提示词",
+        "outMeta": "按回车前随时核对",
+        "promptBlocks": [
+          "在预览面板打开的状态下切换工作区——特别是窗口宽度缩到 `1024px` 以下后——侧边栏滚动位置会重置到顶部。",
+          "请先排查 `WorkspaceLayout` 中滚动状态丢失的位置并解释根因。在我确认修复方案前，先不要修改代码。"
+        ],
+        "changedNote": "**变化说明：** 将中途收窄的条件（“等等，不对，只有缩到 1024 像素以下才触发”）自然合进复现前提，并完整保住了“先别改代码”的护栏。",
+        "checkNote": "**按回车前速查：** 发送前扫一眼断点值（`1024px`）与组件名（`WorkspaceLayout`）。"
+      },
+      "spec": {
+        "button": "离桌构思（iPhone / Watch）",
+        "rawLabel": "随口说出的意图",
+        "rawMeta": "iPhone 锁屏或 Apple Watch → 记录",
+        "rawQuote": "“想到 [Ohlalarm](ohlalarm) 的通知重试逻辑——{{pivot:权限被关掉之后咱们大概不该一直静默重试}}。不如温和弹一次横幅直接跳系统设置，再记一条诊断事件。{{keep:设计状态机之前先向我提三个边界问题}}。”",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "特殊词汇"},
+          {"term": "存入记录", "role": "稍后粘贴"}
+        ],
+        "outLabel": "存入记录的润色摘要",
+        "outMeta": "稍后复制到 ChatGPT、Claude 或 IDE",
+        "promptBlocks": [
+          "关于 [Ohlalarm](ohlalarm) 的通知重试逻辑：当通知权限被撤销时，不要一直静默重试，改为展示一次温和横幅（直达系统设置），并记录一条诊断事件。",
+          "在设计状态机之前，请先就这套流程向我提出三个边界场景问题。"
+        ],
+        "changedNote": "**变化说明：** 散步时不用掏出电脑就先说下来，整理润色后妥妥存在**记录**里，坐回桌前直接复制粘贴。",
+        "checkNote": "**按回车前速查：** 如果对话窗口没有仓库访问权限，可顺手贴上相关代码片段或埋点事件名。"
+      }
+    },
+    "disclosure": "以上为示意示例，用于展示 MeerKatta 如何把口述约束整理成结构化提示词，而非实测跑分或自动提示词生成器。实际措辞取决于润色风格、声音画像与所选服务商。"
+  },
+  "workflow": {
+    "eyebrow": "如何融入日常",
+    "title": "在工作原本所在的地方开口——无论在桌前还是路上。",
+    "lead": "MeerKatta 不想取代你的代码编辑器、终端或 AI 对话框，而是安静地待在旁边，让你按一个键或点一下就能把需求讲清楚。",
+    "cards": [
+      {
+        "tag": "在 Mac 上",
+        "title": "按住 fn 开口说，在光标处核对",
+        "body": "点进提示框，按住 **fn**（或双击进入免手持模式口述长需求；可在**权限与控制**中自定义），自然开口即可。在受支持的 macOS 输入框里，MeerKatta 会把整理润色后的文字直接插到光标处。",
+        "linkText": "配置 Mac 快捷键与权限",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "终端与 TUI",
+        "title": "输入框受限时，剪贴板平滑兜底",
+        "body": "部分终端模拟器、tmux 会话以及自定义 Electron 或网页输入框会拦截 macOS 辅助功能直插。无法直接插入时，MeerKatta 会立刻把润色好的提示词放进剪贴板供 **⌘V** 粘贴，同时在**记录**里保留一份副本。",
+        "linkText": "查看 Mac 快速捕捉设置",
+        "linkHref": "/welcome/#quick-access"
+      },
+      {
+        "tag": "离开键盘时",
+        "title": "用 iPhone 或 Watch 记下架构草稿",
+        "body": "一半最棒的排错灵感都冒在散步时，而不是盯着 IDE 时。从 iPhone 锁屏小组件或 [Apple Watch](/use-cases/voice-notes-apple-watch/) 口述草稿，回桌后再从**记录**复制到你的编程会话里。",
+        "linkText": "了解 iPhone 与 iPad 语音输入",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ],
+    "callout": "**坦诚边界——无 IDE 钩子，绝不悄悄执行：** MeerKatta 不会扫描你的代码库、调用代理修改文件，或替你按回车。它只把整理润色后的可编辑文本交到你面前，确保执行前文件路径、参数、数字与范围都由你把关。"
+  },
+  "constraints": {
+    "eyebrow": "精准胜过套话",
+    "title": "不让专业术语与“别乱动”底线被磨平。",
+    "lead": "语音识别把标识符拼错，或者过度改写把硬性约束说软了，语音提示词就白费了。MeerKatta 里有三项控制让技术指令保持锋利准确。",
+    "cards": [
+      {
+        "tag": "自定义词库",
+        "title": "教它记住仓库名、库名与产品名",
+        "body": "保存最多 **200 个特殊词汇**——框架、服务名、内部代号，或你自己的产品如 **[Ohlalarm](ohlalarm)**——附带常见误听提示，并可选精确匹配替换（自动跳过网址链接与电子邮箱）。",
+        "linkText": "探索自定义词库与个人语气",
+        "linkHref": "/use-cases/custom-vocabulary/"
+      },
+      {
+        "tag": "润色力度",
+        "title": "技术提示词首选轻度或均衡润色",
+        "body": "想尽量原字保留、只修标点语法和卡壳时选**轻度**；口述较长需求规格时用默认的**均衡**，理顺层次与清单结构，绝不凭空编造你没提过的要求。",
+        "linkText": "对比轻度、均衡与深度润色",
+        "linkHref": "/use-cases/custom-vocabulary/#preview"
+      },
+      {
+        "tag": "自我修正",
+        "title": "说到一半改主意，不用重录",
+        "body": "工程约束很少按完美顺序冒出来。说一句“用弹窗——算了，还是做成内嵌横幅吧”不该逼你取消重来；MeerKatta 会顺着你的最终决定保留结论、丢掉误起头。",
+        "linkText": "阅读：中途改口也是思考的一部分",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "engines": {
+    "eyebrow": "服务商与密钥",
+    "title": "说进任意 AI 工具，自由选定替你润色的引擎。",
+    "lead": "把提示词*说进* Claude Code、Codex、Cursor 或 ChatGPT，在 MeerKatta 任意方案下都通用。与此同时，你可以单独决定 MeerKatta 自身如何转写语音和整理润色文字。",
+    "items": [
+      {
+        "tag": "零配置或离线",
+        "title": "托管 AI（订阅版）或设备端转写",
+        "body": "用 MeerKatta 托管 AI（采用我们实测最快的服务商组合）立刻上手，或选择 **Apple Speech** 与**设备端 Whisper** 让语音转文字留在 Mac 本地完成。",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "tag": "自带 API 密钥",
+        "title": "终身版（$33）直连 BYOK API 密钥",
+        "body": "在**服务商与密钥**中直连 OpenAI、Anthropic、Gemini、OpenRouter、Groq、Cerebras、Deepgram、ElevenLabs 或本地 Ollama——不再增加一份 MeerKatta 月费订阅。",
+        "linkText": "阅读：BYOK vs. 托管 AI 听写对比",
+        "linkHref": "/journal/dictation-with-your-own-api-key/"
+      },
+      {
+        "tag": "macOS 可选",
+        "title": "用 Claude Code 或 Codex CLI 做纯文本润色",
+        "body": "Mac 上已经装了 Claude Code 或 Codex CLI？你可以将 MeerKatta 的*润色*环节接入二者之一，以隔离纯文本方式整理草稿，上方再搭配 Apple Speech 或设备端 Whisper 等转写引擎。",
+        "linkText": "配置 Claude Code 与 Codex CLI 润色",
+        "linkHref": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"
+      }
+    ],
+    "imageAlt": "Mac 版 MeerKatta 服务商与密钥界面，展示转写选项（Apple Speech、设备端 Whisper、Groq、OpenRouter）与润色选项（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",
+    "imageCaption": "macOS 端 MeerKatta **服务商与密钥**界面：转写与润色独立配置，包含可选纯文本 **Codex CLI** 与 **Claude Code** 润色通道。"
+  },
+  "compare": {
+    "eyebrow": "横向对比",
+    "title": "手动敲提示词 vs. 系统原始听写 vs. MeerKatta 语音提示词。",
+    "lead": "精确代码段、命令参数和正则表达式依然适合手敲；但当你想一口气讲清背景、验收标准和边界条件时，开口说比硬敲顺畅得多。",
+    "colAspect": "工作流维度",
+    "colTyping": "手动打字",
+    "colRawOs": "系统原始听写",
+    "colMeerkatta": "MeerKatta 语音提示词",
+    "rows": [
+      {
+        "label": "背景与约束",
+        "typing": "精准，但敲几段上下文很慢，常常因为嫌麻烦少写了约束",
+        "rawOs": "记录快，却原样留下所有“嗯”、误起头和冗长流水账",
+        "meerkatta": "**把口述意图、边界条件与底线整理润色成清晰提示词结构**，随时核对"
+      },
+      {
+        "label": "中途改口",
+        "typing": "退格删掉再重写",
+        "rawOs": "旧想法和改口同时留着，必须手动删改",
+        "meerkatta": "**自动理顺“不对，别做 X——改做 Y”修正**，输出更新后的指令"
+      },
+      {
+        "label": "代码库与产品名",
+        "typing": "每次拼写准确",
+        "rawOs": "经常听错自定义库名、内部代号和产品名",
+        "meerkatta": "**最多 200 个特殊词汇 + 误听提示**，大幅减少反复改字"
+      },
+      {
+        "label": "擅长场景（坦诚边界）",
+        "typing": "最适合精确路径、Shell 参数、正则和简短单行命令",
+        "rawOs": "零配置，适合简短直白短句",
+        "meerkatta": "**最适合需求说明、Bug 背景、评审意见和多约束提示词**——按回车前仍请核对精确路径与参数"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "title": "AI 工作流与语音提示词常见问题。",
+    "items": [
+      {
+        "question": "我可以把提示词直接口述进 Claude Code、Codex、Cursor 和 ChatGPT 吗？",
+        "answer": "可以。MeerKatta 适用于 Mac 上任何打字的地方——包括 AI 对话窗口、IDE 提示面板和终端编程工具。在标准 macOS 文本框里，润色后的文字会直接插入光标处；在限制辅助功能插入的终端或自定义编辑器里，MeerKatta 会将润色好的提示词备在剪贴板中，按下 **⌘V** 即可粘贴。"
+      },
+      {
+        "question": "MeerKatta 会读取我的代码库，或自动提交提示词吗？",
+        "answer": "不会。MeerKatta 不读取代码仓库、不挂钩代理 API，也不会替你按回车。它只专注把你的口述意图整理润色成清晰的可编辑文本，让你在发送前始终亲自核对文件路径、参数和约束。"
+      },
+      {
+        "question": "“对着 Claude Code / Codex 口述”和“用它们当 MeerKatta 的润色引擎”有什么区别？",
+        "answer": "对着 Claude Code 或 Codex *口述*，就是把提示词说进它们的输入框，这在 MeerKatta 任意配置下（托管 AI、BYOK 或离线转写）都能用。另一回事是在 macOS 上，你可以在**服务商与密钥**里选择已安装的 Claude Code 或 Codex CLI 作为 MeerKatta 的隔离纯文本润色引擎，上方再配 Apple Speech 或设备端 Whisper 等转写引擎。"
+      },
+      {
+        "question": "怎样避免 AI 润色把技术约束改软，或者把符号名拼错？",
+        "answer": "在**声音与表达**中将润色风格设为**轻度**或**均衡**，只清理口语杂音而不随意改写硬性要求，并把常用的产品名、仓库名和库名加入**特殊词汇**及常见误听提示。"
+      },
+      {
+        "question": "精确的文件路径、命令参数和代码片段是不是还是手敲更好？",
+        "answer": "通常如此——或者说完意图后顺手粘贴。语音最擅长讲清*为什么*、列出验收标准和串讲边界条件；20 秒口述背景再贴上路径或 {{key:@file}} 引用，既省去大量敲字，又能给 AI 工具更扎实的上下文。"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "下一条提示词就试试",
+    "title": "说清背景，核对提示词，顺手推进。",
+    "lead": "在 Mac 上免费试用 7 天（无需绑卡），或通过 [App Store](appStore) 在 iPhone、iPad 与 Apple Watch 上随时记录离桌构思。",
+    "primaryCta": "下载 Mac 版",
+    "secondaryCta": "查看价格与 BYOK 方案",
+    "relatedLabel": "相关指南：",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Mac AI 语音听写"},
+      {"href": "/use-cases/custom-vocabulary/", "label": "自定义词库与个人语气"},
+      {"href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/", "label": "Mac Claude Code 与 Codex CLI 润色"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs. 托管 AI 听写"},
+      {"href": "/journal/speak-a-useful-first-draft/", "label": "把语音笔记变成结构化提示词"}
+    ]
+  }
+}

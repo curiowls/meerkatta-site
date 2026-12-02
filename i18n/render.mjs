@@ -8,6 +8,7 @@ import {renderMacDictation} from './use-cases/ai-dictation-for-mac.mjs';
 import {renderIosVoiceTyping} from './use-cases/voice-typing-iphone-ipad.mjs';
 import {renderWatchGuide} from './use-cases/voice-notes-apple-watch.mjs';
 import {renderCustomVocabulary} from './use-cases/custom-vocabulary.mjs';
+import {renderAiWorkflows} from './use-cases/ai-workflows.mjs';
 import {renderByokGuide} from './journal/dictation-with-your-own-api-key.mjs';
 import {renderCliCleanupGuide} from './journal/dictation-cleanup-with-claude-code-and-codex-cli.mjs';
 
@@ -50,6 +51,7 @@ export function renderPage(code, page) {
   if (page === 'use-cases/voice-typing-iphone-ipad') return renderIosVoiceTyping(code, c);
   if (page === 'use-cases/voice-notes-apple-watch') return renderWatchGuide(code, c);
   if (page === 'use-cases/custom-vocabulary') return renderCustomVocabulary(code, c);
+  if (page === 'use-cases/ai-workflows') return renderAiWorkflows(code, c);
   if (page === 'journal/dictation-with-your-own-api-key') return renderByokGuide(code, c);
   if (page === 'journal/dictation-cleanup-with-claude-code-and-codex-cli') return renderCliCleanupGuide(code, c);
   const data = c[page === '' ? 'home' : page === 'use-cases' ? 'useCases' : page];
@@ -90,6 +92,7 @@ export function localizationPlugin() {
         if (page === 'use-cases/voice-typing-iphone-ipad') html = renderIosVoiceTyping(code, catalogs[code]);
         if (page === 'use-cases/voice-notes-apple-watch') html = renderWatchGuide(code, catalogs[code]);
         if (page === 'use-cases/custom-vocabulary') html = renderCustomVocabulary(code, catalogs[code]);
+        if (page === 'use-cases/ai-workflows') html = renderAiWorkflows(code, catalogs[code]);
         if (page === 'journal/dictation-with-your-own-api-key') html = renderByokGuide(code, catalogs[code]);
         if (page === 'journal/dictation-cleanup-with-claude-code-and-codex-cli') html = renderCliCleanupGuide(code, catalogs[code]);
         if (!html.includes('class="nav-inner"')) return html;

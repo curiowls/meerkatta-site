@@ -100,8 +100,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .aiw-summary ul {
@@ -192,8 +192,8 @@
   color: var(--ink-dim);
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .aiw-pill-btn {
@@ -271,8 +271,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .aiw-pane-meta {
@@ -414,8 +414,8 @@
   color: #365c55;
   font-size: var(--type-caption);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 
 .aiw-card h3 {
@@ -762,4 +762,50 @@
   .aiw-faq-item p {
     padding: 0 18px 18px;
   }
+}
+
+/* Multilingual typography & casing protection */
+.aiw-page .eyebrow {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+:lang(ja) .aiw-page .eyebrow,
+:lang(ko) .aiw-page .eyebrow,
+:lang(zh-Hans) .aiw-page .eyebrow,
+:lang(zh-Hant) .aiw-page .eyebrow {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+:lang(ja) .aiw-hero h1 {
+  max-width: 11em;
+}
+
+:lang(ja) .aiw-hero h1,
+:lang(ja) .aiw-heading h2,
+:lang(ja) .aiw-card h3,
+:lang(ja) .aiw-cta-card h2,
+:lang(zh-Hans) .aiw-hero h1,
+:lang(zh-Hans) .aiw-heading h2,
+:lang(zh-Hans) .aiw-card h3,
+:lang(zh-Hans) .aiw-cta-card h2,
+:lang(zh-Hant) .aiw-hero h1,
+:lang(zh-Hant) .aiw-heading h2,
+:lang(zh-Hant) .aiw-card h3,
+:lang(zh-Hant) .aiw-cta-card h2 {
+  text-wrap: auto;
+  word-break: auto-phrase;
+}
+
+:lang(ko) .aiw-hero h1,
+:lang(ko) .aiw-heading h2,
+:lang(ko) .aiw-card h3,
+:lang(ko) .aiw-cta-card h2,
+:lang(ko) .aiw-page p,
+:lang(ko) .aiw-page li,
+:lang(ko) .aiw-page th,
+:lang(ko) .aiw-page td,
+:lang(ko) .aiw-page summary {
+  word-break: keep-all;
 }

@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Sprach-Prompts für Claude Code, Codex & KI — MeerKatta",
+    "description": "Sprich Anforderungen, Abwägungen und spontane Korrekturen in Claude Code, Codex, Cursor oder ChatGPT ein – sauberer Prompt-Text direkt am Mac-Cursor.",
+    "ogImageAlt": "MeerKatta Mac Einstellungen unter Anbieter & Schlüssel mit Transkriptions- und Überarbeitungs-Engines inklusive Codex CLI und Claude Code.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbUseCases": "Anwendungen",
+    "breadcrumbCurrent": "KI-Workflows"
+  },
+  "schema": {
+    "featureList": [
+      "Strukturierte Sprach-Prompts direkt für Claude Code, Codex, Cursor, ChatGPT, Windsurf oder jede Mac-App",
+      "Direktes Einfügen am macOS-Cursor samt sofortigem ⌘V-Zwischenablage-Fallback für Terminals und Custom-TUIs",
+      "Auflösung von Selbstkorrekturen mitten im Satz – übernimmt die geänderte Vorgabe und streicht Fehlstarts",
+      "Bis zu 200 Spezielle Wörter samt Hörhinweisen für Repo-, Library- und Produktnamen",
+      "Flexible Glättungs-Engines: Verwaltete KI, BYOK-API-Schlüssel, lokales Apple Speech / Whisper auf dem Gerät oder isoliertes Claude Code / Codex CLI auf dem Mac"
+    ],
+    "offerDescription": "7 Tage kostenlos auf dem Mac ohne Kreditkarte; Verwaltete KI ($9.99/Monat oder $99.99/Jahr) oder einmalig MeerKatta + Deine KI (BYOK) zum Einführungspreis ($33)."
+  },
+  "hero": {
+    "eyebrow": "KI-Workflows & Sprach-Prompts",
+    "title": "Sprich die Vorgaben. Halte den Prompt glasklar.",
+    "lead": "Einen ausführlichen Coding-Prompt abzutippen bremst dich genau dann aus, wenn du fünf Sonderfälle im Kopf hältst. Halte deine Mac-Taste, sprich Ziel, Abwägungen und spontane „Ach nein, anders“-Korrekturen laut aus – und MeerKatta setzt strukturierten Text an deinen Cursor, den du vor Enter kurz prüfst.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Für iPhone, iPad & Watch laden",
+    "trialNote": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte. iPhone, iPad und Apple Watch über den [App Store](appStore).",
+    "summaryAria": "Wichtigste Workflow-Vorteile",
+    "summaryLabel": "Wie MeerKatta in deine KI-Tools passt",
+    "summaryItems": [
+      "**Funktioniert in jedem Mac-Prompt-Feld:** diktiere in Claude Code, Codex, Cursor, ChatGPT, Claude, Windsurf, Mail oder Dokumente – mit direktem Einfügen in unterstützten Feldern und sofortigem {{key:⌘V}}-Zwischenablage-Fallback für Terminals und TUIs.",
+      "**Bewahrt Scope, Abwägungen und Selbstkorrekturen:** sprich Randfälle aus, sobald sie dir einfallen; MeerKatta formt Richtungswechsel zu einer stimmigen Anweisung statt widersprüchlicher Rohentwürfe.",
+      "**Immer unter deiner Kontrolle:** MeerKatta formt nur bearbeitbaren Text – kein Repo-Zugriff, keine Befehle, kein automatisches Absenden. Du prüfst Dateipfade, Flags und Grenzen immer selbst vor Enter."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Auf dieser Seite",
+    "label": "Auf dieser Seite",
+    "items": [
+      {"id": "examples", "label": "Prompt-Beispiele"},
+      {"id": "workflow", "label": "So passt es"},
+      {"id": "constraints", "label": "Grenzen & Begriffe"},
+      {"id": "engines", "label": "Glättungs-Engines"},
+      {"id": "compare", "label": "Vergleich"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "Vom Gedanken zum Prompt",
+    "title": "Sieh, wie grobe gesprochene Absicht zu einem prüfbaren Prompt wird.",
+    "lead": "Wähle unten ein Szenario und vergleiche natürliche Sprache – samt Pausen, Randbedingungen und spontanen Korrekturen – mit dem geglätteten Text für dein Eingabefeld.",
+    "scenarioGroupAria": "Prompt-Szenario",
+    "scenarioGroupLabel": "Szenario",
+    "chipsAria": "Wortschatz- und Leitplanken-Hinweise",
+    "scenarios": {
+      "feature": {
+        "button": "Feature-Aufgabe (Codex / Claude Code)",
+        "rawLabel": "Gesprochene Rohabsicht",
+        "rawMeta": "Mac-Kurzbefehl · Terminal- / IDE-Promptfeld",
+        "rawQuote": "„Für den ersten Bildschirm von [Ohlalarm](ohlalarm) könnten wir nach dem Onboarding eine Checkliste ergänzen – {{pivot:ach nein, kein Modal, Modals wirken aufdringlich}}. Nur drei Punkte inline: Morgen-Impuls wählen, kurzen Testton probieren und Fokus-Berechtigungen prüfen. Schließbar machen und {{keep:das bestehende AlarmStore-Schema nicht anfassen}}.“",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "Spezielles Wort"},
+          {"term": "AlarmStore", "role": "Spezielles Wort"},
+          {"term": "Ausgewogen", "role": "Glättung"}
+        ],
+        "outLabel": "Geglätteter Prompt am Cursor",
+        "outMeta": "Bereit zum Prüfen vor Enter",
+        "promptBlocks": [
+          "Ergänze auf dem Post-Onboarding-Screen von [Ohlalarm](ohlalarm) eine schließbare Inline-Startcheckliste (kein Modal verwenden).",
+          "Enthalten sein sollen drei Schritte:",
+          [
+            "Morgen-Impuls wählen",
+            "Kurzen Testton ausprobieren",
+            "Fokus-Berechtigungen prüfen"
+          ],
+          "Randbedingung: Das bestehende `AlarmStore`-Schema nicht verändern."
+        ],
+        "changedNote": "**Was geändert wurde:** Aus „ach nein, kein Modal“ wurde eine klare Vorgabe, die drei Schritte sind sauber gegliedert und die **AlarmStore**-Schranke blieb exakt erhalten.",
+        "checkNote": "**Kurzer Blick vor Enter:** Symbolnamen (`AlarmStore`) prüfen oder den genauen View-Dateipfad ergänzen, falls der Agent ihn braucht."
+      },
+      "bug": {
+        "button": "Bug-Analyse (IDE / Chat)",
+        "rawLabel": "Gesprochene Rohabsicht",
+        "rawMeta": "Mac-Kurzbefehl · Cursor / Claude Code",
+        "rawQuote": "„Ähm, wenn man bei offenem Vorschau-Panel den Workspace wechselt, springt der Sidebar-Scroll wieder nach oben – {{pivot:warte, nein, das passiert erst nach dem Verkleinern unter 1024 Pixel}}. Kannst du in WorkspaceLayout nachvollziehen, wo der Scroll-State verloren geht, {{keep:erst die Ursache erklären und noch nichts bearbeiten, bis ich den Fix bestätige}}?“",
+        "chips": [
+          {"term": "WorkspaceLayout", "role": "Spezielles Wort"},
+          {"term": "Leicht / Ausgewogen", "role": "Glättung"}
+        ],
+        "outLabel": "Geglätteter Prompt am Cursor",
+        "outMeta": "Bereit zum Prüfen vor Enter",
+        "promptBlocks": [
+          "Beim Wechsel des Workspaces mit offenem Vorschau-Panel – konkret nach dem Verkleinern unter `1024px` – springt die Scroll-Position der Sidebar wieder nach oben.",
+          "Verfolge in `WorkspaceLayout`, wo der Scroll-State verloren geht, und erkläre zuerst die Ursache. Nimm keine Änderungen vor, bis ich den Fix bestätige."
+        ],
+        "changedNote": "**Was geändert wurde:** Die spontane Eingrenzung („erst unter 1024 Pixel“) floss sauber in die Repro-Bedingung ein, und deine Keine-Änderungen-Vorgabe blieb vollständig stehen.",
+        "checkNote": "**Kurzer Blick vor Enter:** Breakpoint (`1024px`) und Komponentenname (`WorkspaceLayout`) vor dem Absenden prüfen."
+      },
+      "spec": {
+        "button": "Unterwegs-Briefing (iPhone / Watch)",
+        "rawLabel": "Gesprochene Rohabsicht",
+        "rawMeta": "iPhone-Sperrbildschirm oder Apple Watch → Bibliothek",
+        "rawQuote": "„Zur Benachrichtigungs-Retry-Logik von [Ohlalarm](ohlalarm) – {{pivot:wir sollten vermutlich nicht endlos still weiterversuchen, wenn Berechtigungen entzogen wurden}}. Besser einmal ein ruhiges Banner zeigen, direkt in die Einstellungen verlinken und ein Diagnose-Event loggen. {{keep:Stell mir drei Randfall-Fragen, bevor wir die State Machine entwerfen}}.“",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "Spezielles Wort"},
+          {"term": "In Bibliothek", "role": "Später einfügen"}
+        ],
+        "outLabel": "Geglättetes Briefing in der Bibliothek",
+        "outMeta": "Später in ChatGPT, Claude oder IDE kopieren",
+        "promptBlocks": [
+          "Zur Benachrichtigungs-Retry-Logik von [Ohlalarm](ohlalarm): Statt bei entzogenen Berechtigungen still weiterzuversuchen, einmalig ein dezentes Banner mit Direktlink zu den Einstellungen anzeigen und ein einzelnes Diagnose-Event protokollieren.",
+          "Stell mir vor dem Entwurf der State Machine drei Randfall-Fragen zu diesem Ablauf."
+        ],
+        "changedNote": "**Was geändert wurde:** Beim Spaziergang ohne Laptop festgehalten und als klares Briefing in deiner **Bibliothek** abgelegt – bereit zum Einfügen am Schreibtisch.",
+        "checkNote": "**Kurzer Blick vor Enter:** Relevante Code-Auszüge oder Event-Namen mit einfügen, falls der Chat keinen Repo-Zugriff hat."
+      }
+    },
+    "disclosure": "Anschauliche Beispiele dafür, wie MeerKatta gesprochene Vorgaben in strukturierte Prompts formt – kein gemessener Benchmark und kein automatischer Prompt-Generator. Der genaue Wortlaut hängt von Überarbeitungsstil, Stimmprofil und gewähltem Anbieter ab."
+  },
+  "workflow": {
+    "eyebrow": "Wo es sich einfügt",
+    "title": "Sprich dort, wo die Arbeit bereits stattfindet – am Schreibtisch oder unterwegs.",
+    "lead": "MeerKatta will weder Editor noch Terminal oder KI-Chat ersetzen. Es bleibt leise daneben, sodass eine Aufgabe ein Tastendruck oder ein Fingertipp entfernt ist.",
+    "cards": [
+      {
+        "tag": "Am Mac",
+        "title": "fn halten, sprechen, am Cursor prüfen",
+        "body": "Setze den Cursor ins Prompt-Feld, halte **fn** (oder tippe doppelt für längere Specs freihändig; anpassbar unter **Berechtigungen & Steuerung**) und sprich natürlich. In unterstützten macOS-Feldern landet der geglättete Text direkt am Cursor.",
+        "linkText": "Mac-Kurzbefehl & Berechtigungen einrichten",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "Terminals & TUIs",
+        "title": "Sauberer Zwischenablage-Fallback bei gesperrten Feldern",
+        "body": "Manche Terminal-Emulatoren, tmux-Sitzungen sowie eigene Electron- oder Web-Eingaben blockieren macOS-Bedienungshilfen. Ist direktes Einfügen gesperrt, legt MeerKatta den geglätteten Prompt für sofortiges **⌘V** in die Zwischenablage – plus Kopie in der **Bibliothek**.",
+        "linkText": "Mac-Schnellaufnahme ansehen",
+        "linkHref": "/welcome/#quick-access"
+      },
+      {
+        "tag": "Weg von der Tastatur",
+        "title": "Architektur-Specs per iPhone oder Watch erfassen",
+        "body": "Die Hälfte deiner besten Debugging-Ideen kommt beim Gehen, nicht vor der IDE. Diktiere eine grobe Spec über das iPhone-Sperrbildschirm-Widget oder deine [Apple Watch](/use-cases/voice-notes-apple-watch/) und kopiere sie später aus der **Bibliothek** in deine Coding-Session.",
+        "linkText": "iPhone- & iPad-Aufnahme entdecken",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ],
+    "callout": "**Ehrliche Grenze – keine IDE-Hooks, keine stille Ausführung:** MeerKatta liest deine Codebasis nicht, ruft keine Agenten-APIs auf Dateien auf und drückt nie selbst Enter. Du bekommst klaren, bearbeitbaren Text und behältst die Kontrolle über exakte Pfade, Flags, Zahlen und Scope."
+  },
+  "constraints": {
+    "eyebrow": "Präzision statt Floskeln",
+    "title": "Damit Fachbegriffe und „Nicht anfassen“-Regeln nicht glattgebügelt werden.",
+    "lead": "Sprach-Prompts scheitern, wenn Spracherkennung Bezeichner entstellt oder übermotivierte KI-Glättung harte Anforderungen aufweicht. Drei Regler in MeerKatta halten technische Vorgaben scharf.",
+    "cards": [
+      {
+        "tag": "Eigener Wortschatz",
+        "title": "Repo-, Library- und Produktnamen lehren",
+        "body": "Speichere bis zu **200 Spezielle Wörter** – Frameworks, Servicenamen, Codenamen oder deine eigene App wie **[Ohlalarm](ohlalarm)** – mit Hörhinweisen und optionaler exakter Ersetzung (Links und E-Mails bleiben geschützt).",
+        "linkText": "Eigenen Wortschatz & Stimme entdecken",
+        "linkHref": "/use-cases/custom-vocabulary/"
+      },
+      {
+        "tag": "Überarbeitungsgrad",
+        "title": "Leicht oder Ausgewogen für technische Prompts",
+        "body": "Wähle **Leicht**, wenn dein exakter Wortlaut bleiben und nur Zeichensetzung, Grammatik und Versprecher korrigiert werden sollen. Nutze **Ausgewogen** (Standard) für längere Specs, damit Fluss und Listen sitzen, ohne neue Anforderungen zu erfinden.",
+        "linkText": "Leicht, Ausgewogen & Stark vergleichen",
+        "linkHref": "/use-cases/custom-vocabulary/#preview"
+      },
+      {
+        "tag": "Selbstkorrekturen",
+        "title": "Mitten im Satz umschwenken ohne Neustart",
+        "body": "Technische Vorgaben kommen selten in perfekter Reihenfolge. „Mach ein Modal – ach nein, lieber ein Inline-Banner“ sollte dich nicht neu starten lassen: MeerKatta übernimmt die korrigierte Entscheidung und streicht den Fehlstart.",
+        "linkText": "Lesen: Eine Korrektur gehört zum Gedanken",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "engines": {
+    "eyebrow": "Anbieter & Schlüssel",
+    "title": "In jedes KI-Tool diktieren. Glättungs-Engine frei wählen.",
+    "lead": "Prompts *in* Claude Code, Codex, Cursor oder ChatGPT einzusprechen funktioniert mit jedem MeerKatta-Tarif. Unabhängig davon bestimmst du, wie MeerKatta selbst transkribiert und glättet.",
+    "items": [
+      {
+        "tag": "Ohne Einrichtung oder offline",
+        "title": "Verwaltete KI (Pro) oder lokale Transkription",
+        "body": "Starte sofort mit MeerKatta Verwalteter KI (mit dem schnellsten Anbieter aus unseren Tests) oder nutze **Apple Speech** und **Whisper auf dem Gerät**, wenn Spracheingabe lokal auf dem Mac bleiben soll.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "tag": "Eigene Schlüssel",
+        "title": "Direkte BYOK-API-Schlüssel mit Lifetime ($33)",
+        "body": "Verbinde OpenAI, Anthropic, Gemini, OpenRouter, Groq, Cerebras, Deepgram, ElevenLabs oder lokales Ollama direkt unter **Anbieter & Schlüssel** – ohne laufendes MeerKatta-Abo.",
+        "linkText": "Lesen: BYOK vs. Verwaltetes KI-Diktat",
+        "linkHref": "/journal/dictation-with-your-own-api-key/"
+      },
+      {
+        "tag": "Optional unter macOS",
+        "title": "Claude Code oder Codex CLI für reine Textglättung",
+        "body": "Claude Code oder Codex CLI schon auf dem Mac installiert? Optional leitest du MeerKattas *Glättungs*-Schritt isoliert als reinen Textdurchlauf über eines der beiden CLIs – kombiniert mit Apple Speech oder Whisper auf dem Gerät.",
+        "linkText": "Claude Code & Codex CLI einrichten",
+        "linkHref": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"
+      }
+    ],
+    "imageAlt": "MeerKatta Mac Einstellungen unter Anbieter & Schlüssel mit Transkriptionsoptionen (Apple Speech, Whisper auf dem Gerät, Groq, OpenRouter) und Überarbeitungsoptionen (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "MeerKattas macOS-Ansicht **Anbieter & Schlüssel**: Transkription unabhängig von der Glättung wählen – inklusive optionaler reiner Text-Routen für **Codex CLI** und **Claude Code**."
+  },
+  "compare": {
+    "eyebrow": "Im Vergleich",
+    "title": "Prompts tippen vs. Roh-Diktat vs. MeerKatta Sprach-Prompts.",
+    "lead": "Tippen bleibt Sieger für exakte Codeblöcke, Flags und Regexes. Sprache gewinnt, wenn du Kontext, Akzeptanzkriterien und Sonderfälle schneller erklären willst als deine Finger tippen mögen.",
+    "colAspect": "Workflow-Aspekt",
+    "colTyping": "Manuell tippen",
+    "colRawOs": "System-Rohdiktat",
+    "colMeerkatta": "MeerKatta Sprach-Prompts",
+    "rows": [
+      {
+        "label": "Kontext & Vorgaben",
+        "typing": "Exakt, aber langsam bei mehreren Absätzen – Prompts bleiben oft zu knapp",
+        "rawOs": "Schnell erfasst, lässt aber jedes „Ähm“, jeden Fehlstart und Schachtelsatz stehen",
+        "meerkatta": "**Formt gesprochene Absicht, Randfälle und Grenzen zu einer klaren Prompt-Struktur**"
+      },
+      {
+        "label": "Kurswechsel im Satz",
+        "typing": "Löschen und manuell neu tippen",
+        "rawOs": "Lässt alte Idee und Korrektur beide im Prompt stehen, bis du per Hand aufräumst",
+        "meerkatta": "**Löst „Ach nein, nicht X – mach Y“-Korrekturen** in die gültige Anweisung auf"
+      },
+      {
+        "label": "Codebase- & Produktnamen",
+        "typing": "Jedes Mal exakte Schreibweise",
+        "rawOs": "Verhört oft eigene Libraries, Codenamen und Produktnamen",
+        "meerkatta": "**Bis zu 200 Spezielle Wörter + Hörhinweise** sparen wiederholtes Korrigieren"
+      },
+      {
+        "label": "Stärke (ehrliche Grenze)",
+        "typing": "Ideal für exakte Pfade, Shell-Flags, Regexes und kurze Einzeiler",
+        "rawOs": "Null Einrichtung für kurze, wortwörtliche Sätze",
+        "meerkatta": "**Ideal für Specs, Bug-Kontext, Reviews und Prompts mit vielen Vorgaben** – exakte Pfade und Flags vor Enter prüfen"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen zu KI-Workflows & Sprach-Prompts.",
+    "items": [
+      {
+        "question": "Kann ich Prompts direkt in Claude Code, Codex, Cursor und ChatGPT diktieren?",
+        "answer": "Ja. MeerKatta funktioniert in allen Mac-Apps, in denen du tippst – KI-Chatfenster, IDE-Promptfelder und Terminal-Coding-Tools. In Standard-macOS-Feldern landet der geglättete Text direkt am Cursor; in Terminals oder Custom-Editoren mit gesperrter Bedienungshilfe-Einfügung liegt er sofort für **⌘V** in der Zwischenablage."
+      },
+      {
+        "question": "Greift MeerKatta auf meine Codebasis zu oder sendet Prompts automatisch ab?",
+        "answer": "Nein. MeerKatta liest weder dein Repository noch nutzt es Agenten-APIs oder drückt Enter. Es verwandelt gesprochene Absicht in klaren, bearbeitbaren Text, damit du Pfade, Flags und Grenzen immer selbst prüfst."
+      },
+      {
+        "question": "Worin liegt der Unterschied zwischen Diktieren in Claude Code/Codex und ihrer Nutzung als MeerKatta-Glättungs-Engine?",
+        "answer": "*In* Claude Code oder Codex zu diktieren heißt einfach, deinen Prompt in deren Eingabefeld zu sprechen – das klappt mit jedem MeerKatta-Setup (Verwaltete KI, BYOK oder Offline-Transkription). Unabhängig davon kannst du unter macOS unter **Anbieter & Schlüssel** dein installiertes Claude Code oder Codex CLI optional als isolierte Text-Glättungs-Engine neben Apple Speech oder Whisper auf dem Gerät wählen."
+      },
+      {
+        "question": "Wie verhindere ich, dass KI-Glättung technische Grenzen aufweicht oder Symbolnamen entstellt?",
+        "answer": "Stelle unter **Stimme** den Überarbeitungsstil auf **Leicht** oder **Ausgewogen**, damit nur Sprechreste verschwinden statt strenger Anforderungen, und hinterlege wiederkehrende Produkt-, Repo- und Library-Namen unter **Spezielle Wörter** mit Hörhinweisen."
+      },
+      {
+        "question": "Sollte ich exakte Dateipfade, Flags und Code-Snippets trotzdem tippen?",
+        "answer": "Oft ja – oder direkt nach dem Einsprechen einfügen. Sprache glänzt beim Erklären des *Warum*, von Akzeptanzkriterien und Sonderfällen; ein 20-Sekunden-Sprachbriefing kombiniert mit eingefügten Pfaden oder {{key:@file}}-Erwähnungen liefert KI-Tools deutlich mehr Kontext bei weniger Tipp-Aufwand."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Beim nächsten Prompt ausprobieren",
+    "title": "Kontext sprechen. Prompt prüfen. Weiterkommen.",
+    "lead": "Starte mit 7 Tagen kostenlos auf dem Mac (ohne Kreditkarte) oder halte Specs abseits vom Schreibtisch auf iPhone, iPad und Apple Watch aus dem [App Store](appStore) fest.",
+    "primaryCta": "Für Mac laden",
+    "secondaryCta": "Preise & BYOK-Optionen ansehen",
+    "relatedLabel": "Weitere Anleitungen:",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "KI-Diktat für Mac"},
+      {"href": "/use-cases/custom-vocabulary/", "label": "Eigener Wortschatz & Stil"},
+      {"href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/", "label": "Claude Code & Codex CLI auf dem Mac"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "BYOK vs. Verwaltetes KI-Diktat"},
+      {"href": "/journal/speak-a-useful-first-draft/", "label": "Aus Sprachnotizen strukturierte Prompts machen"}
+    ]
+  }
+}

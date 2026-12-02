@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Prompts vocaux pour Claude Code, Codex & IA — MeerKatta",
+    "description": "Dictez exigences, arbitrages et reprises dans Claude Code, Codex, Cursor ou ChatGPT. Un prompt propre inséré directement à votre curseur sur Mac.",
+    "ogImageAlt": "Réglages Fournisseurs & Clés de MeerKatta sur Mac montrant la transcription et le polissage dont Codex CLI et Claude Code.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbUseCases": "Cas d’usage",
+    "breadcrumbCurrent": "Workflows IA"
+  },
+  "schema": {
+    "featureList": [
+      "Dictez des prompts structurés dans Claude Code, Codex, Cursor, ChatGPT, Windsurf ou toute app Mac",
+      "Insertion directe au curseur macOS avec repli immédiat dans le presse-papiers (⌘V) pour terminaux et TUI",
+      "Résolution des reprises en cours de phrase pour garder uniquement la consigne retenue",
+      "Jusqu’à 200 Mots spéciaux avec variantes phonétiques pour vos dépôts, bibliothèques et produits",
+      "Moteurs flexibles : IA gérée, clés API BYOK, Apple Speech / Whisper hors ligne ou Claude Code / Codex CLI isolé sur Mac"
+    ],
+    "offerDescription": "Essai gratuit de 7 jours sur Mac sans carte ; IA gérée ($9.99/mois ou $99.99/an) ou achat unique MeerKatta + Votre IA (BYOK) au tarif de lancement ($33)."
+  },
+  "hero": {
+    "eyebrow": "Workflows IA & prompts vocaux",
+    "title": "Dites les contraintes. Gardez un prompt net.",
+    "lead": "Taper un prompt technique détaillé vous ralentit au moment exact où vous tenez cinq cas limites en tête. Maintenez votre raccourci Mac, expliquez objectif, arbitrages et « en fait non » à voix haute — MeerKatta insère un texte clair et structuré à votre curseur avant de vérifier et de valider.",
+    "primaryCta": "Télécharger pour Mac",
+    "secondaryCta": "Obtenir pour iPhone, iPad et Watch",
+    "trialNote": "7 jours gratuits sur Mac, sans carte bancaire. iPhone, iPad et Apple Watch disponibles sur l’[App Store](appStore).",
+    "summaryAria": "Points clés du workflow",
+    "summaryLabel": "Comment MeerKatta s’intègre à vos outils IA",
+    "summaryItems": [
+      "**Fonctionne dans n’importe quel champ de prompt Mac :** dictez dans Claude Code, Codex, Cursor, ChatGPT, Claude, Windsurf, e-mail ou docs — insertion directe sur champs compatibles et repli {{key:⌘V}} instantané pour terminaux et TUI.",
+      "**Préserve périmètre, arbitrages et reprises :** énoncez les cas limites au fil de la pensée ; MeerKatta transforme vos détours oraux en consigne cohérente sans contradictions.",
+      "**Toujours sous votre contrôle :** MeerKatta façonne un texte modifiable — jamais d’accès dépôt, d’exécution ni d’envoi automatique. Vous vérifiez toujours chemins, options et contraintes avant Entrée."
+    ]
+  },
+  "pageNav": {
+    "ariaLabel": "Sur cette page",
+    "label": "Sur cette page",
+    "items": [
+      {"id": "examples", "label": "Exemples"},
+      {"id": "workflow", "label": "Intégration"},
+      {"id": "constraints", "label": "Contraintes"},
+      {"id": "engines", "label": "Moteurs"},
+      {"id": "compare", "label": "Comparaison"},
+      {"id": "faq", "label": "FAQ"}
+    ]
+  },
+  "examples": {
+    "eyebrow": "De la pensée orale au prompt",
+    "title": "Voyez une intention orale devenir un prompt prêt à relire.",
+    "lead": "Choisissez un scénario ci-dessous pour comparer la parole naturelle — avec hésitations, garde-fous et changements d’avis — au texte nettoyé que MeerKatta prépare pour votre champ.",
+    "scenarioGroupAria": "Scénario de prompt",
+    "scenarioGroupLabel": "Scénario",
+    "chipsAria": "Indices de vocabulaire et garde-fous",
+    "scenarios": {
+      "feature": {
+        "button": "Fonctionnalité (Codex / Claude Code)",
+        "rawLabel": "Intention orale brute",
+        "rawMeta": "Raccourci Mac · Champ prompt terminal / IDE",
+        "rawQuote": "« Pour le premier écran d’[Ohlalarm](ohlalarm), on pourrait ajouter une check-list après l’accueil — {{pivot:en fait non, pas une modale, c’est trop intrusif}}. Juste trois actions intégrées : choisir un signal matinal, tester une sonnerie et vérifier les permissions Concentration. Rendre ça fermable et {{keep:ne pas toucher au schéma AlarmStore existant}}. »",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "Mot spécial"},
+          {"term": "AlarmStore", "role": "Mot spécial"},
+          {"term": "Équilibré", "role": "Polissage"}
+        ],
+        "outLabel": "Prompt propre au curseur",
+        "outMeta": "Prêt à relire avant Entrée",
+        "promptBlocks": [
+          "Ajoute une check-list de démarrage intégrée et fermable sur l’écran post-accueil d’[Ohlalarm](ohlalarm) (ne pas utiliser de modale).",
+          "Inclure trois étapes :",
+          [
+            "Choisir un signal matinal",
+            "Tester une sonnerie rapide",
+            "Vérifier les permissions Concentration"
+          ],
+          "Contrainte : Ne pas modifier le schéma `AlarmStore` existant."
+        ],
+        "changedNote": "**Ce qui a changé :** a transformé « en fait non, pas une modale » en règle explicite, structuré les trois étapes et conservé intact le garde-fou **AlarmStore**.",
+        "checkNote": "**Vérification rapide avant Entrée :** confirmez le nom du symbole (`AlarmStore`) ou ajoutez le chemin exact de la vue si votre agent en a besoin."
+      },
+      "bug": {
+        "button": "Analyse de bug (IDE / chat)",
+        "rawLabel": "Intention orale brute",
+        "rawMeta": "Raccourci Mac · Cursor / Claude Code",
+        "rawQuote": "« Euh, quand on change d’espace de travail avec l’aperçu ouvert, le scroll de la barre latérale remonte en haut — {{pivot:attends non, ça n’arrive qu’après avoir redimensionné sous 1024 pixels}}. Peux-tu tracer où l’état de scroll disparaît dans WorkspaceLayout, {{keep:expliquer la cause racine d’abord et ne rien modifier avant ma validation}} ? »",
+        "chips": [
+          {"term": "WorkspaceLayout", "role": "Mot spécial"},
+          {"term": "Léger / Équilibré", "role": "Polissage"}
+        ],
+        "outLabel": "Prompt propre au curseur",
+        "outMeta": "Prêt à relire avant Entrée",
+        "promptBlocks": [
+          "Lors d’un changement d’espace de travail avec le panneau d’aperçu ouvert — plus précisément après redimensionnement sous `1024px` —, la position de défilement de la barre latérale revient en haut.",
+          "Trace où l’état de défilement est perdu dans `WorkspaceLayout` et explique d’abord la cause racine. N’effectue aucune modification tant que je n’ai pas validé le correctif."
+        ],
+        "changedNote": "**Ce qui a changé :** a fondu la précision orale (« uniquement sous 1024 pixels ») dans les conditions de reproduction et préservé votre interdiction de modifier avant accord.",
+        "checkNote": "**Vérification rapide avant Entrée :** jetez un œil au seuil (`1024px`) et au nom du composant (`WorkspaceLayout`) avant d’envoyer."
+      },
+      "spec": {
+        "button": "Note en marchant (iPhone / Watch)",
+        "rawLabel": "Intention orale brute",
+        "rawMeta": "Écran verrouillé iPhone ou Apple Watch → Bibliothèque",
+        "rawQuote": "« En repensant à la logique de relance des notifications d’[Ohlalarm](ohlalarm) — {{pivot:on ne devrait probablement pas réessayer silencieusement indéfiniment si les autorisations sont révoquées}}. Mieux vaut afficher une bannière discrète une fois avec lien direct vers Réglages et journaliser un événement de diagnostic. {{keep:Pose-moi trois questions sur les cas limites avant de concevoir la machine à états}}. »",
+        "chips": [
+          {"term": "[Ohlalarm](ohlalarm)", "role": "Mot spécial"},
+          {"term": "En Bibliothèque", "role": "Coller plus tard"}
+        ],
+        "outLabel": "Brief propre en Bibliothèque",
+        "outMeta": "À copier plus tard dans ChatGPT, Claude ou IDE",
+        "promptBlocks": [
+          "Pour la logique de relance des notifications d’[Ohlalarm](ohlalarm) : au lieu de réessayer silencieusement lorsque les autorisations sont révoquées, afficher une seule bannière discrète pointant vers Réglages et journaliser un unique événement de diagnostic.",
+          "Avant de concevoir la machine à états, pose-moi trois questions sur les cas limites de ce flux."
+        ],
+        "changedNote": "**Ce qui a changé :** capturé en marchant sans sortir d’ordinateur, rangé proprement dans votre **Bibliothèque** pour le coller une fois de retour.",
+        "checkNote": "**Vérification rapide avant Entrée :** collez le contexte de code ou les noms d’événements utiles si le fil de chat n’a pas accès au dépôt."
+      }
+    },
+    "disclosure": "Exemples illustratifs montrant comment MeerKatta transforme des contraintes orales en prompt structuré — ni benchmark mesuré ni générateur automatique. La formulation dépend du polissage, du profil vocal et du fournisseur."
+  },
+  "workflow": {
+    "eyebrow": "Où il s’insère",
+    "title": "Parlez là où votre travail existe déjà — au bureau ou ailleurs.",
+    "lead": "MeerKatta ne cherche pas à remplacer votre éditeur, terminal ou chat IA. Il reste discrètement à côté pour formuler une tâche en une touche ou un tap.",
+    "cards": [
+      {
+        "tag": "Sur votre Mac",
+        "title": "Maintenez fn, parlez, vérifiez au curseur",
+        "body": "Placez le curseur dans le champ de prompt, maintenez **fn** (ou double-tapez en mains libres pour un cahier des charges plus long ; réglable dans **Autorisations & Contrôle**) et parlez naturellement. Le texte poli s’insère au curseur dans les champs macOS pris en charge.",
+        "linkText": "Configurer raccourci & autorisations Mac",
+        "linkHref": "/use-cases/ai-dictation-for-mac/"
+      },
+      {
+        "tag": "Terminaux & TUI",
+        "title": "Repli presse-papiers propre si l’insertion est bloquée",
+        "body": "Certains terminaux, sessions tmux et champs Electron ou web bloquent l’insertion par Accessibilité macOS. Dans ce cas, MeerKatta place le prompt poli dans votre presse-papiers pour un **⌘V** immédiat et garde une copie dans **Bibliothèque**.",
+        "linkText": "Voir la capture rapide sur Mac",
+        "linkHref": "/welcome/#quick-access"
+      },
+      {
+        "tag": "Loin du clavier",
+        "title": "Capturez des specs d’architecture sur iPhone ou Watch",
+        "body": "La moitié des meilleures pistes de débogage arrivent en marchant, pas devant un IDE. Dictez une note depuis le widget d’écran verrouillé iPhone ou votre [Apple Watch](/use-cases/voice-notes-apple-watch/), puis copiez-la depuis **Bibliothèque**.",
+        "linkText": "Découvrir la capture iPhone & iPad",
+        "linkHref": "/use-cases/voice-typing-iphone-ipad/"
+      }
+    ],
+    "callout": "**Limite honnête — aucun hook IDE ni exécution silencieuse :** MeerKatta n’inspecte pas votre code, n’invoque aucun agent sur vos fichiers et n’appuie jamais sur Entrée. Il vous présente un texte propre et modifiable afin que vous contrôliez chemins, options, chiffres et périmètre."
+  },
+  "constraints": {
+    "eyebrow": "Précision sans blabla",
+    "title": "Évitez que termes techniques et règles « ne pas toucher » ne soient dilués.",
+    "lead": "Les prompts vocaux échouent quand la reconnaissance écorche un identifiant ou qu’une réécriture trop zélée assouplit une exigence ferme. Trois réglages gardent vos consignes tranchantes.",
+    "cards": [
+      {
+        "tag": "Vocabulaire personnalisé",
+        "title": "Apprenez noms de dépôts, libs et produits",
+        "body": "Enregistrez jusqu’à **200 Mots spéciaux** — frameworks, services, noms internes ou votre propre app comme **[Ohlalarm](ohlalarm)** — avec variantes mal entendues et remplacement exact optionnel (liens et e-mails exclus automatiquement).",
+        "linkText": "Explorer Vocabulaire personnalisé & Voix",
+        "linkHref": "/use-cases/custom-vocabulary/"
+      },
+      {
+        "tag": "Profondeur de polissage",
+        "title": "Choisissez Léger ou Équilibré pour les prompts techniques",
+        "body": "Prenez **Léger** pour garder votre formulation exacte en ne corrigeant que ponctuation, grammaire et hésitations. Gardez **Équilibré** (par défaut) pour les longues specs afin d’ordonner listes et rythme sans inventer de besoins.",
+        "linkText": "Comparer Léger, Équilibré et Poussé",
+        "linkHref": "/use-cases/custom-vocabulary/#preview"
+      },
+      {
+        "tag": "Reprises orales",
+        "title": "Changez d’avis en pleine phrase sans recommencer",
+        "body": "Les contraintes techniques arrivent rarement dans l’ordre parfait. Dire « utilise une modale — non finalement fais une bannière intégrée » ne devrait jamais vous obliger à réenregistrer ; MeerKatta retient la décision finale.",
+        "linkText": "Lire : Une correction fait partie de la pensée",
+        "linkHref": "/journal/a-correction-is-part-of-the-thought/"
+      }
+    ]
+  },
+  "engines": {
+    "eyebrow": "Fournisseurs & Clés",
+    "title": "Dictez dans n’importe quel outil IA. Choisissez le moteur qui polit.",
+    "lead": "Dicter des prompts *dans* Claude Code, Codex, Cursor ou ChatGPT marche avec n’importe quelle formule MeerKatta. Indépendamment, vous choisissez comment MeerKatta transcrit et nettoie le texte.",
+    "items": [
+      {
+        "tag": "Zéro config ou hors ligne",
+        "title": "IA gérée (Pro) ou transcription sur l’appareil",
+        "body": "Démarrez immédiatement avec l’IA gérée MeerKatta (sur notre fournisseur le plus rapide d’après nos tests), ou utilisez **Apple Speech** et **Whisper sur l’appareil** pour garder la transcription en local sur Mac.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "tag": "Vos propres clés",
+        "title": "Clés API BYOK directes sur Lifetime ($33)",
+        "body": "Connectez OpenAI, Anthropic, Gemini, OpenRouter, Groq, Cerebras, Deepgram, ElevenLabs ou Ollama local dans **Fournisseurs & Clés**, sans abonnement MeerKatta mensuel.",
+        "linkText": "Lire : Dictée BYOK vs IA gérée",
+        "linkHref": "/journal/dictation-with-your-own-api-key/"
+      },
+      {
+        "tag": "Optionnel sous macOS",
+        "title": "Claude Code ou Codex CLI pour le polissage texte seul",
+        "body": "Claude Code ou Codex CLI déjà installé sur votre Mac ? Vous pouvez diriger l’étape de *polissage* vers l’un d’eux en mode texte seul isolé, associé à Apple Speech ou Whisper sur l’appareil pour la transcription.",
+        "linkText": "Configurer Claude Code & Codex CLI",
+        "linkHref": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"
+      }
+    ],
+    "imageAlt": "Réglages Fournisseurs & Clés de MeerKatta sur Mac montrant Transcription (Apple Speech, Whisper sur l’appareil, Groq, OpenRouter) et Polissage (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",
+    "imageCaption": "Écran **Fournisseurs & Clés** sur macOS : choisissez la transcription séparément du polissage, y compris les routes texte seul **Codex CLI** et **Claude Code**."
+  },
+  "compare": {
+    "eyebrow": "Comparaison",
+    "title": "Saisie clavier vs dictée brute vs prompts vocaux MeerKatta.",
+    "lead": "Le clavier reste imbattable pour le code exact, les options CLI et les regex. La voix l’emporte pour expliquer contexte, critères d’acceptation et cas limites plus vite qu’on n’a envie de taper.",
+    "colAspect": "Aspect du workflow",
+    "colTyping": "Saisie manuelle",
+    "colRawOs": "Dictée brute du système",
+    "colMeerkatta": "Prompts vocaux MeerKatta",
+    "rows": [
+      {
+        "label": "Contexte & contraintes",
+        "typing": "Exact, mais lent sur plusieurs paragraphes — les prompts finissent souvent sous-spécifiés",
+        "rawOs": "Rapide à dicter, mais conserve chaque « euh », faux départ et phrase fleuve mot à mot",
+        "meerkatta": "**Transforme intention orale, cas limites et garde-fous en prompt clair prêt à relire**"
+      },
+      {
+        "label": "Reprises en pleine phrase",
+        "typing": "Effacer et retaper manuellement",
+        "rawOs": "Laisse l’ancienne idée et sa correction côte à côte tant que vous n’éditez pas à la main",
+        "meerkatta": "**Résout les pivots « en fait non pas X, fais Y »** en consigne à jour"
+      },
+      {
+        "label": "Noms de code & produits",
+        "typing": "Orthographe exacte à chaque fois",
+        "rawOs": "Déforme souvent bibliothèques internes, noms de code et marques",
+        "meerkatta": "**Jusqu’à 200 Mots spéciaux + indices phonétiques** limitent les retouches répétitives"
+      },
+      {
+        "label": "Où il excelle (limite honnête)",
+        "typing": "Idéal pour chemins exacts, flags shell, regex et commandes courtes",
+        "rawOs": "Zéro réglage pour des phrases brèves et littérales",
+        "meerkatta": "**Idéal pour specs, contexte de bug, revues et prompts multi-contraintes** — relisez chemins et options avant Entrée"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions sur les workflows IA & prompts vocaux.",
+    "items": [
+      {
+        "question": "Puis-je dicter des prompts dans Claude Code, Codex, Cursor et ChatGPT ?",
+        "answer": "Oui. MeerKatta fonctionne dans toutes les apps Mac où vous tapez — fenêtres de chat IA, panneaux d’IDE et outils terminal. Dans les champs macOS standard, le texte poli s’insère au curseur ; dans les terminaux ou éditeurs limitant l’Accessibilité, il attend dans votre presse-papiers pour un **⌘V** immédiat."
+      },
+      {
+        "question": "MeerKatta se connecte-t-il à mon dépôt ou envoie-t-il les prompts tout seul ?",
+        "answer": "Non. MeerKatta ne lit pas votre dépôt, ne se branche pas aux API d’agents et n’appuie pas sur Entrée. Il se limite à transformer votre intention orale en texte modifiable afin que vous vérifiiez toujours chemins, options et contraintes."
+      },
+      {
+        "question": "Quelle différence entre dicter dans Claude Code/Codex et les utiliser comme moteur de polissage ?",
+        "answer": "Dicter *dans* Claude Code ou Codex signifie simplement parler dans leur champ de saisie, ce qui fonctionne avec toute configuration MeerKatta (IA gérée, BYOK ou hors ligne). Séparément, sur macOS, vous pouvez choisir votre Claude Code ou Codex CLI dans **Fournisseurs & Clés** comme moteur de polissage texte seul isolé, couplé à Apple Speech ou Whisper sur l’appareil."
+      },
+      {
+        "question": "Comment éviter que le polissage IA n’édulcore mes contraintes techniques ou déforme les symboles ?",
+        "answer": "Réglez **Style de polissage** sur **Léger** ou **Équilibré** dans **Voix** pour retirer les tics oraux sans réécrire les règles strictes, et ajoutez noms de produits, dépôts et bibliothèques dans **Mots spéciaux** avec leurs variantes phonétiques."
+      },
+      {
+        "question": "Dois-je toujours taper les chemins de fichiers, options et extraits de code exacts ?",
+        "answer": "Souvent oui — ou les coller juste après avoir dicté l’intention. La voix excelle pour expliquer le *pourquoi*, les critères d’acceptation et les cas limites ; combiner 20 secondes de brief oral avec des chemins collés ou des mentions {{key:@file}} offre un contexte riche avec bien moins de frappe."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Essayez sur votre prochain prompt",
+    "title": "Dites le contexte. Relisez le prompt. Avancez.",
+    "lead": "Commencez par 7 jours gratuits sur Mac (sans carte bancaire), ou capturez vos specs hors du bureau sur iPhone, iPad et Apple Watch depuis l’[App Store](appStore).",
+    "primaryCta": "Télécharger pour Mac",
+    "secondaryCta": "Voir tarifs & options BYOK",
+    "relatedLabel": "Guides associés :",
+    "relatedLinks": [
+      {"href": "/use-cases/ai-dictation-for-mac/", "label": "Dictée IA pour Mac"},
+      {"href": "/use-cases/custom-vocabulary/", "label": "Vocabulaire personnalisé & voix"},
+      {"href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/", "label": "Polissage Claude Code & Codex CLI sur Mac"},
+      {"href": "/journal/dictation-with-your-own-api-key/", "label": "Dictée BYOK vs IA gérée"},
+      {"href": "/journal/speak-a-useful-first-draft/", "label": "Transformer une note vocale en prompt structuré"}
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "Flujos de dictado con IA y notas de voz — MeerKatta",
+    "description": "Explora flujos de MeerKatta para dictado con IA en Mac, escritura por voz en iPhone y iPad, notas en Apple Watch, captura de ideas, vocabulario propio y prompts de IA.",
+    "ogImageAlt": "Flujos de MeerKatta para convertir pensamientos hablados en texto limpio en Mac, iPhone, iPad y Apple Watch.",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbCurrent": "Casos de uso"
+  },
+  "hero": {
+    "eyebrow": "Casos de uso",
+    "title": "Usa MeerKatta donde las ideas se vuelven texto.",
+    "lead": "Dicta directo en una respuesta, un prompt técnico o un documento —o atrapa una idea pasajera antes de que desaparezca— en Mac, iPhone, iPad y Apple Watch sin frenar a editar a mitad de frase.",
+    "primaryCta": "Explorar flujos",
+    "secondaryCta": "Encontrar mi punto de partida",
+    "trialNote": "Mac incluye 7 días gratis sin tarjeta. iPhone, iPad y Apple Watch se descargan desde el [App Store](appStore).",
+    "ecosystem": {
+      "ariaLabel": "Resumen visual de MeerKatta en Mac, iPhone, iPad y Apple Watch hacia dictado directo o captura en Biblioteca",
+      "kicker": "Cuatro dispositivos Apple · Dos modos discretos",
+      "sub": "Un toque o una tecla",
+      "modeDirectTag": "En tu cursor",
+      "modeDirectTitle": "Dictado directo",
+      "modeDirectNote": "Correo, Slack, documentos o prompts de IA",
+      "modeCaptureTag": "En tu Biblioteca",
+      "modeCaptureTitle": "Captura de ideas",
+      "modeCaptureNote": "Revisar, copiar, compartir o continuar después"
+    }
+  },
+  "guides": {
+    "eyebrow": "Seis flujos reales",
+    "title": "Mira cómo encaja MeerKatta en cada dispositivo y momento.",
+    "lead": "Elige el flujo más parecido al lugar donde escribir te frena hoy: cada guía incluye pantallas reales, ajustes paso a paso y límites honestos.",
+    "readCta": "Ver guía",
+    "cards": {
+      "ai-dictation-for-mac": {
+        "tag": "Mac · Atajo de dictado",
+        "title": "Dictado con IA para Mac",
+        "summary": "Mantén fn, habla con naturalidad e inserta texto limpio en tu cursor —o guarda desvíos en modo captura.",
+        "visualSnippet": "El miércoles después de las dos o el jueves por la mañana me va genial."
+      },
+      "voice-typing-iphone-ipad": {
+        "tag": "iPhone y iPad",
+        "title": "Escritura por voz en iPhone y iPad",
+        "summary": "Dicta dentro de tus apps con el teclado MeerKatta o toca el widget de pantalla de bloqueo para guardar una idea.",
+        "visualSnippet": ""
+      },
+      "voice-notes-apple-watch": {
+        "tag": "Apple Watch",
+        "title": "Notas de voz en Apple Watch",
+        "summary": "Un toque en tu esfera: graba incluso sin el iPhone cerca y lee texto limpio de vuelta en Watch y iPhone.",
+        "visualSnippet": ""
+      },
+      "thought-capture": {
+        "tag": "Captura de ideas",
+        "title": "Atrapa ideas fugaces",
+        "summary": "Guarda ideas al vuelo desde pantalla de bloqueo, Watch, iPad o Mac y retómalas más tarde en la misma nota.",
+        "visualSnippet": ""
+      },
+      "custom-vocabulary": {
+        "tag": "Voz personal",
+        "title": "Vocabulario personalizado y voz",
+        "summary": "Conserva nombres de producto, jerga de equipo y tu forma natural de expresarte con pulido ligero, equilibrado o profundo.",
+        "visualSnippet": ""
+      },
+      "ai-workflows": {
+        "tag": "Programación y prompts IA",
+        "title": "Prompts por voz para flujos con IA",
+        "summary": "Dicta restricciones y correcciones sobre la marcha en Claude Code, Codex, Cursor o ChatGPT.",
+        "visualSnippet": "Añade una lista en línea — {{pivot:sin modal}} — y {{keep:sin tocar AlarmStore}}."
+      }
+    }
+  },
+  "finder": {
+    "eyebrow": "Tu primer momento útil",
+    "title": "Encuentra un flujo para tu dispositivo y tu momento.",
+    "lead": "Elige dónde estás y qué necesitas para ver al instante un inicio en 3 pasos.",
+    "deviceLabel": "1. ¿Dónde estás?",
+    "intentLabel": "2. ¿Qué quieres hacer?",
+    "tryLabel": "Prueba a decir:",
+    "devices": {
+      "ios": "iPhone o iPad",
+      "watch": "Apple Watch",
+      "mac": "Mac"
+    },
+    "intents": {
+      "capture": "Atrapar una idea antes de que se vaya",
+      "focus": "Arrancar una respuesta o borrador"
+    },
+    "workflows": {
+      "ios-capture": {
+        "label": "iPhone o iPad · Captura de ideas",
+        "title": "Guarda la idea. Decide su lugar después.",
+        "scene": "Tras un paseo, una charla o una conexión repentina —di lo justo para recordar por qué importaba.",
+        "steps": [
+          "Añade el widget de **Captura rápida** a tu pantalla de bloqueo del iPhone o abre MeerKatta.",
+          "Di una idea a medio formar con tus palabras y toca detener.",
+          "Revisa la nota limpia en tu Biblioteca —o toca **Continuar dictando** cuando llegue algo más."
+        ],
+        "prompt": "«Algo en lo que me fijé hoy fue… La razón por la que quiero guardarlo es…»",
+        "ctaLabel": "Configurar captura en pantalla de bloqueo",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen",
+        "visualAlt": "Pantalla de Captura de MeerKatta en iPhone con una nota limpia etiquetada como Idea.",
+        "visualCaption": "Nota limpia directo en tu Biblioteca"
+      },
+      "ios-focus": {
+        "label": "iPhone o iPad · Escritura por voz",
+        "title": "Dale un primer impulso a esa respuesta larga.",
+        "scene": "Sabes exactamente qué decir, pero teclear con los pulgares y borrar corta tu ritmo.",
+        "steps": [
+          "Tras tu primera captura, activa el **teclado MeerKatta** con Permitir acceso completo.",
+          "Cambia al teclado en Mensajes, Mail o Notas y habla tu borrador sin filtros.",
+          "Toca detener para insertar el texto limpio y revisa nombres y detalles antes de enviar."
+        ],
+        "prompt": "«Lo principal que quiero decir es… El contexto es… ¿Podríamos…?»",
+        "ctaLabel": "Configurar teclado de iPhone y iPad",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "visualAlt": "Teclado de voz MeerKatta en iPad dictando texto limpio directamente en una app.",
+        "visualCaption": "Habla dentro de tus apps compatibles"
+      },
+      "watch-capture": {
+        "label": "Apple Watch · Captura de ideas",
+        "title": "Guárdalo en tu muñeca. Retómalo en el iPhone.",
+        "scene": "Manos ocupadas cocinando, entrenando o con el iPhone al fondo de la mochila —un toque basta.",
+        "steps": [
+          "Toca la **complicación de MeerKatta** en tu esfera del Watch para abrir captura.",
+          "Toca grabar, di el detalle y detén hasta ver que quedó guardado en tu Watch.",
+          "Cuando tu iPhone enlazado esté cerca, la nota limpia aparece en tu Biblioteca y en el Watch."
+        ],
+        "prompt": "«Un detalle que quiero guardar para luego es… Importa porque…»",
+        "ctaLabel": "Configurar captura en Apple Watch",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "visualAlt": "Esfera del Apple Watch resaltando la complicación circular de MeerKatta abajo a la derecha.",
+        "visualCaption": "Un toque desde la esfera del Watch"
+      },
+      "watch-focus": {
+        "label": "Apple Watch · Borrador en movimiento",
+        "title": "Di los puntos clave ahora. Envía desde el iPhone.",
+        "scene": "Una respuesta o plan se aclara lejos del escritorio —guarda la estructura sin escribir en pantalla pequeña.",
+        "steps": [
+          "Abre MeerKatta desde la complicación del Watch y di tus puntos principales.",
+          "Incluye el contexto y el siguiente paso mientras sigue fresco.",
+          "Copia o comparte la nota pulida desde tu Biblioteca del iPhone cuando vuelvas a sentarte."
+        ],
+        "prompt": "«Para responder luego a Maya: el punto clave es… También recordar preguntar…»",
+        "ctaLabel": "Ver traspaso de Watch a iPhone",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#handoff",
+        "visualAlt": "Biblioteca de MeerKatta en iPhone mostrando una nota de voz limpia capturada en Apple Watch.",
+        "visualCaption": "Pulida y lista en tu Biblioteca del iPhone"
+      },
+      "mac-capture": {
+        "label": "Mac · Modo de captura",
+        "title": "Atrapa un desvío sin cambiar de ventana.",
+        "scene": "Surge una buena idea en medio del trabajo —apárcala limpia sin romper tu concentración.",
+        "steps": [
+          "Haz clic fuera de cualquier cuadro de texto y pulsa tu atajo en Mac (`fn` por defecto).",
+          "Di la idea sin preocuparte todavía por dónde guardarla.",
+          "Guárdala en la Biblioteca desde la ventana flotante de captura y vuelve a lo tuyo."
+        ],
+        "prompt": "«Una idea para luego… Conecta con… Lo próximo que revisar es…»",
+        "ctaLabel": "Ver modo de captura en Mac",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#two-modes",
+        "visualAlt": "Tecla fn en Mac abriendo el modo de captura flotante para guardar una nota en Biblioteca.",
+        "visualTag": "Modo de captura · En Biblioteca",
+        "visualSnippet": "Comprobar si el arranque funciona mejor en tres pasos en línea en vez de una ventana modal.",
+        "visualCaption": "Misma tecla fn sin campo de texto activo"
+      },
+      "mac-focus": {
+        "label": "Mac · Dictado directo",
+        "title": "Empieza el borrador antes de corregir frases.",
+        "scene": "Un correo en blanco, un doc o un prompt de IA espera —di el objetivo y las restricciones de una vez.",
+        "steps": [
+          "Haz clic en Mail, Slack, Cursor, Claude Code o Codex.",
+          "Mantén tu atajo (`fn` por defecto) y explica intención, concesiones y rectificaciones.",
+          "Suelta para insertar texto limpio en tu cursor, revisa detalles y pulsa Enviar o Intro."
+        ],
+        "prompt": "«Lo que busco lograr es… Restricciones clave… Por favor mantén…»",
+        "ctaLabel": "Configurar dictado en Mac",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#setup",
+        "visualAlt": "Tecla fn en Mac insertando texto limpio directamente en el cursor activo.",
+        "visualTag": "Insertado en tu cursor",
+        "visualSnippet": "Gracias por la propuesta. El miércoles tras las dos o el jueves por la mañana me va bien, ¿qué prefieres?",
+        "visualCaption": "Mantén fn, habla y suelta para insertar"
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Prueba el producto",
+    "title": "Empieza en un solo lugar donde teclear te interrumpe.",
+    "lead": "Prueba MeerKatta gratis 7 días en Mac (sin tarjeta), o consigue la app para iPhone, iPad y Apple Watch en el [App Store](appStore).",
+    "primaryCta": "Descargar para Mac",
+    "secondaryCta": "Obtener para iPhone, iPad y Watch",
+    "tertiaryCta": "Consejos de inicio",
+    "technicalLabel": "Guías técnicas y de proveedores:",
+    "technicalLinks": [
+      {"label": "Dictado con tu propia clave API (BYOK)", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Pulido con Claude Code y Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+    ]
+  }
+}

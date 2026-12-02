@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "AI 听写与语音笔记使用场景 — MeerKatta",
+    "description": "探索 MeerKatta 在 Mac 听写、iPhone 与 iPad 语音输入、Apple Watch 语音笔记、随手记录、自定义词库和 AI 编程提示词中的真实用法。",
+    "ogImageAlt": "MeerKatta 跨 Mac、iPhone、iPad 与 Apple Watch 将口语整理润色为清晰文字的使用场景。",
+    "breadcrumbHome": "首页",
+    "breadcrumbCurrent": "使用场景"
+  },
+  "hero": {
+    "eyebrow": "使用场景",
+    "title": "在想法变成文字的地方，用 MeerKatta。",
+    "lead": "无论是直接口述回复、AI 提示词和文档，还是抢先留住稍纵即逝的灵感——跨 Mac、iPhone、iPad 与 Apple Watch，先说完，不必中途停下来改字。",
+    "primaryCta": "浏览全部场景",
+    "secondaryCta": "找到你的起手方式",
+    "trialNote": "Mac 免费试用 7 天，无需绑卡。iPhone、iPad 与 Apple Watch 请在 [App Store](appStore) 下载。",
+    "ecosystem": {
+      "ariaLabel": "MeerKatta 跨 Mac、iPhone、iPad 与 Apple Watch 进入光标直插听写或记录保存的视觉总览",
+      "kicker": "四台 Apple 设备 · 两种安静模式",
+      "sub": "轻点一下，或按住一个键",
+      "modeDirectTag": "直插光标处",
+      "modeDirectTitle": "直接听写输入",
+      "modeDirectNote": "邮件、Slack、文档或 AI 提示框",
+      "modeCaptureTag": "存入记录列表",
+      "modeCaptureTitle": "随手记录想法",
+      "modeCaptureNote": "扫读、复制、分享或稍后继续口述"
+    }
+  },
+  "guides": {
+    "eyebrow": "六种真实工作流",
+    "title": "看看 MeerKatta 如何融入每台设备与瞬间。",
+    "lead": "从今天最容易被敲键盘打断的那个场景开始——每篇指南都包含实拍界面、上手步骤与如实说明。",
+    "readCta": "查看指南",
+    "cards": {
+      "ai-dictation-for-mac": {
+        "tag": "Mac · 快捷键听写",
+        "title": "Mac AI 语音听写",
+        "summary": "按住 fn 键自然开口，松开即把整理润色好的文字插入光标处，或在记录模式存下支线想法。",
+        "visualSnippet": "周三下午两点以后，或者周四上午都可以。"
+      },
+      "voice-typing-iphone-ipad": {
+        "tag": "iPhone 与 iPad",
+        "title": "iPhone 与 iPad 语音输入",
+        "summary": "用 MeerKatta 键盘在各类应用中语音回复，或轻点锁屏小组件直接存入记录。",
+        "visualSnippet": ""
+      },
+      "voice-notes-apple-watch": {
+        "tag": "Apple Watch",
+        "title": "Apple Watch 语音笔记",
+        "summary": "一指轻点 Apple Watch 表盘——手机不在身边也能录音，回到表盘和 iPhone 直接读整洁文字。",
+        "visualSnippet": ""
+      },
+      "thought-capture": {
+        "tag": "随手记录想法",
+        "title": "留住稍纵即逝的想法",
+        "summary": "从锁屏、手表、iPad 或 Mac 先把灵感说出来，稍后随时接着同一条笔记继续补充。",
+        "visualSnippet": ""
+      },
+      "custom-vocabulary": {
+        "tag": "个人词库与语气",
+        "title": "自定义词库与个人表达",
+        "summary": "精准记住产品名、团队术语和习惯口吻，自由切换轻度、均衡或深度润色。",
+        "visualSnippet": ""
+      },
+      "ai-workflows": {
+        "tag": "AI 编程与提示词",
+        "title": "AI 工作流语音提示词",
+        "summary": "把边界条件、权衡和说到一半的改口直接说进 Claude Code、Codex、Cursor 或 ChatGPT。",
+        "visualSnippet": "加一个内嵌清单——{{pivot:别用弹窗}}——并且{{keep:不要动 AlarmStore}}。"
+      }
+    }
+  },
+  "finder": {
+    "eyebrow": "你的第一个顺手瞬间",
+    "title": "按设备和当下需求，挑一条起手路线。",
+    "lead": "选好你手边的设备和想做的事，立刻看到三步上手路径。",
+    "deviceLabel": "1. 你现在用哪台设备？",
+    "intentLabel": "2. 你现在想做什么？",
+    "tryLabel": "试着这样说：",
+    "devices": {
+      "ios": "iPhone 或 iPad",
+      "watch": "Apple Watch",
+      "mac": "Mac"
+    },
+    "intents": {
+      "capture": "抢先留住一个想法",
+      "focus": "先把回复或草稿说出来"
+    },
+    "workflows": {
+      "ios-capture": {
+        "label": "iPhone 或 iPad · 随手记录",
+        "title": "先把想法留住，归处稍后再定。",
+        "scene": "散步途中、刚聊完天或突然灵光一现——趁还没忘，把为什么重要说出来。",
+        "steps": [
+          "把**快速记录**小组件放到 iPhone 锁屏，或直接打开 MeerKatta。",
+          "用自己的话把半成型的念头说完，轻点停止。",
+          "在记录里扫读整理润色好的笔记，之后有补充时随时点**继续口述**。"
+        ],
+        "prompt": "“今天我注意到一个事……想先记下来是因为……”",
+        "ctaLabel": "配置锁屏快速记录",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen",
+        "visualAlt": "MeerKatta iPhone 记录界面，显示已整理润色并带有想法标签的笔记。",
+        "visualCaption": "整洁笔记直接存入记录"
+      },
+      "ios-focus": {
+        "label": "iPhone 或 iPad · 语音输入",
+        "title": "给长回复一个轻松的开头。",
+        "scene": "心里明明想好了意思，拇指打字和反复删改却总打断思路。",
+        "steps": [
+          "完成首次记录后，启用 **MeerKatta 键盘**并允许完全访问。",
+          "在信息、邮件或备忘录里切换键盘，直接把大意说出来。",
+          "轻点停止插入润色后的草稿，核对人名与细节再发送。"
+        ],
+        "prompt": "“我最想说的是……背景是这样……咱们能不能……”",
+        "ctaLabel": "设置 iPhone 与 iPad 键盘",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "visualAlt": "MeerKatta iPad 语音键盘在应用中直接输入整理润色好的文字。",
+        "visualCaption": "在支持的应用里直接开口输入"
+      },
+      "watch-capture": {
+        "label": "Apple Watch · 随手记录",
+        "title": "抬腕先留住细节，回手机再整理。",
+        "scene": "做饭腾不开手、运动途中或手机压在包底——一指轻点表盘即可开记。",
+        "steps": [
+          "一指轻点 Apple Watch 表盘上的 **MeerKatta 复杂功能**。",
+          "轻点录音说完细节，再点停止直至看到已稳妥保存。",
+          "靠近配对 iPhone 后，整理润色好的笔记会同步进记录并回到表盘。"
+        ],
+        "prompt": "“待会儿别忘了一件事……重要是因为……”",
+        "ctaLabel": "设置 Apple Watch 记录",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "visualAlt": "Apple Watch 表盘高亮显示右下角 MeerKatta 复杂功能。",
+        "visualCaption": "一指轻点表盘即可开始"
+      },
+      "watch-focus": {
+        "label": "Apple Watch · 移动起草",
+        "title": "出门先说清骨架，回手机直接发。",
+        "scene": "离开工位时突然想通邮件怎么回——别在小屏硬敲，先录下核心要点。",
+        "steps": [
+          "从表盘复杂功能打开 MeerKatta，直接说出核心结论。",
+          "顺口带上背景和下一步打算。",
+          "坐回手机或 Mac 前，直接从记录复制或分享润色好的草稿。"
+        ],
+        "prompt": "“回头给 Maya 的回复：核心观点是……另外别忘了问……”",
+        "ctaLabel": "查看 Watch 到 iPhone 同步",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#handoff",
+        "visualAlt": "MeerKatta iPhone 记录界面，显示从 Apple Watch 同步并润色好的语音笔记。",
+        "visualCaption": "润色好后静静等在 iPhone 记录里"
+      },
+      "mac-capture": {
+        "label": "Mac · 记录模式",
+        "title": "不切窗口，顺手接住支线想法。",
+        "scene": "正专注写代码或看文档时突然冒出好点子——先清爽存起来，继续手头的事。",
+        "steps": [
+          "在未聚焦输入框时按下 Mac 快捷键（默认 `fn`）。",
+          "把冒出来的念头直接说出来，不必立刻决定放去哪儿。",
+          "在悬浮记录窗一键存入记录，立刻回到当前工作。"
+        ],
+        "prompt": "“有个想法先存下……这和……有关，回头可以试……”",
+        "ctaLabel": "了解 Mac 记录模式",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#two-modes",
+        "visualAlt": "Mac 按下 fn 键打开悬浮记录模式并将整理后的笔记存入记录。",
+        "visualTag": "记录模式 · 已存入记录",
+        "visualSnippet": "评估首次引导是否改成三步内嵌清单，比弹窗更轻盈。",
+        "visualCaption": "未聚焦输入框时，同样按 fn 键即可记录"
+      },
+      "mac-focus": {
+        "label": "Mac · 光标直插听写",
+        "title": "先一口气说完草稿，再微调字句。",
+        "scene": "面对空白邮件、文档或 AI 提示框，直接说清目标与约束比逐字敲快得多。",
+        "steps": [
+          "把光标点进邮件、Slack、Cursor、Claude Code 或 Codex。",
+          "按住快捷键（默认 `fn`），顺着思路说出目标、权衡和中途改口。",
+          "松手即插入整理润色好的文字，核对细节后发送或回车。"
+        ],
+        "prompt": "“我想实现的是……关键约束有……请保留……”",
+        "ctaLabel": "配置 Mac 听写权限",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#setup",
+        "visualAlt": "Mac 按住 fn 键说话，松开后直接将润色文字插入当前光标处。",
+        "visualTag": "已插入光标处",
+        "visualSnippet": "谢谢方案。我这边周三下午两点后或周四上午都方便，你看哪个时间更合适？",
+        "visualCaption": "按住 fn 说话，松开直接上屏"
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "亲自试试",
+    "title": "从最容易打断你的那个输入框开始。",
+    "lead": "Mac 版免费试用 7 天（无需绑卡），或在 [App Store](appStore) 获取 iPhone、iPad 与 Apple Watch 应用。",
+    "primaryCta": "下载 Mac 版",
+    "secondaryCta": "获取 iPhone、iPad 与 Watch 版",
+    "tertiaryCta": "快速上手指南",
+    "technicalLabel": "进阶配置与服务商指南：",
+    "technicalLinks": [
+      {"label": "自带 API 密钥听写（BYOK）", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "用 Claude Code 与 Codex CLI 润色", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+    ]
+  }
+}

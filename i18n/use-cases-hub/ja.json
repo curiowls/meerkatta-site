@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "AI 音声入力・音声メモの活用シーン — MeerKatta",
+    "description": "Mac 音声入力、iPhone・iPad キーボード、Apple Watch 音声メモ、思考キャプチャ、カスタム語彙、AI コーディング向けプロンプトまで活用例を紹介。",
+    "ogImageAlt": "Mac・iPhone・iPad・Apple Watch で話し言葉を整理されたテキストに変える MeerKatta の活用シーン。",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbCurrent": "活用シーン"
+  },
+  "hero": {
+    "eyebrow": "活用シーン",
+    "title": "思考が文字になる瞬間、MeerKatta を使う。",
+    "lead": "返信や AI プロンプト、ドキュメントへそのまま話すのも、消えやすいアイデアをとっさに残すのも——Mac・iPhone・iPad・Apple Watch で、推敲に邪魔されず最後まで話し切れます。",
+    "primaryCta": "活用シーンを見る",
+    "secondaryCta": "自分に合う始め方を探す",
+    "trialNote": "Mac は 7 日間無料、クレジットカード不要。iPhone・iPad・Apple Watch は [App Store](appStore) から入手できます。",
+    "ecosystem": {
+      "ariaLabel": "Mac・iPhone・iPad・Apple Watch から直接音声入力またはライブラリ保存へつながる全体像",
+      "kicker": "4つの Apple デバイス · 2つの静かなモード",
+      "sub": "1タップ、または1キー",
+      "modeDirectTag": "カーソルへ直接入力",
+      "modeDirectTitle": "直接音声入力",
+      "modeDirectNote": "メール・Slack・文書・AI 向け",
+      "modeCaptureTag": "ライブラリに保存",
+      "modeCaptureTitle": "思考キャプチャ",
+      "modeCaptureNote": "見返す・コピー・共有・あとから追記"
+    }
+  },
+  "guides": {
+    "eyebrow": "6つの実践ワークフロー",
+    "title": "デバイスと瞬間に合わせた MeerKatta の使い方。",
+    "lead": "いまタイピングで手が止まりやすい場面から選んでください。すべてのガイドに実機画面、設定手順、正直な境界をまとめています。",
+    "readCta": "ガイドを読む",
+    "cards": {
+      "ai-dictation-for-mac": {
+        "tag": "Mac · ホットキー入力",
+        "title": "Mac の AI 音声入力",
+        "summary": "fn キーを押して話すだけでカーソル位置へ整った文章を入力。脱線メモはキャプチャモードへ。",
+        "visualSnippet": "水曜14時以降か木曜午前なら調整できます。"
+      },
+      "voice-typing-iphone-ipad": {
+        "tag": "iPhone・iPad",
+        "title": "iPhone・iPad の音声入力",
+        "summary": "MeerKatta キーボードで各アプリへ直接音声入力。ロック画面ウィジェットから1タップ記録も可能。",
+        "visualSnippet": ""
+      },
+      "voice-notes-apple-watch": {
+        "tag": "Apple Watch",
+        "title": "Apple Watch 音声メモ",
+        "summary": "文字盤から1タップ。iPhone がなくても手首で録音でき、整ったメモが Watch と iPhone に届きます。",
+        "visualSnippet": ""
+      },
+      "thought-capture": {
+        "tag": "思考キャプチャ",
+        "title": "消えやすいアイデアを残す",
+        "summary": "ロック画面・Watch・iPad・Mac から一瞬の着想を保存し、続きが浮かんだら同じメモへ追記。",
+        "visualSnippet": ""
+      },
+      "custom-vocabulary": {
+        "tag": "自分の声と語彙",
+        "title": "カスタム語彙とトーン設定",
+        "summary": "製品名・チーム用語・いつもの言い回しを保ちつつ、控えめ・バランス・しっかりから整理強度を選択。",
+        "visualSnippet": ""
+      },
+      "ai-workflows": {
+        "tag": "AI コーディング",
+        "title": "AI ワークフロー向け音声プロンプト",
+        "summary": "制約条件や途中の言い直しをそのまま Claude Code・Codex・Cursor・ChatGPT へ。",
+        "visualSnippet": "インラインチェックリストを追加——{{pivot:モーダルは使わず}}——{{keep:AlarmStore は維持}}。"
+      }
+    }
+  },
+  "finder": {
+    "eyebrow": "最初の便利なひととき",
+    "title": "デバイスと目的に合う始め方を見つける。",
+    "lead": "今の場所とやりたいことを選ぶと、3ステップの始め方がすぐ表示されます。",
+    "deviceLabel": "1. 今どのデバイスが手元にありますか？",
+    "intentLabel": "2. 何をしたいですか？",
+    "tryLabel": "こう話してみてください：",
+    "devices": {
+      "ios": "iPhone・iPad",
+      "watch": "Apple Watch",
+      "mac": "Mac"
+    },
+    "intents": {
+      "capture": "消える前にアイデアを残す",
+      "focus": "返信や下書きを動き出させる"
+    },
+    "workflows": {
+      "ios-capture": {
+        "label": "iPhone・iPad · 思考キャプチャ",
+        "title": "まず残す。置き場所はあとで決める。",
+        "scene": "散歩の途中、会話の直後、ふとした気づき——なぜ大切だったかが消える前に声で残します。",
+        "steps": [
+          "iPhone ロック画面に**クイックキャプチャ**ウィジェットを追加するか MeerKatta を開きます。",
+          "未完成の思考を自分の言葉で話し、停止をタップします。",
+          "ライブラリに保存されたメモを確認し、続きが浮かんだら**続けて音声入力**で追記します。"
+        ],
+        "prompt": "「今日ふと気づいたんだけど……残しておきたい理由は……」",
+        "ctaLabel": "ロック画面記録を設定する",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen",
+        "visualAlt": "アイデアラベル付きの整ったメモが表示された MeerKatta iPhone 記録画面。",
+        "visualCaption": "整ったメモがそのままライブラリへ"
+      },
+      "ios-focus": {
+        "label": "iPhone・iPad · 音声入力",
+        "title": "長い返信の最初の一歩を軽くする。",
+        "scene": "伝えたいことは決まっているのに、フリック入力と修正で思考が途切れるときに。",
+        "steps": [
+          "最初の記録を済ませたら、**MeerKatta キーボード**を有効にしてフルアクセスを許可します。",
+          "メッセージ・メール・メモでキーボードを切り替え、言いたいことをざっと話します。",
+          "停止をタップして整った下書きを挿入し、固有名詞と細部を確認してから送信します。"
+        ],
+        "prompt": "「一番伝えたいのは……背景としては……〜できそうでしょうか」",
+        "ctaLabel": "iPhone・iPad キーボードを設定する",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "visualAlt": "アプリ内へ直接整ったテキストを入力する MeerKatta iPad 音声キーボード。",
+        "visualCaption": "対応アプリの中でそのまま音声入力"
+      },
+      "watch-capture": {
+        "label": "Apple Watch · 思考キャプチャ",
+        "title": "手首でメモを残し、iPhone で見返す。",
+        "scene": "料理中や運動中、iPhone がバッグの奥にあるときも、文字盤1タップで記録できます。",
+        "steps": [
+          "文字盤の **MeerKatta コンプリケーション**をタップして記録画面を開きます。",
+          "録音ボタンを押して要点を話し、保存完了が出るまで停止をタップします。",
+          "ペアリング済み iPhone が近くにあれば、整ったメモがライブラリと Watch に届きます。"
+        ],
+        "prompt": "「あとで覚えておきたい細部は……大事なのは……」",
+        "ctaLabel": "Apple Watch 記録を設定する",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "visualAlt": "右下の MeerKatta コンプリケーションを強調した Apple Watch の文字盤。",
+        "visualCaption": "文字盤からワンタップで開始"
+      },
+      "watch-focus": {
+        "label": "Apple Watch · 外出先での下書き",
+        "title": "骨子だけ声で残し、送信は iPhone から。",
+        "scene": "デスクを離れているときに返信の筋が浮かんだら、小さい画面で打たず要点だけ残します。",
+        "steps": [
+          "Watch コンプリケーションから MeerKatta を開き、要点と背景を話します。",
+          "次に確認したいことまで一気に言い切ります。",
+          "デスクや iPhone に戻ったら、ライブラリから整った下書きをコピー・共有します。"
+        ],
+        "prompt": "「あとで Maya に返すメモ：要点は……あとこれも確認……」",
+        "ctaLabel": "Watch から iPhone への連携を見る",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#handoff",
+        "visualAlt": "Apple Watch で録音したメモが整って表示された iPhone の MeerKatta ライブラリ。",
+        "visualCaption": "iPhone ライブラリに整った状態で待機"
+      },
+      "mac-capture": {
+        "label": "Mac · キャプチャモード",
+        "title": "ウィンドウを切り替えず脱線メモを預ける。",
+        "scene": "作業中に浮かんだ別件アイデアを、今の集中を壊さずライブラリへ逃がします。",
+        "steps": [
+          "テキスト欄にフォーカスがない状態で Mac ホットキー（標準は `fn`）を押します。",
+          "行き先を決めずにアイデアと理由をそのまま話します。",
+          "フローティング画面からライブラリへ保存し、すぐ元の作業に戻ります。"
+        ],
+        "prompt": "「あとで考えたい案……これは〜につながって……次に確認したいのは……」",
+        "ctaLabel": "Mac キャプチャモードを見る",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#two-modes",
+        "visualAlt": "Mac の fn キーでフローティングキャプチャを開きライブラリへ保存するイメージ。",
+        "visualTag": "キャプチャモード · ライブラリに保存",
+        "visualSnippet": "初回オンボーディングはモーダルではなく3ステップのインライン案内がよいか検討する。",
+        "visualCaption": "入力欄が非選択なら同じ fn キーで記録"
+      },
+      "mac-focus": {
+        "label": "Mac · 直接音声入力",
+        "title": "文章を直す前に、下書きを出し切る。",
+        "scene": "空のメール・ドキュメント・AI プロンプト欄の前で、目的と制約を一気に話せます。",
+        "steps": [
+          "メール、Slack、Cursor、Claude Code、Codex の入力欄をクリックします。",
+          "ホットキー（標準は `fn`）を押しながら、目的・トレードオフ・言い直しを話します。",
+          "キーを離してカーソルへ整った文章を挿入し、確認して送信・実行します。"
+        ],
+        "prompt": "「やりたいことは……重要な制約は……ここはそのまま残して……」",
+        "ctaLabel": "Mac 音声入力を設定する",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#setup",
+        "visualAlt": "Mac の fn キーを押し続けて話し、離すとカーソル位置へ整った文章が入るイメージ。",
+        "visualTag": "カーソル位置に挿入",
+        "visualSnippet": "ご提案ありがとうございます。水曜14時以降か木曜午前でしたら調整可能です。ご都合いかがでしょうか？",
+        "visualCaption": "fn を押して話し、離してそのまま挿入"
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "まずは試してみる",
+    "title": "タイピングが思考を止める、その1か所から。",
+    "lead": "Mac 版はクレジットカード不要で 7 日間無料体験。iPhone・iPad・Apple Watch アプリは [App Store](appStore) からどうぞ。",
+    "primaryCta": "Mac 版をダウンロード",
+    "secondaryCta": "iPhone・iPad・Watch 版を入手",
+    "tertiaryCta": "はじめ方ガイド",
+    "technicalLabel": "セットアップ・プロバイダー詳細：",
+    "technicalLinks": [
+      {"label": "自分の API キーで音声入力（BYOK）", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Claude Code・Codex CLI での文章整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+    ]
+  }
+}

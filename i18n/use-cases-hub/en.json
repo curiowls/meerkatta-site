@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "AI Dictation & Voice Note Workflows — MeerKatta",
+    "description": "Explore MeerKatta workflows for Mac AI dictation, iPhone & iPad voice typing, Apple Watch voice notes, thought capture, custom vocabulary, and AI coding prompts.",
+    "ogImageAlt": "MeerKatta workflows for turning spoken thoughts into clean text across Mac, iPhone, iPad, and Apple Watch.",
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Use Cases"
+  },
+  "hero": {
+    "eyebrow": "Use cases",
+    "title": "Use MeerKatta where thoughts turn into text.",
+    "lead": "Speak into a live reply, coding prompt, or document—or capture a passing idea before it disappears—across Mac, iPhone, iPad, and Apple Watch without stopping to edit mid-thought.",
+    "primaryCta": "Explore workflows",
+    "secondaryCta": "Find my starting point",
+    "trialNote": "Mac includes a 7-day free trial with no card required. iPhone, iPad, and Apple Watch download from the [App Store](appStore).",
+    "ecosystem": {
+      "ariaLabel": "Visual overview showing MeerKatta across Mac, iPhone, iPad, and Apple Watch flowing into direct dictation or Library capture",
+      "kicker": "Four Apple devices · Two quiet modes",
+      "sub": "One tap or one key",
+      "modeDirectTag": "At your cursor",
+      "modeDirectTitle": "Direct dictation",
+      "modeDirectNote": "Email, Slack, docs, or AI prompts",
+      "modeCaptureTag": "Saved in Library",
+      "modeCaptureTitle": "Thought capture",
+      "modeCaptureNote": "Scan, copy, share, or continue later"
+    }
+  },
+  "guides": {
+    "eyebrow": "Six real workflows",
+    "title": "See how MeerKatta fits each device and moment.",
+    "lead": "Pick the workflow closest to where typing interrupts you today—every guide includes real product screens, setup tips, and honest limits.",
+    "readCta": "Read guide",
+    "cards": {
+      "ai-dictation-for-mac": {
+        "tag": "Mac · Hotkey dictation",
+        "title": "AI dictation for Mac",
+        "summary": "Hold fn, speak naturally, and insert clean text at your cursor—or catch side thoughts in Capture mode.",
+        "visualSnippet": "Wednesday after two or Thursday morning works best."
+      },
+      "voice-typing-iphone-ipad": {
+        "tag": "iPhone & iPad",
+        "title": "iPhone & iPad voice typing",
+        "summary": "Dictate into apps with the MeerKatta keyboard, or tap your Lock Screen widget to save an idea.",
+        "visualSnippet": ""
+      },
+      "voice-notes-apple-watch": {
+        "tag": "Apple Watch",
+        "title": "Apple Watch voice notes",
+        "summary": "One tap on your Watch face—record even away from your phone and read clean text back on Watch and iPhone.",
+        "visualSnippet": ""
+      },
+      "thought-capture": {
+        "tag": "Thought capture",
+        "title": "Capture perishable ideas",
+        "summary": "Save fleeting ideas from Lock Screen, Watch, iPad, or Mac and continue unfinished thoughts later.",
+        "visualSnippet": ""
+      },
+      "custom-vocabulary": {
+        "tag": "Personal voice",
+        "title": "Custom vocabulary & voice",
+        "summary": "Keep product names, team jargon, and your natural phrasing across Light, Balanced, or Heavy polish.",
+        "visualSnippet": ""
+      },
+      "ai-workflows": {
+        "tag": "AI coding & prompts",
+        "title": "Voice prompts for AI workflows",
+        "summary": "Speak rough constraints and mid-sentence fixes into Claude Code, Codex, Cursor, or ChatGPT.",
+        "visualSnippet": "Add an inline checklist — {{pivot:not a modal}} — and {{keep:keep AlarmStore untouched}}."
+      }
+    }
+  },
+  "finder": {
+    "eyebrow": "Your first useful moment",
+    "title": "Match a workflow to your device and moment.",
+    "lead": "Pick where you are and what you need—see a 3-step starting path right away.",
+    "deviceLabel": "1. Where are you?",
+    "intentLabel": "2. What do you want to do?",
+    "tryLabel": "Try saying:",
+    "devices": {
+      "ios": "iPhone or iPad",
+      "watch": "Apple Watch",
+      "mac": "Mac"
+    },
+    "intents": {
+      "capture": "Catch an idea before it fades",
+      "focus": "Get a reply or draft moving"
+    },
+    "workflows": {
+      "ios-capture": {
+        "label": "iPhone or iPad · Thought capture",
+        "title": "Keep the idea. Find its place later.",
+        "scene": "After a walk, a conversation, or a sudden connection—say enough to remember why it mattered.",
+        "steps": [
+          "Add the **Quick Capture** widget to your iPhone Lock Screen or open MeerKatta.",
+          "Speak one unfinished thought in your own words and tap stop.",
+          "Scan the cleaned note in your Library—or tap **Continue dictating** when more arrives."
+        ],
+        "prompt": "“Something I noticed today was… The reason I want to keep it is…”",
+        "ctaLabel": "Set up Lock Screen capture",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen",
+        "visualAlt": "MeerKatta iPhone Capture screen showing a saved clean note labeled Idea with Continue dictating, Copy, and Share.",
+        "visualCaption": "Clean note saved straight to Library"
+      },
+      "ios-focus": {
+        "label": "iPhone or iPad · Voice typing",
+        "title": "Give that long reply a starting point.",
+        "scene": "You know what you mean, but thumb-typing and backspacing keep breaking your flow.",
+        "steps": [
+          "Enable the **MeerKatta keyboard** with Allow Full Access after your first capture.",
+          "Switch keyboards in Messages, Mail, or Notes and speak your rough reply.",
+          "Tap stop to insert the cleaned draft, then review names and details before sending."
+        ],
+        "prompt": "“The main thing I want to say is… Here’s the context… Could we…”",
+        "ctaLabel": "Set up iPhone & iPad keyboard",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "visualAlt": "MeerKatta iPad voice keyboard dictating cleaned text directly into an app.",
+        "visualCaption": "Speak directly inside supported apps"
+      },
+      "watch-capture": {
+        "label": "Apple Watch · Thought capture",
+        "title": "Keep the detail on your wrist. Return on iPhone.",
+        "scene": "Hands busy cooking, mid-workout, or phone buried in a bag—save the thought in one tap.",
+        "steps": [
+          "Tap the **MeerKatta complication** on your Watch face to open capture.",
+          "Tap record, speak the rough detail, and tap stop until it saves safely on Watch.",
+          "When your paired iPhone is nearby, your cleaned note appears in Library and back on Watch."
+        ],
+        "prompt": "“One detail I want to keep for later is… It matters because…”",
+        "ctaLabel": "Set up Apple Watch capture",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "visualAlt": "Apple Watch face highlighting the MeerKatta circular complication in the bottom-right corner.",
+        "visualCaption": "One tap from your Watch face"
+      },
+      "watch-focus": {
+        "label": "Apple Watch · Draft on the move",
+        "title": "Speak the rough points now. Send from iPhone.",
+        "scene": "An email reply or plan clicks away from your desk—capture the backbone without typing on glass.",
+        "steps": [
+          "Open MeerKatta from your Watch complication and speak your key points.",
+          "Include the context and next step while it’s fresh.",
+          "Copy or share the polished note from your paired iPhone Library when you sit back down."
+        ],
+        "prompt": "“For Maya’s reply later: the main point is… Also remember to ask…”",
+        "ctaLabel": "See Watch-to-iPhone handoff",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#handoff",
+        "visualAlt": "MeerKatta iPhone Library displaying a cleaned voice note captured on Apple Watch.",
+        "visualCaption": "Polished and waiting in your iPhone Library"
+      },
+      "mac-capture": {
+        "label": "Mac · Capture mode",
+        "title": "Catch the side thought without changing windows.",
+        "scene": "A useful tangent arrives mid-work—park it cleanly without leaving what you’re doing.",
+        "steps": [
+          "Click outside any text field and press your Mac hotkey (`fn` by default).",
+          "Speak the idea without worrying about where it belongs yet.",
+          "Save it straight to Library from the floating Capture widget and return to focus."
+        ],
+        "prompt": "“An idea for later… This connects to… The next thing to check is…”",
+        "ctaLabel": "See Mac Capture mode",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#two-modes",
+        "visualAlt": "Mac fn hotkey opening floating Capture mode to park a clean note in Library.",
+        "visualTag": "Capture mode · Saved in Library",
+        "visualSnippet": "Check whether onboarding works better as three short inline steps instead of a modal.",
+        "visualCaption": "Same fn key when no text box is focused"
+      },
+      "mac-focus": {
+        "label": "Mac · Direct dictation",
+        "title": "Start the draft before editing the sentence.",
+        "scene": "A blank email, doc, or AI prompt is waiting—speak the goal and constraints in one pass.",
+        "steps": [
+          "Click inside Mail, Slack, Cursor, Claude Code, or Codex.",
+          "Hold your hotkey (`fn` by default) and talk through intent, tradeoffs, and fixes.",
+          "Release to insert clean text at your cursor, review details, and hit Send or Enter."
+        ],
+        "prompt": "“What I’m trying to achieve is… Important constraints… Please keep…”",
+        "ctaLabel": "Set up Mac dictation",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#setup",
+        "visualAlt": "Mac fn hotkey inserting cleaned text straight at the active cursor.",
+        "visualTag": "Inserted at your cursor",
+        "visualSnippet": "Thanks for the proposal. Wednesday after two or Thursday morning works best—which fits better?",
+        "visualCaption": "Hold fn, speak, release to insert"
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Try the product",
+    "title": "Start with one place where typing interrupts you.",
+    "lead": "Try MeerKatta free for 7 days on Mac (no card required), or get the iPhone, iPad, and Apple Watch app on the [App Store](appStore).",
+    "primaryCta": "Download for Mac",
+    "secondaryCta": "Get for iPhone, iPad & Watch",
+    "tertiaryCta": "Get started tips",
+    "technicalLabel": "Setup & provider guides:",
+    "technicalLinks": [
+      {"label": "Bring your own API key (BYOK)", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Cleanup with Claude Code & Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+    ]
+  }
+}

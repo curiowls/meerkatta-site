@@ -546,3 +546,53 @@ document.querySelectorAll('[data-trigger-demo]').forEach(stage => {
 
   render(false);
 });
+
+// Localized interactive Workflow Finder ([data-workflow-finder]) on /use-cases/.
+document.querySelectorAll('[data-workflow-finder]').forEach(finder => {
+  const deviceButtons = Array.from(finder.querySelectorAll('[data-finder-device]'));
+  const intentButtons = Array.from(finder.querySelectorAll('[data-finder-intent]'));
+  const panels = Array.from(finder.querySelectorAll('[data-finder-panel]'));
+  if (!deviceButtons.length || !intentButtons.length || !panels.length) return;
+
+  let device = finder.getAttribute('data-finder-default-device') || 'ios';
+  let intent = finder.getAttribute('data-finder-default-intent') || 'capture';
+
+  const params = new URLSearchParams(window.location.search);
+  const urlDevice = params.get('device');
+  const urlIntent = params.get('intent');
+  if (urlDevice && deviceButtons.some(b => b.getAttribute('data-finder-device') === urlDevice)) {
+    device = urlDevice;
+  }
+  if (urlIntent && intentButtons.some(b => b.getAttribute('data-finder-intent') === urlIntent)) {
+    intent = urlIntent;
+  }
+
+  const render = () => {
+    const key = `${device}-${intent}`;
+    deviceButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-finder-device') === device));
+    });
+    intentButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-finder-intent') === intent));
+    });
+    panels.forEach(panel => {
+      panel.hidden = panel.getAttribute('data-finder-panel') !== key;
+    });
+  };
+
+  deviceButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      device = button.getAttribute('data-finder-device') || device;
+      render();
+    });
+  });
+
+  intentButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      intent = button.getAttribute('data-finder-intent') || intent;
+      render();
+    });
+  });
+
+  render();
+});

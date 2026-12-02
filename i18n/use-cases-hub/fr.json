@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "Usages dictée IA et notes vocales — MeerKatta",
+    "description": "Découvrez les usages de MeerKatta : dictée IA sur Mac, saisie vocale iPhone et iPad, notes sur Apple Watch, capture d’idées, vocabulaire personnel et prompts IA.",
+    "ogImageAlt": "Usages de MeerKatta pour transformer vos idées parlées en texte propre sur Mac, iPhone, iPad et Apple Watch.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbCurrent": "Usages"
+  },
+  "hero": {
+    "eyebrow": "Usages",
+    "title": "Utilisez MeerKatta là où la pensée devient texte.",
+    "lead": "Dictez directement dans une réponse, un prompt technique ou un document — ou captez une idée fugace avant qu’elle ne s’envole — sur Mac, iPhone, iPad et Apple Watch sans vous interrompre pour corriger.",
+    "primaryCta": "Explorer les usages",
+    "secondaryCta": "Trouver mon point de départ",
+    "trialNote": "7 jours gratuits sur Mac, sans carte bancaire. iPhone, iPad et Apple Watch disponibles sur l’[App Store](appStore).",
+    "ecosystem": {
+      "ariaLabel": "Aperçu visuel de MeerKatta sur Mac, iPhone, iPad et Apple Watch vers la dictée directe ou la Bibliothèque",
+      "kicker": "Quatre appareils Apple · Deux modes discrets",
+      "sub": "Un toucher ou une touche",
+      "modeDirectTag": "À votre curseur",
+      "modeDirectTitle": "Dictée directe",
+      "modeDirectNote": "E-mail, Slack, docs ou prompts IA",
+      "modeCaptureTag": "Dans la Bibliothèque",
+      "modeCaptureTitle": "Capture d’idées",
+      "modeCaptureNote": "Parcourir, copier, partager ou poursuivre"
+    }
+  },
+  "guides": {
+    "eyebrow": "Six usages concrets",
+    "title": "Voyez comment MeerKatta s’adapte à chaque appareil et chaque instant.",
+    "lead": "Choisissez l’usage le plus proche du moment où le clavier vous freine aujourd’hui : chaque guide inclut de vrais écrans, les réglages utiles et les limites honnêtes.",
+    "readCta": "Lire le guide",
+    "cards": {
+      "ai-dictation-for-mac": {
+        "tag": "Mac · Dictée par raccourci",
+        "title": "Dictée IA pour Mac",
+        "summary": "Maintenez fn, parlez librement et insérez un texte net à votre curseur — ou posez un aparté en mode Capture.",
+        "visualSnippet": "Mercredi après 14 h ou jeudi matin me convient très bien."
+      },
+      "voice-typing-iphone-ipad": {
+        "tag": "iPhone et iPad",
+        "title": "Dictée vocale sur iPhone et iPad",
+        "summary": "Dictez dans vos apps avec le clavier MeerKatta, ou touchez le widget d’écran verrouillé pour sauver une idée.",
+        "visualSnippet": ""
+      },
+      "voice-notes-apple-watch": {
+        "tag": "Apple Watch",
+        "title": "Notes vocales sur Apple Watch",
+        "summary": "Un toucher sur le cadran : enregistrez même loin de l’iPhone et retrouvez un texte clair sur Watch et iPhone.",
+        "visualSnippet": ""
+      },
+      "thought-capture": {
+        "tag": "Capture d’idées",
+        "title": "Saisir les idées fugaces",
+        "summary": "Enregistrez vos idées sur écran verrouillé, Watch, iPad ou Mac et reprenez une pensée inachevée plus tard.",
+        "visualSnippet": ""
+      },
+      "custom-vocabulary": {
+        "tag": "Voix personnelle",
+        "title": "Vocabulaire personnalisé et voix",
+        "summary": "Préservez noms de produits, termes métier et tournures naturelles en polissage léger, équilibré ou poussé.",
+        "visualSnippet": ""
+      },
+      "ai-workflows": {
+        "tag": "Code et prompts IA",
+        "title": "Prompts vocaux pour workflows IA",
+        "summary": "Dictez contraintes et reprises en cours de phrase dans Claude Code, Codex, Cursor ou ChatGPT.",
+        "visualSnippet": "Ajoute une check-list intégrée — {{pivot:pas de modale}} — et {{keep:ne touche pas à AlarmStore}}."
+      }
+    }
+  },
+  "finder": {
+    "eyebrow": "Votre premier moment utile",
+    "title": "Associez un usage à votre appareil et à votre besoin.",
+    "lead": "Choisissez où vous êtes et ce que vous voulez faire : un chemin en 3 étapes s’affiche aussitôt.",
+    "deviceLabel": "1. Où êtes-vous ?",
+    "intentLabel": "2. Que voulez-vous faire ?",
+    "tryLabel": "Essayez de dire :",
+    "devices": {
+      "ios": "iPhone ou iPad",
+      "watch": "Apple Watch",
+      "mac": "Mac"
+    },
+    "intents": {
+      "capture": "Saisir une idée avant qu’elle ne s’efface",
+      "focus": "Lancer une réponse ou un brouillon"
+    },
+    "workflows": {
+      "ios-capture": {
+        "label": "iPhone ou iPad · Capture d’idées",
+        "title": "Gardez l’idée. Classez-la plus tard.",
+        "scene": "Après une marche, une discussion ou un déclic — dites l’essentiel pour ne pas perdre ce qui comptait.",
+        "steps": [
+          "Ajoutez le widget **Capture rapide** à votre écran verrouillé iPhone ou ouvrez MeerKatta.",
+          "Formulez une pensée inachevée avec vos mots puis touchez Arrêter.",
+          "Relisez la note propre dans votre Bibliothèque — ou touchez **Continuer la dictée** si la suite vient."
+        ],
+        "prompt": "« Ce que j’ai remarqué aujourd’hui, c’est… La raison pour laquelle je veux le garder… »",
+        "ctaLabel": "Configurer la capture sur écran verrouillé",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#lock-screen",
+        "visualAlt": "Écran Capture MeerKatta sur iPhone montrant une note propre étiquetée Idée.",
+        "visualCaption": "Note propre enregistrée dans la Bibliothèque"
+      },
+      "ios-focus": {
+        "label": "iPhone ou iPad · Saisie vocale",
+        "title": "Donnez un élan à cette longue réponse.",
+        "scene": "Vous savez ce que vous voulez dire, mais taper au pouce et effacer casse votre rythme.",
+        "steps": [
+          "Après votre première capture, activez le **clavier MeerKatta** avec Autoriser l’accès complet.",
+          "Basculez sur ce clavier dans Messages, Mail ou Notes et dictez votre premier jet.",
+          "Touchez Arrêter pour insérer le brouillon nettoyé, puis vérifiez noms et détails avant d’envoyer."
+        ],
+        "prompt": "« Le point essentiel, c’est… Voici le contexte… Est-ce qu’on pourrait… »",
+        "ctaLabel": "Configurer le clavier iPhone et iPad",
+        "ctaHref": "/use-cases/voice-typing-iphone-ipad/#keyboard",
+        "visualAlt": "Clavier vocal MeerKatta sur iPad insérant un texte propre directement dans une application.",
+        "visualCaption": "Dictez directement dans vos apps compatibles"
+      },
+      "watch-capture": {
+        "label": "Apple Watch · Capture d’idées",
+        "title": "Gardez le détail au poignet. Retrouvez-le sur iPhone.",
+        "scene": "Mains prises en cuisine, séance de sport ou iPhone au fond du sac — un toucher suffit.",
+        "steps": [
+          "Touchez la **complication MeerKatta** sur votre cadran Watch pour ouvrir la capture.",
+          "Lancez l’enregistrement, dites le détail et arrêtez jusqu’à confirmation sur la Watch.",
+          "Dès que votre iPhone jumelé est proche, la note nettoyée apparaît dans la Bibliothèque et sur la Watch."
+        ],
+        "prompt": "« Un détail que je veux garder pour plus tard… C’est important parce que… »",
+        "ctaLabel": "Configurer la capture sur Apple Watch",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#setup",
+        "visualAlt": "Cadran d’Apple Watch mettant en valeur la complication circulaire MeerKatta en bas à droite.",
+        "visualCaption": "Un toucher depuis votre cadran"
+      },
+      "watch-focus": {
+        "label": "Apple Watch · Brouillon en mouvement",
+        "title": "Dites les grandes lignes maintenant. Envoyez sur iPhone.",
+        "scene": "Une réponse ou un plan se dessine loin du bureau : captez l’ossature sans taper sur un petit écran.",
+        "steps": [
+          "Ouvrez MeerKatta depuis la complication Watch et énoncez vos points clés.",
+          "Ajoutez le contexte et l’étape suivante tant que c’est frais.",
+          "Copiez ou partagez le brouillon propre depuis la Bibliothèque iPhone une fois posé."
+        ],
+        "prompt": "« Pour répondre à Maya plus tard : le point clé est… Penser aussi à demander… »",
+        "ctaLabel": "Voir le transfert Watch vers iPhone",
+        "ctaHref": "/use-cases/voice-notes-apple-watch/#handoff",
+        "visualAlt": "Bibliothèque MeerKatta sur iPhone affichant une note vocale propre enregistrée sur Apple Watch.",
+        "visualCaption": "Prête et polie dans votre Bibliothèque iPhone"
+      },
+      "mac-capture": {
+        "label": "Mac · Mode Capture",
+        "title": "Posez une digression sans changer de fenêtre.",
+        "scene": "Une idée utile survient en plein travail : mettez-la de côté sans perdre le fil.",
+        "steps": [
+          "Cliquez hors de tout champ de texte et appuyez sur votre raccourci Mac (`fn` par défaut).",
+          "Énoncez l’idée sans encore chercher où la ranger.",
+          "Enregistrez-la dans la Bibliothèque depuis la fenêtre flottante puis reprenez votre tâche."
+        ],
+        "prompt": "« Une idée pour plus tard… Elle rejoint… Prochaine piste à vérifier… »",
+        "ctaLabel": "Voir le mode Capture sur Mac",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#two-modes",
+        "visualAlt": "Touche fn sur Mac ouvrant le mode Capture flottant pour enregistrer dans la Bibliothèque.",
+        "visualTag": "Mode Capture · En Bibliothèque",
+        "visualSnippet": "Vérifier si trois étapes intégrées fonctionnent mieux qu’une fenêtre modale à l’accueil.",
+        "visualCaption": "Même touche fn lorsqu’aucun champ n’est actif"
+      },
+      "mac-focus": {
+        "label": "Mac · Dictée directe",
+        "title": "Lancez le brouillon avant de retoucher les phrases.",
+        "scene": "Un e-mail vide, un document ou un prompt IA vous attend : dites objectif et contraintes en un seul élan.",
+        "steps": [
+          "Cliquez dans Mail, Slack, Cursor, Claude Code ou Codex.",
+          "Maintenez votre raccourci (`fn` par défaut) et expliquez intention, arbitrages et corrections.",
+          "Relâchez pour insérer un texte propre à votre curseur, vérifiez et validez."
+        ],
+        "prompt": "« Ce que je cherche à obtenir… Contraintes importantes… Merci de garder… »",
+        "ctaLabel": "Configurer la dictée sur Mac",
+        "ctaHref": "/use-cases/ai-dictation-for-mac/#setup",
+        "visualAlt": "Touche fn sur Mac insérant un texte propre directement au curseur actif.",
+        "visualTag": "Inséré à votre curseur",
+        "visualSnippet": "Merci pour la proposition. Mercredi après 14 h ou jeudi matin me convient — qu’est-ce qui vous arrange ?",
+        "visualCaption": "Maintenez fn, parlez, relâchez pour insérer"
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Essayer le produit",
+    "title": "Commencez là où taper au clavier vous coupe l’élan.",
+    "lead": "Essayez MeerKatta gratuitement pendant 7 jours sur Mac (sans carte bancaire), ou téléchargez l’app iPhone, iPad et Apple Watch sur l’[App Store](appStore).",
+    "primaryCta": "Télécharger pour Mac",
+    "secondaryCta": "Obtenir pour iPhone, iPad et Watch",
+    "tertiaryCta": "Conseils de démarrage",
+    "technicalLabel": "Guides techniques et fournisseurs :",
+    "technicalLinks": [
+      {"label": "Dicter avec votre propre clé API (BYOK)", "href": "/journal/dictation-with-your-own-api-key/"},
+      {"label": "Nettoyage avec Claude Code et Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+    ]
+  }
+}

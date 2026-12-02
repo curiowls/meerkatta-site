@@ -106,6 +106,21 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (welcome) urls.add(welcome)
       }
     }
+    if (path === 'i18n/use-cases-hub.mjs') {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const hub = routes.get('useCases')
+          if (hub) urls.add(hub)
+        }
+      }
+    }
+    const hubCatalog = path.match(/^i18n\/use-cases-hub\/([^/]+)\.json$/)
+    if (hubCatalog) {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const hub = snapshot.localized.get(hubCatalog[1])?.get('useCases')
+        if (hub) urls.add(hub)
+      }
+    }
     const useCaseRenderer = path.match(/^i18n\/use-cases\/([^/]+)\.mjs$/)
     if (useCaseRenderer) {
       const routeKey = `use-cases/${useCaseRenderer[1]}`

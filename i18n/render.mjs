@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {languages, pages, origin, appStore, macDownload, pagePath, languagePicker, alternates, openGraphLocales, escapeHtml as e} from './config.mjs';
 import {renderHomepage} from './home.mjs';
 import {renderWelcome} from './welcome.mjs';
+import {renderUseCasesHub} from './use-cases-hub.mjs';
 import {renderMacDictation} from './use-cases/ai-dictation-for-mac.mjs';
 import {renderIosVoiceTyping} from './use-cases/voice-typing-iphone-ipad.mjs';
 import {renderWatchGuide} from './use-cases/voice-notes-apple-watch.mjs';
@@ -48,6 +49,7 @@ export function renderPage(code, page) {
   const c = catalogs[code];
   if (page === '') return renderHomepage(code, c);
   if (page === 'welcome') return renderWelcome(code, c);
+  if (page === 'use-cases') return renderUseCasesHub(code, c);
   if (page === 'use-cases/ai-dictation-for-mac') return renderMacDictation(code, c);
   if (page === 'use-cases/voice-typing-iphone-ipad') return renderIosVoiceTyping(code, c);
   if (page === 'use-cases/voice-notes-apple-watch') return renderWatchGuide(code, c);
@@ -90,6 +92,7 @@ export function localizationPlugin() {
         const page = segments.slice(code === 'en' ? 0 : 1).join('/');
         if (page === '') return renderHomepage(code, catalogs[code]);
         if (page === 'welcome') html = renderWelcome(code, catalogs[code]);
+        if (page === 'use-cases') html = renderUseCasesHub(code, catalogs[code]);
         if (page === 'use-cases/ai-dictation-for-mac') html = renderMacDictation(code, catalogs[code]);
         if (page === 'use-cases/voice-typing-iphone-ipad') html = renderIosVoiceTyping(code, catalogs[code]);
         if (page === 'use-cases/voice-notes-apple-watch') html = renderWatchGuide(code, catalogs[code]);

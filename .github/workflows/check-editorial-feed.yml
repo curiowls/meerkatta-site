@@ -1,0 +1,47 @@
+name: Verify signed editorial feed delivery
+on:
+  push:
+    branches: [main]
+    paths:
+      - public/editorial/production-v1.json
+      - .github/workflows/check-editorial-feed.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Verify exact bytes over first-party HTTPS
+        run: |
+          node --input-type=module <<'JS'
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {setTimeout as wait} from 'node:timers/promises';
+          const local = await readFile('public/editorial/production-v1.json');
+          const url = 'https://meerkatta.com/editorial/production-v1.json';
+          for (let attempt = 1; attempt <= 30; attempt++) {
+            try {
+              const response = await fetch(url, {
+                redirect: 'error',
+                headers: {accept: 'application/json', 'cache-control': 'no-cache'},
+                signal: AbortSignal.timeout(8000),
+              });
+              const hosted = Buffer.from(await response.arrayBuffer());
+              if (response.status === 200 && hosted.equals(local)) {
+                console.log('Verified origin bytes SHA256 ' + createHash('sha256').update(hosted).digest('hex'));
+                process.exit(0);
+              }
+              console.log('Attempt ' + attempt + ': HTTP ' + response.status + ', waiting for matching feed bytes');
+            } catch (error) {
+              console.log('Attempt ' + attempt + ': ' + error.message);
+            }
+            await wait(7000);
+          }
+          throw Error('The deployed feed did not match the signed file');
+          JS

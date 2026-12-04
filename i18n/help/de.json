@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Hilfe & Support — MeerKatta",
+    "description": "Hilfe zu MeerKatta für Mac, iPhone, iPad und Apple Watch: geräteübergreifende Lizenzen, App Store-Käufe wiederherstellen, optionale Konten, Apple Watch-Aufnahme und direkter Support.",
+    "ogImageAlt": "MeerKatta Hilfe und Support für Mac, iPhone, iPad und Apple Watch.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbCurrent": "Hilfe"
+  },
+  "hero": {
+    "eyebrow": "Hilfe & Support",
+    "title": "Kurze Hilfe, damit du beim Gedanken bleibst.",
+    "lead": "Praktische Antworten zu geräteübergreifenden Lizenzen, Apple-Kaufwiederherstellung, optionalen Konten, Einrichtung und direktem Support. Für eine Nachricht brauchst du weder Konto noch Abo.",
+    "primaryCta": "Erste-Schritte-Guide",
+    "secondaryCta": "E-Mail an hello@meerkatta.com",
+    "quickNavAria": "Hilfethemen",
+    "quickLinks": [
+      {
+        "num": "01",
+        "href": "#purchases",
+        "title": "Käufe & Zugriff",
+        "summary": "Geräteübergreifende Lizenzen, Testphasen, Wiederherstellung und Rückerstattung."
+      },
+      {
+        "num": "02",
+        "href": "#devices",
+        "title": "Geräte & Aufnahme",
+        "summary": "Apple Watch-Übergabe, iOS-Tastatur, Sperrbildschirm-Widget und Mac."
+      },
+      {
+        "num": "03",
+        "href": "#audio-ai",
+        "title": "Audio, KI & Sprache",
+        "summary": "Offline-Apple Speech, BYOK vs. Verwaltete KI und App-Sprache."
+      },
+      {
+        "num": "04",
+        "href": "#support",
+        "title": "Kontakt & Richtlinien",
+        "summary": "Antworten in Get help, direkte E-Mail, Datenschutz, AGB und Erstattung."
+      }
+    ]
+  },
+  "purchases": {
+    "eyebrow": "Käufe & geräteübergreifender Zugriff",
+    "title": "Lizenzen, Testphasen und Wiederherstellung.",
+    "lead": "Wie Testphasen je Plattform funktionieren, wie ein Kauf auf allen deinen Apple-Geräten gilt und wie du ohne Konto wiederherstellst.",
+    "channelsAria": "Kaufoptionen je Plattform",
+    "macBanner": "**Auf dem Mac?** [Für Mac laden](macDownload) und 7 Tage kostenlos testen – ohne Kreditkarte. Website-Checkout läuft sicher über Paddle.",
+    "appleBanner": "**Auf iPhone, iPad oder Apple Watch?** [Hol dir MeerKatta im App Store](appStore) – mit 3.000-Wörter-Einstiegspass vor dem Kauf und den ersten 7 Tagen gratis im Abo. Apple zeigt lokale Preise und Kaufoptionen an.",
+    "crossDeviceNote": "**Einmal kaufen, überall nutzen.** Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Deine Lizenz gilt auf Mac, iPhone, iPad und Apple Watch, sobald sie mit demselben Konto verknüpft oder angemeldet ist.",
+    "items": [
+      {
+        "question": "Gilt ein Kauf auf Mac, iPhone, iPad und Apple Watch?",
+        "paragraphs": [
+          "Ja. Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Deine berechtigte Lizenz oder dein Abo funktioniert auf Mac, iPhone, iPad und Apple Watch, sobald sie mit demselben MeerKatta-Konto verknüpft oder angemeldet ist.",
+          "Falls ein frischer Kauf nach etwa einer Minute noch nicht erscheint, öffne **Konto & Plan** auf dem Mac (oder **Plan & Access** auf iPhone/iPad) und aktualisiere deinen Zugriff."
+        ]
+      },
+      {
+        "question": "Brauche ich ein Konto auf iPhone oder iPad?",
+        "paragraphs": [
+          "Nein. Du kannst im [App Store](appStore) kaufen, berechtigte Apple-Käufe wiederherstellen und gekaufte Funktionen nutzen, ohne ein MeerKatta-Konto zu registrieren.",
+          "Du kannst dich jederzeit später anmelden, um berechtigte Käufe mit einem Konto zu verknüpfen und auf deinen anderen Geräten zu nutzen. Bibliothek und unterstützte iCloud-Synchronisierung nutzen getrennte Apple-Speicherpfade."
+        ]
+      },
+      {
+        "question": "Wie stelle ich einen Apple-Kauf wieder her?",
+        "paragraphs": [
+          "Melde dich mit demselben Apple Account an, mit dem du gekauft hast. Öffne **Plan & Access** und wähle unter **Manage access** die Option **Restore Purchases**. Apple bittet ggf. um Bestätigung; ein MeerKatta-Konto ist nicht nötig.",
+          "Dabei wird dein berechtigter Tarifzugriff wiederhergestellt – nicht jedoch gelöschte Notizen aus deiner Bibliothek oder dem privaten Apple-Speicher. Ein abgelaufenes Abo kann in der Kaufhistorie erscheinen, ohne aktiven Zugriff zu gewähren."
+        ]
+      },
+      {
+        "question": "Wie funktionieren Testphasen und Tarife?",
+        "paragraphs": [
+          "Auf dem Mac lädst du die App für eine 7-tägige kostenlose Testphase ohne Kreditkarte. Auf iPhone, iPad und Apple Watch enthält der [App Store](appStore)-Download einen 3.000-Wörter-Einstiegspass vor dem Kauf sowie die ersten 7 Tage gratis beim Abschließen eines Abos.",
+          "Monats- und Jahresabos enthalten verwaltete Transkription und Feinschliff. *MeerKatta + Deine KI* ist ein separater Einmalkauf für unterstützte persönliche KI-Anbieter mit eigenen Schlüsseln (Anbieterkosten fallen separat an). Alle Details stehen auf der [Preisseite](pricing)."
+        ]
+      },
+      {
+        "question": "Wie verwalte ich ein Abo oder beantrage eine Rückerstattung?",
+        "paragraphs": [
+          "Apple-Abos verwaltest und kündigst du in den Abo-Einstellungen deines Apple Accounts. Das Löschen eines MeerKatta-Kontos oder Deinstallieren der App kündigt kein Abo.",
+          "Rückerstattungen für [App Store](appStore)-Käufe beantragst du direkt bei [Apple](https://reportaproblem.apple.com/). Für Website- oder Mac-Käufe schreib an [hello@meerkatta.com](mailto:hello@meerkatta.com) und lies die [Rückerstattungsrichtlinie](/refund/)."
+        ]
+      }
+    ]
+  },
+  "devices": {
+    "eyebrow": "Geräte & Aufnahme",
+    "title": "MeerKatta auf allen Apple-Geräten nutzen.",
+    "lead": "Einrichtungstipps und ausführliche Guides für Apple Watch, iPhone, iPad und Mac.",
+    "items": [
+      {
+        "question": "Wie funktioniert die Aufnahme auf der Apple Watch?",
+        "paragraphs": [
+          "Nimm einen Gedanken direkt auf der Apple Watch auf – auch wenn dein iPhone nicht in der Nähe ist – und hör ihn auf der Watch wieder ab. Sobald die Aufnahme dein iPhone erreicht, verarbeitet MeerKatta sie über deinen gewählten Dienst und sendet erkennbaren Text zurück an die Watch.",
+          "Im [Apple Watch-Sprachnotizen-Guide](/use-cases/voice-notes-apple-watch/) findest du Zifferblatt-Komplikationen, Screenshots und Details zur Übergabe."
+        ]
+      },
+      {
+        "question": "Wie richte ich Tastatur oder Sperrbildschirm-Widget auf iPhone & iPad ein?",
+        "paragraphs": [
+          "Aktiviere die MeerKatta-Tastatur in den iOS- oder iPadOS-Einstellungen mit **Vollen Zugriff erlauben (Allow Full Access)** für das Sprachdiktat, oder füge das Schnellaufnahme-Widget zu Sperr- oder Home-Bildschirm hinzu.",
+          "Im [iPhone- & iPad-Guide](/use-cases/voice-typing-iphone-ipad/) findest du Schritt-für-Schritt-Screens, Tastatur-Tipps und ehrliche iOS-Grenzen."
+        ]
+      },
+      {
+        "question": "Wie arbeiten Direktdiktat und Aufnahmemodus auf dem Mac zusammen?",
+        "paragraphs": [
+          "Drücke deinen Kurzbefehl (z. B. `fn`), wenn ein Textfeld fokussiert ist, um bereinigten Text direkt am Cursor einzufügen. Wenn kein Feld aktiv ist – oder für Nebenideen zwischendurch – nutze den schwebenden Aufnahmemodus.",
+          "Lies den [Mac-KI-Diktat-Guide](/use-cases/ai-dictation-for-mac/) oder entdecke [Gedanken-Erfassung im Alltag](/use-cases/thought-capture/)."
+        ]
+      }
+    ],
+    "guides": {
+      "label": "Direkt zum passenden Guide",
+      "items": [
+        {"label": "Mac-Diktat", "href": "/use-cases/ai-dictation-for-mac/"},
+        {"label": "iPhone & iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+        {"label": "Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+        {"label": "Gedanken festhalten", "href": "/use-cases/thought-capture/"},
+        {"label": "Eigenes Vokabular", "href": "/use-cases/custom-vocabulary/"},
+        {"label": "BYOK vs. Verwaltete KI", "href": "/journal/dictation-with-your-own-api-key/"},
+        {"label": "Claude Code & Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+      ]
+    }
+  },
+  "audioAi": {
+    "eyebrow": "Audio, KI & Sprache",
+    "title": "Transkription, Anbieter und App-Sprache.",
+    "lead": "Welche Berechtigungen nötig sind, wie das Offline-Backup läuft und wie sich BYOK und Verwaltete KI unterscheiden.",
+    "items": [
+      {
+        "question": "Ist Apple Speech erforderlich?",
+        "paragraphs": [
+          "Nein. Apple Speech ist eine optionale Backup-Transkription, sofern Gerät und gewählte Sprache unterstützt werden. Du kannst bei der Einrichtung **Not now** wählen und es später unter **Anbieter & Schlüssel** einrichten.",
+          "Für Cloud-Transkription ist keine Spracherkennungs-Berechtigung nötig; für die Aufnahme deiner Stimme ist Mikrofonzugriff erforderlich."
+        ]
+      },
+      {
+        "question": "Wie unterscheiden sich Tempo und Qualität zwischen BYOK und Verwalteter KI?",
+        "paragraphs": [
+          "Bei BYOK (*MeerKatta + Deine KI*) variiert die Qualität leicht und die Geschwindigkeit stark – je nach gewähltem Anbieter und Modell. Bei Verwalteter KI nutzen wir die schnellste Anbieter-Konfiguration aus unseren Tests für dauerhaft zügiges Diktieren ohne Tuning.",
+          "Mehr dazu im [BYOK- vs. Verwaltete-KI-Guide](/journal/dictation-with-your-own-api-key/) oder im Guide zu [Claude Code & Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
+        ]
+      },
+      {
+        "question": "Wo ändere ich die App-Sprache?",
+        "paragraphs": [
+          "Wähle deine Oberflächensprache direkt in den Spracheinstellungen der MeerKatta-App. Die Website-Sprache ist getrennt von App-Sprache und den Sprachen deiner Aufnahmen und gespeicherten Notizen."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Kontakt & Richtlinien",
+    "title": "Schreib uns direkt.",
+    "lead": "Für Fragen oder Fehlerberichte brauchst du weder Konto noch bezahlten Tarif.",
+    "inApp": {
+      "badge": "Direkt in der App",
+      "title": "Get help öffnen & Antworten lesen",
+      "body": "Öffne **More → Plan & Access → Get help**, um direkt aus MeerKatta zu schreiben. Eine Antwort-E-Mail ist optional – öffne **Get help** einfach erneut, um deinen Verlauf und datierte Antworten zu sehen.",
+      "replies": "Das Formular übermittelt nur App-Build und OS-Version. **Aufnahmen, Transkripte, Anbieter-Schlüssel und Zugangsdaten werden niemals automatisch angehängt.** Bitte füge keine Passwörter oder API-Schlüssel in deine Nachricht ein."
+    },
+    "email": {
+      "badge": "Direkte E-Mail",
+      "title": "An hello@meerkatta.com schreiben",
+      "body": "Lieber per E-Mail oder eine Frage zu einem Mac-/Website-Kauf? Schreib an [hello@meerkatta.com](mailto:hello@meerkatta.com). Gib bei Fragen zu einer Paddle-Lizenz bitte die beim Checkout verwendete E-Mail-Adresse an.",
+      "privacyNote": "Wir lesen und beantworten jede Nachricht persönlich – ganz ohne Konto oder Abo.",
+      "cta": "E-Mail an hello@meerkatta.com"
+    },
+    "policies": {
+      "note": "Datenschutz, Nutzungsbedingungen und Rückerstattungsrichtlinie sind derzeit auf Englisch verfügbar:"
+    }
+  }
+}

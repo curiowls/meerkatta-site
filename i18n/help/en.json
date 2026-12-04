@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Help & Support — MeerKatta",
+    "description": "Help with MeerKatta across Mac, iPhone, iPad, and Apple Watch: cross-device license linking, App Store purchase restoration, optional accounts, Apple Watch capture, and direct support.",
+    "ogImageAlt": "MeerKatta Help and Support for Mac, iPhone, iPad, and Apple Watch.",
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Help"
+  },
+  "hero": {
+    "eyebrow": "Help & support",
+    "title": "Help with MeerKatta.",
+    "lead": "Practical answers for cross-device licenses, Apple purchase restoration, optional accounts, device setup, and direct support. An account or paid plan is never required to contact us.",
+    "primaryCta": "Getting started guide",
+    "secondaryCta": "Email hello@meerkatta.com",
+    "quickNavAria": "Help topics",
+    "quickLinks": [
+      {
+        "num": "01",
+        "href": "#purchases",
+        "title": "Purchases & access",
+        "summary": "Cross-device licenses, trials, restore purchases, and refunds."
+      },
+      {
+        "num": "02",
+        "href": "#devices",
+        "title": "Devices & capture",
+        "summary": "Apple Watch handoff, iOS keyboard, Lock Screen widget, and Mac."
+      },
+      {
+        "num": "03",
+        "href": "#audio-ai",
+        "title": "Audio, AI & language",
+        "summary": "Offline Apple Speech, BYOK vs. Managed AI speed, and app language."
+      },
+      {
+        "num": "04",
+        "href": "#support",
+        "title": "Contact & policies",
+        "summary": "In-app Get help replies, direct email, Privacy, Terms, and Refunds."
+      }
+    ]
+  },
+  "purchases": {
+    "eyebrow": "Purchases & cross-device access",
+    "title": "Licenses, trials, and restoring purchases.",
+    "lead": "How trials work on each platform, how to share one purchase across all your Apple devices, and how account-free restoration works.",
+    "channelsAria": "Platform purchase options",
+    "macBanner": "**On Mac?** [Download for Mac](macDownload) and try 7 days free—no credit card required. Website checkout runs securely via Paddle.",
+    "appleBanner": "**On iPhone, iPad, or Apple Watch?** [Get MeerKatta on the App Store](appStore). Includes a 3,000-word intro pass before you buy and 7 days free when you subscribe—Apple shows local prices and purchase options.",
+    "crossDeviceNote": "**Buy once, use everywhere.** Whether you purchase through the [App Store](appStore) or directly from the Mac app or website, your license works across Mac, iPhone, iPad, and Apple Watch once linked or signed in under the same account.",
+    "items": [
+      {
+        "question": "Does one purchase work across Mac, iPhone, iPad, and Apple Watch?",
+        "paragraphs": [
+          "Yes. Whether you buy through the [App Store](appStore) or directly from the Mac app or website, your eligible license or subscription works across Mac, iPhone, iPad, and Apple Watch once linked or signed in under the same MeerKatta account.",
+          "If a recent purchase has not shown up after a minute, open **Account & Plan** on Mac (or **Plan & Access** on iPhone/iPad) and refresh your access."
+        ]
+      },
+      {
+        "question": "Do I need an account on iPhone or iPad?",
+        "paragraphs": [
+          "No. You can buy through the [App Store](appStore), restore eligible Apple purchases, and use purchased features without registering a MeerKatta account.",
+          "You can sign in later anytime to link eligible purchases with an account so they work across your other devices. Library notes and supported iCloud sync use separate Apple storage paths."
+        ]
+      },
+      {
+        "question": "How do I restore an Apple purchase?",
+        "paragraphs": [
+          "Make sure your device uses the same Apple Account that made the purchase. Open **Plan & Access** and choose **Restore Purchases** under **Manage access**. Apple may ask you to authenticate; a MeerKatta account is not required.",
+          "Restoration recovers eligible plan access—it does not restore Library content deleted from your device or private Apple storage. An expired subscription may still appear in Apple purchase history without providing active access."
+        ]
+      },
+      {
+        "question": "How do trials and plans work?",
+        "paragraphs": [
+          "On Mac, download the app for a 7-day free trial with no credit card required. On iPhone, iPad, and Apple Watch, the [App Store](appStore) download includes a 3,000-word intro pass before you buy, plus your first 7 days free when you subscribe.",
+          "Monthly and annual subscriptions include managed transcription and polish. *MeerKatta + Your AI* is a separate one-time purchase enabling supported personal AI providers using your own keys (provider usage charges are separate). See [Pricing](pricing) to compare options."
+        ]
+      },
+      {
+        "question": "How do I manage a subscription or request a refund?",
+        "paragraphs": [
+          "Manage Apple subscriptions in your Apple Account’s subscription settings. Deleting a MeerKatta account or uninstalling the app does not cancel a subscription.",
+          "Request [App Store](appStore) refunds directly through [Apple](https://reportaproblem.apple.com/). For website or Mac purchases, contact [hello@meerkatta.com](mailto:hello@meerkatta.com) and see the [refund policy](/refund/)."
+        ]
+      }
+    ]
+  },
+  "devices": {
+    "eyebrow": "Devices & capture",
+    "title": "Using MeerKatta across Apple devices.",
+    "lead": "Step-by-step setup details for Apple Watch, iPhone, iPad, and Mac dictation.",
+    "items": [
+      {
+        "question": "How does Apple Watch capture work?",
+        "paragraphs": [
+          "Record a thought on your Apple Watch—even when your iPhone is not nearby—and listen back on your Watch. When the recording reaches your iPhone, MeerKatta processes it using your selected service and sends identifying text back to your Watch.",
+          "See the full [Apple Watch voice notes guide](/use-cases/voice-notes-apple-watch/) for watch-face complications, setup screens, and handoff details."
+        ]
+      },
+      {
+        "question": "How do I set up the iPhone & iPad keyboard or Lock Screen widget?",
+        "paragraphs": [
+          "Enable the MeerKatta keyboard in iOS or iPadOS Settings with **Allow Full Access** for voice dictation, or add the Quick Capture widget to your Lock Screen or Home Screen.",
+          "See the full [iPhone & iPad voice typing & Lock Screen guide](/use-cases/voice-typing-iphone-ipad/) for walkthrough screenshots, keyboard switching tips, and honest iOS limits."
+        ]
+      },
+      {
+        "question": "How do direct dictation and Capture mode work on Mac?",
+        "paragraphs": [
+          "Press your configured shortcut (such as `fn`) when a text field is focused to insert cleaned text directly at your cursor. When no text field is active—or when you want to catch a side thought without leaving what you’re doing—use floating Capture mode.",
+          "Read the [Mac AI dictation guide](/use-cases/ai-dictation-for-mac/) or explore [thought capture workflows](/use-cases/thought-capture/)."
+        ]
+      }
+    ],
+    "guides": {
+      "label": "Jump to a detailed guide",
+      "items": [
+        {"label": "Mac dictation", "href": "/use-cases/ai-dictation-for-mac/"},
+        {"label": "iPhone & iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+        {"label": "Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+        {"label": "Thought capture", "href": "/use-cases/thought-capture/"},
+        {"label": "Custom vocabulary", "href": "/use-cases/custom-vocabulary/"},
+        {"label": "BYOK vs. Managed AI", "href": "/journal/dictation-with-your-own-api-key/"},
+        {"label": "Claude Code & Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+      ]
+    }
+  },
+  "audioAi": {
+    "eyebrow": "Audio, AI & language",
+    "title": "Transcription, providers, and app settings.",
+    "lead": "What requires permission, how offline backup works, and what to expect from BYOK vs. Managed AI.",
+    "items": [
+      {
+        "question": "Is Apple Speech required?",
+        "paragraphs": [
+          "No. Apple Speech is an optional backup transcriber when supported by your device and selected language. You can choose **Not now** during setup and configure it later in **Providers & Keys**.",
+          "Cloud transcription does not require Speech Recognition permission. Microphone access is required to record your voice."
+        ]
+      },
+      {
+        "question": "How do speed and quality compare between BYOK and Managed AI?",
+        "paragraphs": [
+          "With BYOK (*MeerKatta + Your AI*), output quality varies a bit and turnaround speed varies a lot depending on the provider and model you pick. With Managed AI, we select the fastest provider setup from our testing so cleanup stays snappy with zero tuning.",
+          "See our [BYOK vs. Managed AI guide](/journal/dictation-with-your-own-api-key/) or how Mac Lifetime pairs with [Claude Code and Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
+        ]
+      },
+      {
+        "question": "Where do I change the app language?",
+        "paragraphs": [
+          "Choose your interface language inside MeerKatta’s language settings. Your website language is separate from both the app interface language and the spoken languages you record and save."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Contact & policies",
+    "title": "Reach a human directly.",
+    "lead": "No account or paid plan is required to ask a question or report a bug.",
+    "inApp": {
+      "badge": "Inside the app",
+      "title": "Open Get help & read support replies",
+      "body": "Go to **More → Plan & Access → Get help** to send a message right from MeerKatta. A reply email is optional—reopen **Get help** anytime to see your request history and dated replies.",
+      "replies": "The form includes only your app build and OS version. **Recordings, transcripts, provider keys, and credentials are never automatically attached.** Please do not include passwords or API keys in your message."
+    },
+    "email": {
+      "badge": "Direct email",
+      "title": "Write to hello@meerkatta.com",
+      "body": "Prefer email or reaching out about a Mac/website checkout? Send a note to [hello@meerkatta.com](mailto:hello@meerkatta.com). If your question is about a Paddle license, include the email address used at checkout.",
+      "privacyNote": "We review every message personally and never require a paid plan or account to write in.",
+      "cta": "Email hello@meerkatta.com"
+    },
+    "policies": {
+      "note": "Read how purchases, data handling, service access, and refunds work:"
+    }
+  }
+}

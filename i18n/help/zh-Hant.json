@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "說明與支援 — MeerKatta",
+    "description": "MeerKatta 跨裝置授權連結、App Store 回復購買、免帳號使用、Apple Watch 語音記錄與聯絡支援的實用指南。",
+    "ogImageAlt": "MeerKatta 說明與支援（Mac、iPhone、iPad 與 Apple Watch）。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbCurrent": "說明"
+  },
+  "hero": {
+    "eyebrow": "說明與支援",
+    "title": "一點協助，讓你回到思緒本身。",
+    "lead": "關於跨裝置授權、Apple 回復購買、可選帳號、各裝置設定以及直接聯絡支援的實用說明。聯絡我們無需登入帳號，也無需付費方案。",
+    "primaryCta": "查看快速上手指南",
+    "secondaryCta": "寄信至 hello@meerkatta.com",
+    "quickNavAria": "說明主題",
+    "quickLinks": [
+      {
+        "num": "01",
+        "href": "#purchases",
+        "title": "購買與跨裝置權限",
+        "summary": "多端授權連結、試用、回復購買與退款。"
+      },
+      {
+        "num": "02",
+        "href": "#devices",
+        "title": "裝置與記錄設定",
+        "summary": "Apple Watch 同步、iOS 鍵盤、鎖定畫面小工具與 Mac。"
+      },
+      {
+        "num": "03",
+        "href": "#audio-ai",
+        "title": "語音、AI 與語言",
+        "summary": "離線 Apple Speech、BYOK 與託管 AI 速度及介面語言。"
+      },
+      {
+        "num": "04",
+        "href": "#support",
+        "title": "聯絡我們與政策",
+        "summary": "App 內回報與回覆、直接來信、隱私、條款與退款。"
+      }
+    ]
+  },
+  "purchases": {
+    "eyebrow": "購買與跨裝置權限",
+    "title": "授權、試用與回復購買。",
+    "lead": "了解各平台試用規則、如何讓一次購買在所有 Apple 裝置通用，以及如何免帳號回復內購。",
+    "channelsAria": "各平台購買方式",
+    "macBanner": "**在 Mac 上使用？** [下載 Mac 版](macDownload)即可免費試用 7 天，無需信用卡。官網結帳透過 Paddle 安全處理。",
+    "appleBanner": "**在 iPhone、iPad 或 Apple Watch 上使用？** 前往 [App Store](appStore) 下載 MeerKatta。購買前享 3,000 詞入門體驗，訂閱享首 7 天免費；Apple 會顯示當地價格與購買選項。",
+    "crossDeviceNote": "**購買一次，多端使用。** 無論你是透過 [App Store](appStore) 購買，還是直接由 Mac App 或官網購買，只要登入並連結同一個帳號，同一份授權就能在 Mac、iPhone、iPad 與 Apple Watch 上通用。",
+    "items": [
+      {
+        "question": "一次購買可以在 Mac、iPhone、iPad 和 Apple Watch 上通用嗎？",
+        "paragraphs": [
+          "可以。無論你是透過 [App Store](appStore) 購買，還是直接由 Mac App 或官網購買，只要登入並連結同一個 MeerKatta 帳號，符合條件的買斷授權或訂閱就能在你的 Mac、iPhone、iPad 與 Apple Watch 上共同生效。",
+          "如果剛完成購買約一分鐘後仍未顯示，請在 Mac 上開啟**帳戶與方案**（或在 iPhone/iPad 上開啟 **Plan & Access**）重新整理權限。"
+        ]
+      },
+      {
+        "question": "在 iPhone 或 iPad 上必須註冊帳號嗎？",
+        "paragraphs": [
+          "不需要。你可以直接透過 [App Store](appStore) 購買、回復符合條件的 Apple 內購並使用已購功能，無需註冊 MeerKatta 帳號。",
+          "日後隨時可以登入帳號，將已購項目連結到帳戶下以便在其他裝置上通用。記錄庫內容與支援的 iCloud 同步使用獨立的 Apple 儲存路徑。"
+        ]
+      },
+      {
+        "question": "如何回復 Apple 購買記錄？",
+        "paragraphs": [
+          "請確認裝置登入的是當初購買所使用的同一個 Apple 帳號。開啟 **Plan & Access**，在 **Manage access** 下選擇 **Restore Purchases**。Apple 可能會要求驗證身分，整個過程無需 MeerKatta 帳號。",
+          "回復購買只會回復符合條件的方案權限，不會復原已從裝置或個人 Apple 儲存空間刪除的記錄內容。已過期的訂閱仍可能顯示在 Apple 購買紀錄中，但不會提供有效權限。"
+        ]
+      },
+      {
+        "question": "試用與付費方案是如何運作的？",
+        "paragraphs": [
+          "在 Mac 上，下載 App 即可免費試用 7 天，無需信用卡。在 iPhone、iPad 與 Apple Watch 上，透過 [App Store](appStore) 下載即可在購買前享有 3,000 詞入門體驗，訂閱再享首 7 天免費。",
+          "月繳與年繳訂閱包含託管轉寫與整理潤飾；*MeerKatta + Your AI* 為獨立的一次性買斷方案，支援連結你自己的個人 AI 供應商金鑰（供應商使用費另計）。前往[價格頁面](pricing)查看完整比較。"
+        ]
+      },
+      {
+        "question": "如何管理訂閱或申請退款？",
+        "paragraphs": [
+          "Apple 訂閱請在 Apple 帳號的訂閱設定中管理或取消。刪除 MeerKatta 帳號或解除安裝 App 並不會取消訂閱。",
+          "[App Store](appStore) 內購退款請直接透過 [Apple](https://reportaproblem.apple.com/) 申請。官網或 Mac 版購買請聯絡 [hello@meerkatta.com](mailto:hello@meerkatta.com) 並參閱[退款政策](/refund/)。"
+        ]
+      }
+    ]
+  },
+  "devices": {
+    "eyebrow": "裝置與日常記錄",
+    "title": "在各台 Apple 裝置上順手使用。",
+    "lead": "Apple Watch、iPhone、iPad 與 Mac 聽寫與記錄的實用設定指引。",
+    "items": [
+      {
+        "question": "Apple Watch 語音記錄是如何運作的？",
+        "paragraphs": [
+          "即使 iPhone 不在身邊，你也可以一指輕點 Apple Watch 錄下想法並在手錶上回聽。當錄音同步到 iPhone 後，MeerKatta 會透過你選擇的服務完成處理與整理潤飾，並將便於辨識的文字回傳到手錶。",
+          "查看完整的 [Apple Watch 語音筆記指南](/use-cases/voice-notes-apple-watch/)了解錶面複雜功能、介面截圖與同步細節。"
+        ]
+      },
+      {
+        "question": "如何設定 iPhone 與 iPad 鍵盤或鎖定畫面小工具？",
+        "paragraphs": [
+          "在 iOS 或 iPadOS 系統設定中啟用 MeerKatta 鍵盤並開啟**允許完整取用（Allow Full Access）**以進行語音輸入，或在鎖定畫面與主畫面加入快速記錄小工具。",
+          "查看完整的 [iPhone 與 iPad 語音輸入及鎖定畫面指南](/use-cases/voice-typing-iphone-ipad/)，了解詳細步驟、鍵盤切換技巧與 iOS 系統限制說明。"
+        ]
+      },
+      {
+        "question": "Mac 上的直接聽寫與記錄模式怎麼配合使用？",
+        "paragraphs": [
+          "當游標停在可輸入文字欄位時，按下快捷鍵（例如 `fn`）即可把整理潤飾好的文字直接插入游標處；沒有聚焦輸入框、或想在不中斷手邊工作的情況下記下支線靈感時，使用懸浮記錄模式即可。",
+          "進一步了解 [Mac AI 語音聽寫指南](/use-cases/ai-dictation-for-mac/) 或 [靈感隨手記工作流](/use-cases/thought-capture/)。"
+        ]
+      }
+    ],
+    "guides": {
+      "label": "直達詳細指南",
+      "items": [
+        {"label": "Mac 聽寫", "href": "/use-cases/ai-dictation-for-mac/"},
+        {"label": "iPhone 與 iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+        {"label": "Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+        {"label": "靈感隨手記", "href": "/use-cases/thought-capture/"},
+        {"label": "自訂詞彙", "href": "/use-cases/custom-vocabulary/"},
+        {"label": "BYOK 與託管 AI", "href": "/journal/dictation-with-your-own-api-key/"},
+        {"label": "Claude Code 與 Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+      ]
+    }
+  },
+  "audioAi": {
+    "eyebrow": "語音、AI 與語言",
+    "title": "轉寫引擎、供應商與 App 設定。",
+    "lead": "哪些權限是必需的、離線備援如何運作，以及自備金鑰與託管 AI 的實際體驗差異。",
+    "items": [
+      {
+        "question": "一定要開啟 Apple Speech 嗎？",
+        "paragraphs": [
+          "不是必需的。在裝置與所選語言支援的情況下，Apple Speech 可作為可選的離線備援轉寫引擎。你可以在引導時選擇 **Not now**，日後隨時在**服務供應商與密鑰**中設定。",
+          "雲端轉寫不需要「語音辨識」權限，但錄製你的聲音需要麥克風權限。"
+        ]
+      },
+      {
+        "question": "自備金鑰（BYOK）與託管 AI 在速度與品質上有何不同？",
+        "paragraphs": [
+          "使用自備金鑰（*MeerKatta + Your AI*）時，潤飾品質會略有差異，而反應速度會因所選供應商與模型不同相差甚大。使用託管 AI 時，我們會採用實測反應最快的供應商配置，無需自行調校就能維持輕快穩定。",
+          "閱讀 [BYOK 與託管 AI 比較指南](/journal/dictation-with-your-own-api-key/)，或了解 Mac 買斷版如何搭配 [Claude Code 與 Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)。"
+        ]
+      },
+      {
+        "question": "在哪裡更改 App 介面語言？",
+        "paragraphs": [
+          "在 MeerKatta App 內的語言設定中選擇介面語言。官網顯示語言、App 介面語言以及你口述與保存內容的語言彼此獨立。"
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "聯絡我們與政策",
+    "title": "直接聯絡開發者支援。",
+    "lead": "詢問問題或回報錯誤皆無需帳號，也無需付費方案。",
+    "inApp": {
+      "badge": "App 內支援",
+      "title": "開啟 Get help 並查看回覆紀錄",
+      "body": "在 App 內依序前往 **More → Plan & Access → Get help** 即可直接傳送訊息。回覆電子郵件為選填——之後隨時重新開啟 **Get help** 即可查看歷史紀錄與標示日期的回覆。",
+      "replies": "表單僅會附上 App 版本號與系統版本。**錄音、轉寫文字、供應商金鑰與帳號憑證絕不會自動附上。** 也請勿在訊息中填入密碼或 API 金鑰。"
+    },
+    "email": {
+      "badge": "直接來信",
+      "title": "寄信至 hello@meerkatta.com",
+      "body": "偏好使用電子郵件，或想詢問 Mac / 官網結帳問題？歡迎寄信至 [hello@meerkatta.com](mailto:hello@meerkatta.com)。若涉及 Paddle 授權，請附上結帳時使用的電子郵件地址。",
+      "privacyNote": "每一封來信都由我們親自閱讀與回覆，無需登入帳號或訂閱付費方案。",
+      "cta": "寄信至 hello@meerkatta.com"
+    },
+    "policies": {
+      "note": "隱私權政策、服務條款與退款政策目前以英文提供："
+    }
+  }
+}

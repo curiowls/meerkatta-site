@@ -121,6 +121,21 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (pricing) urls.add(pricing)
       }
     }
+    if (path === 'i18n/help.mjs') {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const help = routes.get('help')
+          if (help) urls.add(help)
+        }
+      }
+    }
+    const helpCatalog = path.match(/^i18n\/help\/([^/]+)\.json$/)
+    if (helpCatalog) {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const help = snapshot.localized.get(helpCatalog[1])?.get('help')
+        if (help) urls.add(help)
+      }
+    }
     if (path === 'i18n/use-cases-hub.mjs') {
       for (const snapshot of [oldSnapshot, newSnapshot]) {
         for (const routes of snapshot.localized.values()) {

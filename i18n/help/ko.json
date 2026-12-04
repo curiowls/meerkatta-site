@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "도움말 및 지원 — MeerKatta",
+    "description": "Mac, iPhone, iPad, Apple Watch용 MeerKatta 도움말: 기기 간 라이선스 공유, App Store 구매 복원, 계정 없는 사용, Apple Watch 기록, 직접 지원.",
+    "ogImageAlt": "MeerKatta 도움말 및 지원(Mac, iPhone, iPad, Apple Watch).",
+    "breadcrumbHome": "홈",
+    "breadcrumbCurrent": "도움말"
+  },
+  "hero": {
+    "eyebrow": "도움말 및 지원",
+    "title": "생각의 흐름으로 돌아가기 위한 도움말.",
+    "lead": "기기 간 라이선스 연결, Apple 구매 복원, 선택형 계정, 기기별 설정, 지원 문의 방법을 정리했습니다. 문의할 때 계정이나 유료 플랜은 필요하지 않습니다.",
+    "primaryCta": "시작하기 가이드 보기",
+    "secondaryCta": "hello@meerkatta.com 이메일",
+    "quickNavAria": "도움말 주제",
+    "quickLinks": [
+      {
+        "num": "01",
+        "href": "#purchases",
+        "title": "구매 및 기기 공유",
+        "summary": "라이선스 연결, 체험, 구매 복원, 구독 및 환불."
+      },
+      {
+        "num": "02",
+        "href": "#devices",
+        "title": "기기 및 기록 설정",
+        "summary": "Apple Watch 연동, iOS 키보드, 잠금 화면 위젯, Mac."
+      },
+      {
+        "num": "03",
+        "href": "#audio-ai",
+        "title": "음성, AI 및 언어",
+        "summary": "오프라인 Apple Speech, BYOK vs. 관리형 AI 속도, 앱 언어."
+      },
+      {
+        "num": "04",
+        "href": "#support",
+        "title": "문의 및 정책",
+        "summary": "앱 내 Get help 답변 확인, 이메일, 개인정보·약관·환불."
+      }
+    ]
+  },
+  "purchases": {
+    "eyebrow": "구매 및 기기 간 이용",
+    "title": "라이선스, 무료 체험, 구매 복원.",
+    "lead": "플랫폼별 체험 방식, 한 번의 구매를 모든 Apple 기기에서 쓰는 방법, 계정 없이 구매를 복원하는 절차입니다.",
+    "channelsAria": "플랫폼별 구매 옵션",
+    "macBanner": "**Mac에서 쓰시나요?** [Mac 앱을 다운로드](macDownload)해 신용카드 없이 7일간 무료로 체험하세요. 웹사이트 결제는 Paddle로 안전하게 처리됩니다.",
+    "appleBanner": "**iPhone, iPad, Apple Watch에서 쓰시나요?** [App Store](appStore)에서 받아 보세요. 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료 혜택이 제공되며, Apple이 현지 가격과 구매 옵션을 표시합니다.",
+    "crossDeviceNote": "**한 번 구매하고, 여러 기기에서.** [App Store](appStore)에서 구매하든 Mac 앱이나 웹사이트에서 직접 구매하든, 같은 계정에 로그인·연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 함께 사용할 수 있습니다.",
+    "items": [
+      {
+        "question": "한 번 구매하면 Mac, iPhone, iPad, Apple Watch에서 모두 쓸 수 있나요?",
+        "paragraphs": [
+          "네. [App Store](appStore)에서 구매하든 Mac 앱이나 웹사이트에서 직접 구매하든, 같은 MeerKatta 계정에 로그인하거나 연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 라이선스나 구독이 함께 활성화됩니다.",
+          "구매 후 1분 정도 지나도 반영되지 않으면 Mac의 **계정 및 플랜**(iPhone/iPad는 **Plan & Access**)을 열어 접근 권한을 새로고침해 보세요."
+        ]
+      },
+      {
+        "question": "iPhone이나 iPad에서 계정이 꼭 필요한가요?",
+        "paragraphs": [
+          "아니요. MeerKatta 계정을 만들지 않고도 [App Store](appStore)에서 구매하고, 적격한 Apple 구매를 복원하며, 구매한 기능을 바로 사용할 수 있습니다.",
+          "다른 기기와 함께 쓰고 싶을 때 나중에 로그인해 구매 내역을 계정에 연결하면 됩니다. 라이브러리 메모와 지원되는 iCloud 동기화는 별도의 Apple 저장 경로를 사용합니다."
+        ]
+      },
+      {
+        "question": "Apple 구매 내역은 어떻게 복원하나요?",
+        "paragraphs": [
+          "구매할 때 사용한 것과 같은 Apple 계정으로 로그인된 상태에서 **Plan & Access**를 열고 **Manage access** 아래의 **Restore Purchases**를 선택하세요. Apple 인증이 필요할 수 있으며, MeerKatta 계정은 필요하지 않습니다.",
+          "구매 복원은 요금제 권한만 복구하며, 기기나 개인 Apple 저장소에서 삭제한 라이브러리 내용은 되살리지 않습니다. 만료된 구독은 구매 내역에 보이더라도 활성 권한을 제공하지 않습니다."
+        ]
+      },
+      {
+        "question": "체험과 요금제는 어떻게 구성되나요?",
+        "paragraphs": [
+          "Mac에서는 앱을 다운로드해 신용카드 없이 7일간 무료로 체험할 수 있습니다. iPhone, iPad, Apple Watch에서는 [App Store](appStore) 다운로드 시 구매 전 3,000단어 입문 패스가 포함되며, 구독 시 첫 7일이 무료입니다.",
+          "월간·연간 구독에는 관리형 전사와 다듬기가 포함됩니다. *MeerKatta + 당신의 AI*는 별도의 1회 구매로, 지원하는 개인 AI 제공자 키를 연결해 사용합니다(제공자 사용료 별도). 자세한 비교는 [요금 페이지](pricing)를 참고하세요."
+        ]
+      },
+      {
+        "question": "구독 관리나 환불 요청은 어떻게 하나요?",
+        "paragraphs": [
+          "Apple 구독은 Apple 계정의 구독 설정에서 관리·해지할 수 있습니다. MeerKatta 계정을 삭제하거나 앱을 제거해도 구독은 해지되지 않습니다.",
+          "[App Store](appStore) 결제의 환불은 [Apple](https://reportaproblem.apple.com/)을 통해 요청해 주세요. 웹사이트·Mac 구매 건은 [hello@meerkatta.com](mailto:hello@meerkatta.com)으로 문의하고 [환불 정책](/refund/)을 확인해 주세요."
+        ]
+      }
+    ]
+  },
+  "devices": {
+    "eyebrow": "기기 및 기록",
+    "title": "Apple 기기별 활용 안내.",
+    "lead": "Apple Watch, iPhone, iPad, Mac 설정 방법과 상세 가이드입니다.",
+    "items": [
+      {
+        "question": "Apple Watch 기록은 어떻게 작동하나요?",
+        "paragraphs": [
+          "iPhone이 가까이 없을 때도 Apple Watch에서 생각을 녹음하고 바로 다시 들을 수 있습니다. 녹음이 iPhone에 전달되면 MeerKatta가 선택한 서비스로 처리해 알아보기 쉬운 텍스트를 Watch로 돌려보냅니다.",
+          "워치 페이스 컴플리케이션, 설정 화면, 전달 과정은 [Apple Watch 음성 메모 가이드](/use-cases/voice-notes-apple-watch/)에서 확인하세요."
+        ]
+      },
+      {
+        "question": "iPhone·iPad 키보드나 잠금 화면 위젯은 어떻게 설정하나요?",
+        "paragraphs": [
+          "iOS 또는 iPadOS 설정에서 MeerKatta 키보드를 켜고 음성 입력을 위해 **전체 접근 허용(Allow Full Access)**을 활성화하세요. 잠금 화면이나 홈 화면에는 빠른 기록 위젯을 추가할 수 있습니다.",
+          "단계별 화면과 키보드 전환 팁, iOS 제한 사항은 [iPhone·iPad 음성 입력 및 잠금 화면 가이드](/use-cases/voice-typing-iphone-ipad/)를 참고하세요."
+        ]
+      },
+      {
+        "question": "Mac의 직접 받아쓰기와 기록 모드는 어떻게 다른가요?",
+        "paragraphs": [
+          "입력 가능한 텍스트 필드에 커서가 있을 때 단축키(`fn` 등)를 누르면 다듬어진 글이 커서 위치에 바로 입력됩니다. 입력할 곳이 정해지지 않았거나 작업 중 떠오른 곁가지 생각을 담아 두고 싶을 때는 플로팅 기록 모드를 사용하세요.",
+          "자세한 내용은 [Mac AI 받아쓰기 가이드](/use-cases/ai-dictation-for-mac/)와 [생각 기록 워크플로](/use-cases/thought-capture/)에서 볼 수 있습니다."
+        ]
+      }
+    ],
+    "guides": {
+      "label": "상세 가이드 바로가기",
+      "items": [
+        {"label": "Mac 받아쓰기", "href": "/use-cases/ai-dictation-for-mac/"},
+        {"label": "iPhone · iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+        {"label": "Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+        {"label": "생각 기록", "href": "/use-cases/thought-capture/"},
+        {"label": "맞춤 어휘", "href": "/use-cases/custom-vocabulary/"},
+        {"label": "BYOK vs. 관리형 AI", "href": "/journal/dictation-with-your-own-api-key/"},
+        {"label": "Claude Code · Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+      ]
+    }
+  },
+  "audioAi": {
+    "eyebrow": "음성, AI 및 언어",
+    "title": "전사, 제공자, 언어 설정.",
+    "lead": "필수 권한, 오프라인 백업 방식, BYOK와 관리형 AI의 차이점입니다.",
+    "items": [
+      {
+        "question": "Apple Speech가 꼭 필요한가요?",
+        "paragraphs": [
+          "아니요. Apple Speech는 기기와 선택한 언어가 지원할 때 쓰는 선택형 백업 전사 기능입니다. 설정 시 **Not now**를 선택하고 나중에 **제공자 및 키**에서 켤 수 있습니다.",
+          "클라우드 전사에는 음성 인식 권한이 필요 없지만, 음성을 녹음하려면 마이크 접근 권한이 필요합니다."
+        ]
+      },
+      {
+        "question": "BYOK와 관리형 AI는 속도와 품질에서 어떻게 다른가요?",
+        "paragraphs": [
+          "BYOK(*MeerKatta + 당신의 AI*)는 선택한 제공자와 모델에 따라 품질에 약간의 차이가 있고 응답 속도는 크게 달라질 수 있습니다. 관리형 AI는 자체 테스트에서 가장 빠른 제공자 구성을 적용해 별도 튜닝 없이 빠르고 일관된 결과를 제공합니다.",
+          "자세한 내용은 [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/)나 [Claude Code · Codex CLI 연동 가이드](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)를 읽어 보세요."
+        ]
+      },
+      {
+        "question": "앱 인터페이스 언어는 어디서 바꾸나요?",
+        "paragraphs": [
+          "MeerKatta 앱의 언어 설정에서 인터페이스 언어를 선택할 수 있습니다. 웹사이트 언어, 앱 인터페이스 언어, 녹음·저장하는 음성 언어는 서로 독립적으로 동작합니다."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "문의 및 정책",
+    "title": "직접 지원팀에 문의하세요.",
+    "lead": "질문하거나 문제를 알릴 때 계정이나 유료 플랜은 필요하지 않습니다.",
+    "inApp": {
+      "badge": "앱 내 문의",
+      "title": "Get help에서 문의 및 답변 확인",
+      "body": "앱에서 **More → Plan & Access → Get help**로 이동해 바로 메시지를 보낼 수 있습니다. 회신 이메일은 선택 사항이며, 언제든 **Get help**를 다시 열어 요청 기록과 날짜별 답변을 확인할 수 있습니다.",
+      "replies": "양식에는 앱 빌드와 OS 버전만 포함됩니다. **녹음 파일, 전사 텍스트, 제공자 키, 자격 증명은 자동으로 첨부되지 않습니다.** 메시지에 비밀번호나 API 키를 적지 마세요."
+    },
+    "email": {
+      "badge": "직접 이메일",
+      "title": "hello@meerkatta.com으로 보내기",
+      "body": "이메일이 편하거나 Mac·웹사이트 결제 관련 문의가 있다면 [hello@meerkatta.com](mailto:hello@meerkatta.com)으로 보내 주세요. Paddle 라이선스 문의 시 결제에 사용한 이메일 주소를 함께 적어 주시면 빠릅니다.",
+      "privacyNote": "모든 메시지는 직접 확인하고 답변합니다. 계정이나 유료 플랜 없이도 문의할 수 있습니다.",
+      "cta": "hello@meerkatta.com 이메일"
+    },
+    "policies": {
+      "note": "개인정보 처리방침, 이용약관, 환불 정책은 현재 영어로 제공됩니다:"
+    }
+  }
+}

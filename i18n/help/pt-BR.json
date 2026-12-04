@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Ajuda e suporte — MeerKatta",
+    "description": "Ajuda do MeerKatta no Mac, iPhone, iPad e Apple Watch: licença entre dispositivos, restaurar compras na App Store, contas opcionais, Apple Watch e suporte direto.",
+    "ogImageAlt": "Ajuda e suporte do MeerKatta para Mac, iPhone, iPad e Apple Watch.",
+    "breadcrumbHome": "Início",
+    "breadcrumbCurrent": "Ajuda"
+  },
+  "hero": {
+    "eyebrow": "Ajuda e suporte",
+    "title": "Ajuda prática para você voltar às ideias.",
+    "lead": "Respostas diretas sobre licença entre dispositivos, restauração de compras da Apple, contas opcionais, configuração e suporte humano. Você nunca precisa de conta nem de plano pago para falar com a gente.",
+    "primaryCta": "Guia de início rápido",
+    "secondaryCta": "Enviar e-mail para hello@meerkatta.com",
+    "quickNavAria": "Tópicos de ajuda",
+    "quickLinks": [
+      {
+        "num": "01",
+        "href": "#purchases",
+        "title": "Compras e acesso",
+        "summary": "Licença entre dispositivos, testes, restaurar compras e reembolsos."
+      },
+      {
+        "num": "02",
+        "href": "#devices",
+        "title": "Dispositivos e captura",
+        "summary": "Apple Watch, teclado iOS, widget na tela bloqueada e Mac."
+      },
+      {
+        "num": "03",
+        "href": "#audio-ai",
+        "title": "Áudio, IA e idioma",
+        "summary": "Apple Speech offline, BYOK vs. IA gerenciada e idioma do app."
+      },
+      {
+        "num": "04",
+        "href": "#support",
+        "title": "Contato e políticas",
+        "summary": "Respostas no Get help, e-mail direto, privacidade, termos e reembolso."
+      }
+    ]
+  },
+  "purchases": {
+    "eyebrow": "Compras e acesso entre dispositivos",
+    "title": "Licenças, testes e restauração de compras.",
+    "lead": "Como funcionam os testes em cada plataforma, como usar uma única compra em todos os seus dispositivos Apple e como restaurar sem conta.",
+    "channelsAria": "Opções de compra por plataforma",
+    "macBanner": "**No Mac?** [Baixe para Mac](macDownload) e teste grátis por 7 dias, sem cartão de crédito. O checkout no site é seguro via Paddle.",
+    "appleBanner": "**No iPhone, iPad ou Apple Watch?** [Baixe o MeerKatta na App Store](appStore). Inclui passe inicial de 3.000 palavras antes de comprar e os primeiros 7 dias grátis ao assinar; a Apple exibe preços locais e opções de compra.",
+    "crossDeviceNote": "**Compre uma vez, use em todos os dispositivos.** Seja comprando na [App Store](appStore) ou diretamente pelo app do Mac ou site, sua licença funciona no Mac, iPhone, iPad e Apple Watch quando vinculada ou conectada à mesma conta.",
+    "items": [
+      {
+        "question": "Uma única compra funciona no Mac, iPhone, iPad e Apple Watch?",
+        "paragraphs": [
+          "Sim. Seja comprando na [App Store](appStore) ou diretamente pelo app do Mac ou site, sua licença ou assinatura elegível funciona no Mac, iPhone, iPad e Apple Watch assim que estiver vinculada ou conectada à mesma conta MeerKatta.",
+          "Se uma compra recente ainda não aparecer após um minuto, abra **Account & Plan** no Mac (ou **Plan & Access** no iPhone/iPad) e atualize seu acesso."
+        ]
+      },
+      {
+        "question": "Preciso criar conta no iPhone ou iPad?",
+        "paragraphs": [
+          "Não. Você pode comprar na [App Store](appStore), restaurar compras elegíveis da Apple e usar os recursos comprados sem registrar uma conta MeerKatta.",
+          "Quando quiser compartilhar entre dispositivos, basta entrar depois para associar compras elegíveis à sua conta. A Biblioteca e a sincronização compatível via iCloud usam caminhos de armazenamento separados da Apple."
+        ]
+      },
+      {
+        "question": "Como restaurar uma compra da Apple?",
+        "paragraphs": [
+          "Use a mesma Conta Apple usada na compra. Abra **Plan & Access** e toque em **Restore Purchases** em **Manage access**. A Apple pode pedir autenticação; não é necessário ter conta MeerKatta.",
+          "A restauração recupera o acesso elegível ao plano — ela não restaura conteúdo da Biblioteca excluído do aparelho ou do armazenamento privado da Apple. Uma assinatura expirada pode aparecer no histórico sem conceder acesso ativo."
+        ]
+      },
+      {
+        "question": "Como funcionam os testes e os planos?",
+        "paragraphs": [
+          "No Mac, baixe o app para testar grátis por 7 dias sem cartão de crédito. No iPhone, iPad e Apple Watch, o download pela [App Store](appStore) inclui um passe inicial de 3.000 palavras antes de comprar e os primeiros 7 dias grátis ao assinar.",
+          "As assinaturas mensal e anual incluem transcrição e revisão gerenciadas. *MeerKatta + Your AI* é uma compra única separada para conectar provedores pessoais compatíveis com suas próprias chaves (o consumo do provedor é cobrado à parte). Veja [Preços](pricing) para comparar."
+        ]
+      },
+      {
+        "question": "Como gerenciar uma assinatura ou pedir reembolso?",
+        "paragraphs": [
+          "Gerencie e cancele assinaturas da Apple nas configurações de assinatura da sua Conta Apple. Excluir uma conta MeerKatta ou desinstalar o app não cancela a assinatura.",
+          "Peça reembolsos da [App Store](appStore) diretamente pela [Apple](https://reportaproblem.apple.com/). Para compras pelo site ou Mac, fale com [hello@meerkatta.com](mailto:hello@meerkatta.com) e consulte a [política de reembolso](/refund/)."
+        ]
+      }
+    ]
+  },
+  "devices": {
+    "eyebrow": "Dispositivos e captura",
+    "title": "Usando o MeerKatta nos dispositivos Apple.",
+    "lead": "Passos práticos e guias completos para Apple Watch, iPhone, iPad e Mac.",
+    "items": [
+      {
+        "question": "Como funciona a captura no Apple Watch?",
+        "paragraphs": [
+          "Grave uma ideia no Apple Watch — mesmo sem o iPhone por perto — e ouça de volta no relógio. Quando a gravação chega ao iPhone, o MeerKatta processa pelo serviço escolhido e envia texto identificável de volta ao Watch.",
+          "Veja o [guia de notas de voz no Apple Watch](/use-cases/voice-notes-apple-watch/) para complicações do mostrador, telas de ajuste e detalhes do envio."
+        ]
+      },
+      {
+        "question": "Como configurar o teclado ou widget da tela bloqueada no iPhone e iPad?",
+        "paragraphs": [
+          "Ative o teclado MeerKatta nos Ajustes do iOS ou iPadOS com **Permitir Acesso Total (Allow Full Access)** para ditado por voz, ou adicione o widget de captura rápida na tela bloqueada ou na tela de início.",
+          "Confira o [guia de digitação por voz no iPhone e iPad](/use-cases/voice-typing-iphone-ipad/) com capturas passo a passo, dicas de troca de teclado e limites honestos do iOS."
+        ]
+      },
+      {
+        "question": "Como funcionam o ditado direto e o modo Capture no Mac?",
+        "paragraphs": [
+          "Pressione seu atalho configurado (como `fn`) com um campo de texto em foco para inserir texto revisado direto no cursor. Quando não houver campo ativo — ou para guardar uma ideia paralela sem perder o foco — use o modo Capture flutuante.",
+          "Leia o [guia de ditado com IA para Mac](/use-cases/ai-dictation-for-mac/) ou explore [fluxos de captura de ideias](/use-cases/thought-capture/)."
+        ]
+      }
+    ],
+    "guides": {
+      "label": "Ir para um guia detalhado",
+      "items": [
+        {"label": "Ditado no Mac", "href": "/use-cases/ai-dictation-for-mac/"},
+        {"label": "iPhone e iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+        {"label": "Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
+        {"label": "Captura de ideias", "href": "/use-cases/thought-capture/"},
+        {"label": "Vocabulário próprio", "href": "/use-cases/custom-vocabulary/"},
+        {"label": "BYOK vs. IA gerenciada", "href": "/journal/dictation-with-your-own-api-key/"},
+        {"label": "Claude Code e Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"}
+      ]
+    }
+  },
+  "audioAi": {
+    "eyebrow": "Áudio, IA e idioma",
+    "title": "Transcrição, provedores e idioma do app.",
+    "lead": "Quais permissões são necessárias, como funciona o backup offline e a diferença entre BYOK e IA gerenciada.",
+    "items": [
+      {
+        "question": "O Apple Speech é obrigatório?",
+        "paragraphs": [
+          "Não. O Apple Speech é uma transcrição de reserva opcional quando compatível com seu aparelho e idioma selecionado. Você pode tocar em **Not now** na configuração inicial e ajustar depois em **Providers & Keys**.",
+          "A transcrição em nuvem não exige permissão de reconhecimento de fala; o acesso ao microfone é obrigatório para gravar sua voz."
+        ]
+      },
+      {
+        "question": "Como velocidade e qualidade se comparam entre BYOK e IA gerenciada?",
+        "paragraphs": [
+          "Com BYOK (*MeerKatta + Your AI*), a qualidade varia um pouco e a velocidade varia bastante dependendo do provedor e modelo escolhidos. Na IA gerenciada, selecionamos a configuração de provedor mais rápida dos nossos testes para manter o ditado ágil sem ajustes.",
+          "Veja o [guia BYOK vs. IA gerenciada](/journal/dictation-with-your-own-api-key/) ou como a compra única no Mac funciona com [Claude Code e Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
+        ]
+      },
+      {
+        "question": "Onde mudo o idioma do aplicativo?",
+        "paragraphs": [
+          "Escolha o idioma da interface nas configurações de idioma do MeerKatta. O idioma do site é independente tanto do idioma do app quanto dos idiomas falados que você grava e salva."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Contato e políticas",
+    "title": "Fale diretamente com o suporte.",
+    "lead": "Não é preciso ter conta nem plano pago para tirar dúvidas ou relatar problemas.",
+    "inApp": {
+      "badge": "Dentro do app",
+      "title": "Abrir Get help e ler respostas",
+      "body": "Vá em **More → Plan & Access → Get help** para enviar uma mensagem direto pelo MeerKatta. O e-mail de resposta é opcional — reabra **Get help** quando quiser para ver seu histórico e respostas datadas.",
+      "replies": "O formulário inclui apenas o build do app e a versão do sistema. **Gravações, transcrições, chaves de provedor e credenciais nunca são anexadas automaticamente.** Não inclua senhas nem chaves API na mensagem."
+    },
+    "email": {
+      "badge": "E-mail direto",
+      "title": "Escreva para hello@meerkatta.com",
+      "body": "Prefere e-mail ou tem dúvida sobre um pagamento no Mac / site? Envie para [hello@meerkatta.com](mailto:hello@meerkatta.com). Se for sobre uma licença Paddle, informe o endereço usado no checkout.",
+      "privacyNote": "Lemos e respondemos cada mensagem pessoalmente, sem exigir conta nem assinatura.",
+      "cta": "Enviar e-mail para hello@meerkatta.com"
+    },
+    "policies": {
+      "note": "Política de privacidade, termos de uso e política de reembolso estão disponíveis atualmente em inglês:"
+    }
+  }
+}

@@ -40,7 +40,7 @@ test('Apple Watch release is reflected in every language and English metadata', 
   assert.ok(home.includes('macOS, iOS, iPadOS, watchOS'));
   assert.ok(home.includes('Now on the App Store'));
   assert.ok(!/planned for November|Coming November/.test(home));
-  const help = readFileSync(new URL('../help/index.html', import.meta.url), 'utf8');
+  const help = renderPage('en', 'help');
   assert.ok(help.includes('How does Apple Watch capture work?'));
   assert.ok(!help.includes('planned for November'));
 });

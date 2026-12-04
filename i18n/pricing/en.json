@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "MeerKatta Pricing: $33 BYOK Lifetime or Managed AI",
+    "description": "Try MeerKatta free for 7 days on Mac. Pay $33 once (normally $49) with your own API key, or choose Managed AI at $9.99/mo or $99.99/yr. Cancel anytime.",
+    "ogImageAlt": "MeerKatta pricing: Lifetime with your own AI or Managed AI subscription.",
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Pricing"
+  },
+  "hero": {
+    "eyebrow": "Mac, iPhone, iPad & Apple Watch",
+    "title": "Choose how MeerKatta runs its brainpower.",
+    "lead": "Basic transcription works without cloud AI, even offline. Add AI brainpower when you want MeerKatta to keep your thoughts flowing—cleaning up rough speech, preserving intent, and turning spoken bursts into ready-to-use text.",
+    "primaryCta": "Compare plans",
+    "secondaryCta": "Get Started tips",
+    "channelsAria": "How to get MeerKatta",
+    "macBanner": "**On Mac?** [Download for Mac](macDownload) and try 7 days free—no credit card required. Raw transcription works offline, and website checkout is powered by Paddle.",
+    "appleBanner": "**On iPhone, iPad, or Apple Watch?** [Get MeerKatta on the App Store](appStore). Includes a 3,000-word intro pass before you buy and 7 days free when you subscribe—Apple shows local prices and purchase options.",
+    "crossDeviceNote": "**Buy once, use everywhere.** Whether you buy through the [App Store](appStore) or directly from the Mac app or website, your license works across Mac, iPhone, iPad, and Apple Watch when linked or signed in under the same account."
+  },
+  "plans": {
+    "eyebrow": "Mac & website plans",
+    "title": "Pick the setup that matches how you buy software.",
+    "lead": "Both plans include the same Mac capture and dictation workflow. The difference is whether you bring your own provider/keys or let MeerKatta run our fastest tested setup for you.",
+    "usdNotice": "Website Mac checkout is processed in USD via Paddle (Lifetime {usd33}; Managed AI {usd999}/mo or {usd9999}/yr). Local taxes may appear at checkout.",
+    "lifetime": {
+      "badge": "Launch offer",
+      "regularLabel": "Normally {p49}",
+      "title": "MeerKatta + Your AI (Lifetime)",
+      "tagline": "Pay once. Connect your own AI provider, local model, or Mac CLI.",
+      "priceSuffix": "one-time",
+      "subtitle": "Normally {p49}. Use your own supported API keys, local models, or Mac CLI tools and skip another recurring software subscription.",
+      "features": [
+        "Full Mac hotkey dictation & floating Capture mode",
+        "Connect your own supported API keys, local models, or Claude Code / Codex CLI",
+        "Raw transcription works offline (Apple Speech & On-device Whisper)",
+        "**Speed & output:** quality varies a bit and speed varies a lot depending on the provider and model you choose",
+        "One-time software purchase — no recurring MeerKatta fee"
+      ],
+      "cta": "Buy lifetime"
+    },
+    "managed": {
+      "badge": "Managed AI",
+      "speedPill": "Fastest tested setup",
+      "title": "MeerKatta Subscription",
+      "tagline": "Subscribe and start speaking right away. Cancel anytime.",
+      "billingAria": "Billing period",
+      "yearlyLabel": "Yearly",
+      "saveBadge": "Save {p1989}",
+      "monthlyLabel": "Monthly",
+      "perMonthSuffix": "/mo",
+      "yearlyNote": "Billed yearly at {p9999} ({p833}/mo equivalent). No provider setup, no API keys.",
+      "monthlyNote": "Billed monthly at {p999}. No provider setup, no API keys.",
+      "features": [
+        "7 days free on Mac, no credit card required",
+        "**Fastest tested setup:** we pick the fastest provider configuration from our testing for snappy, consistent polish",
+        "Zero setup — no API keys or provider billing accounts",
+        "Raw transcription always works offline as fallback",
+        "Cancel anytime"
+      ],
+      "yearlyCta": "Subscribe yearly",
+      "monthlyCta": "Subscribe monthly"
+    },
+    "compare": {
+      "colAspect": "Compare at a glance",
+      "colLifetime": "MeerKatta + Your AI ({p33})",
+      "colManaged": "Managed AI ({p999}/mo or {p9999}/yr)",
+      "rows": [
+        {
+          "aspect": "Setup effort",
+          "lifetime": "Paste your own API key (or pick a local model / Mac CLI) once in **Providers & Keys**",
+          "managed": "**None** — works right out of the box"
+        },
+        {
+          "aspect": "Speed & consistency",
+          "lifetime": "Quality varies a bit and speed varies a lot depending on the provider and model you pick",
+          "managed": "**Fastest tested setup** — we select the fastest provider configuration from our testing"
+        },
+        {
+          "aspect": "Billing model",
+          "lifetime": "**One-time {p33}** to MeerKatta (normally {p49}) + pay your provider directly at cost",
+          "managed": "**{p999}/mo** or **{p9999}/yr** ({p833}/mo) with transcription & polish included"
+        },
+        {
+          "aspect": "Offline baseline",
+          "lifetime": "Included — Apple Speech & On-device Whisper",
+          "managed": "Included — Apple Speech & On-device Whisper"
+        },
+        {
+          "aspect": "Cross-device license",
+          "lifetime": "Included — works across Mac, iPhone, iPad & Apple Watch under the same account",
+          "managed": "Included — works across Mac, iPhone, iPad & Apple Watch under the same account"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "eyebrow": "Decision helper",
+    "title": "Two good reasons to buy, two different setups.",
+    "lead": "Want a deeper look at real API costs, latency, and privacy? [Read the BYOK vs. Managed AI guide →](/journal/dictation-with-your-own-api-key/) or see [how Mac Lifetime works with Claude Code & Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+    "lifetime": {
+      "title": "Choose Lifetime if…",
+      "bullets": [
+        "You already pay for an AI API provider or local inference setup.",
+        "You want to choose your own provider, model, or Mac CLI (Claude Code / Codex).",
+        "You prefer a one-time purchase under $50 with no recurring MeerKatta fee.",
+        "You don’t mind tuning provider and model choices for the speed and style you like."
+      ]
+    },
+    "managed": {
+      "title": "Choose Managed AI if…",
+      "bullets": [
+        "You want MeerKatta to work immediately with zero AI setup.",
+        "You want our **fastest tested provider setup** without benchmarking models yourself.",
+        "You do not want to manage API keys, quotas, or separate provider billing.",
+        "You care more about keeping the capture habit effortless than configuring an AI stack."
+      ]
+    }
+  },
+  "afterCheckout": {
+    "eyebrow": "After checkout",
+    "title": "From purchase to your first useful capture.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Choose a plan",
+        "body": "Start right here or inside the Mac app after your 7-day no-card trial. Checkout opens securely via Paddle."
+      },
+      {
+        "index": "02",
+        "title": "Activate MeerKatta",
+        "body": "Your license or subscription unlocks the app right away—and works across your other Apple devices once signed in under the same account. Lifetime users connect a supported key or local/CLI option; Managed AI skips setup."
+      },
+      {
+        "index": "03",
+        "title": "Build the capture habit",
+        "body": "Hold `fn` to insert cleaned text at your cursor, park side thoughts in Capture mode, and rely on offline transcription whenever the network drops."
+      }
+    ]
+  },
+  "notes": {
+    "cards": [
+      {
+        "tag": "Offline baseline",
+        "title": "Capture does not stop when the network does.",
+        "body": "Basic raw transcription works without cloud AI using Apple Speech or On-device Whisper, so you can keep capturing on a flight, on a trail, or anywhere Wi-Fi disappears."
+      },
+      {
+        "tag": "AI brainpower",
+        "title": "Use AI when you want cleaner, ready-to-send text.",
+        "body": "AI polish runs right after speech stops—removing filler, resolving mid-sentence pivots, preserving your vocabulary, and shaping text for the app you’re working in."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Pricing questions.",
+    "items": [
+      {
+        "question": "Do I need cloud AI to use MeerKatta?",
+        "answer": "No. Basic raw transcription works without cloud AI, even offline. AI brainpower is for polish, structure, and context-aware cleanup when you want ready-to-use text."
+      },
+      {
+        "question": "Does one purchase work across Mac, iPhone, iPad, and Apple Watch?",
+        "answer": "Yes. Whether you buy through the [App Store](appStore) or directly from the Mac app or website, your license or subscription works across Mac, iPhone, iPad, and Apple Watch once linked or signed in under the same account. On iPhone and iPad, an account is optional for mobile-only use—you can sign in anytime later to link your purchase across devices."
+      },
+      {
+        "question": "How do speed and quality compare between BYOK Lifetime and Managed AI?",
+        "answer": "With BYOK (Lifetime), output quality varies a bit and turnaround speed varies a lot depending on which provider and model you select. With Managed AI, we pick the fastest provider setup from our testing so dictation feels consistently quick with zero tuning."
+      },
+      {
+        "question": "Which API providers are supported for Lifetime?",
+        "answer": "The app lists all currently supported cloud providers, local models, and Mac CLI options inside **Providers & Keys**. We say supported API key rather than promising every LLM because reliability matters more than an unmaintained checklist."
+      },
+      {
+        "question": "Is the yearly subscription charged monthly?",
+        "answer": "No. The yearly plan is billed once per year at {p9999}, which works out to {p833} per month (saving {p1989} vs. monthly). Monthly billing is available at {p999} per month."
+      },
+      {
+        "question": "Can I cancel the subscription?",
+        "answer": "Yes. You can cancel anytime, and your Managed AI plan stays active through the end of the billing period you already paid for."
+      },
+      {
+        "question": "What is the refund policy?",
+        "answer": "Refund handling depends on plan type and timing. Read the current policy at [meerkatta.com/refund](/refund/) or email [hello@meerkatta.com](mailto:hello@meerkatta.com). [App Store](appStore) purchases are handled through Apple."
+      }
+    ]
+  }
+}

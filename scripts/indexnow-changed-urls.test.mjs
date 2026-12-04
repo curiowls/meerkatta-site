@@ -100,6 +100,13 @@ test('welcome renderer and locale welcome catalog changes select affected welcom
   assert.deepEqual(collectChangedUrls(['i18n/welcome/ja.json'], snapshot, snapshot), [`${origin}/ja/welcome/`])
 })
 
+test('pricing renderer and locale pricing catalog changes select affected pricing pages', async () => {
+  const snapshot = await fixture()
+  assert.deepEqual(collectChangedUrls(['i18n/pricing.mjs'], snapshot, snapshot), [`${origin}/fr/pricing/`, `${origin}/ja/pricing/`, `${origin}/pricing/`])
+  assert.deepEqual(collectChangedUrls(['i18n/pricing/en.json'], snapshot, snapshot), [`${origin}/pricing/`])
+  assert.deepEqual(collectChangedUrls(['i18n/pricing/ja.json'], snapshot, snapshot), [`${origin}/ja/pricing/`])
+})
+
 test('use-cases hub renderer and catalog changes select affected hub pages', async () => {
   const snapshot = await fixture()
   assert.deepEqual(collectChangedUrls(['i18n/use-cases-hub.mjs'], snapshot, snapshot), [`${origin}/fr/use-cases/`, `${origin}/ja/use-cases/`, `${origin}/use-cases/`])

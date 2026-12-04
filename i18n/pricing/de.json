@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "MeerKatta Preise: Einmalkauf (BYOK) oder Verwaltete KI",
+    "description": "Teste MeerKatta 7 Tage kostenlos auf dem Mac ohne Kreditkarte. Einmalkauf {p33} (regulär {p49}) mit eigenem API-Schlüssel oder Verwaltete KI ({p999}/Monat bzw. {p9999}/Jahr).",
+    "ogImageAlt": "MeerKatta Preise: Einmalkauf mit eigener KI oder Verwaltete KI im Abo.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbCurrent": "Preise"
+  },
+  "hero": {
+    "eyebrow": "Mac, iPhone, iPad & Apple Watch",
+    "title": "Wähle, wie MeerKatta seine KI betreibt.",
+    "lead": "Einfache Transkription funktioniert ohne Cloud-KI, sogar offline. Schalte KI dazu, wenn MeerKatta dein freies Sprechen glätten, deine Absicht bewahren und direkt nutzbaren Text liefern soll.",
+    "primaryCta": "Tarife vergleichen",
+    "secondaryCta": "Erste-Schritte-Tipps",
+    "channelsAria": "So bekommst du MeerKatta",
+    "macBanner": "**Auf dem Mac?** [Für Mac laden](macDownload) und 7 Tage kostenlos testen – ohne Kreditkarte. Rohtranskription läuft offline, und der Website-Checkout läuft sicher über Paddle.",
+    "appleBanner": "**Auf iPhone, iPad oder Apple Watch?** [Hol dir MeerKatta im App Store](appStore) – mit 3.000-Wörter-Einstiegspass vor dem Kauf und den ersten 7 Tagen gratis im Abo. Apple zeigt lokale Preise und Kaufoptionen an.",
+    "crossDeviceNote": "**Einmal kaufen, überall nutzen.** Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Deine Lizenz gilt auf Mac, iPhone, iPad und Apple Watch, sobald sie mit demselben Konto verknüpft oder angemeldet ist."
+  },
+  "plans": {
+    "eyebrow": "Mac- & Website-Tarife",
+    "title": "Wähle das Modell, das zu deinem Software-Kauf passt.",
+    "lead": "Beide Varianten bieten denselben Mac-Aufnahme- und Diktat-Workflow. Der Unterschied: Entweder nutzt du eigene Anbieter und Schlüssel – oder MeerKatta übernimmt unsere schnellste getestete Einrichtung.",
+    "usdNotice": "Website-Bestellungen für den Mac werden über Paddle in US-Dollar abgerechnet (Einmalkauf {usd33}; Verwaltete KI {usd999}/Monat oder {usd9999}/Jahr). Lokale Steuern erscheinen ggf. beim Checkout.",
+    "lifetime": {
+      "badge": "Einführungspreis",
+      "regularLabel": "Regulär {p49}",
+      "title": "MeerKatta + Deine KI (Einmalkauf)",
+      "tagline": "Einmal zahlen. Eigenen KI-Anbieter, lokales Modell oder Mac-CLI verbinden.",
+      "priceSuffix": "einmalig",
+      "subtitle": "Regulär {p49}. Nutze deine eigenen unterstützten API-Schlüssel, lokale Modelle oder Mac-CLI-Tools ohne weiteres Monatsabo.",
+      "features": [
+        "Volles Mac-Kurzbefehl-Diktat & schwebender Aufnahmemodus",
+        "Eigene unterstützte API-Schlüssel, lokale Modelle oder Claude Code / Codex CLI nutzen",
+        "Rohtranskription funktioniert offline (Apple Speech & Whisper auf dem Gerät)",
+        "**Tempo & Ergebnis:** Qualität variiert leicht und Geschwindigkeit variiert stark – je nach gewähltem Anbieter und Modell",
+        "Einmaliger Softwarekauf – keine wiederkehrende MeerKatta-Gebühr"
+      ],
+      "cta": "Einmalkauf sichern"
+    },
+    "managed": {
+      "badge": "Verwaltete KI",
+      "speedPill": "Schnellstes getestetes Setup",
+      "title": "MeerKatta Abonnement",
+      "tagline": "Abonnieren und sofort lossprechen. Jederzeit kündbar.",
+      "billingAria": "Abrechnungszeitraum",
+      "yearlyLabel": "Jährlich",
+      "saveBadge": "{p1989} sparen",
+      "monthlyLabel": "Monatlich",
+      "perMonthSuffix": "/Monat",
+      "yearlyNote": "Jährliche Abrechnung zu {p9999} (entspricht {p833}/Monat). Keine Einrichtung, keine API-Schlüssel.",
+      "monthlyNote": "Monatliche Abrechnung zu {p999}. Keine Einrichtung, keine API-Schlüssel.",
+      "features": [
+        "7 Tage kostenlos auf dem Mac, ohne Kreditkarte",
+        "**Schnellstes getestetes Setup:** Wir wählen die schnellste Anbieter-Konfiguration aus unseren Tests für dauerhaft zügiges Polieren",
+        "Null Einrichtung – keine API-Schlüssel oder separaten Anbieterkonten",
+        "Offline-Rohtranskription jederzeit als Rückfallebene enthalten",
+        "Jederzeit kündbar"
+      ],
+      "yearlyCta": "Jährlich abonnieren",
+      "monthlyCta": "Monatlich abonnieren"
+    },
+    "compare": {
+      "colAspect": "Auf einen Blick",
+      "colLifetime": "MeerKatta + Deine KI ({p33})",
+      "colManaged": "Verwaltete KI ({p999}/Monat oder {p9999}/Jahr)",
+      "rows": [
+        {
+          "aspect": "Einrichtung",
+          "lifetime": "Eigenen API-Schlüssel (oder lokales Modell / Mac-CLI) einmalig unter **Anbieter & Schlüssel** wählen",
+          "managed": "**Keine** – funktioniert sofort ab dem ersten Start"
+        },
+        {
+          "aspect": "Tempo & Konstanz",
+          "lifetime": "Qualität variiert leicht, Tempo variiert stark je nach Anbieter und Modell",
+          "managed": "**Schnellstes getestetes Setup** – wir nutzen die schnellste geprüfte Anbieter-Konfiguration"
+        },
+        {
+          "aspect": "Preismodell",
+          "lifetime": "**Einmalig {p33}** an MeerKatta (regulär {p49}) + direkte Abrechnung mit deinem Anbieter",
+          "managed": "**{p999}/Monat** oder **{p9999}/Jahr** ({p833}/Monat) inkl. Transkription & Überarbeitung"
+        },
+        {
+          "aspect": "Offline-Basis",
+          "lifetime": "Enthalten – Apple Speech & Whisper auf dem Gerät",
+          "managed": "Enthalten – Apple Speech & Whisper auf dem Gerät"
+        },
+        {
+          "aspect": "Geräteübergreifende Lizenz",
+          "lifetime": "Enthalten – gilt auf Mac, iPhone, iPad & Apple Watch mit demselben Konto",
+          "managed": "Enthalten – gilt auf Mac, iPhone, iPad & Apple Watch mit demselben Konto"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "eyebrow": "Entscheidungshilfe",
+    "title": "Zwei gute Gründe, zwei unterschiedliche Wege.",
+    "lead": "Möchtest du echte API-Kosten, Latenz und Datenschutz im Detail vergleichen? [Lies den BYOK- vs. Verwaltete-KI-Guide →](/journal/dictation-with-your-own-api-key/) oder sieh, [wie der Mac-Einmalkauf mit Claude Code & Codex CLI funktioniert →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+    "lifetime": {
+      "title": "Wähle Einmalkauf, wenn…",
+      "bullets": [
+        "Du bereits einen KI-API-Anbieter oder lokale Modelle nutzt.",
+        "Du Anbieter, Modell oder Mac-CLI (Claude Code / Codex) selbst bestimmen willst.",
+        "Du Einmalkäufe unter 50 US-Dollar ohne weiteres Software-Abo bevorzugst.",
+        "Es dir nichts ausmacht, Anbieter und Modell auf dein Wunschtempo abzustimmen."
+      ]
+    },
+    "managed": {
+      "title": "Wähle Verwaltete KI, wenn…",
+      "bullets": [
+        "MeerKatta ohne jede KI-Konfiguration sofort funktionieren soll.",
+        "Du unser **schnellstes getestetes Anbieter-Setup** nutzen willst, ohne selbst Benchmarks zu fahren.",
+        "Du keine API-Schlüssel, Limits oder separaten Anbieter-Rechnungen verwalten möchtest.",
+        "Dir die mühelose Sprachgewohnheit wichtiger ist als der KI-Stack darunter."
+      ]
+    }
+  },
+  "afterCheckout": {
+    "eyebrow": "Nach dem Kauf",
+    "title": "Vom Checkout zur ersten hilfreichen Aufnahme.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Tarif wählen",
+        "body": "Starte direkt hier oder nach deiner 7-tägigen Testphase (ohne Karte) aus der Mac-App. Der Checkout läuft sicher über Paddle."
+      },
+      {
+        "index": "02",
+        "title": "MeerKatta freischalten",
+        "body": "Deine Lizenz oder dein Abo schaltet die App sofort frei – und gilt nach Anmeldung mit demselben Konto auch auf deinen anderen Apple-Geräten. Einmalkauf-Nutzer verbinden einen unterstützten Schlüssel oder Lokal/CLI; Verwaltete KI überspringt die Einrichtung."
+      },
+      {
+        "index": "03",
+        "title": "Gewohnheit aufbauen",
+        "body": "Halte `fn` für sauberen Text am Cursor, parke Nebenideen im Aufnahmemodus und nutze Offline-Transkription, sobald das Netz weg ist."
+      }
+    ]
+  },
+  "notes": {
+    "cards": [
+      {
+        "tag": "Offline-Basis",
+        "title": "Aufnehmen stoppt nicht, wenn das Netz ausfällt.",
+        "body": "Grundlegende Rohtranskription läuft über Apple Speech oder Whisper auf dem Gerät ganz ohne Cloud-KI – im Flugzeug, unterwegs oder im Funkloch."
+      },
+      {
+        "tag": "KI-Feinschliff",
+        "title": "KI einschalten, wenn der Text sofort sitzen soll.",
+        "body": "Nach dem Sprechen entfernt die KI Füllwörter, löst Korrekturen mitten im Satz auf, bewahrt deinen Wortschatz und formt direkt nutzbaren Text."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen zu Preisen & Tarifen.",
+    "items": [
+      {
+        "question": "Brauche ich Cloud-KI, um MeerKatta zu nutzen?",
+        "answer": "Nein. Grundlegende Rohtranskription funktioniert ohne Cloud-KI, sogar offline. KI-Feinschliff sorgt für saubere Struktur und direkt sendbaren Text, wenn du ihn brauchst."
+      },
+      {
+        "question": "Gilt ein Kauf auf Mac, iPhone, iPad und Apple Watch?",
+        "answer": "Ja. Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Deine Lizenz oder dein Abo funktioniert auf Mac, iPhone, iPad und Apple Watch, sobald sie mit demselben MeerKatta-Konto verknüpft oder angemeldet ist. Auf iPhone und iPad allein ist ein Konto optional – du kannst dich jederzeit später anmelden, um deinen Kauf geräteübergreifend zu verknüpfen."
+      },
+      {
+        "question": "Wie unterscheiden sich Tempo und Qualität zwischen BYOK-Einmalkauf und Verwalteter KI?",
+        "answer": "Beim BYOK-Einmalkauf variiert die Qualität leicht und die Geschwindigkeit stark – je nach gewähltem Anbieter und Modell. Bei Verwalteter KI setzen wir die schnellste Anbieter-Konfiguration aus unseren Tests ein, damit das Diktieren ohne Tuning zügig bleibt."
+      },
+      {
+        "question": "Welche API-Anbieter werden für den Einmalkauf unterstützt?",
+        "answer": "Alle aktuell unterstützten Cloud-Anbieter, lokalen Modelle und Mac-CLI-Optionen stehen in der App unter **Anbieter & Schlüssel**. Wir versprechen gezielt unterstützte Schlüssel statt jedes LLM, weil Zuverlässigkeit wichtiger ist als eine ungepflegte Liste."
+      },
+      {
+        "question": "Wird das Jahresabo monatlich abgebucht?",
+        "answer": "Nein. Der Jahrestarif wird einmal jährlich mit {p9999} berechnet – umgerechnet {p833} pro Monat ({p1989} Ersparnis gegenüber monatlich). Monatliche Zahlung gibt es für {p999} pro Monat."
+      },
+      {
+        "question": "Kann ich das Abo jederzeit kündigen?",
+        "answer": "Ja. Du kannst jederzeit kündigen – dein Verwaltete-KI-Tarif bleibt bis zum Ende des bereits bezahlten Zeitraums aktiv."
+      },
+      {
+        "question": "Wie lautet die Rückerstattungsrichtlinie?",
+        "answer": "Rückerstattungen richten sich nach Tarif und Zeitpunkt. Lies die aktuelle Richtlinie unter [meerkatta.com/refund](/refund/) oder schreib an [hello@meerkatta.com](mailto:hello@meerkatta.com). [App Store](appStore)-Käufe regelt Apple."
+      }
+    ]
+  }
+}

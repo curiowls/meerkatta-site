@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "MeerKatta 价格方案：买断（BYOK）或托管 AI 订阅",
+    "description": "Mac 版免费试用 7 天，无需绑卡。一次买断 {p33}（原价 {p49}）自带 API 密钥，或选择托管 AI（{p999}/月 或 {p9999}/年），随时取消。",
+    "ogImageAlt": "MeerKatta 价格方案：自带密钥买断或托管 AI 订阅。",
+    "breadcrumbHome": "首页",
+    "breadcrumbCurrent": "价格"
+  },
+  "hero": {
+    "eyebrow": "Mac、iPhone、iPad 与 Apple Watch",
+    "title": "选择适合你的 AI 驱动方式。",
+    "lead": "基础语音转写无需云端 AI，离线也能工作。当你需要把零散口语整理润色成条理清晰的文字、保留原意并随时可用时，再按自己的习惯选择 AI 方案。",
+    "primaryCta": "对比方案",
+    "secondaryCta": "快速上手指南",
+    "channelsAria": "获取与购买方式",
+    "macBanner": "**在 Mac 上使用？** [下载 Mac 版](macDownload)即可免费试用 7 天，无需绑卡。基础转写支持离线，官网结账由 Paddle 安全处理。",
+    "appleBanner": "**在 iPhone、iPad 或 Apple Watch 上使用？** 前往 [App Store](appStore) 下载 MeerKatta。购买前享 3,000 词入门体验，订阅享首 7 天免费；Apple 会显示当地价格与购买选项。",
+    "crossDeviceNote": "**购买一次，多端使用。** 无论你是在 [App Store](appStore) 购买，还是直接通过 Mac 应用或官网购买，只要登录并关联同一个账号，同一份授权即可在 Mac、iPhone、iPad 和 Apple Watch 上通用。"
+  },
+  "plans": {
+    "eyebrow": "Mac 与官网方案",
+    "title": "选一种符合你软件购买习惯的方式。",
+    "lead": "两种方案包含完全相同的 Mac 听写与随手记录流程。区别在于：自带服务商密钥，还是直接交由 MeerKatta 使用我们实测最快的服务商配置。",
+    "usdNotice": "官网 Mac 版由 Paddle 以美元结算（买断 {usd33}；托管 AI {usd999}/月 或 {usd9999}/年）。结账时可能会根据地区显示对应税费。",
+    "lifetime": {
+      "badge": "首发特惠",
+      "regularLabel": "原价 {p49}",
+      "title": "MeerKatta + Your AI（买断）",
+      "tagline": "一次买断，接入你自己的 AI 服务商、本地模型或 Mac CLI。",
+      "priceSuffix": "一次买断",
+      "subtitle": "原价 {p49}。接入受支持的 API 密钥、本地模型或 Mac CLI 工具，不必多添一份按月续费的软件订阅。",
+      "features": [
+        "完整 Mac 快捷键听写与悬浮记录模式",
+        "接入你自己的受支持 API 密钥、本地模型或 Claude Code / Codex CLI",
+        "支持离线基础转写（Apple Speech 与设备端 Whisper）",
+        "**速度与效果：** 润色质量略有差异，而响应速度会因所选服务商和模型不同相差很大",
+        "软件一次买断，无 MeerKatta 周期性订阅费"
+      ],
+      "cta": "购买买断版"
+    },
+    "managed": {
+      "badge": "托管 AI",
+      "speedPill": "实测最快配置",
+      "title": "MeerKatta 订阅版",
+      "tagline": "订阅即用，省去配置，随时可取消。",
+      "billingAria": "计费周期",
+      "yearlyLabel": "按年付",
+      "saveBadge": "省 {p1989}",
+      "monthlyLabel": "按月付",
+      "perMonthSuffix": "/月",
+      "yearlyNote": "按年支付 {p9999}（折合 {p833}/月）。无需配置服务商或 API 密钥。",
+      "monthlyNote": "按月支付 {p999}。无需配置服务商或 API 密钥。",
+      "features": [
+        "Mac 免费试用 7 天，无需绑卡",
+        "**实测最快配置：** 由我们根据实测挑选响应最快的服务商组合，兼顾速度与稳定润色",
+        "零配置——无需管理 API 密钥或服务商账单",
+        "始终内置离线基础转写作为兜底",
+        "随时取消"
+      ],
+      "yearlyCta": "按年订阅",
+      "monthlyCta": "按月订阅"
+    },
+    "compare": {
+      "colAspect": "一目了然对比",
+      "colLifetime": "MeerKatta + Your AI（{p33}）",
+      "colManaged": "托管 AI（{p999}/月 或 {p9999}/年）",
+      "rows": [
+        {
+          "aspect": "上手配置",
+          "lifetime": "在**服务商与密钥**中填入你自己的 API 密钥（或选择本地模型 / Mac CLI）",
+          "managed": "**零配置**——打开即可直接听写与润色"
+        },
+        {
+          "aspect": "速度与稳定性",
+          "lifetime": "润色质量略有差异，速度会因所选服务商与模型不同相差较大",
+          "managed": "**实测最快配置**——由我们挑选实测响应最快的服务商组合"
+        },
+        {
+          "aspect": "计费方式",
+          "lifetime": "向 MeerKatta **一次支付 {p33}**（原价 {p49}），AI 用量直接按服务商原价结算",
+          "managed": "**{p999}/月** 或 **{p9999}/年**（折合 {p833}/月），转写与润色全包"
+        },
+        {
+          "aspect": "离线兜底",
+          "lifetime": "包含——Apple Speech 与设备端 Whisper",
+          "managed": "包含——Apple Speech 与设备端 Whisper"
+        },
+        {
+          "aspect": "跨设备授权",
+          "lifetime": "包含——登录并关联同一账号，即可在 Mac、iPhone、iPad 与 Apple Watch 通用",
+          "managed": "包含——登录并关联同一账号，即可在 Mac、iPhone、iPad 与 Apple Watch 通用"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "eyebrow": "选型建议",
+    "title": "两种清晰的理由，对应两种使用偏好。",
+    "lead": "想深入了解真实 API 费用、延迟与隐私边界？[阅读自带 API 密钥（BYOK）对比指南 →](/journal/dictation-with-your-own-api-key/) 或查看 [Mac 买断版如何搭配 Claude Code 与 Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+    "lifetime": {
+      "title": "适合买断版，如果你……",
+      "bullets": [
+        "你已经在为 AI API 服务商或本地模型环境付费。",
+        "你想自由挑选模型、服务商，或搭配 Mac CLI（Claude Code / Codex）。",
+        "你更喜欢 50 美元以内的一次性买断，不想多添一项长期订阅。",
+        "你愿意根据自己的速度与风格偏好微调服务商和模型。"
+      ]
+    },
+    "managed": {
+      "title": "适合托管 AI，如果你……",
+      "bullets": [
+        "你希望装好就能直接用，不想折腾任何 AI 配置。",
+        "你想直接用上我们**实测最快的服务商配置**，省去自己逐个测速选型。",
+        "你不想额外管理 API 密钥、额度或第三方账单。",
+        "相比折腾底层模型栈，你更在意把随手记录的习惯轻松坚持下去。"
+      ]
+    }
+  },
+  "afterCheckout": {
+    "eyebrow": "购买之后",
+    "title": "从结账到完成第一次顺手记录。",
+    "steps": [
+      {
+        "index": "01",
+        "title": "选择方案",
+        "body": "可以直接在此结账，或先在 Mac 应用免费试用 7 天（无需绑卡）后再决定。结账由 Paddle 安全完成。"
+      },
+      {
+        "index": "02",
+        "title": "激活 MeerKatta",
+        "body": "买断许可或订阅会立即解锁应用，并在其他 Apple 设备登录同一账号后同步生效。买断用户只需接入受支持的密钥或本地/CLI 选项；托管 AI 用户直接跳过配置。"
+      },
+      {
+        "index": "03",
+        "title": "养成开口记录的习惯",
+        "body": "按住 `fn` 将整理润色好的文字插入光标处，用记录模式存下支线灵感，没网时依然可用离线转写兜底。"
+      }
+    ]
+  },
+  "notes": {
+    "cards": [
+      {
+        "tag": "离线基础能力",
+        "title": "断网时，灵感记录也不会停下。",
+        "body": "基础语音转写支持 Apple Speech 或设备端 Whisper，无需云端 AI——在飞机上、户外徒步或信号不稳的地方一样能把想法留住。"
+      },
+      {
+        "tag": "AI 整理润色",
+        "title": "需要直接发送或留存时，交给 AI 润色。",
+        "body": "AI 润色在你停口后介入：去掉口头禅、理顺说到一半的改口、守住你的专有词汇，并整理成贴合当前场景的清晰文字。"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "title": "关于价格与方案的疑问。",
+    "items": [
+      {
+        "question": "必须使用云端 AI 才能用 MeerKatta 吗？",
+        "answer": "不需要。基础原始转写无需云端 AI，离线也能工作。AI 主要用于在你希望直接得到更易读、结构清晰的文本时进行整理润色。"
+      },
+      {
+        "question": "一次购买可以在 Mac、iPhone、iPad 和 Apple Watch 上通用吗？",
+        "answer": "可以。无论你是通过 [App Store](appStore) 购买，还是直接从 Mac 应用或官网购买，只要登录并关联同一个 MeerKatta 账号，授权或订阅就能在你的 Mac、iPhone、iPad 和 Apple Watch 上共同生效。仅在 iPhone 或 iPad 上使用时账号可选，之后随时登录即可跨设备关联已购项目。"
+      },
+      {
+        "question": "自带密钥（BYOK）买断和托管 AI 在速度与效果上有什么区别？",
+        "answer": "使用自带密钥（BYOK）时，润色质量会因模型略有差异，而响应速度会因所选服务商与模型不同相差很大。使用托管 AI 时，我们会采用实测响应最快的服务商配置，无需自己调校就能保持轻快稳定的体验。"
+      },
+      {
+        "question": "买断版支持哪些 API 服务商？",
+        "answer": "应用内的**服务商与密钥**页面会实时列出当前受支持的云端服务商、本地模型与 Mac CLI 选项。我们只承诺“受支持的 API 密钥”而非堆砌清单，因为日常稳定可靠更重要。"
+      },
+      {
+        "question": "年付订阅是按月扣款吗？",
+        "answer": "不是。年付方案每年一次性扣款 {p9999}，折合每月 {p833}（相比月付节省 {p1989}）。如果你希望按月付费，可以选择 {p999}/月。"
+      },
+      {
+        "question": "订阅可以随时取消吗？",
+        "answer": "可以，随时取消。取消后，你的托管 AI 权限仍会持续有效至当前已付费周期结束。"
+      },
+      {
+        "question": "退款政策是怎样的？",
+        "answer": "退款方式取决于方案类型与购买时间。请查看最新政策 [meerkatta.com/refund](/refund/) 或发邮件至 [hello@meerkatta.com](mailto:hello@meerkatta.com)。[App Store](appStore) 内购退款由 Apple 处理。"
+      }
+    ]
+  }
+}

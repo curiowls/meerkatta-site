@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "Tarifs MeerKatta : achat unique (BYOK) ou IA gérée",
+    "description": "Essayez MeerKatta gratuitement 7 jours sur Mac sans carte. Achat unique {p33} (prix normal {p49}) avec votre clé API, ou IA gérée ({p999}/mois ou {p9999}/an). Résiliable à tout moment.",
+    "ogImageAlt": "Tarifs MeerKatta : achat unique avec votre IA ou abonnement IA gérée.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbCurrent": "Tarifs"
+  },
+  "hero": {
+    "eyebrow": "Mac, iPhone, iPad et Apple Watch",
+    "title": "Choisissez comment MeerKatta alimente son IA.",
+    "lead": "La transcription de base fonctionne sans IA cloud, même hors ligne. Ajoutez la puissance IA pour garder votre élan : nettoyer l’oral brut, préserver votre intention et obtenir un texte prêt à l’emploi.",
+    "primaryCta": "Comparer les offres",
+    "secondaryCta": "Conseils de démarrage",
+    "channelsAria": "Comment obtenir MeerKatta",
+    "macBanner": "**Sur Mac ?** [Téléchargez pour Mac](macDownload) et essayez gratuitement 7 jours, sans carte bancaire. La transcription brute fonctionne hors ligne et le paiement web passe en toute sécurité par Paddle.",
+    "appleBanner": "**Sur iPhone, iPad ou Apple Watch ?** [Téléchargez MeerKatta sur l’App Store](appStore) : pass découverte de 3\u00a0000 mots avant achat et 7 premiers jours offerts avec l’abonnement. Apple affiche les prix locaux et options d’achat.",
+    "crossDeviceNote": "**Un achat, tous vos appareils.** Que vous achetiez sur l’[App Store](appStore) ou directement depuis l’app Mac ou le site web, votre licence fonctionne sur Mac, iPhone, iPad et Apple Watch une fois liée ou connectée au même compte."
+  },
+  "plans": {
+    "eyebrow": "Offres Mac et site web",
+    "title": "Choisissez le modèle qui correspond à votre façon d’acheter.",
+    "lead": "Les deux offres incluent exactement le même flux de dictée et de capture sur Mac. La différence tient au choix entre vos propres clés/fournisseurs ou notre configuration la plus rapide testée.",
+    "usdNotice": "Le paiement web Mac est facturé en dollars américains via Paddle (achat unique {usd33} ; IA gérée {usd999}/mois ou {usd9999}/an). Les taxes locales peuvent apparaître au moment du paiement.",
+    "lifetime": {
+      "badge": "Offre de lancement",
+      "regularLabel": "Prix normal {p49}",
+      "title": "MeerKatta + Votre IA (Achat unique)",
+      "tagline": "Payez une fois. Connectez votre fournisseur IA, modèle local ou CLI Mac.",
+      "priceSuffix": "paiement unique",
+      "subtitle": "Prix normal {p49}. Utilisez vos propres clés API compatibles, modèles locaux ou outils CLI Mac sans ajouter un abonnement logiciel de plus.",
+      "features": [
+        "Dictée Mac par raccourci et mode Capture flottant complets",
+        "Connectez vos clés API compatibles, modèles locaux ou Claude Code / Codex CLI",
+        "Transcription brute hors ligne incluse (Apple Speech et Whisper sur l’appareil)",
+        "**Vitesse et rendu :** la qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis",
+        "Achat logiciel unique — aucun abonnement MeerKatta récurrent"
+      ],
+      "cta": "Acheter la licence unique"
+    },
+    "managed": {
+      "badge": "IA gérée",
+      "speedPill": "Configuration la plus rapide testée",
+      "title": "Abonnement MeerKatta",
+      "tagline": "Abonnez-vous et commencez tout de suite. Résiliable à tout moment.",
+      "billingAria": "Période de facturation",
+      "yearlyLabel": "Annuel",
+      "saveBadge": "Économisez {p1989}",
+      "monthlyLabel": "Mensuel",
+      "perMonthSuffix": "/mois",
+      "yearlyNote": "Facturé annuellement à {p9999} (soit {p833}/mois). Aucun réglage fournisseur ni clé API.",
+      "monthlyNote": "Facturé mensuellement à {p999}. Aucun réglage fournisseur ni clé API.",
+      "features": [
+        "7 jours gratuits sur Mac, sans carte bancaire",
+        "**Configuration la plus rapide testée :** nous retenons la configuration fournisseur la plus rapide de nos tests pour un polissage vif et régulier",
+        "Zéro configuration — pas de clés API ni de compte fournisseur externe",
+        "Transcription brute hors ligne toujours disponible en secours",
+        "Résiliable à tout moment"
+      ],
+      "yearlyCta": "S’abonner à l’année",
+      "monthlyCta": "S’abonner au mois"
+    },
+    "compare": {
+      "colAspect": "En un coup d’œil",
+      "colLifetime": "MeerKatta + Votre IA ({p33})",
+      "colManaged": "IA gérée ({p999}/mois ou {p9999}/an)",
+      "rows": [
+        {
+          "aspect": "Mise en place",
+          "lifetime": "Collez votre clé API (ou choisissez un modèle local / CLI Mac) une fois dans **Fournisseurs & Clés**",
+          "managed": "**Aucune** — prêt dès l’ouverture"
+        },
+        {
+          "aspect": "Vitesse et régularité",
+          "lifetime": "La qualité varie un peu et la vitesse varie fortement selon le fournisseur et le modèle choisis",
+          "managed": "**Configuration la plus rapide testée** — nous choisissons le réglage fournisseur le plus rapide de nos tests"
+        },
+        {
+          "aspect": "Modèle tarifaire",
+          "lifetime": "**Paiement unique de {p33}** à MeerKatta (normalement {p49}) + paiement direct à votre fournisseur",
+          "managed": "**{p999}/mois** ou **{p9999}/an** ({p833}/mois), transcription et polissage inclus"
+        },
+        {
+          "aspect": "Socle hors ligne",
+          "lifetime": "Inclus — Apple Speech et Whisper sur l’appareil",
+          "managed": "Inclus — Apple Speech et Whisper sur l’appareil"
+        },
+        {
+          "aspect": "Licence multi-appareils",
+          "lifetime": "Incluse — fonctionne sur Mac, iPhone, iPad et Apple Watch avec le même compte",
+          "managed": "Incluse — fonctionne sur Mac, iPhone, iPad et Apple Watch avec le même compte"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "eyebrow": "Aide au choix",
+    "title": "Deux bonnes raisons d’acheter, deux configurations différentes.",
+    "lead": "Envie d’un comparatif détaillé des coûts API, de la latence et de la confidentialité ? [Lire le guide BYOK vs. IA gérée →](/journal/dictation-with-your-own-api-key/) ou voir [comment fonctionne l’achat unique Mac avec Claude Code & Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)",
+    "lifetime": {
+      "title": "Choisissez l’achat unique si…",
+      "bullets": [
+        "Vous payez déjà un fournisseur d’API IA ou utilisez une inférence locale.",
+        "Vous souhaitez choisir votre fournisseur, votre modèle ou votre CLI Mac (Claude Code / Codex).",
+        "Vous préférez un achat unique sous 50 $US sans abonnement logiciel supplémentaire.",
+        "Régler fournisseur et modèle selon la vitesse et le ton souhaités ne vous dérange pas."
+      ]
+    },
+    "managed": {
+      "title": "Choisissez l’IA gérée si…",
+      "bullets": [
+        "Vous voulez que MeerKatta fonctionne immédiatement sans aucun réglage IA.",
+        "Vous voulez notre **configuration fournisseur la plus rapide testée** sans comparer les modèles vous-même.",
+        "Vous ne voulez pas gérer de clés API, de quotas ni de factures tierces.",
+        "Vous privilégiez la simplicité du réflexe de capture plutôt que le choix de la pile IA."
+      ]
+    }
+  },
+  "afterCheckout": {
+    "eyebrow": "Après le paiement",
+    "title": "De l’achat à votre première capture utile.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Choisissez une offre",
+        "body": "Démarrez ici ou depuis l’app Mac après vos 7 jours gratuits sans carte. Le paiement s’ouvre en toute sécurité via Paddle."
+      },
+      {
+        "index": "02",
+        "title": "Activez MeerKatta",
+        "body": "Votre licence ou abonnement débloque l’app instantanément et fonctionne aussi sur vos autres appareils Apple une fois connecté au même compte. L’achat unique relie une clé compatible ou un mode local/CLI ; l’IA gérée saute la configuration."
+      },
+      {
+        "index": "03",
+        "title": "Installez l’habitude",
+        "body": "Maintenez `fn` pour insérer un texte propre au curseur, posez vos apartés en mode Capture et comptez sur la transcription hors ligne sans réseau."
+      }
+    ]
+  },
+  "notes": {
+    "cards": [
+      {
+        "tag": "Socle hors ligne",
+        "title": "La capture ne s’arrête pas quand le réseau coupe.",
+        "body": "La transcription brute fonctionne sans IA cloud grâce à Apple Speech ou Whisper sur l’appareil — en avion, en randonnée ou sans Wi-Fi."
+      },
+      {
+        "tag": "Polissage IA",
+        "title": "Activez l’IA quand vous voulez un texte prêt à envoyer.",
+        "body": "Le polissage agit dès que vous cessez de parler : il supprime les hésitations, résout les reprises, protège votre vocabulaire et met en forme pour votre app."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions sur les tarifs.",
+    "items": [
+      {
+        "question": "Ai-je besoin d’une IA cloud pour utiliser MeerKatta ?",
+        "answer": "Non. La transcription brute de base fonctionne sans IA cloud, même hors ligne. L’IA intervient pour polir, structurer et nettoyer le texte lorsque vous souhaitez un rendu directement exploitable."
+      },
+      {
+        "question": "Un seul achat fonctionne-t-il sur Mac, iPhone, iPad et Apple Watch ?",
+        "answer": "Oui. Que vous achetiez sur l’[App Store](appStore) ou directement depuis l’app Mac ou le site web, votre licence ou abonnement fonctionne sur Mac, iPhone, iPad et Apple Watch une fois lié ou connecté au même compte MeerKatta. Sur iPhone et iPad seuls, un compte est facultatif : vous pouvez vous connecter plus tard pour associer votre achat à vos autres appareils."
+      },
+      {
+        "question": "Quelle différence de vitesse et de qualité entre BYOK (achat unique) et IA gérée ?",
+        "answer": "En mode BYOK (achat unique), la qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis. Avec l’IA gérée, nous sélectionnons la configuration fournisseur la plus rapide de nos tests pour une dictée vive et constante sans réglages."
+      },
+      {
+        "question": "Quels fournisseurs d’API sont pris en charge pour l’achat unique ?",
+        "answer": "Tous les fournisseurs cloud, modèles locaux et options CLI Mac pris en charge figurent dans **Fournisseurs & Clés** dans l’app. Nous parlons de clé API prise en charge plutôt que de promettre tous les LLM afin de garantir la fiabilité."
+      },
+      {
+        "question": "L’abonnement annuel est-il prélevé chaque mois ?",
+        "answer": "Non. L’offre annuelle est facturée en une fois à {p9999} par an, soit {p833} par mois ({p1989} d’économie par rapport au mensuel). L’abonnement mensuel est proposé à {p999} par mois."
+      },
+      {
+        "question": "Puis-je résilier mon abonnement ?",
+        "answer": "Oui. Vous pouvez résilier à tout moment et votre offre IA gérée reste active jusqu’à la fin de la période déjà réglée."
+      },
+      {
+        "question": "Quelle est la politique de remboursement ?",
+        "answer": "Les conditions dépendent de l’offre et du délai. Consultez la politique actuelle sur [meerkatta.com/refund](/refund/) ou écrivez à [hello@meerkatta.com](mailto:hello@meerkatta.com). Les achats [App Store](appStore) sont gérés par Apple."
+      }
+    ]
+  }
+}

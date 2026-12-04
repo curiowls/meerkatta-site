@@ -51,7 +51,6 @@ test('English-only articles link language choices to localized homes, not nonexi
 });
 
 test('Inner pages that already load Google Fonts do not receive a duplicate font stylesheet', () => {
-  const path = 'pricing/index.html';
-  const html = applySiteChrome(readFileSync(new URL('../' + path, import.meta.url), 'utf8'), '/' + path);
+  const html = applySiteChrome(renderPage('en', 'pricing'), '/pricing/');
   assert.equal((html.match(/fonts\.googleapis\.com\/css2/g) || []).length, 1);
 });

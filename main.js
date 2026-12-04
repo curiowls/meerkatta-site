@@ -107,16 +107,16 @@ document.querySelectorAll('[data-managed-plan]').forEach(plan => {
 
   const billing = {
     yearly: {
-      price: '$8.33 <span>/mo</span>',
-      note: 'Billed yearly at $99.99. No provider setup, no API keys.',
-      cta: 'Subscribe yearly',
-      href: checkout?.dataset.yearlyHref || '/pay/?plan=yearly',
+      price: plan.dataset?.yearlyPrice || '$8.33 <span>/mo</span>',
+      note: plan.dataset?.yearlyNote || 'Billed yearly at $99.99. No provider setup, no API keys.',
+      cta: checkout?.dataset?.yearlyCta || 'Subscribe yearly',
+      href: checkout?.dataset?.yearlyHref || '/pay/?plan=yearly',
     },
     monthly: {
-      price: '$9.99 <span>/mo</span>',
-      note: 'Billed monthly. No provider setup, no API keys.',
-      cta: 'Subscribe monthly',
-      href: checkout?.dataset.monthlyHref || '/pay/?plan=monthly',
+      price: plan.dataset?.monthlyPrice || '$9.99 <span>/mo</span>',
+      note: plan.dataset?.monthlyNote || 'Billed monthly. No provider setup, no API keys.',
+      cta: checkout?.dataset?.monthlyCta || 'Subscribe monthly',
+      href: checkout?.dataset?.monthlyHref || '/pay/?plan=monthly',
     },
   };
 

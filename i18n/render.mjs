@@ -3,6 +3,7 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {languages, pages, origin, appStore, macDownload, pagePath, languagePicker, alternates, openGraphLocales, escapeHtml as e} from './config.mjs';
 import {renderHomepage} from './home.mjs';
+import {renderPricing} from './pricing.mjs';
 import {renderWelcome} from './welcome.mjs';
 import {renderUseCasesHub} from './use-cases-hub.mjs';
 import {renderMacDictation} from './use-cases/ai-dictation-for-mac.mjs';
@@ -48,6 +49,7 @@ function content(code, page, c) {
 export function renderPage(code, page) {
   const c = catalogs[code];
   if (page === '') return renderHomepage(code, c);
+  if (page === 'pricing') return renderPricing(code, c);
   if (page === 'welcome') return renderWelcome(code, c);
   if (page === 'use-cases') return renderUseCasesHub(code, c);
   if (page === 'use-cases/ai-dictation-for-mac') return renderMacDictation(code, c);
@@ -91,6 +93,7 @@ export function localizationPlugin() {
         const code = languages.find(language => language.code === segments[0])?.code || 'en';
         const page = segments.slice(code === 'en' ? 0 : 1).join('/');
         if (page === '') return renderHomepage(code, catalogs[code]);
+        if (page === 'pricing') html = renderPricing(code, catalogs[code]);
         if (page === 'welcome') html = renderWelcome(code, catalogs[code]);
         if (page === 'use-cases') html = renderUseCasesHub(code, catalogs[code]);
         if (page === 'use-cases/ai-dictation-for-mac') html = renderMacDictation(code, catalogs[code]);

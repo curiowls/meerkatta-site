@@ -9,7 +9,7 @@ const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'
 
 test('Public pricing and structured offers match the approved USD prices', () => {
   const home = read('index.html');
-  const pricing = read('pricing/index.html');
+  const pricing = renderPage('en', 'pricing');
   const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
   const offers = graph.find(item => item['@type'] === 'SoftwareApplication').offers;
   assert.deepEqual(offers.map(offer => offer.price), ['33.00', '99.99', '9.99']);

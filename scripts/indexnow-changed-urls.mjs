@@ -106,6 +106,21 @@ export function collectChangedUrls(files, oldSnapshot, newSnapshot) {
         if (welcome) urls.add(welcome)
       }
     }
+    if (path === 'i18n/pricing.mjs') {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        for (const routes of snapshot.localized.values()) {
+          const pricing = routes.get('pricing')
+          if (pricing) urls.add(pricing)
+        }
+      }
+    }
+    const pricingCatalog = path.match(/^i18n\/pricing\/([^/]+)\.json$/)
+    if (pricingCatalog) {
+      for (const snapshot of [oldSnapshot, newSnapshot]) {
+        const pricing = snapshot.localized.get(pricingCatalog[1])?.get('pricing')
+        if (pricing) urls.add(pricing)
+      }
+    }
     if (path === 'i18n/use-cases-hub.mjs') {
       for (const snapshot of [oldSnapshot, newSnapshot]) {
         for (const routes of snapshot.localized.values()) {

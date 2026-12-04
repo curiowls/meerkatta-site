@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "MeerKatta 요금 안내: 평생 소장(BYOK) 또는 관리형 AI",
+    "description": "Mac에서 신용카드 없이 7일 무료 체험. 내 API 키로 평생 소장 {p33}(정가 {p49}) 또는 관리형 AI(월 {p999} / 연 {p9999}). 언제든 해지 가능.",
+    "ogImageAlt": "MeerKatta 요금: 내 AI 평생 소장 또는 관리형 AI 구독.",
+    "breadcrumbHome": "홈",
+    "breadcrumbCurrent": "요금"
+  },
+  "hero": {
+    "eyebrow": "Mac · iPhone · iPad · Apple Watch",
+    "title": "MeerKatta의 AI 작동 방식을 선택하세요.",
+    "lead": "기본 음성 전사는 클라우드 AI 없이 오프라인에서도 작동합니다. 거친 말을 깔끔하게 다듬고 의도를 유지해 바로 쓸 수 있는 텍스트로 바꾸고 싶을 때 원하는 AI 방식을 선택하세요.",
+    "primaryCta": "플랜 비교하기",
+    "secondaryCta": "시작하기 팁",
+    "channelsAria": "기기별 이용 및 구매 안내",
+    "macBanner": "**Mac에서 쓰시나요?** [Mac 앱을 다운로드](macDownload)해 신용카드 없이 7일간 무료로 체험하세요. 오프라인 기본 전사를 지원하며, 웹사이트 결제는 Paddle로 안전하게 처리됩니다.",
+    "appleBanner": "**iPhone, iPad, Apple Watch에서 쓰시나요?** [App Store](appStore)에서 받아 보세요. 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료 혜택이 제공되며, Apple이 현지 가격과 구매 옵션을 표시합니다.",
+    "crossDeviceNote": "**한 번 구매하고, 여러 기기에서.** [App Store](appStore)에서 구매하든 Mac 앱이나 웹사이트에서 직접 구매하든, 같은 계정에 로그인·연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 함께 사용할 수 있습니다."
+  },
+  "plans": {
+    "eyebrow": "Mac 및 웹사이트 플랜",
+    "title": "나에게 맞는 소프트웨어 구매 방식을 고르세요.",
+    "lead": "두 플랜 모두 동일한 Mac 받아쓰기 및 생각 기록 워크플로를 제공합니다. 차이는 내 제공자·키를 연결할지, 우리가 테스트한 가장 빠른 구성의 관리형 AI에 맡길지입니다.",
+    "usdNotice": "웹사이트 Mac 결제는 Paddle을 통해 USD로 청구됩니다(평생 소장 {usd33} · 관리형 AI 월 {usd999} 또는 연 {usd9999}). 결제 단계에서 지역 세금이 표시될 수 있습니다.",
+    "lifetime": {
+      "badge": "출시 특가",
+      "regularLabel": "정가 {p49}",
+      "title": "MeerKatta + 당신의 AI (평생 소장)",
+      "tagline": "한 번 결제로 내 AI 제공자, 로컬 모델 또는 Mac CLI 연결.",
+      "priceSuffix": "1회 결제",
+      "subtitle": "정가 {p49}. 지원하는 내 API 키, 로컬 모델 또는 Mac CLI 도구를 연결하고 매달 나가는 앱 구독을 줄이세요.",
+      "features": [
+        "Mac 단축키 받아쓰기 및 플로팅 기록 모드 전체 기능",
+        "내 지원 API 키, 로컬 모델 또는 Claude Code / Codex CLI 연결",
+        "오프라인 기본 전사 지원(Apple Speech 및 온디바이스 Whisper)",
+        "**속도와 품질:** 선택한 제공자와 모델에 따라 품질은 조금, 응답 속도는 크게 달라질 수 있습니다",
+        "1회 소프트웨어 구매 — MeerKatta 정기 결제 없음"
+      ],
+      "cta": "평생 소장 구매"
+    },
+    "managed": {
+      "badge": "관리형 AI",
+      "speedPill": "테스트 기준 가장 빠른 구성",
+      "title": "MeerKatta 구독",
+      "tagline": "구독하고 바로 말로 기록하세요. 언제든 해지 가능.",
+      "billingAria": "결제 주기",
+      "yearlyLabel": "연간 결제",
+      "saveBadge": "{p1989} 절약",
+      "monthlyLabel": "월간 결제",
+      "perMonthSuffix": "/월",
+      "yearlyNote": "연 {p9999} 일시 결제(월 {p833} 상당). 제공자 설정과 API 키 불필요.",
+      "monthlyNote": "월 {p999} 결제. 제공자 설정과 API 키 불필요.",
+      "features": [
+        "Mac 7일 무료 체험, 신용카드 불필요",
+        "**테스트 기준 가장 빠른 구성:** 자체 테스트에서 가장 빠른 제공자 구성을 적용해 빠르고 일관된 다듬기 제공",
+        "설정 제로 — API 키나 별도 제공자 결제 관리 없음",
+        "오프라인 기본 전사를 항상 백업으로 지원",
+        "언제든 해지 가능"
+      ],
+      "yearlyCta": "연간 구독 시작",
+      "monthlyCta": "월간 구독 시작"
+    },
+    "compare": {
+      "colAspect": "한눈에 비교",
+      "colLifetime": "MeerKatta + 당신의 AI ({p33})",
+      "colManaged": "관리형 AI (월 {p999} / 연 {p9999})",
+      "rows": [
+        {
+          "aspect": "초기 설정",
+          "lifetime": "**제공자 및 키**에서 내 API 키 입력(또는 로컬 모델 / Mac CLI 선택)",
+          "managed": "**없음** — 설치하자마자 바로 작동"
+        },
+        {
+          "aspect": "속도와 일관성",
+          "lifetime": "선택한 제공자와 모델에 따라 품질은 조금, 속도는 크게 차이 날 수 있음",
+          "managed": "**테스트 기준 가장 빠른 구성** — 테스트에서 가장 빠른 제공자 설정 적용"
+        },
+        {
+          "aspect": "요금 구조",
+          "lifetime": "MeerKatta에 **1회 {p33}** 결제(정가 {p49}) + 제공자 사용료는 직접 실비 정산",
+          "managed": "**월 {p999}** 또는 **연 {p9999}** (월 {p833} 상당), 전사 및 다듬기 포함"
+        },
+        {
+          "aspect": "오프라인 기본 전사",
+          "lifetime": "포함 — Apple Speech 및 온디바이스 Whisper",
+          "managed": "포함 — Apple Speech 및 온디바이스 Whisper"
+        },
+        {
+          "aspect": "기기 간 라이선스 공유",
+          "lifetime": "포함 — 같은 계정에 로그인·연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 사용",
+          "managed": "포함 — 같은 계정에 로그인·연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 사용"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "eyebrow": "선택 도우미",
+    "title": "서로 다른 두 가지 설정, 분명한 두 가지 이유.",
+    "lead": "실제 API 비용, 속도 차이, 개인정보 경계가 궁금하다면 [BYOK vs. 관리형 AI 가이드 →](/journal/dictation-with-your-own-api-key/) 또는 [Mac 평생 소장과 Claude Code · Codex CLI 연동 가이드 →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)를 읽어 보세요.",
+    "lifetime": {
+      "title": "평생 소장을 추천하는 경우…",
+      "bullets": [
+        "이미 AI API 제공자나 로컬 추론 환경을 유료로 사용 중이다.",
+        "제공자, 모델 또는 Mac CLI(Claude Code / Codex)를 직접 고르고 싶다.",
+        "50달러 이하 1회 결제로 정기 소프트웨어 구독을 늘리지 않고 싶다.",
+        "원하는 속도와 말투에 맞게 제공자와 모델을 고르는 과정이 부담스럽지 않다."
+      ]
+    },
+    "managed": {
+      "title": "관리형 AI를 추천하는 경우…",
+      "bullets": [
+        "복잡한 AI 설정 없이 설치 즉시 쓰고 싶다.",
+        "모델을 직접 비교하지 않고 우리가 고른 **테스트 기준 가장 빠른 제공자 구성**을 쓰고 싶다.",
+        "API 키, 사용량 한도, 별도 제공자 결제를 관리하기 싫다.",
+        "AI 스택 조정보다 기록 습관을 편하게 유지하는 데 집중하고 싶다."
+      ]
+    }
+  },
+  "afterCheckout": {
+    "eyebrow": "결제 후 단계",
+    "title": "구매부터 첫 유용한 기록까지.",
+    "steps": [
+      {
+        "index": "01",
+        "title": "플랜 선택",
+        "body": "이 페이지에서 바로 시작하거나 Mac 7일 무료 체험(카드 불필요) 후 결정하세요. 결제는 Paddle을 통해 안전하게 진행됩니다."
+      },
+      {
+        "index": "02",
+        "title": "MeerKatta 활성화",
+        "body": "라이선스 또는 구독으로 앱이 즉시 열리며, 같은 계정으로 로그인한 다른 Apple 기기에서도 함께 활성화됩니다. 평생 소장은 지원 키 또는 로컬/CLI를 연결하고, 관리형 AI는 설정 없이 바로 씁니다."
+      },
+      {
+        "index": "03",
+        "title": "기록 습관 만들기",
+        "body": "`fn` 키로 커서에 깔끔한 글을 입력하고, 목적지가 없는 생각은 기록 모드에 담아 두며, 오프라인일 때도 로컬 전사로 계속 기록하세요."
+      }
+    ]
+  },
+  "notes": {
+    "cards": [
+      {
+        "tag": "오프라인 기본기",
+        "title": "네트워크가 끊겨도 기록은 멈추지 않습니다.",
+        "body": "Apple Speech 또는 온디바이스 Whisper 기본 전사는 클라우드 AI 없이 작동하므로 비행기 안이나 이동 중에도 생각을 놓치지 않습니다."
+      },
+      {
+        "tag": "AI 다듬기",
+        "title": "바로 보낼 수 있는 글이 필요할 때 AI를 더하세요.",
+        "body": "말이 끝나면 AI가 군더더기와 말 바꾸기를 정리하고 내 어휘와 의도를 살려 지금 작업 중인 앱에 알맞은 글로 다듬어 줍니다."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "자주 묻는 질문",
+    "title": "요금 관련 질문.",
+    "items": [
+      {
+        "question": "MeerKatta를 쓰려면 클라우드 AI가 꼭 필요한가요?",
+        "answer": "아니요. 기본 원본 전사는 클라우드 AI 없이 오프라인에서도 작동합니다. AI는 말한 내용을 더 읽기 쉽고 구조화된 텍스트로 다듬고 싶을 때 활용합니다."
+      },
+      {
+        "question": "한 번 구매하면 Mac, iPhone, iPad, Apple Watch에서 모두 쓸 수 있나요?",
+        "answer": "네. [App Store](appStore)에서 구매하든 Mac 앱이나 웹사이트에서 직접 구매하든, 같은 MeerKatta 계정에 로그인하거나 연결하면 Mac, iPhone, iPad, Apple Watch 모두에서 라이선스나 구독을 사용할 수 있습니다. iPhone과 iPad만 단독으로 쓸 때는 계정이 필수가 아니며, 나중에 로그인해 구매 내역을 기기 간에 연결할 수 있습니다."
+      },
+      {
+        "question": "BYOK(평생 소장)와 관리형 AI는 속도와 품질에 차이가 있나요?",
+        "answer": "BYOK(평생 소장)는 선택한 제공자와 모델에 따라 품질에 약간의 차이가 있고 응답 속도는 크게 달라질 수 있습니다. 관리형 AI는 자체 테스트에서 가장 빠른 제공자 구성을 적용해 별도 튜닝 없이 빠르고 일관된 경험을 제공합니다."
+      },
+      {
+        "question": "평생 소장에서는 어떤 API 제공자를 지원하나요?",
+        "answer": "현재 지원하는 클라우드 제공자, 로컬 모델, Mac CLI 옵션은 앱의 **제공자 및 키** 화면에 안내됩니다. 긴 목록보다 안정적인 동작이 중요하므로 검증된 지원 API 키 기준으로 운영합니다."
+      },
+      {
+        "question": "연간 구독은 매월 나누어 결제되나요?",
+        "answer": "아니요. 연간 플랜은 1년에 한 번 {p9999}가 일괄 청구되며 월 {p833} 수준입니다(월간 대비 {p1989} 절약). 매월 결제를 원하면 월 {p999} 플랜을 선택할 수 있습니다."
+      },
+      {
+        "question": "구독은 언제든 해지할 수 있나요?",
+        "answer": "네. 언제든 해지할 수 있으며, 이미 결제한 기간이 끝날 때까지 관리형 AI 플랜을 계속 이용할 수 있습니다."
+      },
+      {
+        "question": "환불 정책은 어떻게 되나요?",
+        "answer": "환불 처리는 플랜 유형과 시점에 따라 달라집니다. 최신 정책은 [meerkatta.com/refund](/refund/)에서 확인하거나 [hello@meerkatta.com](mailto:hello@meerkatta.com)으로 문의해 주세요. [App Store](appStore) 결제는 Apple에서 처리합니다."
+      }
+    ]
+  }
+}

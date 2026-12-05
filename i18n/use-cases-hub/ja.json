@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI 音声入力・音声メモの活用シーン — MeerKatta",
-    "description": "Mac 音声入力、iPhone・iPad キーボード、Apple Watch 音声メモ、思考キャプチャ、カスタム語彙、AI コーディング向けプロンプトまで活用例を紹介。",
+    "description": "Mac の AI 音声入力・文字起こし、iPhone・iPad 音声キーボード、Apple Watch 音声メモ、思考キャプチャ、カスタム語彙、AI プロンプトの活用例を紹介。",
     "ogImageAlt": "Mac・iPhone・iPad・Apple Watch で話し言葉を整理されたテキストに変える MeerKatta の活用シーン。",
     "breadcrumbHome": "ホーム",
     "breadcrumbCurrent": "活用シーン"
@@ -9,7 +9,7 @@
   "hero": {
     "eyebrow": "活用シーン",
     "title": "思考が文字になる瞬間、MeerKatta を使う。",
-    "lead": "返信や AI プロンプト、ドキュメントへそのまま話すのも、消えやすいアイデアをとっさに残すのも——Mac・iPhone・iPad・Apple Watch で、推敲に邪魔されず最後まで話し切れます。",
+    "lead": "返信や AI プロンプト、ドキュメントへ音声入力・文字起こしで直接話すのも、消えやすい思考を音声メモで残すのも——Mac・iPhone・iPad・Apple Watch で、推敲に邪魔されず話し切れます。",
     "primaryCta": "活用シーンを見る",
     "secondaryCta": "自分に合う始め方を探す",
     "trialNote": "Mac はカード不要で 7 日間無料。iPhone・iPad・Apple Watch は [App Store](appStore) で購入前 3,000 語イントロパス＋サブスク初回 7 日間無料。同じアカウントで1回の購入を全デバイスで使えます。",

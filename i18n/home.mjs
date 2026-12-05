@@ -19,6 +19,49 @@ const demoGuidance = {
   'pt-BR':['Use o atalho que você configurou.','Ouvindo…','Organizando…','Inserido','Mude para o teclado MeerKatta.','Toque no microfone e fale.','Pare a gravação. O texto organizado aparece automaticamente.'],
 };
 const skipLabels = {en:'Skip to content', es:'Saltar al contenido', 'zh-Hans':'跳至主要内容', 'zh-Hant':'跳至主要內容', ja:'本文へ移動', de:'Zum Inhalt springen', fr:'Aller au contenu', ko:'본문으로 건너뛰기', 'pt-BR':'Pular para o conteúdo'};
+const homeTitles = {
+  en:'MeerKatta — AI Dictation & Voice-to-Text for Mac, iPhone & Watch',
+  es:'MeerKatta — Dictado con IA y voz a texto para Mac, iPhone y Watch',
+  fr:'MeerKatta — Dictée IA et voix vers texte sur Mac, iPhone et Watch',
+  de:'MeerKatta — KI-Diktat & Sprache zu Text für Mac, iPhone & Watch',
+  'pt-BR':'MeerKatta — Ditado com IA e voz para texto no Mac, iPhone e Watch',
+  'zh-Hans':'MeerKatta — Mac、iPhone 与 Apple Watch 的 AI 听写与语音转文字',
+  'zh-Hant':'MeerKatta — Mac、iPhone 與 Apple Watch 的 AI 聽寫與語音轉文字',
+  ja:'MeerKatta — Mac・iPhone・Apple Watch向けAI音声入力・文字起こし',
+  ko:'MeerKatta — Mac·iPhone·Apple Watch용 AI 받아쓰기·음성 텍스트 변환',
+};
+const homeDescriptions = {
+  en:'AI dictation, voice-to-text, and voice notes for Mac, iPhone, iPad, and Apple Watch. Offline capture, $33 BYOK or managed AI, and a 7-day free Mac trial.',
+  es:'Dictado con IA, voz a texto y notas de voz para Mac, iPhone, iPad y Apple Watch. Transcripción sin conexión, BYOK o IA gestionada y 7 días gratis en Mac.',
+  fr:'Dictée IA, voix vers texte et notes vocales sur Mac, iPhone, iPad et Apple Watch. Capture hors ligne, BYOK ou IA gérée, essai gratuit 7 jours sur Mac.',
+  de:'KI-Diktat, Sprache-zu-Text und Sprachnotizen für Mac, iPhone, iPad und Apple Watch. Offline-Aufnahme, BYOK oder Managed AI, 7 Tage gratis auf dem Mac.',
+  'pt-BR':'Ditado com IA, voz para texto e notas de voz para Mac, iPhone, iPad e Apple Watch. Captura offline, BYOK ou IA gerenciada e 7 dias grátis no Mac.',
+  'zh-Hans':'面向 Mac、iPhone、iPad 与 Apple Watch 的 AI 听写、语音转文字与语音笔记应用。支持离线基础转写、自带 API 密钥或托管 AI，Mac 可免费试用 7 天。',
+  'zh-Hant':'專為 Mac、iPhone、iPad 與 Apple Watch 打造的 AI 聽寫、語音轉文字與語音筆記 App。支援離線基礎轉寫、自備 API 金鑰或託管 AI，Mac 可免費試用 7 天。',
+  ja:'Mac・iPhone・iPad・Apple Watch 向けの AI 音声入力・文字起こし・音声メモアプリ。オフライン記録、BYOK またはマネージド AI 対応。Mac は7日間無料体験。',
+  ko:'Mac, iPhone, iPad, Apple Watch용 AI 받아쓰기·음성 텍스트 변환·음성 메모 앱. 오프라인 기본 전사, BYOK 또는 관리형 AI 지원, Mac 7일 무료 체험.',
+};
+const workflowRoutes = [
+  'use-cases/ai-dictation-for-mac',
+  'use-cases/voice-typing-iphone-ipad',
+  'use-cases/voice-notes-apple-watch',
+  'use-cases/thought-capture',
+  'use-cases/custom-vocabulary',
+  'use-cases/ai-workflows',
+  'journal/dictation-with-your-own-api-key',
+  'journal/dictation-cleanup-with-claude-code-and-codex-cli',
+];
+const homeGuideLinks = {
+  en:['AI dictation for Mac','iPhone & iPad voice typing','Apple Watch voice notes','Thought capture','Custom vocabulary','AI workflow prompts','BYOK API key dictation','Claude Code & Codex CLI'],
+  es:['Dictado con IA para Mac','Voz a texto en iPhone y iPad','Notas de voz en Apple Watch','Captura de ideas y notas de voz','Vocabulario propio y tono','Prompts de voz para IA','Dictado con tu propia clave API','Limpieza con Claude Code y Codex CLI'],
+  fr:['Dictée IA pour Mac','Saisie vocale iPhone et iPad','Notes vocales Apple Watch','Capture d’idées et notes vocales','Vocabulaire personnel et ton','Prompts vocaux pour l’IA','Dictée avec votre clé API (BYOK)','Nettoyage Claude Code et Codex CLI'],
+  de:['KI-Diktat für Mac','Spracheingabe auf iPhone & iPad','Apple Watch Sprachnotizen','Gedanken festhalten per Stimme','Eigener Wortschatz & Ton','Sprach-Prompts für KI-Workflows','Diktat mit eigenem API-Schlüssel','Feinschliff mit Claude Code & Codex CLI'],
+  'pt-BR':['Ditado com IA para Mac','Digitação por voz no iPhone e iPad','Notas de voz no Apple Watch','Captura de ideias e notas de voz','Vocabulário próprio e tom','Prompts de voz para IA','Ditado com sua própria chave API','Revisão com Claude Code e Codex CLI'],
+  'zh-Hans':['Mac AI 听写','iPhone 与 iPad 语音输入','Apple Watch 语音笔记','随手记录想法与语音笔记','自定义词库与语气','AI 工作流语音提示词','自带 API 密钥听写','Claude Code 与 Codex CLI 润色'],
+  'zh-Hant':['Mac AI 聽寫','iPhone 與 iPad 語音輸入','Apple Watch 語音筆記','隨手記錄想法與語音筆記','自訂詞彙與語氣','AI 工作流語音提示詞','自備 API 金鑰聽寫','Claude Code 與 Codex CLI 潤飾'],
+  ja:['Mac AI 音声入力','iPhone・iPad 音声キーボード','Apple Watch 音声メモ','思考キャプチャ・音声メモ','カスタム語彙と文体','AI ワークフロー向け音声プロンプト','自分の API キーで音声入力','Claude Code・Codex CLI 仕上げ'],
+  ko:['Mac AI 받아쓰기','iPhone·iPad 음성 입력','Apple Watch 음성 메모','생각 기록과 음성 메모','사용자 지정 어휘와 말투','AI 워크플로우 음성 프롬프트','내 API 키로 받아쓰기','Claude Code·Codex CLI 다듬기'],
+};
 
 export function homepageCopy(code, c) {
   const local = code === 'en' ? {...english, p0:'Zero cloud data retention', p1:'Never trained on your data'} : JSON.parse(read(`./home/${code}.json`));
@@ -68,21 +111,19 @@ export function renderHomepage(code, c) {
   const note = fieldNotes[code];
   const englishLabel = code === 'en' ? '' : ` (${c.common.english})`;
   const cards = ['catch-an-unfinished-thought', 'return-to-what-you-capture'].map((slug, i) => `<article><p class="eyebrow">${e(note.cards[i][0])}</p><h3>${e(note.cards[i][1])}</h3><p>${e(note.cards[i][2])}</p><a href="/journal/${slug}/" hreflang="en">${e(note.read + englishLabel)} <span aria-hidden="true">→</span></a></article>`).join('');
-  const workflowLinks = code === 'en'
-    ? '<p class="w-journal-links"><a href="/use-cases/ai-dictation-for-mac/">AI dictation for Mac →</a><a href="/use-cases/voice-typing-iphone-ipad/">iPhone &amp; iPad voice typing →</a><a href="/use-cases/voice-notes-apple-watch/">Apple Watch voice notes →</a><a href="/use-cases/thought-capture/">Thought capture &amp; voice notes →</a><a href="/use-cases/custom-vocabulary/">Custom vocabulary &amp; tone →</a><a href="/use-cases/ai-workflows/">Voice prompts for AI workflows →</a></p>'
-    : '';
+  const workflowLinks = `<p class="w-journal-links">${workflowRoutes.map((route, i) => `<a href="${path(route)}">${e(homeGuideLinks[code][i])} →</a>`).join('')}</p>`;
   body = body.replace('<!-- field-notes -->', `<section class="panel w-journal" aria-labelledby="journal-title"><div class="w-head"><p class="eyebrow">${e(note.eyebrow)}</p><h2 id="journal-title">${e(note.title)}</h2><p>${e(note.lead)}</p></div><div class="w-journal-grid">${cards}</div>${workflowLinks}<p class="w-journal-links"><a href="/journal/">${e(note.all + englishLabel)} →</a><a href="${path('use-cases')}">${e(note.workflows)} →</a></p></section>`);
   const languageLinks = languages.map(l => `<a lang="${l.code}" href="${pagePath(l.code)}">${e(l.name)}</a>`).join(' · ');
   body += `<noscript><nav class="w-language-fallback" aria-label="${e(c.language)}">${languageLinks}</nav></noscript><script type="module" src="/world/home.js"></script>`;
   const url = origin + path('');
-  const title = code === 'en' ? 'MeerKatta — AI Dictation & Voice Notes for Mac, iPhone & Watch' : `MeerKatta | ${c.home.title}`;
-  const description = code === 'en' ? 'AI dictation and voice notes for Mac, iPhone, iPad, and Apple Watch. Speak into any app or capture ideas on the go. 7-day free Mac trial; BYOK or managed AI.' : c.home.lead;
+  const title = homeTitles[code];
+  const description = homeDescriptions[code];
   const schema = {'@context':'https://schema.org', '@graph':[
     {'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'MeerKatta',inLanguage:languages.map(l=>l.code),publisher:{'@id':origin+'/#organization'},about:{'@id':origin+'/#software'}},
     {'@type':'Organization','@id':origin+'/#organization',name:'MeerKatta',url:origin+'/',email:'hello@meerkatta.com',logo:origin+'/assets/meerkatta-app-icon.png',parentOrganization:{'@id':'https://lugugul.com/#organization'}},
     {'@type':'Organization','@id':'https://lugugul.com/#organization',name:'Lugugul Design',url:'https://lugugul.com/'},
     {'@type':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:code,isPartOf:{'@id':origin+'/#website'},about:{'@id':origin+'/#software'},primaryImageOfPage:{'@type':'ImageObject',url:origin+'/assets/meerkatta-curious-search.jpg',contentUrl:origin+'/assets/meerkatta-curious-search.jpg',width:1200,height:1200}},
-    {'@type':'SoftwareApplication','@id':origin+'/#software',name:'MeerKatta',applicationCategory:'ProductivityApplication',applicationSubCategory:'AI dictation and thought capture',operatingSystem:'macOS, iOS, iPadOS, watchOS',url:origin+'/',sameAs:appStore,downloadUrl:macDownload,image:origin+'/assets/meerkatta-curious-search.jpg',description,publisher:{'@id':'https://lugugul.com/#organization'},offers:[
+    {'@type':'SoftwareApplication','@id':origin+'/#software',name:'MeerKatta',applicationCategory:'ProductivityApplication',applicationSubCategory:'AI dictation, voice-to-text, and voice notes',operatingSystem:'macOS, iOS, iPadOS, watchOS',url:origin+'/',sameAs:[appStore, 'https://github.com/curiowls/meerkattasparkle', 'https://lugugul.com/products'],downloadUrl:macDownload,image:origin+'/assets/meerkatta-curious-search.jpg',description,publisher:{'@id':'https://lugugul.com/#organization'},offers:[
       {'@type':'Offer',name:copy.t101,price:'33.00',priceCurrency:'USD',availability:'https://schema.org/InStock',url:origin+path('pricing')},
       {'@type':'Offer',name:copy.t111,price:'99.99',priceCurrency:'USD',availability:'https://schema.org/InStock',url:origin+path('pricing'),description:copy.t114},
       {'@type':'Offer',name:copy.t111,price:'9.99',priceCurrency:'USD',url:origin+path('pricing'),description:copy.t118},

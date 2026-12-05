@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI 받아쓰기 및 음성 메모 활용 방법 — MeerKatta",
-    "description": "Mac AI 받아쓰기, iPhone·iPad 음성 입력, Apple Watch 음성 메모, 생각 기록, 사용자 지정 어휘, AI 코딩 프롬프트까지 MeerKatta 활용법을 살펴보세요.",
+    "description": "Mac AI 받아쓰기, 음성 텍스트 변환, iPhone·iPad 음성 입력, Apple Watch 음성 메모, 생각 기록, 사용자 지정 어휘, AI 코딩 프롬프트 활용법을 살펴보세요.",
     "ogImageAlt": "Mac, iPhone, iPad, Apple Watch에서 말한 생각을 깔끔한 글로 바꾸는 MeerKatta 활용 방법.",
     "breadcrumbHome": "홈",
     "breadcrumbCurrent": "활용 방법"
@@ -9,7 +9,7 @@
   "hero": {
     "eyebrow": "활용 방법",
     "title": "생각이 글이 되는 곳에서 MeerKatta를 쓰세요.",
-    "lead": "답장·AI 프롬프트·문서에 바로 말로 입력하거나, 사라지기 전에 스치는 아이디어를 붙잡으세요—Mac, iPhone, iPad, Apple Watch 어디서든 중간에 고치느라 멈추지 않고 끝까지 말할 수 있습니다.",
+    "lead": "답장·AI 프롬프트·문서에 음성 텍스트 변환으로 바로 입력하거나, 스치는 생각을 음성 메모로 붙잡으세요—Mac, iPhone, iPad, Apple Watch 어디서든 중간에 멈추지 않고 끝까지 말할 수 있습니다.",
     "primaryCta": "활용 방법 둘러보기",
     "secondaryCta": "나에게 맞는 시작점 찾기",
     "trialNote": "Mac은 신용카드 없이 7일 무료 체험. iPhone·iPad·Apple Watch는 [App Store](appStore)에서 구매 전 3,000단어 입문 패스 및 구독 시 첫 7일 무료. 같은 계정이면 한 번 구매로 모든 기기에서 사용할 수 있습니다.",

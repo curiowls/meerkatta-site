@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI 听写与语音笔记使用场景 — MeerKatta",
-    "description": "探索 MeerKatta 在 Mac 听写、iPhone 与 iPad 语音输入、Apple Watch 语音笔记、随手记录、自定义词库和 AI 编程提示词中的真实用法。",
+    "description": "探索 MeerKatta 语音转文字场景：Mac AI 听写、iPhone 与 iPad 语音输入、Apple Watch 语音笔记、随手记录想法、自定义词库与 AI 编程提示词。",
     "ogImageAlt": "MeerKatta 跨 Mac、iPhone、iPad 与 Apple Watch 将口语整理润色为清晰文字的使用场景。",
     "breadcrumbHome": "首页",
     "breadcrumbCurrent": "使用场景"
@@ -9,7 +9,7 @@
   "hero": {
     "eyebrow": "使用场景",
     "title": "在想法变成文字的地方，用 MeerKatta。",
-    "lead": "无论是直接口述回复、AI 提示词和文档，还是抢先留住稍纵即逝的灵感——跨 Mac、iPhone、iPad 与 Apple Watch，先说完，不必中途停下来改字。",
+    "lead": "无论是用语音转文字直接口述回复、AI 提示词和文档，还是抢先记下稍纵即逝的想法——跨 Mac、iPhone、iPad 与 Apple Watch，先说完，不必中途停下来改字。",
     "primaryCta": "浏览全部场景",
     "secondaryCta": "找到你的起手方式",
     "trialNote": "Mac 免费试用 7 天，无需绑卡；iPhone、iPad 与 Apple Watch 前往 [App Store](appStore) 享 3,000 词入门体验及订阅首 7 天免费。登录同一账号，一次购买多端通用。",

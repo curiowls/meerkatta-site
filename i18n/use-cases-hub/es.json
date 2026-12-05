@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Flujos de dictado con IA y notas de voz — MeerKatta",
-    "description": "Explora flujos de MeerKatta para dictado con IA en Mac, escritura por voz en iPhone y iPad, notas en Apple Watch, captura de ideas, vocabulario propio y prompts de IA.",
+    "description": "Explora flujos de voz a texto con MeerKatta: dictado con IA en Mac, escritura por voz en iPhone y iPad, notas en Apple Watch, captura de ideas y prompts de IA.",
     "ogImageAlt": "Flujos de MeerKatta para convertir pensamientos hablados en texto limpio en Mac, iPhone, iPad y Apple Watch.",
     "breadcrumbHome": "Inicio",
     "breadcrumbCurrent": "Casos de uso"
@@ -9,7 +9,7 @@
   "hero": {
     "eyebrow": "Casos de uso",
     "title": "Usa MeerKatta donde las ideas se vuelven texto.",
-    "lead": "Dicta directo en una respuesta, un prompt técnico o un documento —o atrapa una idea pasajera antes de que desaparezca— en Mac, iPhone, iPad y Apple Watch sin frenar a editar a mitad de frase.",
+    "lead": "Convierte voz a texto directo en una respuesta, un prompt técnico o un documento —o guarda una idea pasajera como nota de voz— en Mac, iPhone, iPad y Apple Watch sin frenar a editar a mitad de frase.",
     "primaryCta": "Explorar flujos",
     "secondaryCta": "Encontrar mi punto de partida",
     "trialNote": "Mac: 7 días gratis, sin tarjeta. iPhone, iPad y Apple Watch en el [App Store](appStore): pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte. Una sola licencia funciona en todos tus dispositivos con la misma cuenta.",

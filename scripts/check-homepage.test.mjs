@@ -46,9 +46,28 @@ test('No English fallback for translated demo and journey copy', () => {
   }
 });
 
-test('English homepage links directly to core commercial use-case pages', () => {
-  const html = renderPage('en', '');
-  for (const slug of ['ai-dictation-for-mac', 'voice-typing-iphone-ipad', 'voice-notes-apple-watch', 'thought-capture', 'custom-vocabulary', 'ai-workflows']) {
-    assert.ok(html.includes(`href="/use-cases/${slug}/"`), `missing direct link to /use-cases/${slug}/`);
+test('All nine homepages link directly to core commercial use-case and technical guide pages', () => {
+  const routes = [
+    'use-cases/ai-dictation-for-mac',
+    'use-cases/voice-typing-iphone-ipad',
+    'use-cases/voice-notes-apple-watch',
+    'use-cases/thought-capture',
+    'use-cases/custom-vocabulary',
+    'use-cases/ai-workflows',
+    'journal/dictation-with-your-own-api-key',
+    'journal/dictation-cleanup-with-claude-code-and-codex-cli',
+  ];
+  for (const {code} of languages) {
+    const html = renderPage(code, '');
+    for (const route of routes) {
+      assert.ok(html.includes(`href="${pagePath(code, route)}"`), `${code}: missing direct link to ${pagePath(code, route)}`);
+    }
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph'];
+    const app = graph.find(item => item['@type'] === 'SoftwareApplication');
+    assert.deepEqual(app.sameAs, [
+      'https://apps.apple.com/app/meerkatta/id6766122029',
+      'https://github.com/curiowls/meerkattasparkle',
+      'https://lugugul.com/products',
+    ]);
   }
 });

@@ -19,8 +19,8 @@
   },
   "hero": {
     "eyebrow": "Dictado con IA para Mac",
-    "title": "Habla directo en tu cursor de Mac, sin frenarte a editar.",
-    "lead": "Mantén pulsado tu atajo de dictado, formula un correo, un mensaje de Slack, un documento o un prompt de programación y suelta para insertar texto pulido justo donde estabas escribiendo. Si no hay ningún campo de texto activo, el mismo atajo abre el modo Captura para guardar la idea en tu Biblioteca.",
+    "title": "Dictado con IA y voz a texto en tu cursor de Mac.",
+    "lead": "Mantén pulsado tu atajo para dictar de voz a texto: formula un correo, un mensaje de Slack, un documento o un prompt de programación y suelta para insertar texto pulido donde estabas escribiendo. Si no hay ningún campo activo, el mismo atajo abre el modo Captura para guardar la idea en tu Biblioteca.",
     "primaryCta": "Descargar para Mac",
     "secondaryCta": "Ver precios",
     "trialNote": "Mac: 7 días gratis, sin tarjeta. iPhone, iPad y Apple Watch en el [App Store](appStore): pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte. Una sola licencia funciona en todos tus dispositivos con la misma cuenta.",

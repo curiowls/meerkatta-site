@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Usages dictée IA et notes vocales — MeerKatta",
-    "description": "Découvrez les usages de MeerKatta : dictée IA sur Mac, saisie vocale iPhone et iPad, notes sur Apple Watch, capture d’idées, vocabulaire personnel et prompts IA.",
+    "description": "Découvrez les usages voix vers texte de MeerKatta : dictée IA sur Mac, saisie vocale iPhone et iPad, notes Apple Watch, capture d’idées et prompts IA.",
     "ogImageAlt": "Usages de MeerKatta pour transformer vos idées parlées en texte propre sur Mac, iPhone, iPad et Apple Watch.",
     "breadcrumbHome": "Accueil",
     "breadcrumbCurrent": "Usages"
@@ -9,7 +9,7 @@
   "hero": {
     "eyebrow": "Usages",
     "title": "Utilisez MeerKatta là où la pensée devient texte.",
-    "lead": "Dictez directement dans une réponse, un prompt technique ou un document — ou captez une idée fugace avant qu’elle ne s’envole — sur Mac, iPhone, iPad et Apple Watch sans vous interrompre pour corriger.",
+    "lead": "Passez de la voix vers le texte directement dans une réponse, un prompt technique ou un document — ou enregistrez une idée en note vocale — sur Mac, iPhone, iPad et Apple Watch sans vous interrompre.",
     "primaryCta": "Explorer les usages",
     "secondaryCta": "Trouver mon point de départ",
     "trialNote": "Mac : 7 jours gratuits, sans carte. iPhone, iPad et Apple Watch sur l’[App Store](appStore) : pass découverte de 3 000 mots avant achat et 7 jours offerts avec l’abonnement. Une seule licence couvre tous vos appareils sous le même compte.",

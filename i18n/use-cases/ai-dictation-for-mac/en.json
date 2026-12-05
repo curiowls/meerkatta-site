@@ -19,8 +19,8 @@
   },
   "hero": {
     "eyebrow": "AI dictation for Mac",
-    "title": "Speak at your Mac cursor—without editing mid-thought.",
-    "lead": "Hold your dictation hotkey, talk through an email, Slack reply, doc, or coding prompt, and release to insert cleaned text right where you were typing. When no text field is focused, the same hotkey opens Capture mode so the idea still lands in your Library.",
+    "title": "AI voice-to-text dictation at your Mac cursor.",
+    "lead": "Hold your dictation hotkey for fast speech-to-text—talk through an email, Slack reply, doc, or coding prompt, and release to insert cleaned text right where you were typing. When no text field is focused, the same hotkey opens Capture mode so the idea still lands in your Library.",
     "primaryCta": "Download for Mac",
     "secondaryCta": "See pricing",
     "trialNote": "Mac: 7 days free, no card required. iPhone, iPad & Apple Watch on the [App Store](appStore): 3,000-word intro pass before you buy and 7 days free when you subscribe. One license works across devices under the same account.",

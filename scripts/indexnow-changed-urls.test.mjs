@@ -114,6 +114,13 @@ test('help renderer and locale help catalog changes select affected help pages',
   assert.deepEqual(collectChangedUrls(['i18n/help/ja.json'], snapshot, snapshot), [`${origin}/ja/help/`])
 })
 
+test('about renderer and locale about catalog changes select affected about pages', async () => {
+  const snapshot = await fixture()
+  assert.deepEqual(collectChangedUrls(['i18n/about.mjs'], snapshot, snapshot), [`${origin}/about/`, `${origin}/fr/about/`, `${origin}/ja/about/`])
+  assert.deepEqual(collectChangedUrls(['i18n/about/en.json'], snapshot, snapshot), [`${origin}/about/`])
+  assert.deepEqual(collectChangedUrls(['i18n/about/ja.json'], snapshot, snapshot), [`${origin}/ja/about/`])
+})
+
 test('use-cases hub renderer and catalog changes select affected hub pages', async () => {
   const snapshot = await fixture()
   assert.deepEqual(collectChangedUrls(['i18n/use-cases-hub.mjs'], snapshot, snapshot), [`${origin}/fr/use-cases/`, `${origin}/ja/use-cases/`, `${origin}/use-cases/`])

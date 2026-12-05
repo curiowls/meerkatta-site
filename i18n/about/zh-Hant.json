@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "關於 MeerKatta — 留住轉瞬即逝的想法",
+    "description": "MeerKatta 專為留住易逝的想法而生：先開口，再編輯，不讓打字打斷思緒。了解 MeerKatta 與 Lugugul Design 背後的產品理念。",
+    "ogImageAlt": "MeerKatta 在 Mac、iPhone、iPad 與 Apple Watch 上把口述想法整理潤飾成清晰文字。",
+    "breadcrumbHome": "首頁",
+    "breadcrumbCurrent": "關於"
+  },
+  "hero": {
+    "eyebrow": "關於 MeerKatta",
+    "title": "獻給那些還沒寫完就溜走的想法。",
+    "lede": "MeerKatta 專為易逝的想法而打造：半成型的靈感、隨口閃過的觀察、粗略的計畫，以及一旦記錄太費力就會滑走的念頭。",
+    "paragraphs": [
+      "多數人弄丟想法，並不是因為懶，而是因為動筆的一瞬間就過早進入了編輯狀態。剛寫半句就開始改詞、調語序、評判對錯，思緒就斷了。",
+      "MeerKatta 服務的正是那之前的一刻。先說出來，保持流動，讓想法先有一個落腳點，之後再決定它要變成什麼。",
+      "如今，MeerKatta 已涵蓋 Mac、iPhone、iPad 與 Apple Watch——幫你錄下零散口述、去除贅詞、保留原意，整理潤飾成可以保存、分享或繼續延伸的文字。我們希望它陪你養成一個安靜可靠的記錄習慣：懂你的詞彙、語氣與思考方式，而不是把每個人都抹平成千篇一律的 AI 腔。"
+    ],
+    "beats": {
+      "label": "我們對記錄的理解",
+      "items": [
+        {
+          "num": "01",
+          "title": "在編輯介入前先說出來",
+          "detail": "在 Mac 上按住 fn，或在 iPhone、iPad、Apple Watch 上一指輕點，趁想法還在就留住它。"
+        },
+        {
+          "num": "02",
+          "title": "守住你自己的表達",
+          "detail": "用自訂詞彙、語氣風格與贅詞控制引導潤飾，而不是千篇一律地改寫。"
+        },
+        {
+          "num": "03",
+          "title": "讓工具退到背景",
+          "detail": "先記下來，之後再決定歸處；等準備好時，直接回到清晰的文字繼續。"
+        }
+      ],
+      "foot": "在[使用情境](use-cases)查看真實工作流，或閱讀[產品隨筆](/journal/)。"
+    }
+  },
+  "vision": {
+    "eyebrow": "更宏觀的視角",
+    "title": "AI 很強大，但能力不是瓶頸。",
+    "lead": "真正的落差不在能力，而在觸及、時機與貼合度。如果你知道怎麼精準提問，AI 幾乎無所不能；但真實的想法，很少一開始就是完美的提示詞。",
+    "cards": [
+      {
+        "label": "通用 AI",
+        "title": "每次從零開始的阻力",
+        "body": "通用 AI 能力極強，卻缺少結構。每次對話都要重新交代背景、風格、意圖與格式。當你準備好寫提示詞時它很順手；但當想法才剛剛冒頭時，這道門檻太重了。"
+      },
+      {
+        "label": "專注產品",
+        "title": "專注於想法記錄的工具",
+        "body": "MeerKatta 不打算什麼都做。它只專注把原始口述變成可用文字的這條路：懂語音，懂隨手記錄，也懂一條隨想、一封回覆、一段工作指令之間的差別。"
+      },
+      {
+        "label": "產品工藝",
+        "title": "替人吸收複雜度",
+        "body": "每個好產品都在消化「系統能做什麼」與「人在當下懂得怎麼要」之間的落差。Google 吸收了網際網路，Canva 吸收了 Photoshop；MeerKatta 吸收的，是 AI 寫作能力與「趁我沒忘，幫我把話說清楚」之間的距離。"
+      },
+      {
+        "label": "互動體驗",
+        "title": "隱形的工具",
+        "body": "最好的工具會慢慢隱身。你不再想著怎麼操作它，而是專注在你想做的事本身：從開口到可用文字，從記錄到回看，習慣養成後，介面就退場了。"
+      }
+    ]
+  },
+  "stance": {
+    "eyebrow": "產品立場",
+    "title": "我們在意並謹慎守住的事。",
+    "cards": [
+      {
+        "num": "01",
+        "title": "記錄不應依賴完美環境",
+        "body": "即使沒有雲端 AI，透過 Apple Speech 或裝置端 Whisper 也能離線完成基礎轉寫。在飛機上、戶外露營或訊號不穩的地方，第一要務是別讓想法溜走。"
+      },
+      {
+        "num": "02",
+        "title": "AI 應該在想法誕生之後幫忙",
+        "body": "AI 最有價值的時候，是減少阻力而不打斷說話。MeerKatta 搭配[自訂詞彙](/use-cases/custom-vocabulary/)進行整理潤飾與結構梳理，而不是讓所有人聽起來像同一個人。"
+      },
+      {
+        "num": "03",
+        "title": "AI 怎麼驅動，由使用者決定",
+        "body": "想省心零設定？託管 AI 會採用我們實測最快的供應商配置。更喜歡一次買斷？你可以自備 API 金鑰、本機模型或 Mac CLI（品質略有差異，速度會因所選供應商與模型不同相差甚大）。前往[價格](pricing)比較兩種方式。"
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "創立初衷",
+    "title": "源自一個關於產品設計的信念。",
+    "paragraphs": [
+      "MeerKatta 由產品與設計工作室 [Lugugul Design](https://lugugul.com/) 打造。我們長期深耕產品策略、產品設計與品牌系統，秉持一個樸素的原則：讓強大的系統悄然融入人真正需要它的那些時刻。",
+      "落在 MeerKatta 上，這個信念化為一個很實際的問題：工具能替你吸收多少額外力氣，好讓你專心留在思緒裡？"
+    ],
+    "quote": "「產品的意義，在於吸收系統與人之間的複雜度與落差。」",
+    "quoteCredit": "Lugugul Design 創辦理念"
+  },
+  "cta": {
+    "eyebrow": "從下一個想法開始",
+    "title": "別讓好念頭悄悄溜走。",
+    "lead": "在 Mac、iPhone、iPad 與 Apple Watch 上試試 MeerKatta。先隨手記下，離線時有基礎轉寫備援，需要直接可用時再交給 AI 整理潤飾。",
+    "macBtn": "下載 Mac 版",
+    "iosBtn": "前往 App Store 下載",
+    "pricingBtn": "查看價格",
+    "channelsAria": "各平台取得方式",
+    "macBanner": "**在 Mac 上使用？** [下載 Mac 版](macDownload)即可免費試用 7 天，無需信用卡。官網結帳透過 Paddle 安全處理。",
+    "appleBanner": "**在 iPhone、iPad 或 Apple Watch 上使用？** 前往 [App Store](appStore) 下載 MeerKatta。購買前享 3,000 詞入門體驗，訂閱享首 7 天免費；Apple 會顯示當地價格與購買選項。",
+    "crossDeviceNote": "**購買一次，多端使用。** 無論你是透過 [App Store](appStore) 購買，還是直接由 Mac App 或官網購買，只要登入並連結同一個帳號，同一份授權就能在 Mac、iPhone、iPad 與 Apple Watch 上通用。"
+  }
+}

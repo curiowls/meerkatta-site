@@ -3,6 +3,7 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {languages, pages, origin, appStore, macDownload, pagePath, languagePicker, alternates, openGraphLocales, escapeHtml as e} from './config.mjs';
 import {renderHomepage} from './home.mjs';
+import {renderAbout} from './about.mjs';
 import {renderPricing} from './pricing.mjs';
 import {renderHelp} from './help.mjs';
 import {renderWelcome} from './welcome.mjs';
@@ -50,6 +51,7 @@ function content(code, page, c) {
 export function renderPage(code, page) {
   const c = catalogs[code];
   if (page === '') return renderHomepage(code, c);
+  if (page === 'about') return renderAbout(code, c);
   if (page === 'pricing') return renderPricing(code, c);
   if (page === 'help') return renderHelp(code, c);
   if (page === 'welcome') return renderWelcome(code, c);
@@ -95,6 +97,7 @@ export function localizationPlugin() {
         const code = languages.find(language => language.code === segments[0])?.code || 'en';
         const page = segments.slice(code === 'en' ? 0 : 1).join('/');
         if (page === '') return renderHomepage(code, catalogs[code]);
+        if (page === 'about') html = renderAbout(code, catalogs[code]);
         if (page === 'pricing') html = renderPricing(code, catalogs[code]);
         if (page === 'help') html = renderHelp(code, catalogs[code]);
         if (page === 'welcome') html = renderWelcome(code, catalogs[code]);

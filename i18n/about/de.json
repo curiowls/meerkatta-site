@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Über MeerKatta — Gedanken festhalten, bevor sie verfliegen",
+    "description": "MeerKatta bewahrt flüchtige Gedanken, bevor das Bearbeiten den Fluss unterbricht. Die Produktphilosophie hinter MeerKatta und Lugugul Design.",
+    "ogImageAlt": "MeerKatta verwandelt gesprochene Gedanken in klaren Text auf Mac, iPhone, iPad und Apple Watch.",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbCurrent": "Über uns"
+  },
+  "hero": {
+    "eyebrow": "Über MeerKatta",
+    "title": "Für Gedanken, die verschwinden, während du sie aufschreibst.",
+    "lede": "MeerKatta ist für flüchtige Gedanken gemacht: halbfertige Ideen, schnelle Beobachtungen, grobe Pläne und plötzliche Einfälle, die verloren gehen, wenn das Festhalten zu viel Mühe kostet.",
+    "paragraphs": [
+      "Die meisten Menschen verlieren Ideen nicht aus Faulheit. Sie verlieren sie, weil das Schreiben sie zu früh zu Redakteuren macht. Sobald du korrigierst, umformulierst, ordnest oder den Satz bewertest, reißt der Gedankenfluss ab.",
+      "MeerKatta ist für den Moment davor gebaut. Erst sprechen. In Bewegung bleiben. Dem Gedanken eine Form geben, bevor du entscheidest, was daraus werden soll.",
+      "Heute begleitet dich MeerKatta auf Mac, iPhone, iPad und Apple Watch – entfernt Füllwörter, bewahrt deine Absicht und macht aus roher Sprache Text, den du speichern, teilen oder weiterdenken kannst. Unser Ziel ist eine ruhige, verlässliche Gewohnheit, die deinen Wortschatz und Ton kennt, statt dich in austauschbare KI-Sprache zu glätten."
+    ],
+    "beats": {
+      "label": "Wie wir über Aufnahme denken",
+      "items": [
+        {
+          "num": "01",
+          "title": "Sprechen, bevor das Redigieren startet",
+          "detail": "Halte fn auf dem Mac oder tippe einmal auf iPhone, iPad oder Apple Watch, bevor die Idee verfliegt."
+        },
+        {
+          "num": "02",
+          "title": "Die eigene Stimme behalten",
+          "detail": "Steuere Schreibweise mit eigenem Vokabular, Tonfall und Füllwort-Regeln – ohne Einheitsstil."
+        },
+        {
+          "num": "03",
+          "title": "Das Werkzeug leise halten",
+          "detail": "Jetzt festhalten, später einordnen – und zu klarem Text zurückkehren, wenn du bereit bist."
+        }
+      ],
+      "foot": "Praxisnahe Abläufe unter [Anwendungen](use-cases) oder in den [Notizen aus der Praxis](/journal/)."
+    }
+  },
+  "vision": {
+    "eyebrow": "Das größere Bild",
+    "title": "KI ist stark. Aber Stärke ist nicht das Problem.",
+    "lead": "Die Lücke liegt nicht bei den Fähigkeiten, sondern bei Zugang, Timing und Passform. KI kann fast alles, wenn du genau weißt, wie du fragen musst. Doch echte Gedanken kommen selten als fertige Prompts.",
+    "cards": [
+      {
+        "label": "Allgemeine KI",
+        "title": "Das Problem, jedes Mal bei null zu starten",
+        "body": "Allgemeine KI bietet enorme Leistung und wenig Struktur. Jede Sitzung beginnt mit Kontext: dein Stil, deine Absicht, das gewünschte Format. Das funktioniert, wenn du bereit zum Prompten bist – und scheitert, wenn der Gedanke gerade erst entsteht."
+      },
+      {
+        "label": "Spezialisiertes Produkt",
+        "title": "Ein Spezialist fürs Gedanken-Festhalten",
+        "body": "MeerKatta will nicht alles sein. Es konzentriert sich auf den Weg vom rohen gesprochenen Gedanken zu nutzbarem Text. Es kennt Stimme, schnelle Aufnahme und den Unterschied zwischen Notiz, Nachricht, Arbeitsanweisung und späterer Idee."
+      },
+      {
+        "label": "Produkt-Handwerk",
+        "title": "Komplexität absorbieren",
+        "body": "Jedes gute Produkt fängt die Lücke zwischen dem auf, was ein System kann, und dem, wonach ein Mensch zu fragen weiß. Google hat das Internet absorbiert, Canva Photoshop. MeerKatta absorbiert den Abstand zwischen KI-Schreibhilfe und „Ich will das einfach kurz klar festhalten, bevor es weg ist.“"
+      },
+      {
+        "label": "Interaktion",
+        "title": "Das unsichtbare Werkzeug",
+        "body": "Die besten Werkzeuge verschwinden. Du denkst nicht über die App nach, sondern über das, was entsteht. Vom Sprechen zum nutzbaren Text, von der Aufnahme zur Reflexion. Die Gewohnheit wächst, die Oberfläche tritt zurück."
+      }
+    ]
+  },
+  "stance": {
+    "eyebrow": "Produkthaltung",
+    "title": "Worauf wir bewusst achten.",
+    "cards": [
+      {
+        "num": "01",
+        "title": "Aufnahme darf nicht von perfekten Bedingungen abhängen",
+        "body": "Rohtranskription funktioniert ohne Cloud-KI – sogar offline mit Apple Speech oder Whisper auf dem Gerät. Im Flugzeug, unterwegs oder im Funkloch gilt zuerst: den Gedanken nicht verlieren."
+      },
+      {
+        "num": "02",
+        "title": "KI hilft erst, wenn der Gedanke existiert",
+        "body": "KI ist am wertvollsten, wenn sie Reibung nimmt, ohne den Sprechenden zu unterbrechen. MeerKatta nutzt KI – geleitet von deinem [eigenen Vokabular](/use-cases/custom-vocabulary/) – für Struktur und Feinschliff, nicht um alle gleich klingen zu lassen."
+      },
+      {
+        "num": "03",
+        "title": "Du wählst, wie die KI läuft",
+        "body": "Null Einrichtung? Verwaltete KI nutzt das schnellste getestete Anbieter-Setup. Lieber Einmalkauf? Verbinde eigene API-Schlüssel, lokale Modelle oder Mac-CLI (Qualität variiert leicht, Geschwindigkeit stark je nach Anbieter). Beide Wege im [Preisvergleich](pricing)."
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "Gründer-Überzeugung",
+    "title": "Entstanden aus einer Design-Überzeugung.",
+    "paragraphs": [
+      "MeerKatta wird von [Lugugul Design](https://lugugul.com/) entwickelt, dem Produkt- und Designstudio hinter der App. Lugugul arbeitet an Produktstrategie, Produktdesign und Markensystemen – mit einem einfachen Anspruch: mächtige Systeme leise in die menschlichen Momente zurücktreten lassen, in denen sie zählen.",
+      "Für MeerKatta wird daraus eine konkrete Frage: Wie viel Aufwand kann das Werkzeug auffangen, damit du beim Gedanken bleiben kannst?"
+    ],
+    "quote": "„Bei gutem Produktdesign geht es darum, die Komplexität und Lücke zwischen System und Mensch zu absorbieren.“",
+    "quoteCredit": "Gründungsüberzeugung von Lugugul Design"
+  },
+  "cta": {
+    "eyebrow": "Mit dem nächsten Gedanken starten",
+    "title": "Lass den Gedanken nicht entgleiten.",
+    "lead": "Teste MeerKatta auf Mac, iPhone, iPad und Apple Watch. Starte mit schneller Aufnahme, nutze Offline-Transkription bei Bedarf und schalte KI-Feinschliff ein, sobald der Text bereit sein soll.",
+    "macBtn": "Für Mac laden",
+    "iosBtn": "Im App Store laden",
+    "pricingBtn": "Preise ansehen",
+    "channelsAria": "Verfügbarkeit nach Plattform",
+    "macBanner": "**Auf dem Mac?** [Für Mac laden](macDownload) und 7 Tage kostenlos testen – ohne Kreditkarte. Website-Checkout läuft sicher über Paddle.",
+    "appleBanner": "**Auf iPhone, iPad oder Apple Watch?** [Hol dir MeerKatta im App Store](appStore) – mit 3.000-Wörter-Einstiegspass vor dem Kauf und den ersten 7 Tagen gratis im Abo. Apple zeigt lokale Preise und Kaufoptionen an.",
+    "crossDeviceNote": "**Einmal kaufen, überall nutzen.** Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Deine Lizenz gilt auf Mac, iPhone, iPad und Apple Watch, sobald sie mit demselben Konto verknüpft oder angemeldet ist."
+  }
+}

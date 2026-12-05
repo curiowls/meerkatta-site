@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "À propos de MeerKatta — Capturer les idées avant qu’elles ne s’effacent",
+    "description": "MeerKatta est conçu pour sauver les pensées fugaces avant que l’édition ne casse votre élan. Découvrez la philosophie derrière MeerKatta et Lugugul Design.",
+    "ogImageAlt": "MeerKatta transforme vos pensées parlées en texte clair sur Mac, iPhone, iPad et Apple Watch.",
+    "breadcrumbHome": "Accueil",
+    "breadcrumbCurrent": "À propos"
+  },
+  "hero": {
+    "eyebrow": "À propos de MeerKatta",
+    "title": "Pour les pensées qui disparaissent pendant qu’on essaie de les écrire.",
+    "lede": "MeerKatta est conçu pour les idées fugaces : les intuitions à demi formées, les observations rapides, les ébauches de plans et les éclairs d’inspiration qui s’échappent quand les noter demande trop d’effort.",
+    "paragraphs": [
+      "La plupart des gens ne perdent pas leurs idées par paresse. Ils les perdent parce que le geste d’écrire les transforme trop tôt en éditeurs. On commence à corriger, reformuler, trier ou juger la phrase, et le fil se casse.",
+      "MeerKatta est pensé pour l’instant juste avant. Parlez d’abord. Restez dans l’élan. Donnez corps à l’idée avant de décider ce qu’elle deviendra.",
+      "Aujourd’hui, MeerKatta vous accompagne sur Mac, iPhone, iPad et Apple Watch : il nettoie les hésitations, préserve votre intention et change l’oral brut en texte prêt à garder, partager ou prolonger. Notre ambition : une habitude calme et fiable qui respecte votre vocabulaire et votre ton sans tout lisser en voix IA générique."
+    ],
+    "beats": {
+      "label": "Notre vision de la capture",
+      "items": [
+        {
+          "num": "01",
+          "title": "Parler avant de corriger",
+          "detail": "Maintenez fn sur Mac ou touchez une fois sur iPhone, iPad ou Apple Watch avant que l’idée ne file."
+        },
+        {
+          "num": "02",
+          "title": "Garder votre propre voix",
+          "detail": "Guidez l’orthographe grâce au vocabulaire personnalisé, au ton et au filtrage des tics de langage."
+        },
+        {
+          "num": "03",
+          "title": "Laisser l’outil se faire discret",
+          "detail": "Capturez maintenant, décidez où ranger plus tard, et retrouvez un texte clair au bon moment."
+        }
+      ],
+      "foot": "Découvrez des usages concrets dans [Cas d’usage](use-cases) ou nos [Notes de terrain](/journal/)."
+    }
+  },
+  "vision": {
+    "eyebrow": "Vue d’ensemble",
+    "title": "L’IA est puissante. Mais la puissance n’est pas le problème.",
+    "lead": "Le manque ne vient pas des capacités, mais de l’accès, du timing et de l’ajustement. L’IA sait presque tout faire si vous savez exactement comment demander. Mais une vraie pensée arrive rarement sous forme de prompt parfait.",
+    "cards": [
+      {
+        "label": "IA généraliste",
+        "title": "Le coût de toujours repartir de zéro",
+        "body": "L’IA généraliste offre une force immense et très peu de cadre. Chaque session oblige à reposer le contexte : style, intention, format. Utile quand on est prêt à rédiger un prompt ; inadapté quand l’idée est encore en train de naître."
+      },
+      {
+        "label": "Produit spécialiste",
+        "title": "Un spécialiste de la capture de pensée",
+        "body": "MeerKatta ne cherche pas à tout faire. Il se spécialise dans le passage de la pensée parlée au texte exploitable. Il connaît la voix, la saisie réflexe et la nuance entre une note, un message, une consigne et une idée à creuser."
+      },
+      {
+        "label": "Savoir-faire produit",
+        "title": "Absorber la complexité",
+        "body": "Chaque grand produit absorbe l’écart entre ce qu’un système sait faire et ce qu’un humain sait demander. Google a absorbé le web. Canva a absorbé Photoshop. MeerKatta absorbe l’écart entre l’aide à l’écriture IA et « je veux juste dire ça clairement avant de l’oublier »."
+      },
+      {
+        "label": "Interaction",
+        "title": "L’outil invisible",
+        "body": "Les meilleurs outils s’effacent. Vous ne pensez plus à l’interface, mais à ce que vous construisez. De la parole au texte utile, de la capture à la réflexion : l’habitude s’installe et l’outil recule."
+      }
+    ]
+  },
+  "stance": {
+    "eyebrow": "Positionnement produit",
+    "title": "Ce à quoi nous veillons.",
+    "cards": [
+      {
+        "num": "01",
+        "title": "Capturer sans attendre des conditions parfaites",
+        "body": "La transcription brute fonctionne sans IA cloud, même hors ligne avec Apple Speech ou Whisper sur l’appareil. En avion ou sans réseau, la priorité est de ne pas perdre l’idée."
+      },
+      {
+        "num": "02",
+        "title": "L’IA aide une fois la pensée posée",
+        "body": "L’IA est la plus utile quand elle retire la friction sans interrompre la parole. Guidée par votre [vocabulaire personnalisé](/use-cases/custom-vocabulary/), elle nettoie et structure sans uniformiser les voix."
+      },
+      {
+        "num": "03",
+        "title": "Chacun choisit comment faire tourner l’IA",
+        "body": "Zéro réglage ? L’IA gérée utilise la configuration fournisseur la plus rapide de nos tests. Achat unique ? Branchez vos clés API, un modèle local ou un CLI Mac (qualité légèrement variable, vitesse très variable selon le choix). Voir les [Tarifs](pricing)."
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "Conviction du fondateur",
+    "title": "Né d’une conviction de design produit.",
+    "paragraphs": [
+      "MeerKatta est créé par [Lugugul Design](https://lugugul.com/), le studio de produit et de design derrière l’application. Lugugul travaille en stratégie produit, design d’interface et identité avec un parti pris simple : faire en sorte que les systèmes puissants s’effacent discrètement dans les moments humains où ils comptent.",
+      "Pour MeerKatta, cela devient une question concrète : quelle part d’effort l’outil peut-il absorber pour vous laisser rester avec votre pensée ?"
+    ],
+    "quote": "« Un produit consiste à absorber la complexité et l’écart entre le système et l’humain. »",
+    "quoteCredit": "Conviction fondatrice de Lugugul Design"
+  },
+  "cta": {
+    "eyebrow": "Commencez avec la prochaine idée",
+    "title": "Ne laissez pas la pensée vous glisser entre les doigts.",
+    "lead": "Essayez MeerKatta sur Mac, iPhone, iPad et Apple Watch. Capturez vite, comptez sur la transcription hors ligne au besoin et activez le polissage IA pour un texte prêt à servir.",
+    "macBtn": "Télécharger pour Mac",
+    "iosBtn": "Obtenir sur l’App Store",
+    "pricingBtn": "Voir les tarifs",
+    "channelsAria": "Disponibilité par plateforme",
+    "macBanner": "**Sur Mac ?** [Téléchargez pour Mac](macDownload) et essayez gratuitement 7 jours, sans carte bancaire. Le paiement web passe en toute sécurité par Paddle.",
+    "appleBanner": "**Sur iPhone, iPad ou Apple Watch ?** [Téléchargez MeerKatta sur l’App Store](appStore) : pass découverte de 3\u00a0000 mots avant achat et 7 premiers jours offerts avec l’abonnement. Apple affiche les prix locaux et options d’achat.",
+    "crossDeviceNote": "**Un achat, tous vos appareils.** Que vous achetiez sur l’[App Store](appStore) ou directement depuis l’app Mac ou le site web, votre licence fonctionne sur Mac, iPhone, iPad et Apple Watch une fois liée ou connectée au même compte."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Sobre o MeerKatta — Captura de ideias antes que sumam",
+    "description": "O MeerKatta nasceu para guardar pensamentos passageiros antes que editar quebre o ritmo. Conheça a filosofia por trás do MeerKatta e do Lugugul Design.",
+    "ogImageAlt": "O MeerKatta transforma pensamentos falados em texto claro no Mac, iPhone, iPad e Apple Watch.",
+    "breadcrumbHome": "Início",
+    "breadcrumbCurrent": "Sobre"
+  },
+  "hero": {
+    "eyebrow": "Sobre o MeerKatta",
+    "title": "Para as ideias que somem enquanto você tenta escrevê-las.",
+    "lede": "O MeerKatta foi feito para pensamentos perecíveis: ideias ainda pela metade, observações rápidas, planos em rascunho e inspirações súbitas que escapam quando registrar dá trabalho demais.",
+    "paragraphs": [
+      "A maioria das pessoas não perde ideias por preguiça. Perde porque o ato de escrever transforma a gente em editor cedo demais. Você começa a corrigir, reescrever, organizar ou julgar a frase, e o fluxo quebra.",
+      "O MeerKatta existe para o instante anterior. Fale primeiro. Continue andando. Deixe a ideia ganhar corpo antes de decidir o que ela vai virar.",
+      "Hoje, o MeerKatta acompanha você no Mac, iPhone, iPad e Apple Watch — removendo vícios de fala, preservando sua intenção e transformando fala solta em texto pronto para guardar, enviar ou desenvolver. Nosso foco é um hábito calmo e confiável que respeita seu vocabulário e seu tom sem achatar tudo em uma voz genérica de IA."
+    ],
+    "beats": {
+      "label": "Como pensamos a captura",
+      "items": [
+        {
+          "num": "01",
+          "title": "Fale antes de editar",
+          "detail": "Segure fn no Mac ou toque uma vez no iPhone, iPad ou Apple Watch antes que a ideia esfrie."
+        },
+        {
+          "num": "02",
+          "title": "Mantenha a sua voz",
+          "detail": "Guie a grafia com vocabulário próprio, tom e controle de vícios — sem reescrita padronizada."
+        },
+        {
+          "num": "03",
+          "title": "Deixe a ferramenta discreta",
+          "detail": "Capture agora, decida o destino depois e volte a um texto claro quando estiver pronto."
+        }
+      ],
+      "foot": "Veja fluxos reais em [Casos de uso](use-cases) ou leia nossas [Notas de campo](/journal/)."
+    }
+  },
+  "vision": {
+    "eyebrow": "O quadro maior",
+    "title": "IA é poderosa. Mas poder não é o problema.",
+    "lead": "A lacuna não é capacidade: é acesso, momento e encaixe. A IA consegue quase tudo quando você sabe pedir com precisão. Mas pensamentos reais raramente chegam como prompts perfeitos.",
+    "cards": [
+      {
+        "label": "IA genérica",
+        "title": "O problema de sempre começar do zero",
+        "body": "Uma IA de uso geral entrega poder imenso e quase nenhuma estrutura. Toda sessão exige contextualizar estilo, intenção e formato. Isso funciona quando você quer escrever um prompt; falha quando a ideia ainda está tomando forma."
+      },
+      {
+        "label": "Produto especialista",
+        "title": "Um especialista em capturar pensamentos",
+        "body": "O MeerKatta não tenta fazer tudo. Ele se especializa no caminho da fala bruta até o texto útil. Entende voz, captura rápida e a diferença entre uma nota, uma mensagem, uma instrução de trabalho e uma ideia para retomar depois."
+      },
+      {
+        "label": "Ofício de produto",
+        "title": "Absorver complexidade",
+        "body": "Todo bom produto absorve a distância entre o que o sistema sabe fazer e o que a pessoa sabe pedir. O Google absorveu a internet. O Canva absorveu o Photoshop. O MeerKatta absorve a lacuna entre escrita com IA e “só quero dizer isso com clareza antes de esquecer”."
+      },
+      {
+        "label": "Interação",
+        "title": "A ferramenta invisível",
+        "body": "As melhores ferramentas somem da frente. Você não pensa no app; pensa no que está criando. Falar para gerar texto útil, capturar para refletir. O hábito se forma e a interface recua."
+      }
+    ]
+  },
+  "stance": {
+    "eyebrow": "Postura de produto",
+    "title": "O que cuidamos com atenção.",
+    "cards": [
+      {
+        "num": "01",
+        "title": "Capturar não deve depender de condições perfeitas",
+        "body": "A transcrição bruta funciona sem IA na nuvem, mesmo offline com Apple Speech ou Local Whisper. No avião, na trilha ou sem sinal, o primeiro trabalho é não deixar a ideia escapar."
+      },
+      {
+        "num": "02",
+        "title": "A IA ajuda depois que a ideia existe",
+        "body": "A IA é mais útil quando tira o atrito sem interromper quem fala. Guiada pelo seu [vocabulário próprio](/use-cases/custom-vocabulary/), ela revisa e organiza sem fazer todo mundo soar igual."
+      },
+      {
+        "num": "03",
+        "title": "Você escolhe como a IA roda",
+        "body": "Zero configuração? A IA gerenciada usa o provedor mais rápido dos nossos testes. Prefere compra única? Conecte sua chave API, modelo local ou CLI no Mac (qualidade varia um pouco e velocidade varia bastante conforme o provedor). Veja em [Preços](pricing)."
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "Crença do fundador",
+    "title": "Construído a partir de uma crença de design.",
+    "paragraphs": [
+      "O MeerKatta é criado pelo [Lugugul Design](https://lugugul.com/), o estúdio de produto e design por trás do app. O Lugugul atua em estratégia de produto, design e sistemas de marca com um princípio direto: fazer sistemas poderosos desaparecerem discretamente nos momentos humanos em que realmente importam.",
+      "No MeerKatta, essa crença vira uma pergunta prática: quanto esforço a ferramenta consegue absorver para que você continue com o pensamento?"
+    ],
+    "quote": "“Produto é sobre absorver a complexidade e a lacuna entre o sistema e o ser humano.”",
+    "quoteCredit": "Crença fundadora do Lugugul Design"
+  },
+  "cta": {
+    "eyebrow": "Comece pelo próximo pensamento",
+    "title": "Não deixe a ideia escapar.",
+    "lead": "Experimente o MeerKatta no Mac, iPhone, iPad e Apple Watch. Comece com captura rápida, conte com transcrição offline quando precisar e adicione revisão com IA para deixar o texto pronto.",
+    "macBtn": "Baixar para Mac",
+    "iosBtn": "Baixar na App Store",
+    "pricingBtn": "Ver preços",
+    "channelsAria": "Disponibilidade por plataforma",
+    "macBanner": "**No Mac?** [Baixe para Mac](macDownload) e teste grátis por 7 dias, sem cartão de crédito. O checkout no site é seguro via Paddle.",
+    "appleBanner": "**No iPhone, iPad ou Apple Watch?** [Baixe o MeerKatta na App Store](appStore). Inclui passe inicial de 3.000 palavras antes de comprar e os primeiros 7 dias grátis ao assinar; a Apple exibe preços locais e opções de compra.",
+    "crossDeviceNote": "**Compre uma vez, use em todos os dispositivos.** Seja comprando na [App Store](appStore) ou diretamente pelo app do Mac ou site, sua licença funciona no Mac, iPhone, iPad e Apple Watch quando vinculada ou conectada à mesma conta."
+  }
+}

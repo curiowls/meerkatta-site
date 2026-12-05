@@ -15,7 +15,7 @@
       "전체·기록·빠른 입력 탭, 검색, 선택형 라벨, iCloud 동기화를 갖춘 iPhone·iPad 라이브러리",
       "관리형 AI 또는 지원 BYOK API 제공자, 선택형 Apple Speech 백업 전사 및 7일 로컬 복구 오디오"
     ],
-    "offerDescription": "iPhone, iPad, Apple Watch용 MeerKatta는 App Store에서 받을 수 있습니다. 관리형 AI 구독 또는 평생 소장 MeerKatta + 당신의 AI(BYOK)의 현지 가격과 체험 자격은 결제 전 Apple이 안내합니다."
+    "offerDescription": "App Store에서 iPhone, iPad, Apple Watch용 MeerKatta를 받으세요. 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료가 포함되며, 같은 계정으로 모든 Apple 기기에서 함께 쓸 수 있습니다."
   },
   "hero": {
     "eyebrow": "iPhone·iPad 음성 입력",
@@ -179,7 +179,7 @@
       {
         "label": "요금 및 AI 선택",
         "builtin": "iOS 및 iPadOS에 무료 포함",
-        "meerkatta": "[App Store](appStore)에서 **관리형 AI** 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 제공. 현지 가격과 체험 자격은 구매 전 Apple이 표시"
+        "meerkatta": "[App Store](appStore)에서 관리형 AI 구독 또는 *MeerKatta + 당신의 AI*(BYOK) 1회 구매 선택 가능. 구매 전 3,000단어 입문 패스 및 구독 시 첫 7일 무료, 같은 계정으로 기기 간 공유"
       }
     ],
     "note": "짧고 정확한 답장만 받아쓴다면 기본 Apple 받아쓰기로 충분할 수 있습니다. 정리되지 않은 생각, 고유 용어, 잠금 화면 전용 기록 공간으로 놓치거나 다시 치는 수고를 줄이고 싶을 때 MeerKatta를 선택하세요."
@@ -206,7 +206,7 @@
       },
       {
         "question": "iPhone·iPad 요금은 어떻게 되며 계정이 필요한가요?",
-        "answer": "iPhone, iPad, Apple Watch용 MeerKatta는 [App Store](appStore)에서 받을 수 있습니다. 결제 전 Apple이 현지 가격, 관리형 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 옵션, 무료 체험 자격을 표시합니다. [App Store](appStore) 구매 및 복원에는 MeerKatta 계정이 필요 없으며, 선택적으로 로그인하면 적격 구매를 Mac, iPhone, iPad, Apple Watch에 연동할 수 있습니다. 자세한 내용은 [요금](pricing), [BYOK vs. 관리형 AI](/journal/dictation-with-your-own-api-key/), [도움말](help)을 참고하세요."
+        "answer": "iPhone, iPad, Apple Watch용 MeerKatta는 [App Store](appStore)에서 받을 수 있습니다. 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료 혜택이 포함되며, Apple이 현지 가격과 관리형 구독 또는 1회 구매 *MeerKatta + 당신의 AI*(BYOK) 옵션을 표시합니다. [App Store](appStore) 구매·복원에 MeerKatta 계정은 필요 없으며, 언제든 로그인하면 Mac·웹사이트·[App Store](appStore) 구매를 Mac, iPhone, iPad, Apple Watch에서 함께 쓸 수 있습니다. 자세한 내용은 [요금](pricing), [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/), [도움말](help)을 참고하세요."
       }
     ]
   },

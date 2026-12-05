@@ -91,7 +91,7 @@
       {
         "label": "무료 체험",
         "byok": "Mac에서 신용카드 없이 7일 무료 체험",
-        "managed": "Mac에서 신용카드 없이 7일 무료 체험; iOS/iPadOS 현지 체험 자격은 [App Store](appStore)에서 확인"
+        "managed": "Mac 7일 무료 체험(카드 불필요), [App Store](appStore)는 구매 전 3,000단어 입문 패스 및 구독 시 첫 7일 무료"
       },
       {
         "label": "환불 및 취소",
@@ -131,7 +131,7 @@
       "언제든 취소할 수 있는 예측 가능한 월간($9.99) 또는 연간($99.99) 요금제를 선호합니다."
     ],
     "checkFirst": "**먼저 앱 안에서 지원 제공자를 확인하세요.** 시장의 모든 LLM을 무작정 약속하기보다, MeerKatta는 Mac 제공자 설정에 직접 표시되는 검증된 조합에 집중합니다. 7일 무료 체험으로 가능한 제공자를 먼저 확인하고, 구매 전 [현재 요금제 안내](/pricing/)를 살펴보세요.",
-    "platformNote": "플랫폼 안내: 위의 제공자 설정 설명은 Mac 기준입니다. iPhone, iPad, Apple Watch에서는 결제 전에 [App Store](appStore)에서 현지 가격, 일회성 MeerKatta + 당신의 AI 또는 구독 옵션, 체험 자격을 확인할 수 있습니다."
+    "platformNote": "플랫폼 안내: 위 제공자 설정 설명은 Mac 기준입니다. iPhone, iPad, Apple Watch에서는 [App Store](appStore) 다운로드 시 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료가 제공되며, Apple이 현지 가격과 구매 옵션을 표시합니다."
   },
   "faq": {
     "title": "자주 묻는 질문",
@@ -150,7 +150,7 @@
       },
       {
         "question": "BYOK와 구독 중 고르기 전에 먼저 체험해 볼 수 있나요?",
-        "answer": "네. Mac용 MeerKatta는 신용카드 없이 7일 무료 체험을 제공합니다. 실제 이메일이나 메모를 먼저 말해 본 뒤 [요금제 페이지](/pricing/)에서 평생 소장 또는 구독을 고르세요. iPhone과 iPad에서는 Apple이 [App Store](appStore)에 현지 가격과 체험 자격을 표시합니다."
+        "answer": "네. Mac에서는 신용카드 없이 7일 무료 체험이 가능합니다. 실제 이메일이나 아이디어를 먼저 말해 본 뒤 [요금 페이지](/pricing/)에서 평생 소장 또는 구독을 선택하세요. iPhone, iPad, Apple Watch는 [App Store](appStore)에서 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료를 이용할 수 있습니다."
       },
       {
         "question": "한 번 구매하면 Mac, iPhone, iPad, Apple Watch에서 모두 풀리나요?",
@@ -165,7 +165,7 @@
     "primaryCta": "Mac용 다운로드",
     "pricingCta": "요금제 비교하기",
     "iosCta": "iPhone·iPad용 받기",
-    "trialNote": "Mac: 신용카드 없이 7일 무료. iPhone, iPad, Apple Watch 가격과 체험 자격은 [App Store](appStore)에서 확인하세요."
+    "trialNote": "Mac은 신용카드 없이 7일 무료 체험. iPhone·iPad·Apple Watch는 [App Store](appStore)에서 구매 전 3,000단어 입문 패스 및 구독 시 첫 7일 무료. 같은 계정이면 한 번 구매로 모든 기기에서 사용할 수 있습니다."
   },
   "related": {
     "label": "이어서 보기",

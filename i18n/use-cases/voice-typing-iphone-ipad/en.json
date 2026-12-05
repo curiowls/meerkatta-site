@@ -15,7 +15,7 @@
       "Organized Library on iPhone and iPad with All, Capture, and Quick Input tabs, search, optional labels, and iCloud sync",
       "Managed AI or supported BYOK API providers plus optional Apple Speech backup transcription and 7-day local recovery audio"
     ],
-    "offerDescription": "Get MeerKatta on the App Store for iPhone, iPad, and Apple Watch. Apple shows local pricing for Managed AI or one-time MeerKatta + Your AI (BYOK) and trial eligibility before you buy."
+    "offerDescription": "Get MeerKatta on the App Store for iPhone, iPad, and Apple Watch. Includes a 3,000-word intro pass before you buy and 7 days free when you subscribe. Apple shows local prices and purchase options; one license works across Apple devices under the same account."
   },
   "hero": {
     "eyebrow": "iPhone & iPad voice typing",
@@ -179,7 +179,7 @@
       {
         "label": "Pricing & AI choice",
         "builtin": "Included free with iOS and iPadOS",
-        "meerkatta": "Managed AI subscription or one-time *MeerKatta + Your AI* (BYOK) on the [App Store](appStore); Apple displays local prices and trial eligibility before you buy"
+        "meerkatta": "Managed AI subscription or one-time *MeerKatta + Your AI* (BYOK) on the [App Store](appStore); includes a 3,000-word intro pass before you buy and 7 days free when you subscribe—one license works across your Apple devices under the same account"
       }
     ],
     "note": "If you only dictate short, verbatim replies, built-in Apple Dictation may already be all you need. Choose MeerKatta when rough thoughts, custom terms, and a dedicated Lock Screen capture shelf save you from losing or retyping what you meant."
@@ -206,7 +206,7 @@
       },
       {
         "question": "How is MeerKatta priced on iPhone and iPad, and do I need an account?",
-        "answer": "Get MeerKatta for iPhone, iPad, and Apple Watch on the [App Store](appStore). Apple displays local prices, managed subscription or one-time *MeerKatta + Your AI* (BYOK) options, and trial eligibility before you buy. No MeerKatta account is required to buy or restore [App Store](appStore) purchases, and optional sign-in links an eligible purchase across Mac, iPhone, iPad, and Apple Watch. See [Pricing](pricing), [BYOK vs. managed AI](/journal/dictation-with-your-own-api-key/), or [Help](help) for details."
+        "answer": "Get MeerKatta for iPhone, iPad, and Apple Watch on the [App Store](appStore). It includes a 3,000-word intro pass before you buy and your first 7 days free when you subscribe; Apple shows local prices and managed subscription or one-time *MeerKatta + Your AI* (BYOK) options. No MeerKatta account is required to buy or restore [App Store](appStore) purchases, and signing in anytime links a Mac, website, or [App Store](appStore) purchase across Mac, iPhone, iPad, and Apple Watch. See [Pricing](pricing), [BYOK vs. managed AI](/journal/dictation-with-your-own-api-key/), or [Help](help) for details."
       }
     ]
   },

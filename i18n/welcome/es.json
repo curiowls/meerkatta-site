@@ -20,7 +20,7 @@
     "lead": "Instala MeerKatta en el dispositivo que tienes delante, di una idea real antes de ponerte a ajustar nada y coloca después los accesos rápidos donde ya va tu mano.",
     "macCta": "Descargar para Mac",
     "iosCta": "Para iPhone, iPad y Apple Watch",
-    "trialNote": "Mac incluye 7 días de prueba gratis sin tarjeta. La app para iPhone, iPad y Apple Watch se descarga desde el [App Store](appStore)."
+    "trialNote": "Mac: 7 días gratis, sin tarjeta. iPhone, iPad y Apple Watch en el [App Store](appStore): pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte. Una sola licencia funciona en todos tus dispositivos con la misma cuenta."
   },
   "pageNav": {
     "ariaLabel": "En esta página",
@@ -199,7 +199,7 @@
     "items": [
       {
         "question": "Mi licencia no apareció después del pago",
-        "answer": "Si compraste con la sesión iniciada, espera un minuto, abre **Cuenta y plan** en Mac (o **Plan & Access** en iPhone/iPad) y actualiza tu acceso. También puedes introducir manualmente la clave de licencia que recibiste por correo. ¿Sigue sin aparecer? Escríbenos a hello@meerkatta.com desde el correo con el que compraste."
+        "answer": "Si compraste con la sesión iniciada, espera un minuto, abre **Cuenta y plan** en Mac (o **Plan & Access** en iPhone/iPad) y actualiza tu acceso. También puedes introducir manualmente la clave de licencia que recibiste por correo. ¿Sigue sin aparecer? Escríbenos a hello@meerkatta.com desde el correo con el que compraste. Tanto si compras en el [App Store](appStore) como directamente en Mac o en la web, la misma licencia funciona en Mac, iPhone, iPad y Apple Watch al vincularla con la misma cuenta."
       },
       {
         "question": "En Mac el texto se copió en lugar de pegarse automáticamente",

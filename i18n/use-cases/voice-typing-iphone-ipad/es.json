@@ -15,7 +15,7 @@
       "Biblioteca organizada en iPhone y iPad con pestañas Todas, Captura y Entrada rápida, búsqueda, etiquetas opcionales y sincronización con iCloud",
       "IA gestionada o proveedores BYOK compatibles, más transcripción de respaldo opcional con Apple Speech y audio de recuperación local por 7 días"
     ],
-    "offerDescription": "Consigue MeerKatta en el App Store para iPhone, iPad y Apple Watch. Apple muestra los precios locales de IA gestionada o el pago único MeerKatta + Your AI (BYOK) y la elegibilidad de prueba antes de comprar."
+    "offerDescription": "Consigue MeerKatta en el App Store para iPhone, iPad y Apple Watch. Incluye pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte; una licencia funciona en todos tus dispositivos Apple con la misma cuenta."
   },
   "hero": {
     "eyebrow": "Dictado por voz en iPhone y iPad",
@@ -179,7 +179,7 @@
       {
         "label": "Precio y elección de IA",
         "builtin": "Incluido gratis con iOS y iPadOS",
-        "meerkatta": "Suscripción de **IA gestionada** o compra única *MeerKatta + Your AI* (BYOK) en el [App Store](appStore); Apple muestra precios locales y elegibilidad de prueba antes de comprar"
+        "meerkatta": "Suscripción de IA gestionada o compra única *MeerKatta + Your AI* (BYOK) en el [App Store](appStore); incluye pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte, con licencia compartida bajo la misma cuenta"
       }
     ],
     "note": "Si solo dictas respuestas cortas y literales, el dictado integrado de Apple puede bastarte. Elige MeerKatta cuando los borradores largos, tus términos propios y un acceso fijo en la pantalla de bloqueo te ahorran perder o reescribir lo que querías decir."
@@ -206,7 +206,7 @@
       },
       {
         "question": "¿Cuánto cuesta MeerKatta en iPhone y iPad y hace falta crear cuenta?",
-        "answer": "Descarga MeerKatta para iPhone, iPad y Apple Watch en el [App Store](appStore). Apple muestra los precios locales, las opciones de suscripción gestionada o compra única *MeerKatta + Your AI* (BYOK) y la elegibilidad de prueba antes de comprar. No necesitas crear una cuenta de MeerKatta para comprar o restaurar tus compras del [App Store](appStore); el inicio de sesión opcional vincula una compra elegible entre Mac, iPhone, iPad y Apple Watch. Consulta [Precios](pricing), [BYOK frente a IA gestionada](/journal/dictation-with-your-own-api-key/) o [Ayuda](help)."
+        "answer": "Consigue MeerKatta para iPhone, iPad y Apple Watch en el [App Store](appStore). Incluye un pase inicial de 3000 palabras antes de comprar y tus primeros 7 días gratis al suscribirte; Apple muestra precios locales y opciones de suscripción gestionada o compra única *MeerKatta + Your AI* (BYOK). No necesitas cuenta de MeerKatta para comprar o restaurar en el [App Store](appStore), y al iniciar sesión cuando quieras vinculas cualquier compra de Mac, web o [App Store](appStore) en Mac, iPhone, iPad y Apple Watch. Consulta [Precios](pricing), [BYOK vs. IA gestionada](/journal/dictation-with-your-own-api-key/) o [Ayuda](help)."
       }
     ]
   },

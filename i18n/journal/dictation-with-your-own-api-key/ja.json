@@ -91,7 +91,7 @@
       {
         "label": "無料トライアル",
         "byok": "Mac は7日間無料、クレジットカード不要",
-        "managed": "Mac は7日間無料、クレジットカード不要。iOS/iPadOS の対象条件は [App Store](appStore) で確認"
+        "managed": "Mac はカード不要で 7 日間無料。[App Store](appStore) は購入前 3,000 語イントロパス＋サブスク初回 7 日間無料"
       },
       {
         "label": "返金・解約",
@@ -131,7 +131,7 @@
       "いつでも解約できる明確な月額（$9.99）または年額（$99.99）プランがいい。"
     ],
     "checkFirst": "**まずはアプリ内で対応プロバイダーを確認しましょう。**市場のあらゆる LLM を安請け合いするのではなく、MeerKatta は Mac のプロバイダー設定に表示される確実な構成に絞っています。まずはトライアルで実際の対応一覧を確かめ、[最新の料金詳細](/pricing/)を見てからご購入ください。",
-    "platformNote": "プラットフォーム補足：上記のプロバイダー設定画面の説明は Mac 向けです。iPhone・iPad・Apple Watch では購入前に [App Store](appStore) が現地通貨の価格、買い切り MeerKatta + あなたのAI またはサブスクリプション、トライアル対象条件を表示します。"
+    "platformNote": "プラットフォーム補足：上記のプロバイダー設定画面は Mac 版のものです。iPhone・iPad・Apple Watch は [App Store](appStore) から購入前の 3,000 語イントロパスとサブスク初回 7 日間無料で試せ、現地価格と購入方法は Apple が表示します。"
   },
   "faq": {
     "title": "よくある質問",
@@ -150,7 +150,7 @@
       },
       {
         "question": "BYOK とサブスクリプションを決める前に試せますか？",
-        "answer": "はい。Mac 版 MeerKatta はクレジットカード不要で7日間無料トライアルが可能です。まずは普段のメールや思いつきを声で入力してから、[料金ページ](/pricing/)で買い切りかサブスクリプションを選んでください。iPhone・iPad では [App Store](appStore) に現地価格とトライアル条件が表示されます。"
+        "answer": "はい。Mac 版はクレジットカード不要で 7 日間無料で試せます。まずは実際のメールやメモを話してから、[料金ページ](/pricing/)で買い切りかサブスクリプションを選んでください。iPhone・iPad・Apple Watch 版は [App Store](appStore) で購入前の 3,000 語イントロパスとサブスク初回 7 日間無料が付いています。"
       },
       {
         "question": "1回の購入で Mac・iPhone・iPad・Apple Watch すべてが解放されますか？",
@@ -165,7 +165,7 @@
     "primaryCta": "Mac 版をダウンロード",
     "pricingCta": "プランと料金を比較",
     "iosCta": "iPhone・iPad 版を入手",
-    "trialNote": "Mac：7日間無料、クレジットカード不要。iPhone・iPad・Apple Watch の価格とトライアル条件は [App Store](appStore) をご確認ください。"
+    "trialNote": "Mac はカード不要で 7 日間無料。iPhone・iPad・Apple Watch は [App Store](appStore) で購入前 3,000 語イントロパス＋サブスク初回 7 日間無料。同じアカウントで1回の購入を全デバイスで使えます。"
   },
   "related": {
     "label": "関連ガイド",

@@ -23,7 +23,7 @@
     "lead": "按住聽寫快速鍵，自然說出郵件、Slack 回覆、文件草稿或程式提示詞，放手便將整理潤飾好的文字直接插入游標處。若當下沒有點進任何輸入欄，同一個快速鍵會開啟記錄模式，把想法穩穩收進你的**記錄**。",
     "primaryCta": "下載 Mac 版",
     "secondaryCta": "查看價格",
-    "trialNote": "Mac 免費試用 7 天，無需信用卡。可與 [App Store](appStore) 上的 iPhone、iPad 及 Apple Watch 版搭配使用。",
+    "trialNote": "Mac 免費試用 7 天，無需信用卡；iPhone、iPad 與 Apple Watch 前往 [App Store](appStore) 享 3,000 詞入門體驗及訂閱首 7 天免費。登入同一帳號，一次購買多端通用。",
     "summaryAria": "重點摘要",
     "summaryLabel": "為什麼在 Mac 上用 MeerKatta 聽寫更從容",
     "summaryItems": [
@@ -201,7 +201,7 @@
       },
       {
         "question": "Mac 版免費試用與價格方案如何計算？",
-        "answer": "[下載 Mac 版](macDownload)即可免費試用 7 天，無需信用卡。試用後可選託管 AI（$9.99/月或 $99.99/年，折合 $8.33/月），或購買一次性 *MeerKatta + Your AI*（BYOK）授權，首發價 $33（原價 $49 折抵 $16；第三方 API 用量費另計）。詳情請見[價格頁面](pricing)。"
+        "answer": "[下載 Mac 版](macDownload)即可免費試用 7 天，無需信用卡。試用後可選託管 AI（$9.99/月或 $99.99/年，折合 $8.33/月），或購買一次性 *MeerKatta + Your AI*（BYOK）授權，首發價 $33（原價 $49 折抵 $16；第三方 API 用量費另計）。詳情請見[價格頁面](pricing)。無論你是透過 [App Store](appStore) 購買，還是直接由 Mac App 或官網購買，只要登入並連結同一個帳號，同一份授權就能在 Mac、iPhone、iPad 與 Apple Watch 上通用。"
       }
     ]
   },

@@ -218,7 +218,7 @@
       },
       {
         "question": "怎么在 Apple Watch 上获取 MeerKatta？如何收费？",
-        "answer": "请在 [App Store](appStore) 获取适用于 iPhone、iPad 与 Apple Watch 的 MeerKatta。购买前 Apple 会展示本地价格、托管订阅或一次性买断 *MeerKatta + Your AI*（BYOK）选项及试用资格。也可查看[价格](pricing)或[自有 API 密钥与托管 AI 对比指南](/journal/dictation-with-your-own-api-key/)。"
+        "answer": "前往 [App Store](appStore) 下载适用于 iPhone、iPad 和 Apple Watch 的 MeerKatta。购买前享 3,000 词入门体验，订阅享首 7 天免费；Apple 会显示当地价格以及托管订阅或 *MeerKatta + Your AI*（BYOK）买断选项。无论通过 [App Store](appStore) 还是 Mac / 官网购买，登录同一账号后四端通用。详见[价格](pricing)或 [BYOK 与托管 AI 指南](/journal/dictation-with-your-own-api-key/)。"
       },
       {
         "question": "在 Apple Watch 上录的笔记也能在 Mac 和 iPad 上看吗？",

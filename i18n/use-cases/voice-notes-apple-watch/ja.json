@@ -218,7 +218,7 @@
       },
       {
         "question": "Apple Watch で MeerKatta を使う方法と料金は？",
-        "answer": "iPhone・iPad・Apple Watch 向け MeerKatta を [App Store](appStore) から入手してください。購入前に Apple が現地価格、マネージドプランまたは買い切り *MeerKatta + あなたのAI*（BYOK）、無料トライアル対象を表示します。比較は[料金](pricing)や[BYOK とマネージド AI のガイド](/journal/dictation-with-your-own-api-key/)をご覧ください。"
+        "answer": "iPhone・iPad・Apple Watch 向け MeerKatta は [App Store](appStore) から入手できます。購入前の 3,000 語イントロパスとサブスクリプション初回 7 日間無料付きで、現地価格とマネージド契約／買い切り *MeerKatta + あなたのAI*（BYOK）は Apple が表示します。[App Store](appStore) でも Mac・Web でも、同じアカウントでサインインすれば 4 デバイスすべてで使えます。詳しくは[料金](pricing)または [BYOK vs. マネージド AI ガイド](/journal/dictation-with-your-own-api-key/)へ。"
       },
       {
         "question": "Apple Watch で残した記録は Mac や iPad でも見られますか？",

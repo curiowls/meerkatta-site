@@ -218,7 +218,7 @@
       },
       {
         "question": "How do I get MeerKatta on Apple Watch, and how is it priced?",
-        "answer": "Get MeerKatta for iPhone, iPad, and Apple Watch on the [App Store](appStore). Apple displays local prices, managed subscription or one-time *MeerKatta + Your AI* (BYOK) options, and trial eligibility before you buy. See [Pricing](pricing) or our [BYOK vs. managed AI guide](/journal/dictation-with-your-own-api-key/) to compare setups."
+        "answer": "Get MeerKatta for iPhone, iPad, and Apple Watch on the [App Store](appStore). It includes a 3,000-word intro pass before you buy and your first 7 days free when you subscribe; Apple shows local prices and managed subscription or one-time *MeerKatta + Your AI* (BYOK) options. Whether you buy on the [App Store](appStore) or directly on Mac / website, one license works across all four Apple devices once signed in under the same account. See [Pricing](pricing) or our [BYOK vs. managed AI guide](/journal/dictation-with-your-own-api-key/) to compare setups."
       },
       {
         "question": "Can I access my Apple Watch captures on Mac and iPad too?",

@@ -15,7 +15,7 @@
       "Übersichtliche Bibliothek auf iPhone und iPad mit Tabs Alle, Aufnahme und Schnelleingabe, Suche, optionalen Labels und iCloud-Sync",
       "Verwaltete KI oder unterstützte BYOK-Anbieter plus optionales Apple Speech als Backup und lokale Wiederherstellungs-Audios für 7 Tage"
     ],
-    "offerDescription": "Hol dir MeerKatta im App Store für iPhone, iPad und Apple Watch. Apple zeigt vor dem Kauf lokale Preise für Verwaltete KI oder den Einmalkauf MeerKatta + Deine KI (BYOK) sowie Testberechtigungen an."
+    "offerDescription": "Hol dir MeerKatta im App Store für iPhone, iPad und Apple Watch. Mit 3.000-Wörter-Einstiegspass vor dem Kauf und den ersten 7 Tagen gratis im Abo. Eine Lizenz gilt mit demselben Konto auf allen Apple-Geräten."
   },
   "hero": {
     "eyebrow": "Spracheingabe auf iPhone & iPad",
@@ -179,7 +179,7 @@
       {
         "label": "Preis & KI-Wahl",
         "builtin": "Kostenlos in iOS und iPadOS enthalten",
-        "meerkatta": "Abo für **Verwaltete KI** oder Einmalkauf *MeerKatta + Deine KI* (BYOK) im [App Store](appStore); Apple zeigt lokale Preise und Testberechtigung vor dem Kauf"
+        "meerkatta": "Verwaltete KI im Abo oder Einmalkauf *MeerKatta + Deine KI* (BYOK) im [App Store](appStore); inkl. 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tagen gratis im Abo – eine Lizenz gilt unter demselben Konto geräteübergreifend"
       }
     ],
     "note": "Wenn du nur kurze, wortgenaue Antworten diktierst, reicht Apples integriertes Diktat vielleicht schon aus. Wähle MeerKatta, wenn rohe Gedanken, eigene Begriffe und eine feste Sperrbildschirm-Ablage verhindern, dass dir wichtige Ideen verloren gehen."
@@ -206,7 +206,7 @@
       },
       {
         "question": "Was kostet MeerKatta auf iPhone und iPad, und brauche ich ein Konto?",
-        "answer": "Hol dir MeerKatta für iPhone, iPad und Apple Watch im [App Store](appStore). Apple zeigt vor dem Kauf lokale Preise, verwaltetes Abo oder den Einmalkauf *MeerKatta + Deine KI* (BYOK) sowie die Testberechtigung an. Für Kauf oder Wiederherstellung im [App Store](appStore) ist kein MeerKatta-Konto nötig; eine optionale Anmeldung verknüpft einen berechtigten Kauf über Mac, iPhone, iPad und Apple Watch. Siehe [Preise](pricing), [BYOK vs. Verwaltete KI](/journal/dictation-with-your-own-api-key/) oder [Hilfe](help)."
+        "answer": "Hol dir MeerKatta für iPhone, iPad und Apple Watch im [App Store](appStore). Enthalten sind ein 3.000-Wörter-Einstiegspass vor dem Kauf sowie die ersten 7 Tage gratis im Abo; Apple zeigt lokale Preise für das verwaltete Abo oder den Einmalkauf *MeerKatta + Deine KI* (BYOK). Für Kauf und Wiederherstellung im [App Store](appStore) ist kein MeerKatta-Konto nötig – per optionaler Anmeldung gilt ein Mac-, Website- oder [App Store](appStore)-Kauf auf Mac, iPhone, iPad und Apple Watch. Siehe [Preise](pricing), [BYOK vs. Verwaltete KI](/journal/dictation-with-your-own-api-key/) oder [Hilfe](help)."
       }
     ]
   },

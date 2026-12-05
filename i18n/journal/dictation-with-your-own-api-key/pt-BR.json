@@ -91,7 +91,7 @@
       {
         "label": "Teste gratuito",
         "byok": "7 dias grátis no Mac, sem cartão",
-        "managed": "7 dias grátis no Mac, sem cartão; a [App Store](appStore) mostra a elegibilidade local para iOS/iPadOS"
+        "managed": "7 dias grátis no Mac (sem cartão); na [App Store](appStore), passe inicial de 3.000 palavras antes de comprar e 7 dias grátis ao assinar"
       },
       {
         "label": "Reembolso e cancelamento",
@@ -131,7 +131,7 @@
       "Prefere um único plano previsível mensal ($9.99) ou anual ($99.99) que pode cancelar quando quiser."
     ],
     "checkFirst": "**Confira os provedores compatíveis dentro do app primeiro.** Em vez de prometer todos os LLMs do mercado, o MeerKatta foca em configurações confiáveis exibidas direto nos ajustes do Mac. Comece pelo teste gratuito, veja os provedores disponíveis e confira os [detalhes atuais dos planos](/pricing/) antes de comprar.",
-    "platformNote": "Nota de plataforma: a descrição de ajustes de provedores acima vale para o Mac. No iPhone, iPad e Apple Watch, a [App Store](appStore) exibe os preços locais, compra única MeerKatta + Your AI ou opções de assinatura e elegibilidade de teste antes da compra."
+    "platformNote": "Nota de plataforma: os ajustes de provedor acima referem-se ao Mac. No iPhone, iPad e Apple Watch, a [App Store](appStore) inclui passe inicial de 3.000 palavras antes de comprar e os primeiros 7 dias grátis ao assinar, com preços locais e opções exibidos pela Apple."
   },
   "faq": {
     "title": "Perguntas frequentes",
@@ -150,7 +150,7 @@
       },
       {
         "question": "Posso testar o MeerKatta antes de escolher entre BYOK e Assinatura?",
-        "answer": "Sim. No Mac, o MeerKatta inclui 7 dias grátis sem cartão. Experimente ditar um e-mail real ou uma ideia rápida primeiro e depois escolha Lifetime ou Assinatura na [página de preços](/pricing/). No iPhone e iPad, a Apple exibe preços locais e elegibilidade de teste na [App Store](appStore)."
+        "answer": "Sim. No Mac, o MeerKatta oferece 7 dias grátis sem cartão de crédito. Teste ditando um e-mail real ou uma ideia primeiro e depois escolha compra única ou assinatura na [página de preços](/pricing/). No iPhone, iPad e Apple Watch, a [App Store](appStore) inclui passe inicial de 3.000 palavras antes de comprar e 7 dias grátis ao assinar."
       },
       {
         "question": "Uma única compra desbloqueia o MeerKatta no Mac, iPhone, iPad e Apple Watch?",
@@ -165,7 +165,7 @@
     "primaryCta": "Baixar para Mac",
     "pricingCta": "Comparar planos e preços",
     "iosCta": "Baixar para iPhone e iPad",
-    "trialNote": "Mac: 7 dias grátis, sem cartão. Para iPhone, iPad e Apple Watch, veja preços e teste na [App Store](appStore)."
+    "trialNote": "Mac: 7 dias grátis, sem cartão. iPhone, iPad e Apple Watch na [App Store](appStore): passe inicial de 3.000 palavras antes de comprar e 7 dias grátis ao assinar. Uma única licença funciona em todos os dispositivos na mesma conta."
   },
   "related": {
     "label": "Continuar explorando",

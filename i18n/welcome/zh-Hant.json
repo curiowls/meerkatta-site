@@ -20,7 +20,7 @@
     "lead": "先在手邊的裝置裝好 MeerKatta，不必急著調整設定，直接說出一個真實的念頭；之後再把快速記錄放到最順手的位置。",
     "macCta": "下載 Mac 版",
     "iosCta": "取得 iPhone、iPad 與 Apple Watch 版",
-    "trialNote": "Mac 版免費試用 7 天，無須信用卡。iPhone、iPad 與 Apple Watch 版請至 [App Store](appStore) 下載。"
+    "trialNote": "Mac 免費試用 7 天，無需信用卡；iPhone、iPad 與 Apple Watch 前往 [App Store](appStore) 享 3,000 詞入門體驗及訂閱首 7 天免費。登入同一帳號，一次購買多端通用。"
   },
   "pageNav": {
     "ariaLabel": "本頁導覽",
@@ -199,7 +199,7 @@
     "items": [
       {
         "question": "付款後授權沒有馬上出現",
-        "answer": "如果購買時已在 App 中登入，請稍候約一分鐘，接著在 Mac 上打開**帳戶與方案**（或在 iPhone/iPad 上打開 **Plan & Access**）重新整理權限。你也可以手動貼上收據郵件中的授權金鑰。若仍未生效，請用結帳時的電子郵件聯絡 hello@meerkatta.com。"
+        "answer": "如果購買時已在 App 中登入，請稍候約一分鐘，接著在 Mac 上打開**帳戶與方案**（或在 iPhone/iPad 上打開 **Plan & Access**）重新整理權限。你也可以手動貼上收據郵件中的授權金鑰。若仍未生效，請用結帳時的電子郵件聯絡 hello@meerkatta.com。無論你是透過 [App Store](appStore) 購買，還是直接由 Mac App 或官網購買，只要登入並連結同一個帳號，同一份授權就能在 Mac、iPhone、iPad 與 Apple Watch 上通用。"
       },
       {
         "question": "在 Mac 上聽寫完只複製到剪貼簿，沒有自動貼上",

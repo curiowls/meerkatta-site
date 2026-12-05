@@ -23,7 +23,7 @@
     "lead": "Hold your dictation hotkey, talk through an email, Slack reply, doc, or coding prompt, and release to insert cleaned text right where you were typing. When no text field is focused, the same hotkey opens Capture mode so the idea still lands in your Library.",
     "primaryCta": "Download for Mac",
     "secondaryCta": "See pricing",
-    "trialNote": "7 days free on Mac, no credit card required. Works alongside iPhone, iPad, and Apple Watch from the [App Store](appStore).",
+    "trialNote": "Mac: 7 days free, no card required. iPhone, iPad & Apple Watch on the [App Store](appStore): 3,000-word intro pass before you buy and 7 days free when you subscribe. One license works across devices under the same account.",
     "summaryAria": "Quick summary",
     "summaryLabel": "What makes Mac voice typing calm here",
     "summaryItems": [
@@ -201,7 +201,7 @@
       },
       {
         "question": "How do the Mac free trial and pricing work?",
-        "answer": "[Download the Mac app](macDownload) and try it free for 7 days with no credit card required. After the trial, choose Managed AI at $9.99/month or $99.99/year ($8.33/month equivalent), or buy the one-time *MeerKatta + Your AI* (BYOK) license at the $33 launch price ($16 off $49; separate provider usage charges apply where used). See [Pricing](pricing) for full plan details."
+        "answer": "[Download the Mac app](macDownload) and try it free for 7 days with no credit card required. After the trial, choose Managed AI at $9.99/month or $99.99/year ($8.33/month equivalent), or buy the one-time *MeerKatta + Your AI* (BYOK) license at the $33 launch price ($16 off $49; separate provider usage charges apply where used). See [Pricing](pricing) for full plan details. Whether you buy through the [App Store](appStore) or directly on Mac / website, the same license works across Mac, iPhone, iPad, and Apple Watch once linked under the same account."
       }
     ]
   },

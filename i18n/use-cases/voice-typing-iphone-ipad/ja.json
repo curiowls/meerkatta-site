@@ -15,7 +15,7 @@
       "すべて・記録・クイック入力タブ、検索、ラベル絞り込み、iCloud 同期を備えた iPhone・iPad のライブラリ",
       "マネージド AI または対応 BYOK API に加え、オプションの Apple Speech バックアップ文字起こしと7日間のローカル復元音声"
     ],
-    "offerDescription": "iPhone・iPad・Apple Watch 向け MeerKatta は App Store で提供。マネージド AI や買い切り MeerKatta + あなたのAI（BYOK）の現地価格および無料トライアル対象は購入前に Apple が表示します。"
+    "offerDescription": "App Store で iPhone・iPad・Apple Watch 向け MeerKatta を入手できます。購入前の 3,000 語イントロパスとサブスクリプション初回 7 日間無料付き。同じアカウントで複数デバイスに連携できます。"
   },
   "hero": {
     "eyebrow": "iPhone・iPad 向け音声入力",
@@ -179,7 +179,7 @@
       {
         "label": "料金と AI の選択",
         "builtin": "iOS・iPadOS に無料で付属",
-        "meerkatta": "[App Store](appStore) で**マネージド AI** サブスクリプションまたは買い切り *MeerKatta + あなたのAI*（BYOK）を提供。現地価格とトライアル対象は購入前に Apple が表示"
+        "meerkatta": "[App Store](appStore) でマネージド AI サブスクまたは *MeerKatta + あなたのAI*（BYOK）買い切りを提供。購入前 3,000 語イントロパス＋初回 7 日間無料付きで、同じアカウントなら全 Apple デバイスで共通利用"
       }
     ],
     "note": "短く整った返信だけなら Apple 標準の音声入力で十分かもしれません。まとまりきらない考え、専門用語、ロック画面からの素早いメモ保存で書き直しや取りこぼしを減らしたいときに MeerKatta が役立ちます。"
@@ -206,7 +206,7 @@
       },
       {
         "question": "iPhone・iPad 版の料金はどうなっていますか？アカウントは必要ですか？",
-        "answer": "iPhone・iPad・Apple Watch 向け MeerKatta は [App Store](appStore) から入手できます。購入前に Apple が現地価格、マネージドプランまたは買い切り *MeerKatta + あなたのAI*（BYOK）、無料トライアル対象を表示します。[App Store](appStore) での購入や復元に MeerKatta アカウントは不要で、任意のサインインを使うと対象購入を Mac・iPhone・iPad・Apple Watch 間で連携できます。詳しくは[料金](pricing)、[BYOK とマネージド AI の比較](/journal/dictation-with-your-own-api-key/)、[ヘルプ](help)をご覧ください。"
+        "answer": "iPhone・iPad・Apple Watch 向け MeerKatta は [App Store](appStore) から入手できます。購入前の 3,000 語イントロパスとサブスクリプション初回 7 日間無料が含まれ、現地価格とマネージド契約／買い切り *MeerKatta + あなたのAI*（BYOK）は Apple が表示します。[App Store](appStore) 購入と復元に MeerKatta アカウントは不要で、サインインすれば Mac・Web・[App Store](appStore) いずれの購入も Mac・iPhone・iPad・Apple Watch で共通利用できます。詳しくは[料金](pricing)、[BYOK vs. マネージド AI ガイド](/journal/dictation-with-your-own-api-key/)、[ヘルプ](help)へ。"
       }
     ]
   },

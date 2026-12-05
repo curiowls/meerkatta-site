@@ -91,7 +91,7 @@
       {
         "label": "Free trial",
         "byok": "7 days free on Mac, no credit card required",
-        "managed": "7 days free on Mac, no credit card required; [App Store](appStore) shows local iOS/iPadOS eligibility"
+        "managed": "7 days free on Mac (no card required); [App Store](appStore) includes a 3,000-word intro pass before you buy and 7 days free when you subscribe"
       },
       {
         "label": "Refunds & cancellation",
@@ -131,7 +131,7 @@
       "You prefer a single predictable monthly ($9.99) or yearly ($99.99) plan you can cancel anytime."
     ],
     "checkFirst": "**Check supported providers inside the app first.** Rather than promising every LLM on the market, MeerKatta focuses on reliable supported setups shown directly inside Mac provider settings. Start with the trial, inspect the available providers, and see [current plan details](/pricing/) before buying.",
-    "platformNote": "Platform note: the provider-settings description above applies to Mac. On iPhone, iPad, and Apple Watch, the [App Store](appStore) shows local pricing, one-time MeerKatta + Your AI or subscription options, and trial eligibility before purchase."
+    "platformNote": "Platform note: the provider-settings description above applies to Mac. On iPhone, iPad, and Apple Watch, the [App Store](appStore) includes a 3,000-word intro pass before you buy and 7 days free when you subscribe, with Apple displaying local prices and purchase options."
   },
   "faq": {
     "title": "Frequently asked questions",
@@ -150,7 +150,7 @@
       },
       {
         "question": "Can I try MeerKatta before deciding between BYOK and Subscription?",
-        "answer": "Yes. On Mac, MeerKatta includes a 7-day free trial with no credit card required. Try speaking a real email or rough thought first, then pick Lifetime or Subscription on the [pricing page](/pricing/). On iPhone and iPad, Apple displays local pricing and trial eligibility on the [App Store](appStore)."
+        "answer": "Yes. On Mac, MeerKatta includes a 7-day free trial with no credit card required. Try speaking a real email or rough thought first, then pick Lifetime or Subscription on the [pricing page](/pricing/). On iPhone, iPad, and Apple Watch, the [App Store](appStore) download includes a 3,000-word intro pass before you buy and 7 days free when you subscribe."
       },
       {
         "question": "Does one purchase unlock MeerKatta across Mac, iPhone, iPad, and Apple Watch?",
@@ -165,7 +165,7 @@
     "primaryCta": "Download for Mac",
     "pricingCta": "Compare plans & pricing",
     "iosCta": "Get for iPhone & iPad",
-    "trialNote": "Mac: 7 days free, no credit card required. On iPhone, iPad, and Apple Watch, see [App Store](appStore) pricing and trial eligibility."
+    "trialNote": "Mac: 7 days free, no card required. iPhone, iPad & Apple Watch on the [App Store](appStore): 3,000-word intro pass before you buy and 7 days free when you subscribe. One license works across devices under the same account."
   },
   "related": {
     "label": "Continue exploring",

@@ -91,7 +91,7 @@
       {
         "label": "Prueba gratuita",
         "byok": "7 días gratis en Mac, sin tarjeta",
-        "managed": "7 días gratis en Mac, sin tarjeta; el [App Store](appStore) muestra la elegibilidad local para iOS/iPadOS"
+        "managed": "7 días gratis en Mac (sin tarjeta); en el [App Store](appStore), pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte"
       },
       {
         "label": "Reembolsos y cancelación",
@@ -131,7 +131,7 @@
       "Prefieres un único plan predecible mensual ($9.99) o anual ($99.99) que puedes cancelar cuando quieras."
     ],
     "checkFirst": "**Comprueba primero los proveedores compatibles dentro de la app.** En lugar de prometer cualquier LLM del mercado, MeerKatta se centra en configuraciones fiables que se muestran directamente en los ajustes de Mac. Empieza con la prueba gratuita, revisa los proveedores disponibles y consulta los [detalles actuales de los planes](/pricing/) antes de comprar.",
-    "platformNote": "Nota de plataforma: la descripción anterior de ajustes de proveedores corresponde a Mac. En iPhone, iPad y Apple Watch, el [App Store](appStore) muestra los precios locales, las opciones de compra única MeerKatta + Your AI o suscripción y la elegibilidad de prueba antes de comprar."
+    "platformNote": "Nota de plataforma: la descripción anterior de ajustes de proveedor corresponde a Mac. En iPhone, iPad y Apple Watch, el [App Store](appStore) incluye un pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte, mostrando Apple los precios locales y opciones de compra."
   },
   "faq": {
     "title": "Preguntas frecuentes",
@@ -150,7 +150,7 @@
       },
       {
         "question": "¿Puedo probar MeerKatta antes de decidir entre BYOK y Suscripción?",
-        "answer": "Sí. En Mac, MeerKatta incluye 7 días de prueba gratis sin tarjeta. Prueba primero a dictar un correo real o una nota rápida y luego elige Lifetime o Suscripción en la [página de precios](/pricing/). En iPhone y iPad, Apple muestra el precio local y la elegibilidad de prueba en el [App Store](appStore)."
+        "answer": "Sí. En Mac, MeerKatta incluye 7 días de prueba gratis sin tarjeta de crédito. Prueba primero dictando un correo o una idea real y luego elige compra única o suscripción en la [página de precios](/pricing/). En iPhone, iPad y Apple Watch, el [App Store](appStore) incluye un pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte."
       },
       {
         "question": "¿Una sola compra desbloquea MeerKatta en Mac, iPhone, iPad y Apple Watch?",
@@ -165,7 +165,7 @@
     "primaryCta": "Descargar para Mac",
     "pricingCta": "Comparar planes y precios",
     "iosCta": "Obtener para iPhone y iPad",
-    "trialNote": "Mac: 7 días gratis, sin tarjeta. Para iPhone, iPad y Apple Watch, consulta precios y prueba en el [App Store](appStore)."
+    "trialNote": "Mac: 7 días gratis, sin tarjeta. iPhone, iPad y Apple Watch en el [App Store](appStore): pase inicial de 3000 palabras antes de comprar y 7 días gratis al suscribirte. Una sola licencia funciona en todos tus dispositivos con la misma cuenta."
   },
   "related": {
     "label": "Seguir explorando",

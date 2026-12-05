@@ -23,7 +23,7 @@
     "lead": "Maintenez votre raccourci de dictée, formulez un e-mail, un message Slack, un document ou un prompt de code, puis relâchez pour insérer un texte clair exactement là où vous écriviez. Si aucun champ n’est actif, le même raccourci ouvre le mode Capture et range l’idée dans votre Bibliothèque.",
     "primaryCta": "Télécharger pour Mac",
     "secondaryCta": "Voir les tarifs",
-    "trialNote": "7 jours gratuits sur Mac, sans carte bancaire. Fonctionne aussi sur iPhone, iPad et Apple Watch via l’[App Store](appStore).",
+    "trialNote": "Mac : 7 jours gratuits, sans carte. iPhone, iPad et Apple Watch sur l’[App Store](appStore) : pass découverte de 3 000 mots avant achat et 7 jours offerts avec l’abonnement. Une seule licence couvre tous vos appareils sous le même compte.",
     "summaryAria": "Résumé rapide",
     "summaryLabel": "Ce qui rend la dictée sur Mac vraiment sereine",
     "summaryItems": [
@@ -201,7 +201,7 @@
       },
       {
         "question": "Comment fonctionnent l’essai gratuit et les tarifs sur Mac ?",
-        "answer": "[Téléchargez l’app Mac](macDownload) pour profiter de 7 jours gratuits sans carte bancaire. Ensuite, choisissez l’IA gérée à 9,99 $ US/mois ou 99,99 $ US/an (soit 8,33 $ US/mois), ou la licence unique *MeerKatta + Votre IA* (BYOK) au tarif de lancement de 33 $ US (16 $ US de remise sur 49 $ US ; les frais de vos fournisseurs API s’appliquent séparément). Consultez [Tarifs](pricing) pour tous les détails."
+        "answer": "[Téléchargez l’app Mac](macDownload) pour profiter de 7 jours gratuits sans carte bancaire. Ensuite, choisissez l’IA gérée à 9,99 $ US/mois ou 99,99 $ US/an (soit 8,33 $ US/mois), ou la licence unique *MeerKatta + Votre IA* (BYOK) au tarif de lancement de 33 $ US (16 $ US de remise sur 49 $ US ; les frais de vos fournisseurs API s’appliquent séparément). Consultez [Tarifs](pricing) pour tous les détails. Que vous achetiez sur l’[App Store](appStore) ou directement sur Mac / le site web, la même licence fonctionne sur Mac, iPhone, iPad et Apple Watch une fois liée au même compte."
       }
     ]
   },

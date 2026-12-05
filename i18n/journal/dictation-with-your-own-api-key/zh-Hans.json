@@ -91,7 +91,7 @@
       {
         "label": "免费试用",
         "byok": "Mac 免费试用 7 天，无需绑卡",
-        "managed": "Mac 免费试用 7 天，无需绑卡；[App Store](appStore) 显示 iOS/iPadOS 当地试用资格"
+        "managed": "Mac 免费试用 7 天（无需绑卡）；[App Store](appStore) 含购买前 3,000 词入门体验及订阅首 7 天免费"
       },
       {
         "label": "退款与取消",
@@ -131,7 +131,7 @@
       "你偏爱单一明确、随时可取消的月付（$9.99）或年付（$99.99）方案。"
     ],
     "checkFirst": "**先在应用里看清当前支持的服务商。** MeerKatta 不空口承诺市面上每一个大模型，而是专注把 Mac「服务商与密钥」里明确列出的配置打磨稳妥。建议先开 7 天试用，亲眼看一眼可用服务商，再结合[当前价格方案](/pricing/)做决定。",
-    "platformNote": "平台说明：以上关于服务商界面的说明针对 Mac。在 iPhone、iPad 与 Apple Watch 上，[App Store](appStore) 会在购买前展示当地价格、一次性买断 MeerKatta + Your AI 或订阅方案，以及试用资格。"
+    "platformNote": "平台说明：上述服务商设置界面对应 Mac 版。在 iPhone、iPad 与 Apple Watch 上，通过 [App Store](appStore) 下载即可在购买前享 3,000 词入门体验与订阅首 7 天免费，Apple 会显示当地价格与购买选项。"
   },
   "faq": {
     "title": "常见问题",
@@ -150,7 +150,7 @@
       },
       {
         "question": "在决定选 BYOK 还是订阅版之前，可以先试用 MeerKatta 吗？",
-        "answer": "可以。Mac 版 MeerKatta 提供 7 天免费试用，无需绑卡。你可以先试着口述一封真实邮件或一段随手草稿，再到[价格页面](/pricing/)决定选终身版还是订阅版。在 iPhone 与 iPad 上，Apple 会在 [App Store](appStore) 显示当地价格与试用资格。"
+        "answer": "可以。Mac 版提供 7 天免费试用，无需绑卡——先口述一封真实邮件或随想体验，再前往[价格页面](/pricing/)选择买断或订阅。在 iPhone、iPad 和 Apple Watch 上，通过 [App Store](appStore) 下载即可在购买前享 3,000 词入门体验，订阅享首 7 天免费。"
       },
       {
         "question": "购买一次就能同时解锁 Mac、iPhone、iPad 和 Apple Watch 吗？",
@@ -165,7 +165,7 @@
     "primaryCta": "下载 Mac 版",
     "pricingCta": "对比方案与价格",
     "iosCta": "获取 iPhone 与 iPad 版",
-    "trialNote": "Mac：免费试用 7 天，无需绑卡。iPhone、iPad 与 Apple Watch 的价格与试用资格请查看 [App Store](appStore)。"
+    "trialNote": "Mac 免费试用 7 天，无需绑卡；iPhone、iPad 与 Apple Watch 前往 [App Store](appStore) 享 3,000 词入门体验及订阅首 7 天免费。登录同一账号，一次购买多端通用。"
   },
   "related": {
     "label": "继续了解",

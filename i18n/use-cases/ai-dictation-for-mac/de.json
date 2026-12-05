@@ -23,7 +23,7 @@
     "lead": "Halte deine Diktiertaste gedrückt, sprich eine E-Mail, Slack-Antwort, Notiz oder einen Coding-Prompt frei heraus und lass los: Der bereinigte Text landet direkt an deinem Cursor. Ist kein Textfeld aktiv, öffnet dieselbe Taste den Aufnahmemodus und speichert die Idee in deiner Bibliothek.",
     "primaryCta": "Für Mac laden",
     "secondaryCta": "Preise ansehen",
-    "trialNote": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte. Läuft nahtlos zusammen mit iPhone, iPad und Apple Watch aus dem [App Store](appStore).",
+    "trialNote": "Mac: 7 Tage kostenlos ohne Kreditkarte. iPhone, iPad & Apple Watch im [App Store](appStore): 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tage gratis im Abo. Eine Lizenz gilt geräteübergreifend mit demselben Konto.",
     "summaryAria": "Kurzübersicht",
     "summaryLabel": "Warum Spracheingabe auf dem Mac hier so ruhig bleibt",
     "summaryItems": [
@@ -201,7 +201,7 @@
       },
       {
         "question": "Wie funktionieren Testphase und Preise auf dem Mac?",
-        "answer": "[Lade die Mac-App herunter](macDownload) und teste sie 7 Tage gratis ohne Kreditkarte. Danach wählst du Verwaltete KI für 9,99 USD/Monat oder 99,99 USD/Jahr (entspricht 8,33 USD/Monat) oder die einmalige Lizenz *MeerKatta + Deine KI* (BYOK) zum Einführungspreis von 33 USD (16 USD Rabatt auf 49 USD; etwaige API-Kosten deiner Anbieter fallen separat an). Alle Details stehen unter [Preise](pricing)."
+        "answer": "[Lade die Mac-App herunter](macDownload) und teste sie 7 Tage gratis ohne Kreditkarte. Danach wählst du Verwaltete KI für 9,99 USD/Monat oder 99,99 USD/Jahr (entspricht 8,33 USD/Monat) oder die einmalige Lizenz *MeerKatta + Deine KI* (BYOK) zum Einführungspreis von 33 USD (16 USD Rabatt auf 49 USD; etwaige API-Kosten deiner Anbieter fallen separat an). Alle Details stehen unter [Preise](pricing). Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Dieselbe Lizenz gilt nach Verknüpfung unter demselben Konto auf Mac, iPhone, iPad und Apple Watch."
       }
     ]
   },

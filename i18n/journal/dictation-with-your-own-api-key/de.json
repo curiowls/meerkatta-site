@@ -91,7 +91,7 @@
       {
         "label": "Kostenlose Testphase",
         "byok": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte",
-        "managed": "7 Tage kostenlos auf dem Mac, ohne Kreditkarte; der [App Store](appStore) zeigt lokale iOS-/iPadOS-Testbedingungen"
+        "managed": "7 Tage kostenlos auf dem Mac (ohne Karte); im [App Store](appStore) inkl. 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tagen gratis im Abo"
       },
       {
         "label": "Erstattung & Kündigung",
@@ -131,7 +131,7 @@
       "Du einen einzelnen planbaren Monats- ($9.99) oder Jahrestarif ($99.99) bevorzugst, den du jederzeit kündigen kannst."
     ],
     "checkFirst": "**Prüfe unterstützte Anbieter zuerst direkt in der App.** Statt jedes LLM am Markt zu versprechen, konzentriert sich MeerKatta auf verlässlich unterstützte Kombinationen, die direkt in den Mac-Anbietereinstellungen stehen. Starte mit der Testphase, schau dir die verfügbaren Anbieter an und prüfe die [aktuellen Tarifdetails](/pricing/) vor dem Kauf.",
-    "platformNote": "Plattformhinweis: Die obige Beschreibung der Anbietereinstellungen gilt für Mac. Auf iPhone, iPad und Apple Watch zeigt der [App Store](appStore) vor dem Kauf lokale Preise, Einmalkauf MeerKatta + Deine KI oder Abo-Optionen sowie die Testberechtigung."
+    "platformNote": "Plattformhinweis: Die obigen Anbieter-Einstellungen gelten für den Mac. Auf iPhone, iPad und Apple Watch bietet der [App Store](appStore) einen 3.000-Wörter-Einstiegspass vor dem Kauf und die ersten 7 Tage gratis im Abo; Apple zeigt lokale Preise und Kaufoptionen an."
   },
   "faq": {
     "title": "Häufig gestellte Fragen",
@@ -150,7 +150,7 @@
       },
       {
         "question": "Kann ich MeerKatta testen, bevor ich zwischen BYOK und Abo wähle?",
-        "answer": "Ja. Auf dem Mac umfasst MeerKatta 7 Tage kostenlose Testzeit ohne Kreditkarte. Sprich erst eine echte E-Mail oder Notiz ein und entscheide dich dann auf der [Preisseite](/pricing/) für Lifetime oder Abo. Auf iPhone und iPad zeigt Apple lokale Preise und Testbedingungen im [App Store](appStore)."
+        "answer": "Ja. Auf dem Mac bietet MeerKatta 7 Tage kostenlose Testzeit ohne Kreditkarte. Sprich zuerst eine echte E-Mail oder Idee ein und wähle dann auf der [Preisseite](/pricing/) Einmalkauf oder Abo. Auf iPhone, iPad und Apple Watch enthält der [App Store](appStore)-Download einen 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tage gratis im Abo."
       },
       {
         "question": "Schaltet ein Kauf MeerKatta auf Mac, iPhone, iPad und Apple Watch frei?",
@@ -165,7 +165,7 @@
     "primaryCta": "Für Mac laden",
     "pricingCta": "Tarife & Preise vergleichen",
     "iosCta": "Für iPhone & iPad laden",
-    "trialNote": "Mac: 7 Tage kostenlos, ohne Kreditkarte. Preise und Testberechtigung für iPhone, iPad und Apple Watch findest du im [App Store](appStore)."
+    "trialNote": "Mac: 7 Tage kostenlos ohne Kreditkarte. iPhone, iPad & Apple Watch im [App Store](appStore): 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tage gratis im Abo. Eine Lizenz gilt geräteübergreifend mit demselben Konto."
   },
   "related": {
     "label": "Weiterlesen",

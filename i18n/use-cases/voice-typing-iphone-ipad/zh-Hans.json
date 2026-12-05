@@ -15,7 +15,7 @@
       "iPhone 与 iPad 端清晰分类的记录库（全部、记录、快捷输入），支持搜索、可选标签与 iCloud 同步",
       "支持托管 AI 或自有 API 密钥（BYOK）服务商，另提供可选 Apple Speech 备用转写与 7 天本地恢复音频"
     ],
-    "offerDescription": "在 App Store 获取适用于 iPhone、iPad 与 Apple Watch 的 MeerKatta。购买前 Apple 会展示托管 AI 订阅或一次性买断 MeerKatta + Your AI（BYOK）的本地价格及试用资格。"
+    "offerDescription": "在 App Store 获取适用于 iPhone、iPad 和 Apple Watch 的 MeerKatta。购买前享 3,000 词入门体验，订阅享首 7 天免费；Apple 会显示当地价格与购买选项，登录同一账号即可跨设备通用。"
   },
   "hero": {
     "eyebrow": "iPhone 与 iPad 语音输入",
@@ -179,7 +179,7 @@
       {
         "label": "价格与 AI 选择",
         "builtin": "随 iOS 与 iPadOS 免费提供",
-        "meerkatta": "在 [App Store](appStore) 选择**托管 AI** 订阅或一次性买断 *MeerKatta + Your AI*（BYOK）；购买前由 Apple 显示本地价格与试用资格"
+        "meerkatta": "在 [App Store](appStore) 提供托管 AI 订阅或 *MeerKatta + Your AI*（BYOK）一次买断；含购买前 3,000 词入门体验与订阅首 7 天免费，登录同一账号多端通用"
       }
     ],
     "note": "如果你平时只口述简短、逐字的回复，Apple 自带听写也许已经足够。当凌乱的想法、专业词库和触手可及的锁屏记录能帮你省下重打和忘事的成本时，MeerKatta 会更适合你。"
@@ -206,7 +206,7 @@
       },
       {
         "question": "iPhone 与 iPad 版如何定价？需要注册账号吗？",
-        "answer": "请在 [App Store](appStore) 获取适用于 iPhone、iPad 与 Apple Watch 的 MeerKatta。购买前 Apple 会展示本地价格、托管订阅或一次性买断 *MeerKatta + Your AI*（BYOK）选项及试用资格。在 [App Store](appStore) 购买或恢复购买均无需注册 MeerKatta 账号；如需在 Mac、iPhone、iPad 与 Apple Watch 之间同步关联有效权益，可按需登录。详情请参阅[价格](pricing)、[自有 API 密钥与托管 AI 对比](/journal/dictation-with-your-own-api-key/)或[帮助](help)。"
+        "answer": "前往 [App Store](appStore) 获取适用于 iPhone、iPad 和 Apple Watch 的 MeerKatta。购买前享 3,000 词入门体验，订阅享首 7 天免费；Apple 会直接显示当地价格以及托管订阅或 *MeerKatta + Your AI*（BYOK）买断选项。购买或恢复 [App Store](appStore) 内购无需 MeerKatta 账号，随时登录即可将 Mac、官网或 [App Store](appStore) 的已购授权跨 Mac、iPhone、iPad 和 Apple Watch 通用。详见[价格](pricing)、[BYOK 与托管 AI 指南](/journal/dictation-with-your-own-api-key/)或[帮助](help)。"
       }
     ]
   },

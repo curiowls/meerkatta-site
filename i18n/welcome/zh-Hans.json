@@ -20,7 +20,7 @@
     "lead": "先在眼前的设备上装好 MeerKatta，不必急着调各种设置，直接说出一个真实的念头；之后再把快速记录放到最顺手的位置。",
     "macCta": "下载 Mac 版",
     "iosCta": "获取 iPhone、iPad 与 Apple Watch 版",
-    "trialNote": "Mac 版免费试用 7 天，无需信用卡。iPhone、iPad 与 Apple Watch 版请前往 [App Store](appStore) 下载。"
+    "trialNote": "Mac 免费试用 7 天，无需绑卡；iPhone、iPad 与 Apple Watch 前往 [App Store](appStore) 享 3,000 词入门体验及订阅首 7 天免费。登录同一账号，一次购买多端通用。"
   },
   "pageNav": {
     "ariaLabel": "本页导航",
@@ -199,7 +199,7 @@
     "items": [
       {
         "question": "付款后许可证没有立即显示",
-        "answer": "如果购买时已在 App 中登录，请稍等约一分钟，然后在 Mac 上打开**账户与方案**（或在 iPhone/iPad 上打开 **Plan & Access**）刷新权限。你也可以手动粘贴收据邮件里的许可证密钥。若仍未生效，请用结账时的邮箱联系 hello@meerkatta.com。"
+        "answer": "如果购买时已在 App 中登录，请稍等约一分钟，然后在 Mac 上打开**账户与方案**（或在 iPhone/iPad 上打开 **Plan & Access**）刷新权限。你也可以手动粘贴收据邮件里的许可证密钥。若仍未生效，请用结账时的邮箱联系 hello@meerkatta.com。无论你是在 [App Store](appStore) 购买，还是直接通过 Mac 应用或官网购买，只要登录并关联同一个账号，同一份授权即可在 Mac、iPhone、iPad 和 Apple Watch 上通用。"
       },
       {
         "question": "在 Mac 上听写完只复制到剪贴板，没有自动粘贴",

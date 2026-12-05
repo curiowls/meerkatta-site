@@ -218,7 +218,7 @@
       },
       {
         "question": "Apple Watch에서 MeerKatta를 받으려면 어떻게 하며 요금은 얼마인가요?",
-        "answer": "iPhone, iPad, Apple Watch용 MeerKatta를 [App Store](appStore)에서 받으세요. 결제 전 Apple이 현지 가격, 관리형 구독 또는 평생 소장 *MeerKatta + 당신의 AI*(BYOK) 옵션, 무료 체험 자격을 표시합니다. 자세한 비교는 [요금](pricing) 또는 [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/)를 참고하세요."
+        "answer": "iPhone, iPad, Apple Watch용 MeerKatta는 [App Store](appStore)에서 받을 수 있습니다. 구매 전 3,000단어 입문 패스와 구독 시 첫 7일 무료가 포함되며, Apple이 현지 가격과 관리형 구독 또는 1회 구매 *MeerKatta + 당신의 AI*(BYOK) 옵션을 표시합니다. [App Store](appStore)나 Mac·웹사이트 어디서 구매하든 같은 계정으로 로그인하면 네 기기 모두에서 함께 쓸 수 있습니다. [요금](pricing) 또는 [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/)를 확인하세요."
       },
       {
         "question": "Apple Watch로 기록한 내용을 Mac과 iPad에서도 볼 수 있나요?",

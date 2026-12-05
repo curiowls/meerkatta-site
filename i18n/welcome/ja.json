@@ -20,7 +20,7 @@
     "lead": "まずは目の前の端末に MeerKatta を入れて、細かい設定の前に思いつきを一つ声に出してみてください。すぐ届く配置は、そのあとで整えれば十分です。",
     "macCta": "Mac 版をダウンロード",
     "iosCta": "iPhone・iPad・Apple Watch 版を入手",
-    "trialNote": "Mac 版はカード登録なしで7日間無料でお試しいただけます。iPhone・iPad・Apple Watch 版は [App Store](appStore) からダウンロードできます。"
+    "trialNote": "Mac はカード不要で 7 日間無料。iPhone・iPad・Apple Watch は [App Store](appStore) で購入前 3,000 語イントロパス＋サブスク初回 7 日間無料。同じアカウントで1回の購入を全デバイスで使えます。"
   },
   "pageNav": {
     "ariaLabel": "このページの目次",
@@ -199,7 +199,7 @@
     "items": [
       {
         "question": "購入後にライセンスが反映されない",
-        "answer": "サインインした状態で購入した場合は、1分ほど待ってから Mac の**アカウントとプラン**（iPhone・iPad では **Plan & Access**）を開いてアクセスを更新してみてください。領収書メールにあるライセンスキーを手動で入力することもできます。解決しない場合は、購入時のメールアドレスを添えて hello@meerkatta.com までご連絡ください。"
+        "answer": "サインインした状態で購入した場合は、1分ほど待ってから Mac の**アカウントとプラン**（iPhone・iPad では **Plan & Access**）を開いてアクセスを更新してみてください。領収書メールにあるライセンスキーを手動で入力することもできます。解決しない場合は、購入時のメールアドレスを添えて hello@meerkatta.com までご連絡ください。[App Store](appStore) での購入でも、Mac アプリや Web サイトからの直接購入でも、同じアカウントでサインイン・連携すれば Mac・iPhone・iPad・Apple Watch で共通して利用できます。"
       },
       {
         "question": "Mac で自動入力されず、クリップボードにコピーされた",

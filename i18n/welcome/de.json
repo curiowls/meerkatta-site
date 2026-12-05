@@ -20,7 +20,7 @@
     "lead": "Installiere MeerKatta auf dem Gerät vor dir, sprich zuerst einen echten Gedanken ein – noch ohne an Einstellungen zu feilen – und lege dir anschließend Schnellzugriffe griffbereit.",
     "macCta": "Für Mac laden",
     "iosCta": "Für iPhone, iPad & Apple Watch",
-    "trialNote": "Auf dem Mac sind 7 Tage kostenlos ohne Kreditkarte enthalten. Die App für iPhone, iPad und Apple Watch lädst du im [App Store](appStore)."
+    "trialNote": "Mac: 7 Tage kostenlos ohne Kreditkarte. iPhone, iPad & Apple Watch im [App Store](appStore): 3.000-Wörter-Einstiegspass vor dem Kauf und 7 Tage gratis im Abo. Eine Lizenz gilt geräteübergreifend mit demselben Konto."
   },
   "pageNav": {
     "ariaLabel": "Auf dieser Seite",
@@ -199,7 +199,7 @@
     "items": [
       {
         "question": "Meine Lizenz erscheint nach dem Kauf nicht",
-        "answer": "Wenn du beim Kauf angemeldet warst, warte etwa eine Minute, öffne auf dem Mac **Konto & Plan** (oder **Plan & Access** auf iPhone/iPad) und aktualisiere deinen Zugriff. Alternativ kannst du den Lizenzschlüssel aus deiner Kaufbestätigung manuell eingeben. Klappt es noch nicht? Schreib mit deiner Kauf-E-Mail-Adresse an hello@meerkatta.com."
+        "answer": "Wenn du beim Kauf angemeldet warst, warte etwa eine Minute, öffne auf dem Mac **Konto & Plan** (oder **Plan & Access** auf iPhone/iPad) und aktualisiere deinen Zugriff. Alternativ kannst du den Lizenzschlüssel aus deiner Kaufbestätigung manuell eingeben. Klappt es noch nicht? Schreib mit deiner Kauf-E-Mail-Adresse an hello@meerkatta.com. Egal ob du im [App Store](appStore) oder direkt über die Mac-App bzw. Website kaufst: Dieselbe Lizenz gilt nach Verknüpfung unter demselben Konto auf Mac, iPhone, iPad und Apple Watch."
       },
       {
         "question": "Auf dem Mac wurde mein Text kopiert statt eingefügt",

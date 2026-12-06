@@ -30,6 +30,7 @@ export default defineConfig({
         journalCliCleanup: resolve(__dirname, 'journal/dictation-cleanup-with-claude-code-and-codex-cli/index.html'),
         journalWatchCompare: resolve(__dirname, 'journal/best-apple-watch-dictation-apps/index.html'),
         journalMacCompare: resolve(__dirname, 'journal/apple-dictation-vs-ai-voice-to-text-mac/index.html'),
+        journalByokCompare: resolve(__dirname, 'journal/one-time-payment-byok-dictation-apps-mac/index.html'),
         journalCorrection: resolve(__dirname, 'journal/a-correction-is-part-of-the-thought/index.html'),
         journalMascot: resolve(__dirname, 'journal/why-a-meerkat/index.html'),
 

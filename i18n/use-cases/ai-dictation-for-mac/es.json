@@ -211,6 +211,7 @@
     "lead": "Descarga MeerKatta para Mac y pruébalo gratis 7 días sin tarjeta. Con la sincronización opcional por iCloud, tu Biblioteca sigue conectada con iPhone, iPad y Apple Watch desde el [App Store](appStore).",
     "relatedLabel": "Guías relacionadas:",
     "relatedLinks": [
+      {"label": "Dictado de Apple vs. voz a texto con IA en Mac", "href": "/journal/apple-dictation-vs-ai-voice-to-text-mac/"},
       {"label": "Atajo de dictado en Mac para respuestas", "href": "/journal/the-reply-already-has-a-place/"},
       {"label": "Dictado directo frente a captura aparte", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
       {"label": "Limpieza con Claude Code y Codex CLI", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},

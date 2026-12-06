@@ -211,6 +211,7 @@
     "lead": "Mac용 MeerKatta를 다운로드해 신용카드 없이 7일 무료로 써 보세요. 선택형 iCloud 동기화를 켜면 [App Store](appStore)의 iPhone·iPad·Apple Watch와도 라이브러리가 이어집니다.",
     "relatedLabel": "관련 가이드:",
     "relatedLinks": [
+      {"label": "Apple 기본 받아쓰기 vs Mac AI 음성 입력", "href": "/journal/apple-dictation-vs-ai-voice-to-text-mac/"},
       {"label": "Mac 단축키로 답장 받아쓰기", "href": "/journal/the-reply-already-has-a-place/"},
       {"label": "직접 받아쓰기 vs. 별도 기록", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
       {"label": "Claude Code·Codex CLI 다듬기", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},

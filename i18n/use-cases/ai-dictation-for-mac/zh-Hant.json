@@ -211,6 +211,7 @@
     "lead": "下載 MeerKatta Mac 版免費試用 7 天，無需信用卡。開啟可選的 iCloud 同步後，你的記錄也能與 [App Store](appStore) 上的 iPhone、iPad 和 Apple Watch 保持同步。",
     "relatedLabel": "相關指南：",
     "relatedLinks": [
+      {"label": "比較蘋果內建聽寫與 Mac AI 語音轉文字", "href": "/journal/apple-dictation-vs-ai-voice-to-text-mac/"},
       {"label": "Mac 快速鍵直插回覆", "href": "/journal/the-reply-already-has-a-place/"},
       {"label": "直接聽寫 vs. 獨立記錄", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
       {"label": "Claude Code 與 Codex CLI 整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},

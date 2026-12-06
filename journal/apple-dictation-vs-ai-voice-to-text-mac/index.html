@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apple Dictation vs. AI Voice-to-Text on Mac (2026) | MeerKatta</title>
+  <meta name="description" content="Compare built-in Apple Dictation vs. AI voice-to-text on Mac: macOS Dictation, Writing Tools, MacWhisper, Superwhisper, Wispr Flow &amp; MeerKatta.">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeerKatta">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Apple Dictation vs. AI Voice-to-Text on Mac (2026) | MeerKatta">
+  <meta property="og:description" content="Compare built-in Apple Dictation vs. AI voice-to-text on Mac—when free macOS Dictation is enough, how AI cleanup differs, and a 3-prompt self-test.">
+  <meta property="og:url" content="https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/">
+  <meta property="og:image" content="https://meerkatta.com/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Comparison of built-in Apple Dictation versus AI voice-to-text apps on Mac by MeerKatta.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@qianhuang">
+  <meta name="twitter:title" content="Apple Dictation vs. AI Voice-to-Text on Mac (2026) | MeerKatta">
+  <meta name="twitter:description" content="An honest guide to built-in macOS Dictation vs. AI voice-to-text apps on Mac, plus 3 short prompts to test on your own microphone.">
+  <meta name="twitter:image" content="https://meerkatta.com/social-card.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
+  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/favicon-lbg.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="/favicon-dbg.png" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/assets/field-notes/field-note.css">
+  <link rel="stylesheet" href="/assets/field-notes/apple-dictation-vs-ai-voice-to-text-mac.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/#article",
+        "headline": "Built-In Apple Dictation vs. AI Voice-to-Text on Mac: When Is Upgrading Worth It?",
+        "description": "Compare built-in Apple Dictation vs. AI voice-to-text on Mac: macOS Dictation, Writing Tools, MacWhisper, Superwhisper, Wispr Flow & MeerKatta.",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "mainEntityOfPage": "https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/",
+        "url": "https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/",
+        "inLanguage": "en",
+        "image": "https://meerkatta.com/social-card.png",
+        "publisher": {
+          "@id": "https://meerkatta.com/#organization",
+          "@type": "Organization",
+          "name": "MeerKatta",
+          "url": "https://meerkatta.com/"
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "@id": "https://meerkatta.com/journal/#blog",
+          "name": "MeerKatta field notes"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meerkatta.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Field notes", "item": "https://meerkatta.com/journal/"},
+          {"@type": "ListItem", "position": 3, "name": "Apple Dictation vs. AI Voice-to-Text on Mac", "item": "https://meerkatta.com/journal/apple-dictation-vs-ai-voice-to-text-mac/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is built-in Apple Dictation on Mac private and offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On supported Apple silicon Macs and supported languages, general text dictation (such as messages and notes, excluding search boxes) can be processed directly on your device. You can check your exact Mac under System Settings > Keyboard > Dictation (with Dictation turned on) to read the privacy note shown for your selected language and hardware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does macOS Dictation still cut off after a fixed time limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Per Apple’s Mac documentation, you can dictate text of any length without a fixed total duration cap on modern macOS, though Dictation stops automatically if it detects no speech for 30 seconds. In supported languages you can also toggle Auto-punctuation on or off inside System Settings > Keyboard > Dictation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When is built-in Apple Dictation already enough?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you mainly dictate short, already-formed sentences—like quick Mail or Messages replies with ordinary words—stay with built-in macOS Dictation. It’s free, already installed, supports auto-punctuation, and requires zero extra apps or permissions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I still use Apple Speech offline inside an AI dictation app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, in apps that separate speech recognition from AI polishing. Inside MeerKatta on Mac, for example, you can select built-in Apple Speech or On-device Whisper for offline local transcription, and either keep polishing off or pair it with a local model, a BYOK cloud API, or local Claude Code / Codex CLI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does one-time BYOK compare to subscription AI dictation on Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subscription tools (like Wispr Flow, Superwhisper Pro, or MeerKatta Managed AI) handle keys and speed tuning for you at a predictable monthly or yearly rate. A one-time Bring Your Own Key (BYOK) license—such as MacWhisper Pro or MeerKatta Lifetime ($33 launch, normally $49)—avoids ongoing app subscriptions. As with any BYOK setup, quality varies slightly and turnaround speed depends heavily on your chosen provider, and separate API fees may apply (in MeerKatta, we select the model inside each provider to keep quality predictable). MeerKatta’s Managed AI uses the fastest provider configuration we identified through testing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Mac hotkey dictation work in Claude Code, Codex, Slack, and Mail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Apps like MeerKatta use macOS Accessibility focus to paste cleaned text into Mail, Slack, Notes, Google Docs, Notion, Cursor, terminal prompts, and similar editors once you release the hotkey. If an app blocks automated paste or focus changes mid-dictation, MeerKatta keeps the finished text on your clipboard (⌘V) so nothing is lost."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="/" class="logo-link" aria-label="MeerKatta home">
+        <img class="app-logo" src="/app-icon.png" alt="" width="44" height="44">
+        <img class="type-logo" src="/assets/MeerKatta-typelogo-dark.svg" alt="MeerKatta" width="150" height="30">
+      </a>
+      <div class="nav-links">
+        <a href="/use-cases/">Use Cases</a>
+        <a href="/about/">About</a>
+        <a href="/journal/">Field notes</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/welcome/">Get Started</a>
+        <a class="nav-cta" href="/#downloads">Get MeerKatta</a>
+      </div>
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </summary>
+        <div class="mobile-menu-panel">
+          <a href="/use-cases/">Use Cases</a>
+          <a href="/about/">About</a>
+          <a href="/journal/">Field notes</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/welcome/">Get Started</a>
+          <a class="nav-cta" href="/#downloads">Get MeerKatta</a>
+        </div>
+      </details>
+    </div>
+  </nav>
+
+  <main class="journal-article field-note">
+    <a href="/journal/">Field notes</a>
+    <p class="note-label">December 2026 · Comparison guide · 7 min read</p>
+    <p class="eyebrow">Mac dictation &amp; voice-to-text</p>
+    <h1>Built-In Apple Dictation vs. AI Voice-to-Text on Mac: When Is Upgrading Worth It?</h1>
+    <p class="journal-lede">If all you need is a short reply in Mail, start with the dictation already on your Mac. The more interesting question is what happens when you don’t speak in finished sentences—how much editing sits between what you said and what you’d send, and where the thought goes when no text box is open.</p>
+
+    <aside class="note-evidence" aria-labelledby="quick-picks">
+      <p class="note-label">Short answer</p>
+      <h2 id="quick-picks">When to stay built in vs. upgrade on Mac</h2>
+      <ul class="mac-quick-list">
+        <li><strong>Stay with built-in macOS Dictation (free):</strong> if you speak short, rehearsed lines inside an open text box with common vocabulary and want zero extra software.</li>
+        <li><strong>Pair Dictation + Writing Tools (free on supported Macs):</strong> if you only need cleanup occasionally and don’t mind selecting text to rewrite in a second step.</li>
+        <li><strong>Upgrade for files, interviews &amp; meetings:</strong> <strong>MacWhisper</strong> shines for batch audio/video files, speaker labels, subtitles, and system dictation (one-time direct Pro purchase).</li>
+        <li><strong>Upgrade for local-first modes across Windows &amp; Android:</strong> <strong>Superwhisper</strong> offers free basic local Whisper plus Pro modes, BYOK keys, and cross-platform coverage.</li>
+        <li><strong>Upgrade for team cloud dictation + meeting notes:</strong> <strong>Wispr Flow</strong> covers Mac, Windows, iOS, and Android with shared dictionaries on a recurring subscription.</li>
+        <li><strong>Upgrade for calm drafting + automatic Capture + Apple Watch:</strong> <strong>MeerKatta</strong> pairs one-hotkey cursor dictation with automatic Capture mode, custom vocabulary, offline Apple Speech / Whisper, and one-time BYOK ($33 launch) or Managed AI—under one license across Mac, iPhone, iPad, and Apple Watch.</li>
+      </ul>
+      <p class="note-limit">Pricing and macOS behavior reflect official documentation and developer listings verified in December 2026. Rather than faking canned benchmark transcripts, we include a <a href="#self-test">3-prompt self-test</a> you can run on your own Mac microphone.</p>
+    </aside>
+
+    <p class="mac-disclosure"><strong>Editorial disclosure:</strong> We build MeerKatta, so it’s included below alongside Apple’s built-in tools and three independent Mac apps we respect. Where built-in macOS Dictation, MacWhisper, Superwhisper, or Wispr Flow fits your work better, we say so plainly—along with MeerKatta’s honest limits.</p>
+
+    <nav class="mac-toc" aria-label="Jump to section">
+      <span>Jump to:</span>
+      <a href="#options">Option-by-option breakdown</a>
+      <a href="#differences">What actually changes</a>
+      <a href="#self-test">3-prompt self-test</a>
+      <a href="#summary">Side-by-side summary</a>
+      <a href="#how-to-choose">Which to pick</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <section aria-labelledby="options">
+      <h2 id="options">Honest option-by-option breakdown</h2>
+      <p>Browse one approach at a time below—starting with what is already free on your Mac—before looking at the compact <a href="#summary">side-by-side summary table</a> further down.</p>
+
+      <div class="watch-carousel" data-watch-carousel role="region" aria-roledescription="carousel" aria-label="Mac dictation options">
+        <nav class="watch-carousel-pills" aria-label="Choose a Mac dictation option">
+          <a href="#macos-dictation" aria-current="true">1. Dictation</a>
+          <a href="#writing-tools">2. Writing Tools</a>
+          <a href="#macwhisper">3. MacWhisper</a>
+          <a href="#superwhisper">4. Superwhisper</a>
+          <a href="#wispr-flow">5. Wispr Flow</a>
+          <a href="#meerkatta">6. MeerKatta</a>
+        </nav>
+        <div class="watch-carousel-bar" data-carousel-controls hidden>
+          <div class="watch-carousel-pager">
+            <button type="button" class="watch-carousel-btn" data-carousel-prev aria-label="Previous option"><span aria-hidden="true">←</span> Prev</button>
+            <span class="watch-carousel-status" data-carousel-status aria-live="polite">1 of 6</span>
+            <button type="button" class="watch-carousel-btn" data-carousel-next aria-label="Next option">Next <span aria-hidden="true">→</span></button>
+          </div>
+          <button type="button" class="watch-carousel-toggle" data-carousel-toggle aria-expanded="false">Show all 6</button>
+        </div>
+        <div class="watch-app-list watch-carousel-track" data-carousel-track tabindex="0">
+          <article class="watch-app-card is-apple" id="macos-dictation">
+            <div class="mac-app-head">
+              <h3>1. Built-in macOS Dictation</h3>
+              <span class="mac-app-badge">Free · Already on your Mac</span>
+            </div>
+            <p class="mac-app-summary">Already built into <strong>System Settings &gt; Keyboard &gt; Dictation</strong>. Press your microphone key or shortcut inside any text field and watch words stream live at your cursor. Modern macOS supports continuous dictation without a fixed duration cap (stopping after 30 seconds of silence), automatic punctuation in supported languages, and on-device processing on supported Apple silicon models.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li>Completely free, zero install, and no Accessibility permission setup.</li>
+                  <li>On-device models on supported Apple silicon Macs keep general text dictation local.</li>
+                  <li>Fast and reliable when you already know the exact sentence you want to say.</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short</h4>
+                <ul>
+                  <li>Mostly literal: keeps “actually wait,” restarts, tangents, and filler words verbatim.</li>
+                  <li>Requires an editable text box focused first—does nothing if you’re reading a PDF or on the desktop.</li>
+                  <li>Limited custom vocabulary for niche project names, client spellings, and coding acronyms.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Docs:</strong> <a href="https://support.apple.com/guide/mac-help/dictate-messages-and-documents-mh40584/mac" rel="noopener noreferrer">Apple Support — Dictate messages and documents on Mac</a>.</p>
+          </article>
+
+          <article class="watch-app-card is-apple" id="writing-tools">
+            <div class="mac-app-head">
+              <h3>2. macOS Dictation + Apple Writing Tools</h3>
+              <span class="mac-app-badge">Free · Two-step built-in combo</span>
+            </div>
+            <p class="mac-app-summary">If you already own an Apple Intelligence–compatible Mac, you can get basic AI cleanup without installing a third-party app: dictate a rough paragraph verbatim with built-in Dictation, highlight the text, then run <strong>Writing Tools</strong> (Proofread, Rewrite, Friendly, Concise) in supported Mac apps.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li>Zero extra cost or subscription if your Mac already supports Apple Intelligence.</li>
+                  <li>Lets you see your exact raw transcript first and decide case by case whether to polish.</li>
+                  <li>Tightly integrated with Mail, Notes, and native macOS text fields.</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short</h4>
+                <ul>
+                  <li>Two separate manual steps every time (dictate → highlight → trigger Writing Tools → accept).</li>
+                  <li>Still requires an open text box first; no standalone voice-note capture library.</li>
+                  <li>Not all third-party editors, browsers, and terminals expose native Writing Tools equally well, and there is no BYOK or custom tone dictionary.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Best for:</strong> Occasional longer emails when you dictate once or twice a week and want zero extra menu-bar apps.</p>
+          </article>
+
+          <article class="watch-app-card" id="macwhisper">
+            <div class="mac-app-head">
+              <h3>3. MacWhisper</h3>
+              <span class="mac-app-badge">Freemium / One-time Pro · Files &amp; meetings</span>
+            </div>
+            <p class="mac-app-summary">Built by indie developer Jordi Bruin (Goodsnooze), MacWhisper started as a local Whisper file transcriber and grew into a Swiss Army knife for Mac audio. Alongside system-wide hotkey dictation, it handles batch folder transcription, podcast/video files, YouTube URLs, meeting recording (Zoom, Teams, Meet), speaker separation, and subtitle exports.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li>One-time lifetime direct purchase on Pro (no forced subscription; lifetime updates on direct/Gumroad build).</li>
+                  <li>Unbeatable if you transcribe long audio/video files, podcasts, interviews, or SRT/VTT captions.</li>
+                  <li>Supports large local models, alternative engines (e.g. Parakeet), and BYOK API keys for AI cleanup.</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short</h4>
+                <ul>
+                  <li>Direct/Gumroad build and separate Mac storefront build have different pricing and features—check carefully before buying.</li>
+                  <li>More audio-studio tooling than you need if you simply want quick cursor dictation and passing ideas.</li>
+                  <li>No lightweight one-tap Apple Watch thought-capture loop paired with an iPhone Lock Screen inbox.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Published pricing:</strong> Free tier; MacWhisper Pro direct one-time purchase around €64–€65 EUR (~$69–$75 USD; verify current pricing on <code>macwhisper.com</code>).</p>
+          </article>
+
+          <article class="watch-app-card" id="superwhisper">
+            <div class="mac-app-head">
+              <h3>4. Superwhisper</h3>
+              <span class="mac-app-badge">Free local tier / Pro · Cross-platform local-first</span>
+            </div>
+            <p class="mac-app-summary">A local-first AI voice-to-text app spanning macOS, Windows, iOS, and Android. Superwhisper leans heavily into Apple silicon’s Neural Engine for offline Whisper models, customizable formatting “modes” (including optional active-screen context on Pro), file transcription, meeting recording, and BYOK API key support.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li>Generous free tier with unlimited basic local dictation, custom vocabulary, and up to 2 modes.</li>
+                  <li>Cross-platform Pro license covers Mac, Windows, iPhone, and Android under one account.</li>
+                  <li>Supports local models, cloud models, and BYOK keys plus meeting/file workflows.</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short</h4>
+                <ul>
+                  <li>One-time lifetime tier ($249.99 USD published) is a steep upfront jump if you only want everyday dictation.</li>
+                  <li>No native Apple Watch (watchOS) app as of late 2026.</li>
+                  <li>Mode setup and advanced options take more tinkering than a quiet single-hotkey workflow.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Published pricing:</strong> Free basic local tier; Pro $8.49/mo, $84.99/yr, or $249.99 lifetime USD (verify current plans on <code>superwhisper.com</code>).</p>
+          </article>
+
+          <article class="watch-app-card" id="wispr-flow">
+            <div class="mac-app-head">
+              <h3>5. Wispr Flow</h3>
+              <span class="mac-app-badge">Subscription · Cloud cross-platform &amp; teams</span>
+            </div>
+            <p class="mac-app-summary">A polished, cloud-first AI dictation suite built for speed across Mac, Windows, iOS, and Android. It auto-edits rambling speech, supports 100+ languages, includes personal/shared dictionaries and snippets, and adds team governance (SSO, admin controls, HIPAA options) plus a meeting Notetaker on higher tiers.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li>Smooth turnkey experience across Mac, Windows, iOS, and Android without touching API keys.</li>
+                  <li>Free Basic tier lets you try up to 2,000 words per week on desktop before subscribing.</li>
+                  <li>Strong team features (shared snippets, centralized billing, enterprise security).</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short</h4>
+                <ul>
+                  <li>Subscription only—no one-time lifetime license and no BYOK option ($15/mo or $144/yr published for individual Pro).</li>
+                  <li>Cloud-centric architecture rather than local offline Whisper + local CLI cleanup.</li>
+                  <li>No native Apple Watch (watchOS) app as of late 2026.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Published pricing:</strong> Free (2,000 words/wk on desktop); Pro $15/mo or $12/mo billed annually ($144/yr USD; verify current plans on <code>wisprflow.ai</code>).</p>
+          </article>
+
+          <article class="watch-app-card is-mk" id="meerkatta">
+            <div class="mac-app-head">
+              <h3>6. MeerKatta (Our App)</h3>
+              <span class="mac-app-badge">BYOK one-time or Managed AI · Apple ecosystem</span>
+            </div>
+            <p class="mac-app-summary">We designed <a href="/use-cases/ai-dictation-for-mac/">MeerKatta for Mac</a> around one calm hotkey (<code>fn</code> by default—hold to talk or double-tap hands-free). When an editor is focused, it cleans and inserts directly at your cursor; when nothing is focused, the exact same key opens Capture mode and saves to your Library. Under the hood, you keep <strong>Transcribing</strong> separate from <strong>Polishing</strong>.</p>
+            <div class="mac-pros-cons">
+              <div>
+                <h4>Where it shines</h4>
+                <ul>
+                  <li><strong>One hotkey, two smart destinations:</strong> cursor paste in Mail, Slack, docs, or Cursor/terminals—or floating Capture mode when you’re on the desktop reading or thinking.</li>
+                  <li><strong>Mix offline + AI freely:</strong> use built-in Apple Speech or On-device Whisper offline, pair with Managed AI, BYOK cloud APIs, local models, or Mac-only <a href="/journal/dictation-cleanup-with-claude-code-and-codex-cli/">Claude Code &amp; Codex CLI cleanup</a>.</li>
+                  <li><strong>Keeps your actual voice:</strong> separate <a href="/use-cases/custom-vocabulary/">Custom Vocabulary</a> (up to 200 Special Words), Words to Keep, filler control, and <em>Light</em>, <em>Balanced</em>, or <em>Heavy</em> polish.</li>
+                  <li><strong>One license across all 4 Apple devices:</strong> includes <a href="/use-cases/voice-notes-apple-watch/">native Apple Watch</a>, iPhone, iPad, and Mac under the same account, with optional iCloud sync.</li>
+                </ul>
+              </div>
+              <div class="mac-cons">
+                <h4>Where it falls short (honest limits)</h4>
+                <ul>
+                  <li><strong>Apple-only:</strong> no Windows, Android, or web app—pick Superwhisper or Wispr Flow if you split time with Windows.</li>
+                  <li><strong>Not a multi-speaker meeting/file suite:</strong> pick MacWhisper for bulk podcast/video files, diarization, or subtitle exports.</li>
+                  <li><strong>Accessibility permission for auto-paste:</strong> like other Mac dictation apps, cursor insertion requires Accessibility access (otherwise Capture &amp; <code>⌘V</code> clipboard fallback still work safely).</li>
+                  <li><strong>BYOK depends on the provider you choose:</strong> as with any bring-your-own-key setup, quality varies slightly and turnaround speed depends heavily on your chosen provider (MeerKatta selects the model inside each provider to keep quality predictable). If you’d rather skip picking a provider, Managed AI uses the fastest provider configuration we identified through testing.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mac-app-meta"><strong>Published pricing &amp; trials:</strong> Mac includes a <strong>7-day free trial</strong> (no credit card). Lifetime BYOK is <strong>$33 launch</strong> (normally $49), or Managed AI <strong>$9.99/mo</strong> / <strong>$99.99/yr</strong> ($8.33/mo). On the <a href="https://apps.apple.com/app/meerkatta/id6766122029">App Store</a> (iPhone, iPad, Apple Watch), includes a <strong>3,000-word intro pass</strong> before you buy and <strong>first 7 days free</strong> when you subscribe; Apple shows local prices. See <a href="/pricing/">full pricing</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="differences">
+      <h2 id="differences">What actually changes when you move from built-in Dictation to AI voice-to-text</h2>
+      <p>The gap isn’t just raw word accuracy—modern Apple Speech on Apple silicon is already strong on clear sentences. The real difference is <strong>how the workflow handles messy human thinking</strong>:</p>
+
+      <ul class="mac-shifts">
+        <li>
+          <h3>Live words vs. speak-then-polish</h3>
+          <p>Built-in macOS Dictation streams words straight into your document while you speak, which tempts you to stare at typos and edit mid-sentence. Most AI dictation apps record quietly until you release the hotkey, then remove filler and self-corrections (“actually, make that Wednesday”) in one pass.</p>
+        </li>
+        <li>
+          <h3>One locked engine vs. split layers</h3>
+          <p>Built-in Dictation ties recognition and formatting into a single switch. Tools that separate <strong>Transcribing</strong> from <strong>Polishing</strong> let you stay offline with Apple Speech or On-device Whisper for raw capture—and swap the cleanup brain only when you want it.</p>
+        </li>
+        <li>
+          <h3>Taught names &amp; stable tone</h3>
+          <p>Getting an unusual surname, client brand, or internal repo right by default is luck. Remembering it every time because you saved it once in a custom dictionary—without turning a casual Slack note into a stiff corporate email—is what saves daily backspacing.</p>
+        </li>
+        <li>
+          <h3>No text box focused</h3>
+          <p>Built-in Dictation assumes you already chose a destination and placed a blinking cursor. When an idea interrupts you while reading a PDF or code diff, stopping to open Notes breaks the exact thought you wanted to keep.</p>
+        </li>
+      </ul>
+
+      <figure class="mac-visual-card">
+        <a href="/assets/field-notes/providers-and-keys.webp" aria-label="View the real MeerKatta Mac Providers and Keys screen at full size">
+          <img src="/assets/field-notes/providers-and-keys.webp" width="1024" height="833" alt="MeerKatta Mac Providers and Keys screen showing Transcribing choices (Apple Speech, On-device Whisper, Groq, OpenRouter) and Polishing choices (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras)." loading="lazy" decoding="async">
+        </a>
+        <figcaption><strong>Real Mac screenshot (MeerKatta Providers &amp; Keys):</strong> upgrading doesn’t mean abandoning Apple’s own speech engine. Notice how <em>Apple Speech</em> and <em>On-device Whisper</em> sit right alongside cloud APIs for transcription, while optional polishing can run through cloud keys or installed <em>Claude Code</em> / <em>Codex CLI</em>. See <a href="/journal/dictation-with-your-own-api-key/">our BYOK vs. managed AI guide</a>.</figcaption>
+      </figure>
+
+      <div class="mac-two-modes" aria-label="Same hotkey, two destinations in MeerKatta">
+        <div class="mac-mode-box">
+          <p class="mac-mode-tag">Editable field focused</p>
+          <h3>Insert straight at your cursor</h3>
+          <p>Inside Mail, Slack, Notion, Google Docs, Cursor, or terminal prompts, release <code>fn</code> and cleaned text pastes right where you were typing—never forcing another window forward if you click away (safe <code>⌘V</code> clipboard fallback).</p>
+        </div>
+        <div class="mac-mode-box">
+          <p class="mac-mode-tag">No editable field focused</p>
+          <h3>Open floating Capture mode</h3>
+          <p>Reading a spec or looking at your desktop? The same hotkey catches the idea in a quiet card you can <strong>Save to Library</strong>, <strong>Copy</strong>, <strong>Share</strong>, or <strong>Keep speaking</strong>—ready later across Mac, iPhone, iPad, and Apple Watch.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="self-test">
+      <h2 id="self-test">Try it yourself: 3 prompts to test on your own Mac</h2>
+      <p>We intentionally avoid publishing cherry-picked “before vs. after” scores—your microphone, accent, speaking pace, macOS version, and jargon decide far more than a marketing screenshot. Instead, run these three 15-second trials back-to-back on the same Mac using built-in Dictation first, then whichever AI app you’re testing:</p>
+
+      <div class="mac-trials">
+        <article class="mac-trial-card">
+          <p class="mac-trial-num">Trial 01 · Natural reply</p>
+          <h3>A reply with two possible times</h3>
+          <blockquote class="mac-prompt-quote">“Hi Maya, thanks for the proposal. I can meet Tuesday after two or Thursday morning. Which better for you?”</blockquote>
+          <p class="mac-trial-check"><strong>What to inspect:</strong> Read each output as if you were Maya. Can you spot both options at a glance? Did cleanup fix the clipped phrasing gently without turning a friendly question into a confirmed appointment? <strong>A missing comma costs less to fix than a changed commitment.</strong></p>
+        </article>
+
+        <article class="mac-trial-card">
+          <p class="mac-trial-num">Trial 02 · Vocabulary</p>
+          <h3>A name you shouldn’t have to correct twice</h3>
+          <blockquote class="mac-prompt-quote">“Let’s move the Curiowls review to Friday. I’ll bring the Cookids sketches.”</blockquote>
+          <p class="mac-trial-check"><strong>What to inspect:</strong> Substitute two real product, teammate, or client names you type every week. First try with <em>zero setup</em>; then add the spellings where the tool allows and repeat. Getting a name right by default and remembering a name you taught it are two separate benefits.</p>
+        </article>
+
+        <article class="mac-trial-card">
+          <p class="mac-trial-num">Trial 03 · Capture workflow</p>
+          <h3>A thought without a destination</h3>
+          <blockquote class="mac-prompt-quote">“Maybe the problem isn’t finding more time to write. Maybe it’s losing the thought while I’m deciding where to put it.”</blockquote>
+          <p class="mac-trial-check"><strong>What to inspect:</strong> Start at the desktop with <strong>no text field selected</strong>. Compare what you had to open first with Apple Dictation against pressing one hotkey into Capture mode—then come back five minutes later and try to continue the same note. This tests workflow friction, not just raw transcription.</p>
+        </article>
+      </div>
+
+      <figure class="mac-banner-figure">
+        <img src="/assets/field-notes/keyboard-discovery.webp" width="2100" height="749" alt="Illustration of the MeerKatta mascot resting a paw on a single keyboard key beside a soft soundwave bubble." loading="lazy" decoding="async">
+        <figcaption>Note your manual edits after each trial: when built-in dictation already gave you send-ready text, when cleanup saved a real rewrite, and when saving a thought without opening a document mattered most.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="summary">
+      <h2 id="summary">Side-by-side summary: all 6 Mac options compared</h2>
+      <p>Now that you’ve got a rough feel for each option—and what actually separates literal streaming from record-then-polish—here is the compact summary table to compare all six at a glance.</p>
+      <div class="mac-cmp-wrap">
+        <table class="mac-cmp-table">
+          <thead>
+            <tr>
+              <th scope="col">Option</th>
+              <th scope="col">How cleanup works</th>
+              <th scope="col">Offline / local option</th>
+              <th scope="col">No text box focused</th>
+              <th scope="col">Published pricing (USD)</th>
+              <th scope="col">Best fit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">macOS Dictation<span class="mac-row-tag">Built into macOS</span></th>
+              <td>Live literal streaming; auto-punctuation toggle</td>
+              <td>On-device on supported Apple silicon</td>
+              <td>Requires an active text cursor first</td>
+              <td>Free (built in)</td>
+              <td>Short, already-formed sentences</td>
+            </tr>
+            <tr>
+              <th scope="row">Dictation + Writing Tools<span class="mac-row-tag">Built into macOS</span></th>
+              <td>Two-step: dictate raw, highlight &amp; rewrite</td>
+              <td>Depends on Apple Intelligence task</td>
+              <td>Requires an active text cursor first</td>
+              <td>Free (supported Macs)</td>
+              <td>Occasional polish, zero extra apps</td>
+            </tr>
+            <tr>
+              <th scope="row">MacWhisper<span class="mac-row-tag">Goodsnooze</span></th>
+              <td>Dictation + batch files; optional BYOK AI</td>
+              <td>Yes — local Whisper &amp; Parakeet models</td>
+              <td>Audio recording / file workspace</td>
+              <td>Free tier; Pro ~€64–€65 (~$69–$75) direct</td>
+              <td>Podcasts, interviews, meetings &amp; SRT</td>
+            </tr>
+            <tr>
+              <th scope="row">Superwhisper<span class="mac-row-tag">superwhisper.com</span></th>
+              <td>Custom AI modes, optional screen context &amp; BYOK</td>
+              <td>Yes — unlimited basic local Whisper</td>
+              <td>Standalone recording history</td>
+              <td>Free; Pro $8.49/mo, $84.99/yr, $249.99 life</td>
+              <td>Local-first Mac + Windows + Android</td>
+            </tr>
+            <tr>
+              <th scope="row">Wispr Flow<span class="mac-row-tag">wisprflow.ai</span></th>
+              <td>Cloud AI auto-editing, snippets &amp; dictionaries</td>
+              <td>Cloud-first workflow</td>
+              <td>Mobile / desktop dictation focus</td>
+              <td>Free (2k words/wk); Pro $15/mo or $144/yr</td>
+              <td>Cross-platform teams &amp; turnkey cloud</td>
+            </tr>
+            <tr class="is-mk">
+              <th scope="row">MeerKatta<span class="mac-row-tag">Our app · Apple only</span></th>
+              <td>Record-then-polish; custom vocab, filler &amp; tone</td>
+              <td>Yes — Apple Speech, On-device Whisper, local CLI/models</td>
+              <td>Auto-opens Capture mode → Library</td>
+              <td>$33 launch ($49 reg.) BYOK, or $9.99/mo / $99.99/yr*</td>
+              <td>Rough Mac drafts + Apple Watch notes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mac-table-note">*MeerKatta on Mac starts with a 7-day free trial (no credit card). iPhone, iPad, and Apple Watch show local pricing on the <a href="https://apps.apple.com/app/meerkatta/id6766122029">App Store</a> with a 3,000-word intro pass before you buy and 7 days free when you subscribe. One license covers all four Apple devices under the same account.</p>
+    </section>
+
+    <section aria-labelledby="how-to-choose">
+      <h2 id="how-to-choose">How to choose based on how you actually work</h2>
+      <p>Pick the sentence that sounds most like an ordinary Tuesday on your Mac:</p>
+      <div class="mac-pick-grid">
+        <div class="mac-pick">
+          <h3>“I mostly speak quick one-line replies and already know my words.”</h3>
+          <p>Stick with <strong>built-in macOS Dictation</strong>. Turn on Auto-punctuation under Keyboard settings and keep your menu bar empty.</p>
+        </div>
+        <div class="mac-pick">
+          <h3>“I only rewrite a rough dictated email once or twice a week.”</h3>
+          <p>Use <strong>macOS Dictation + Apple Writing Tools</strong> if your Mac supports it—zero extra install and no account to manage.</p>
+        </div>
+        <div class="mac-pick">
+          <h3>“I transcribe interviews, Zoom calls, YouTube videos, or subtitle files.”</h3>
+          <p>Choose <strong>MacWhisper</strong>. Long-file batch workflows, speaker separation, and SRT/DOCX exports are its home turf.</p>
+        </div>
+        <div class="mac-pick">
+          <h3>“I want customizable local AI modes on both Mac and Windows/Android.”</h3>
+          <p>Choose <strong>Superwhisper</strong>. Start on its free local tier and step up to Pro only if you need cloud models, BYOK, or screen context.</p>
+        </div>
+        <div class="mac-pick">
+          <h3>“My team wants shared dictionaries, SSO, and a Windows + Mac cloud plan.”</h3>
+          <p>Choose <strong>Wispr Flow</strong> if recurring subscription pricing and cloud processing fit your workplace policy.</p>
+        </div>
+        <div class="mac-pick">
+          <h3>“I think out loud on Mac and want automatic Capture, Watch notes &amp; BYOK.”</h3>
+          <p>Try <strong>MeerKatta</strong> free for 7 days on Mac—then decide between Managed AI or the one-time $33 launch BYOK license (including Claude Code / Codex CLI cleanup).</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq">Mac dictation &amp; voice-to-text FAQ</h2>
+      <div class="mac-faq">
+        <details>
+          <summary>Is built-in Apple Dictation on Mac private and offline?</summary>
+          <p>On supported Apple silicon Macs and supported languages, Apple processes general text dictation (like composing messages and notes, excluding search boxes) locally on device. Open <strong>System Settings &gt; Keyboard &gt; Dictation</strong> with Dictation enabled and read the note directly beneath the toggle to confirm how your exact Mac and language behave.</p>
+        </details>
+        <details>
+          <summary>Does macOS Dictation still cut off after a fixed time limit?</summary>
+          <p>No fixed total duration cap remains on modern macOS—per Apple’s documentation, you can dictate text of any length continuously. However, it automatically stops if it hears no speech for 30 seconds.</p>
+        </details>
+        <details>
+          <summary>When is built-in Apple Dictation already enough?</summary>
+          <p>Whenever you dictate short, clear phrases inside an already-open text box using standard everyday words. Upgrading only pays back when you regularly pause to think, backtrack mid-sentence, rely on custom names/jargon, or capture ideas away from a focused text field.</p>
+        </details>
+        <details>
+          <summary>Can I still use Apple Speech offline inside an AI dictation app?</summary>
+          <p>Yes—in apps that decouple speech recognition from polishing. Inside MeerKatta on Mac, you can pick <strong>Apple Speech</strong> or <strong>On-device Whisper</strong> for offline transcription, turn polishing off completely, or pair local transcription with a local model, a BYOK API key, or local Claude Code / Codex CLI cleanup.</p>
+        </details>
+        <details>
+          <summary>How does one-time BYOK compare to subscription AI dictation on Mac?</summary>
+          <p>Managed subscriptions handle API keys and speed tuning for a flat recurring fee. One-time BYOK tools—like MacWhisper Pro or MeerKatta Lifetime ($33 launch, normally $49)—remove the ongoing app subscription. As with any BYOK setup, quality varies slightly and turnaround speed depends heavily on your chosen provider, and separate API usage charges may apply (in MeerKatta, we select the model inside each provider to keep quality predictable; on Mac you can also reuse eligible <a href="/journal/dictation-cleanup-with-claude-code-and-codex-cli/">Claude Code or Codex CLI</a> setups). If you’d rather skip picking a provider, MeerKatta’s Managed AI uses the fastest provider configuration we identified through testing.</p>
+        </details>
+        <details>
+          <summary>Does Mac hotkey dictation work in Claude Code, Codex, Slack, and Mail?</summary>
+          <p>Yes. With macOS Accessibility permission granted, MeerKatta detects the focused text field across Mail, Slack, Notes, Google Docs, Notion, Cursor, and terminal prompts and inserts cleaned text on key release. If focus moves to another window or a field restricts automated pasting, it leaves your text safely on the clipboard (<code>⌘V</code>) so nothing disappears.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="note-sources" aria-labelledby="sources">
+      <h2 id="sources">Sources &amp; verification note</h2>
+      <p>Documentation and published USD prices were reviewed in December 2026. Software pricing, regional currencies, and macOS requirements change over time—verify each tool’s official page before purchasing:</p>
+      <ul>
+        <li><a href="https://support.apple.com/guide/mac-help/dictate-messages-and-documents-mh40584/mac" rel="noopener noreferrer">Apple Support: Dictate messages and documents on Mac</a> (on-device check, continuous dictation, 30-second silence stop, auto-punctuation)</li>
+        <li>Published developer pricing and documentation for MacWhisper (<code>macwhisper.com</code> / Goodsnooze), Superwhisper (<code>superwhisper.com</code>), and Wispr Flow (<code>wisprflow.ai</code>).</li>
+      </ul>
+      <p>Spotted an outdated tier or new macOS update? <a href="mailto:hello@meerkatta.com?subject=Mac%20dictation%20guide%20update">Email hello@meerkatta.com</a> and we’ll update this page promptly.</p>
+    </section>
+
+    <section class="note-try" aria-labelledby="try">
+      <p class="note-label">Run the 3-prompt test yourself</p>
+      <h2 id="try">Compare MeerKatta beside Apple Dictation on your own Mac.</h2>
+      <p>Test your next real email, Slack reply, or coding prompt with the same microphone—no credit card required for the 7-day Mac trial.</p>
+      <div class="note-downloads">
+        <a class="btn-primary" href="https://github.com/curiowls/meerkattasparkle/releases/latest/download/MeerKatta-latest.dmg">Download for Mac</a>
+        <a class="btn-secondary" href="/use-cases/ai-dictation-for-mac/">Explore Mac features</a>
+        <a class="btn-secondary" href="https://apps.apple.com/app/meerkatta/id6766122029">Get on the App Store</a>
+      </div>
+      <p class="note-trial">7-day free Mac trial, no credit card required · On the <a href="https://apps.apple.com/app/meerkatta/id6766122029">App Store</a> (iPhone, iPad, Apple Watch): 3,000-word intro pass before you buy and first 7 days free when you subscribe · One license works across all four Apple devices under the same account.</p>
+    </section>
+
+    <aside class="note-related" aria-labelledby="related">
+      <p class="note-label">Keep reading</p>
+      <h2 id="related"><a href="/journal/best-apple-watch-dictation-apps/">Best Apple Watch Dictation &amp; Voice Note Apps (2026) →</a></h2>
+      <p>Want wrist capture to pair with Mac dictation? Compare 8 watchOS voice note apps—or read <a href="/journal/dictation-with-your-own-api-key/">BYOK vs. managed AI</a> and <a href="/journal/dictation-cleanup-with-claude-code-and-codex-cli/">Claude Code &amp; Codex CLI cleanup</a>.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a href="/" class="footer-logo" aria-label="MeerKatta home">
+          <img class="footer-type-logo" src="/assets/MeerKatta-typelogo-dark.svg" alt="MeerKatta" width="140" height="28">
+        </a>
+        <p>Thought capture for Mac, iPhone, iPad, and Apple Watch.</p>
+        <a href="/welcome/" class="footer-primary-link">Getting started</a>
+        <a href="https://apps.apple.com/app/meerkatta/id6766122029" class="footer-primary-link">iPhone, iPad &amp; Apple Watch app</a>
+      </div>
+      <div class="footer-links">
+        <a href="/use-cases/">Use Cases</a>
+        <a href="/about/">About</a>
+        <a href="/journal/">Field notes</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/refund/">Refund</a>
+        <a href="mailto:hello@meerkatta.com">hello@meerkatta.com</a>
+      </div>
+    </div>
+  </footer>
+  <script defer src="/assets/field-notes/watch-carousel.js"></script>
+</body>
+</html>

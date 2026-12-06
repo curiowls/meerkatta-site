@@ -211,6 +211,7 @@
     "lead": "下载 MeerKatta Mac 版，免费体验 7 天（无需绑卡）。开启可选的 iCloud 同步后，你的记录还能与 [App Store](appStore) 上的 iPhone、iPad 和 Apple Watch 保持联动。",
     "relatedLabel": "相关指南：",
     "relatedLinks": [
+      {"label": "对比苹果自带听写与 Mac AI 语音转文字", "href": "/journal/apple-dictation-vs-ai-voice-to-text-mac/"},
       {"label": "Mac 快捷键直输回复", "href": "/journal/the-reply-already-has-a-place/"},
       {"label": "直接听写 vs. 独立记录", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
       {"label": "Claude Code 与 Codex CLI 整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},

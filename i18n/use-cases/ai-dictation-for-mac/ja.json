@@ -211,6 +211,7 @@
     "lead": "Mac 版 MeerKatta はクレジットカード不要で7日間無料。任意の iCloud 同期を有効にすれば、[App Store](appStore) の iPhone・iPad・Apple Watch 版とライブラリがつながります。",
     "relatedLabel": "関連ガイド：",
     "relatedLinks": [
+      {"label": "Apple 標準音声入力 vs Mac AI 音声入力", "href": "/journal/apple-dictation-vs-ai-voice-to-text-mac/"},
       {"label": "返信を Mac ショートカットで音声入力", "href": "/journal/the-reply-already-has-a-place/"},
       {"label": "直接入力と独立した記録の使い分け", "href": "/journal/not-every-thought-belongs-in-the-reply/"},
       {"label": "Claude Code・Codex CLI での文章整理", "href": "/journal/dictation-cleanup-with-claude-code-and-codex-cli/"},

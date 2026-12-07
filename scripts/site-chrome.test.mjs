@@ -5,12 +5,19 @@ import {applySiteChrome} from './site-chrome-plugin.mjs';
 import {renderPage} from '../i18n/render.mjs';
 import {languages, pages, pagePath} from '../i18n/config.mjs';
 
-test('English-only field notes follow localized navigation in every language', () => {
+test('Field notes stays before the CTA on English headers and lives in the footer on non-English locales', () => {
   for (const {code} of languages) {
     for (const page of ['', 'about']) {
       const html = applySiteChrome(renderPage(code, page), pagePath(code, page));
       const links = html.match(/<div class="w-nav-links"[^>]*>([\s\S]*?)<\/div>/)[1];
-      assert.match(links, /<a href="\/journal\/">[^<]+<\/a>\s*$/);
+      const footer = html.match(/<footer class="w-foot"[\s\S]*?<\/footer>/)[0];
+      assert.ok(footer.includes('<a href="/journal/">'), `${code} ${page}: footer must link to /journal/`);
+      assert.match(links, /<a class="w-btn w-btn-small"[^>]*>[^<]+<\/a>\s*$/, `${code} ${page}: primary CTA should anchor end of header nav`);
+      if (code === 'en') {
+        assert.match(links, /<a href="\/journal\/">[^<]+<\/a>\s*<a class="w-btn/, `en ${page}: Field notes should precede primary CTA`);
+      } else {
+        assert.ok(!links.includes('href="/journal/"'), `${code} ${page}: non-English header nav should omit English-only /journal/`);
+      }
     }
   }
 });

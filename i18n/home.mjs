@@ -103,6 +103,9 @@ export function renderHomepage(code, c) {
   body = `<a class="w-skip skip-link" href="#main-content">${e(skipLabels[code])}</a>${body}`;
   body = body.replace('<div class="w-nav-links">', `${languagePicker(code, '', c.language)}<button class="w-menu-toggle" type="button" aria-label="${e(c.menu)}" aria-controls="world-navigation" aria-expanded="false" hidden><span aria-hidden="true"></span></button><div class="w-nav-links" id="world-navigation">`);
   body = body.replace('<a href="#pricing">', `<a href="${path('welcome')}">${e(c.nav[3])}</a><a href="#pricing">`);
+  if (code !== 'en') {
+    body = body.replace(/\s*<a href="\/journal\/">[^<]+<\/a>(?=\s*<a class="w-btn)/, '');
+  }
   for (const page of ['', 'use-cases', 'about', 'pricing', 'welcome', 'help']) {
     body = body.replaceAll(`href="${pagePath('en', page)}"`, `href="${path(page)}"`);
   }

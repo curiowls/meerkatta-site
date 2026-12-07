@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "오프라인 및 AI 선택",
-    "title": "바로 쓰는 관리형부터 내 모델·API 키·CLI까지.",
+    "title": "바로 쓰는 관리형부터 내 API 키·오프라인 엔진·CLI까지.",
     "lead": "MeerKatta는 **전사**(음성→텍스트)와 **다듬기**(선택적 문장 정리)를 분리합니다. 설정 없는 관리형 AI로 바로 시작하거나, 평생 소장 BYOK 라이선스로 오프라인 엔진·클라우드 API·코딩 CLI를 조합해 보세요.",
     "imageAria": "MeerKatta Mac 제공자 및 키 화면 크게 보기",
     "imageAlt": "MeerKatta Mac 제공자 및 키 설정 화면. 전사 옵션(Apple Speech, 온디바이스 Whisper, Groq, OpenRouter)과 다듬기 옵션(Codex CLI, Claude Code, OpenRouter, Groq, Cerebras) 표시.",

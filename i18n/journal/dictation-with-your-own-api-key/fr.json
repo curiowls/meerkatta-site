@@ -80,7 +80,7 @@
       },
       {
         "label": "Vitesse & constance",
-        "byok": "La qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis",
+        "byok": "La qualité varie légèrement et la vitesse dépend fortement du fournisseur choisi (MeerKatta sélectionne le modèle chez chaque fournisseur pour garder une qualité prévisible)",
         "managed": "Réactivité constante — MeerKatta sélectionne le fournisseur le plus rapide selon nos tests"
       },
       {
@@ -100,7 +100,7 @@
       }
     ],
     "afterParagraphs": [
-      "**Quand le BYOK fait-il vraiment économiser ?** Comparez $33 une fois plus votre consommation réelle chez votre fournisseur face à $99.99 par an. Comme le coût de la transcription et du court polissage varie selon le fournisseur, le modèle et le nombre de minutes dictées chaque semaine, nous n’affirmons pas de façon absolue que le BYOK est toujours le moins cher. En pratique, les personnes qui paient déjà un fournisseur API, disposent d’un accès professionnel ou comptent utiliser l’app plusieurs années préfèrent souvent l’achat unique ; celles qui souhaitent zéro configuration et zéro surprise préfèrent en général l’IA gérée.",
+      "**Quand le BYOK fait-il vraiment économiser ?** Comparez $33 une fois plus votre consommation réelle chez votre fournisseur face à $99.99 par an. Comme le coût de la transcription et du court polissage varie selon le fournisseur, les tarifs API en vigueur et le nombre de minutes dictées chaque semaine, nous n’affirmons pas de façon absolue que le BYOK est toujours le moins cher. En pratique, les personnes qui paient déjà un fournisseur API, disposent d’un accès professionnel ou comptent utiliser l’app plusieurs années préfèrent souvent l’achat unique ; celles qui souhaitent zéro configuration et zéro surprise préfèrent en général l’IA gérée.",
       "**Note pour les développeurs sur Codex ou Claude Code :** sur Mac, MeerKatta Lifetime peut aussi détecter les CLI Codex et Claude Code installées pour l’étape de polissage. La détection automatique trouve uniquement l’outil installé — un abonnement authentifié et éligible reste requis, et les limites et conditions du fournisseur s’appliquent. [Lire le guide complet de nettoyage avec Claude Code et Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
     ]
   },
@@ -120,7 +120,7 @@
     "byokItems": [
       "Vous gérez déjà un compte chez un fournisseur IA compatible ou recevez des clés API au travail.",
       "Vous préférez payer une fois votre logiciel Mac plutôt que d’empiler un abonnement à ~$10/mois.",
-      "Vous voulez garder la main directement sur votre compte fournisseur, le choix des modèles et vos limites — même si vitesse et rendu varient selon le fournisseur.",
+      "Vous voulez garder la main directement sur votre compte fournisseur et vos limites d’usage — même si la vitesse dépend du fournisseur choisi.",
       "Vous utilisez déjà au quotidien une CLI éligible Codex ou Claude Code sur Mac."
     ],
     "managedHeading": "Choisissez l’Abonnement géré si…",

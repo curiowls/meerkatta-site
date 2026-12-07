@@ -141,7 +141,7 @@
       {
         "question": "How do speed and quality compare between BYOK and Managed AI?",
         "paragraphs": [
-          "With BYOK (*MeerKatta + Your AI*), output quality varies a bit and turnaround speed varies a lot depending on the provider and model you pick. With Managed AI, we select the fastest provider setup from our testing so cleanup stays snappy with zero tuning.",
+          "With BYOK (*MeerKatta + Your AI*), output quality varies slightly and turnaround speed depends heavily on your chosen provider (MeerKatta selects the model inside each provider to keep quality predictable). With Managed AI, we use the fastest provider configuration we identified through testing so cleanup stays snappy with zero setup.",
           "See our [BYOK vs. Managed AI guide](/journal/dictation-with-your-own-api-key/) or how Mac Lifetime pairs with [Claude Code and Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
         ]
       },

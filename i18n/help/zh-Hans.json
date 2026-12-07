@@ -141,7 +141,7 @@
       {
         "question": "自带密钥（BYOK）和托管 AI 在速度与效果上有什么区别？",
         "paragraphs": [
-          "使用自带密钥（*MeerKatta + Your AI*）时，润色质量会略有差异，而响应速度会因所选服务商和模型不同相差很大。使用托管 AI 时，我们会采用实测响应最快的服务商配置，无需自己调校就能保持轻快稳定。",
+          "使用自带密钥（*MeerKatta + Your AI*）时，润色质量略有差异，响应速度主要取决于你选择的服务商（每个服务商内部由 MeerKatta 统一选定模型，以保证更稳定的质量）。使用托管 AI 时，我们会采用实测响应最快的服务商配置，无需自己调校就能保持轻快稳定。",
           "阅读 [BYOK 与托管 AI 对比指南](/journal/dictation-with-your-own-api-key/)，或了解 Mac 买断版如何搭配 [Claude Code 与 Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)。"
         ]
       },

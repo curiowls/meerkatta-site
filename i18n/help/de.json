@@ -141,7 +141,7 @@
       {
         "question": "Wie unterscheiden sich Tempo und Qualität zwischen BYOK und Verwalteter KI?",
         "paragraphs": [
-          "Bei BYOK (*MeerKatta + Deine KI*) variiert die Qualität leicht und die Geschwindigkeit stark – je nach gewähltem Anbieter und Modell. Bei Verwalteter KI nutzen wir die schnellste Anbieter-Konfiguration aus unseren Tests für dauerhaft zügiges Diktieren ohne Tuning.",
+          "Bei BYOK (*MeerKatta + Deine KI*) variiert die Qualität leicht und das Tempo hängt stark vom gewählten Anbieter ab (MeerKatta wählt das Modell pro Anbieter für verlässliche Qualität). Bei Verwalteter KI nutzen wir die schnellste Anbieter-Konfiguration aus unseren Tests für dauerhaft zügiges Diktieren ohne Einrichtung.",
           "Mehr dazu im [BYOK- vs. Verwaltete-KI-Guide](/journal/dictation-with-your-own-api-key/) oder im Guide zu [Claude Code & Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
         ]
       },

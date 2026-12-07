@@ -141,7 +141,7 @@
       {
         "question": "Como velocidade e qualidade se comparam entre BYOK e IA gerenciada?",
         "paragraphs": [
-          "Com BYOK (*MeerKatta + Your AI*), a qualidade varia um pouco e a velocidade varia bastante dependendo do provedor e modelo escolhidos. Na IA gerenciada, selecionamos a configuração de provedor mais rápida dos nossos testes para manter o ditado ágil sem ajustes.",
+          "Com BYOK (*MeerKatta + Your AI*), a qualidade varia levemente e a velocidade depende bastante do provedor escolhido (o MeerKatta seleciona o modelo dentro de cada provedor para manter a qualidade previsível). Na IA gerenciada, usamos a configuração de provedor mais rápida dos nossos testes para manter o ditado ágil sem ajustes.",
           "Veja o [guia BYOK vs. IA gerenciada](/journal/dictation-with-your-own-api-key/) ou como a compra única no Mac funciona com [Claude Code e Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
         ]
       },

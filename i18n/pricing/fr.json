@@ -33,7 +33,7 @@
         "Dictée Mac par raccourci et mode Capture flottant complets",
         "Connectez vos clés API compatibles, modèles locaux ou Claude Code / Codex CLI",
         "Transcription brute hors ligne incluse (Apple Speech et Whisper sur l’appareil)",
-        "**Vitesse et rendu :** la qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis",
+        "**Vitesse et rendu :** la qualité varie légèrement et la vitesse dépend fortement du fournisseur choisi (MeerKatta choisit le modèle pour chaque fournisseur)",
         "Achat logiciel unique — aucun abonnement MeerKatta récurrent"
       ],
       "cta": "Acheter la licence unique"
@@ -72,7 +72,7 @@
         },
         {
           "aspect": "Vitesse et régularité",
-          "lifetime": "La qualité varie un peu et la vitesse varie fortement selon le fournisseur et le modèle choisis",
+          "lifetime": "La qualité varie légèrement et la vitesse dépend fortement du fournisseur choisi (MeerKatta choisit le modèle par fournisseur)",
           "managed": "**Configuration la plus rapide testée** — nous choisissons le réglage fournisseur le plus rapide de nos tests"
         },
         {
@@ -101,16 +101,16 @@
       "title": "Choisissez l’achat unique si…",
       "bullets": [
         "Vous payez déjà un fournisseur d’API IA ou utilisez une inférence locale.",
-        "Vous souhaitez choisir votre fournisseur, votre modèle ou votre CLI Mac (Claude Code / Codex).",
+        "Vous souhaitez choisir votre propre fournisseur API ou CLI Mac (Claude Code / Codex).",
         "Vous préférez un achat unique sous 50 $US sans abonnement logiciel supplémentaire.",
-        "Régler fournisseur et modèle selon la vitesse et le ton souhaités ne vous dérange pas."
+        "Choisir votre fournisseur selon la vitesse et la facturation souhaitées ne vous dérange pas."
       ]
     },
     "managed": {
       "title": "Choisissez l’IA gérée si…",
       "bullets": [
         "Vous voulez que MeerKatta fonctionne immédiatement sans aucun réglage IA.",
-        "Vous voulez notre **configuration fournisseur la plus rapide testée** sans comparer les modèles vous-même.",
+        "Vous voulez notre **configuration fournisseur la plus rapide testée** sans comparer les fournisseurs vous-même.",
         "Vous ne voulez pas gérer de clés API, de quotas ni de factures tierces.",
         "Vous privilégiez la simplicité du réflexe de capture plutôt que le choix de la pile IA."
       ]
@@ -165,7 +165,7 @@
       },
       {
         "question": "Quelle différence de vitesse et de qualité entre BYOK (achat unique) et IA gérée ?",
-        "answer": "En mode BYOK (achat unique), la qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis. Avec l’IA gérée, nous sélectionnons la configuration fournisseur la plus rapide de nos tests pour une dictée vive et constante sans réglages."
+        "answer": "En mode BYOK (achat unique), la qualité varie légèrement et la vitesse dépend fortement du fournisseur choisi (MeerKatta sélectionne le modèle chez chaque fournisseur pour garder une qualité prévisible). Avec l’IA gérée, nous utilisons la configuration fournisseur la plus rapide de nos tests pour une dictée vive et constante sans réglages."
       },
       {
         "question": "Quels fournisseurs d’API sont pris en charge pour l’achat unique ?",

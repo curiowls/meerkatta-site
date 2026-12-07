@@ -33,7 +33,7 @@
         "Volles Mac-Kurzbefehl-Diktat & schwebender Aufnahmemodus",
         "Eigene unterstützte API-Schlüssel, lokale Modelle oder Claude Code / Codex CLI nutzen",
         "Rohtranskription funktioniert offline (Apple Speech & Whisper auf dem Gerät)",
-        "**Tempo & Ergebnis:** Qualität variiert leicht und Geschwindigkeit variiert stark – je nach gewähltem Anbieter und Modell",
+        "**Tempo & Ergebnis:** Qualität variiert leicht, Tempo stark je nach gewähltem Anbieter (MeerKatta wählt das Modell pro Anbieter)",
         "Einmaliger Softwarekauf – keine wiederkehrende MeerKatta-Gebühr"
       ],
       "cta": "Einmalkauf sichern"
@@ -72,7 +72,7 @@
         },
         {
           "aspect": "Tempo & Konstanz",
-          "lifetime": "Qualität variiert leicht, Tempo variiert stark je nach Anbieter und Modell",
+          "lifetime": "Qualität variiert leicht, Tempo stark je nach gewähltem Anbieter (MeerKatta wählt das Modell pro Anbieter)",
           "managed": "**Schnellstes getestetes Setup** – wir nutzen die schnellste geprüfte Anbieter-Konfiguration"
         },
         {
@@ -101,16 +101,16 @@
       "title": "Wähle Einmalkauf, wenn…",
       "bullets": [
         "Du bereits einen KI-API-Anbieter oder lokale Modelle nutzt.",
-        "Du Anbieter, Modell oder Mac-CLI (Claude Code / Codex) selbst bestimmen willst.",
+        "Du deinen eigenen API-Anbieter oder Mac-CLI (Claude Code / Codex) selbst bestimmen willst.",
         "Du Einmalkäufe unter 50 US-Dollar ohne weiteres Software-Abo bevorzugst.",
-        "Es dir nichts ausmacht, Anbieter und Modell auf dein Wunschtempo abzustimmen."
+        "Es dir nichts ausmacht, den Anbieter nach deinem Wunschtempo und Abrechnungsmodell zu wählen."
       ]
     },
     "managed": {
       "title": "Wähle Verwaltete KI, wenn…",
       "bullets": [
         "MeerKatta ohne jede KI-Konfiguration sofort funktionieren soll.",
-        "Du unser **schnellstes getestetes Anbieter-Setup** nutzen willst, ohne selbst Benchmarks zu fahren.",
+        "Du unser **schnellstes getestetes Anbieter-Setup** nutzen willst, ohne selbst Anbieter zu vergleichen.",
         "Du keine API-Schlüssel, Limits oder separaten Anbieter-Rechnungen verwalten möchtest.",
         "Dir die mühelose Sprachgewohnheit wichtiger ist als der KI-Stack darunter."
       ]
@@ -165,7 +165,7 @@
       },
       {
         "question": "Wie unterscheiden sich Tempo und Qualität zwischen BYOK-Einmalkauf und Verwalteter KI?",
-        "answer": "Beim BYOK-Einmalkauf variiert die Qualität leicht und die Geschwindigkeit stark – je nach gewähltem Anbieter und Modell. Bei Verwalteter KI setzen wir die schnellste Anbieter-Konfiguration aus unseren Tests ein, damit das Diktieren ohne Tuning zügig bleibt."
+        "answer": "Beim BYOK-Einmalkauf variiert die Qualität leicht und das Tempo hängt stark vom gewählten Anbieter ab (MeerKatta wählt das Modell pro Anbieter für verlässliche Qualität). Bei Verwalteter KI nutzen wir die schnellste Anbieter-Konfiguration aus unseren Tests, damit das Diktieren ohne Einrichtung zügig bleibt."
       },
       {
         "question": "Welche API-Anbieter werden für den Einmalkauf unterstützt?",

@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "Offline- & KI-Optionen",
-    "title": "Sofort einsatzbereit – oder mit eigenen Modellen, Schlüsseln oder CLIs.",
+    "title": "Sofort einsatzbereit – oder mit eigenen Schlüsseln, Offline-Engines oder CLIs.",
     "lead": "MeerKatta trennt **Transkription** (Sprache zu Text) von **Überarbeitung** (optionale Glättung). Starte ohne Einrichtung mit Verwalteter KI oder kombiniere mit der einmaligen BYOK-Lizenz Offline-Engines, Cloud-APIs oder lokale Coding-CLIs.",
     "imageAria": "Ansicht Anbieter & Schlüssel in MeerKatta für Mac in voller Größe öffnen",
     "imageAlt": "MeerKatta Mac-Einstellungen unter Anbieter & Schlüssel mit Optionen für Transkription (Apple Speech, Whisper auf dem Gerät, Groq, OpenRouter) und Überarbeitung (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",

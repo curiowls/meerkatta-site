@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "Offline & AI choices",
-    "title": "Managed convenience—or bring your own models, keys, or CLIs.",
+    "title": "Managed convenience—or bring your own keys, offline engines, or CLIs.",
     "lead": "MeerKatta separates **Transcribing** (speech-to-text) from **Polishing** (optional text cleanup). Start on Managed AI with zero configuration, or switch to the one-time BYOK license and mix local offline engines, cloud APIs, or coding CLIs.",
     "imageAria": "View the MeerKatta Mac Providers and Keys screen at full size",
     "imageAlt": "MeerKatta Mac Providers and Keys settings showing Transcribing options (Apple Speech, On-device Whisper, Groq, OpenRouter) and Polishing options (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",

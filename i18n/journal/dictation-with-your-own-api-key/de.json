@@ -80,7 +80,7 @@
       },
       {
         "label": "Tempo & Konstanz",
-        "byok": "Die Qualität schwankt leicht und das Tempo stark – je nach gewähltem Anbieter und Modell",
+        "byok": "Die Qualität schwankt leicht und das Tempo stark – je nach gewähltem Anbieter (MeerKatta wählt das Modell je Anbieter für verlässliche Qualität)",
         "managed": "Konstant flott – MeerKatta wählt die laut unseren Tests schnellste Anbieter-Kombination"
       },
       {
@@ -100,7 +100,7 @@
       }
     ],
     "afterParagraphs": [
-      "**Wann spart BYOK tatsächlich Geld?** Vergleiche einmalig $33 plus deine realen Anbieterkosten mit $99.99 pro Jahr. Da die Preise für Spracherkennung und kurze Textglättung je nach Anbieter, Modell und wöchentlicher Diktierzeit schwanken, behaupten wir nicht pauschal, dass BYOK immer am günstigsten ist. In der Praxis bevorzugen Menschen mit vorhandenem API-Konto, Firmen-Schlüssel oder mehrjähriger Nutzung häufig die Einmallizenz; wer null Überraschungen und null Einrichtung will, fährt mit Verwalteter KI entspannter.",
+      "**Wann spart BYOK tatsächlich Geld?** Vergleiche einmalig $33 plus deine realen Anbieterkosten mit $99.99 pro Jahr. Da die Preise für Spracherkennung und kurze Textglättung je nach Anbieter, aktuellen API-Tarifen und wöchentlicher Diktierzeit schwanken, behaupten wir nicht pauschal, dass BYOK immer am günstigsten ist. In der Praxis bevorzugen Menschen mit vorhandenem API-Konto, Firmen-Schlüssel oder mehrjähriger Nutzung häufig die Einmallizenz; wer null Überraschungen und null Einrichtung will, fährt mit Verwalteter KI entspannter.",
       "**Hinweis für Entwickler mit Codex oder Claude Code:** Auf dem Mac kann MeerKatta Lifetime installierte Codex- und Claude Code-CLIs für die Textglättung automatisch erkennen. Die Erkennung prüft nur das installierte Werkzeug – du benötigst weiterhin ein angemeldetes, berechtigtes Abo beim jeweiligen Anbieter, und dessen Limits und Bedingungen gelten unverändert. [Kompletten Leitfaden für Claude Code & Codex CLI lesen →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
     ]
   },
@@ -120,7 +120,7 @@
     "byokItems": [
       "Du bereits ein Konto bei einem unterstützten KI-Anbieter nutzt oder API-Schlüssel über den Arbeitgeber erhältst.",
       "Du Mac-Software lieber einmal bezahlst, statt ein weiteres ~$10/Monat-Abo zu stapeln.",
-      "Du Anbieterkonto, Modellauswahl und Nutzungslimits direkt selbst steuern möchtest – auch wenn Tempo und Ergebnis je nach Anbieter variieren.",
+      "Du Anbieterkonto und Nutzungslimits direkt selbst steuern möchtest – und weißt, dass das Tempo vom gewählten Anbieter abhängt.",
       "Du auf dem Mac im Alltag ohnehin ein berechtigtes Codex- oder Claude Code-CLI nutzt."
     ],
     "managedHeading": "Wähle das Verwaltete Abo, wenn …",

@@ -141,7 +141,7 @@
       {
         "question": "BYOK とマネージド AI で速度や品質はどう違いますか？",
         "paragraphs": [
-          "BYOK（*MeerKatta + あなたのAI*）では、選ぶプロバイダーとモデルによって品質に多少の差があり、応答速度は大きく変わります。マネージド AI では、テストでもっとも高速だったプロバイダー構成を採用しているため、調整なしで軽快に使えます。",
+          "BYOK（*MeerKatta + あなたのAI*）では品質の差はわずかで、応答速度は選ぶプロバイダーによって大きく変わります（品質を安定させるため、各プロバイダー内のモデルは MeerKatta が選定します）。マネージド AI ではテストでもっとも高速だったプロバイダー構成を採用しているため、設定なしで軽快に使えます。",
           "詳しくは [BYOK vs. マネージド AI ガイド](/journal/dictation-with-your-own-api-key/) または [Claude Code・Codex CLI 活用ガイド](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)をご覧ください。"
         ]
       },

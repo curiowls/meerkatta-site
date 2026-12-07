@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "Opções offline e de IA",
-    "title": "Pronto para usar — ou com seus próprios modelos, chaves ou CLIs.",
+    "title": "Pronto para usar — ou com suas próprias chaves, motores offline ou CLIs.",
     "lead": "O MeerKatta separa **Transcribing** (fala para texto) de **Polishing** (revisão opcional). Comece sem configuração na IA gerenciada ou migre para a licença única BYOK e combine motores offline locais, APIs na nuvem ou CLIs de código.",
     "imageAria": "Ver a tela Providers & Keys do MeerKatta no Mac em tamanho real",
     "imageAlt": "Tela Providers & Keys do MeerKatta no Mac exibindo opções de Transcribing (Apple Speech, On-device Whisper, Groq, OpenRouter) e Polishing (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",

@@ -141,7 +141,7 @@
       {
         "question": "自備金鑰（BYOK）與託管 AI 在速度與品質上有何不同？",
         "paragraphs": [
-          "使用自備金鑰（*MeerKatta + Your AI*）時，潤飾品質會略有差異，而反應速度會因所選供應商與模型不同相差甚大。使用託管 AI 時，我們會採用實測反應最快的供應商配置，無需自行調校就能維持輕快穩定。",
+          "使用自備金鑰（*MeerKatta + Your AI*）時，潤飾品質略有差異，反應速度主要取決於你選擇的供應商（每個供應商內部由 MeerKatta 統一選定模型，以維持更穩定的品質）。使用託管 AI 時，我們會採用實測反應最快的供應商配置，無需自行調校就能維持輕快穩定。",
           "閱讀 [BYOK 與託管 AI 比較指南](/journal/dictation-with-your-own-api-key/)，或了解 Mac 買斷版如何搭配 [Claude Code 與 Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)。"
         ]
       },

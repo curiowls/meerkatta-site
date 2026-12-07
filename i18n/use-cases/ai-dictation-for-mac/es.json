@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "Sin conexión e IA a tu medida",
-    "title": "Listo para usar, o con tus propios modelos, claves o CLI.",
+    "title": "Listo para usar, o con tus propias claves, motores sin conexión o CLI.",
     "lead": "MeerKatta separa la **Transcripción** (voz a texto) del **Pulido** (limpieza opcional). Empieza sin configuración con IA gestionada, o elige la licencia única BYOK para combinar motores locales sin conexión, APIs en la nube o herramientas CLI.",
     "imageAria": "Ver la pantalla Proveedores y claves de MeerKatta en Mac a tamaño completo",
     "imageAlt": "Pantalla Proveedores y claves de MeerKatta en Mac mostrando opciones de Transcripción (Apple Speech, Whisper en el dispositivo, Groq, OpenRouter) y Pulido (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",

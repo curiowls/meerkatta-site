@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "オフラインと AI の選択肢",
-    "title": "手間いらずのマネージドも、自分のモデル・API・CLI も。",
+    "title": "手間いらずのマネージドも、自分の API キー・オフライン・CLI も。",
     "lead": "MeerKatta は**文字起こし**と**文章整理**を分けて選べます。設定不要のマネージド AI で始めることも、買い切り BYOK でローカルオフライン・クラウド API・コーディング CLI を組み合わせることも可能です。",
     "imageAria": "MeerKatta Mac 版の「プロバイダーとキー」画面を原寸で表示",
     "imageAlt": "MeerKatta Mac 版の「プロバイダーとキー」設定画面。文字起こし（Apple Speech、オンデバイス Whisper、Groq、OpenRouter）と文章整理（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）を選択可能。",

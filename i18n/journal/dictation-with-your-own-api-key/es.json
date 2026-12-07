@@ -80,7 +80,7 @@
       },
       {
         "label": "Velocidad y constancia",
-        "byok": "La calidad varía un poco y la velocidad varía bastante según el proveedor y modelo que elijas",
+        "byok": "La calidad varía ligeramente y la velocidad depende bastante del proveedor que elijas (MeerKatta selecciona el modelo dentro de cada proveedor para mantener una calidad predecible)",
         "managed": "Respuesta siempre ágil — MeerKatta elige el proveedor más rápido según nuestras pruebas"
       },
       {
@@ -100,7 +100,7 @@
       }
     ],
     "afterParagraphs": [
-      "**¿Cuándo ahorra dinero realmente BYOK?** Compara $33 una vez más tu consumo real con el proveedor frente a $99.99 al año. Como el coste de voz a texto y de pulido breve varía según proveedor, modelo y minutos dictados por semana, no hacemos la promesa genérica de que BYOK sea siempre lo más barato. En la práctica, quienes ya pagan un proveedor API, tienen acceso por trabajo o usarán la app varios años suelen preferir el pago único. Quienes quieren cero configuración y cero sorpresas en la factura suelen preferir IA gestionada.",
+      "**¿Cuándo ahorra dinero realmente BYOK?** Compara $33 una vez más tu consumo real con el proveedor frente a $99.99 al año. Como el coste de voz a texto y de pulido breve varía según el proveedor, las tarifas API vigentes y los minutos dictados por semana, no hacemos la promesa genérica de que BYOK sea siempre lo más barato. En la práctica, quienes ya pagan un proveedor API, tienen acceso por trabajo o usarán la app varios años suelen preferir el pago único. Quienes quieren cero configuración y cero sorpresas en la factura suelen preferir IA gestionada.",
       "**Nota para desarrolladores que usan Codex o Claude Code:** en Mac, MeerKatta Lifetime también detecta CLIs de Codex y Claude Code instaladas para el paso de limpieza. La detección automática solo encuentra la herramienta instalada: sigues necesitando una suscripción autenticada y elegible, y aplican los límites y términos del proveedor. [Leer la guía completa de limpieza con Claude Code y Codex CLI →](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)"
     ]
   },
@@ -120,7 +120,7 @@
     "byokItems": [
       "Ya mantienes una cuenta en un proveedor de IA compatible o recibes claves API en tu trabajo.",
       "Prefieres pagar una sola vez por el software de Mac en vez de sumar otra suscripción de ~$10/mes.",
-      "Quieres control directo sobre tu cuenta, elección de modelos y límites de uso —aunque la velocidad y los resultados varíen según el proveedor.",
+      "Quieres control directo sobre tu cuenta de proveedor y límites de uso —y no te importa que la velocidad dependa del proveedor elegido.",
       "Ya usas a diario una CLI elegible de Codex o Claude Code en Mac."
     ],
     "managedHeading": "Elige Suscripción gestionada si…",

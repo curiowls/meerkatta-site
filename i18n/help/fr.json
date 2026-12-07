@@ -141,7 +141,7 @@
       {
         "question": "Quelle différence de vitesse et de qualité entre BYOK et IA gérée ?",
         "paragraphs": [
-          "En mode BYOK (*MeerKatta + Votre IA*), la qualité varie légèrement et la vitesse varie beaucoup selon le fournisseur et le modèle choisis. Avec l’IA gérée, nous sélectionnons la configuration fournisseur la plus rapide de nos tests pour un rendu vif sans réglages.",
+          "En mode BYOK (*MeerKatta + Votre IA*), la qualité varie légèrement et la vitesse dépend fortement du fournisseur choisi (MeerKatta sélectionne le modèle chez chaque fournisseur pour garder une qualité prévisible). Avec l’IA gérée, nous utilisons la configuration fournisseur la plus rapide de nos tests pour un rendu vif sans réglages.",
           "Voir le [guide BYOK vs. IA gérée](/journal/dictation-with-your-own-api-key/) ou l’utilisation sur Mac avec [Claude Code et Codex CLI](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)."
         ]
       },

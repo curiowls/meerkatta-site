@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "Hors ligne & choix d’IA",
-    "title": "Clé en main — ou avec vos propres modèles, clés API ou CLI.",
+    "title": "Clé en main — ou avec vos propres clés API, moteurs hors ligne ou CLI.",
     "lead": "MeerKatta sépare la **Transcription** (voix vers texte) du **Polissage** (révision optionnelle). Démarrez sans configuration avec l’IA gérée, ou optez pour la licence unique BYOK afin de combiner moteurs hors ligne, API cloud ou CLI de code.",
     "imageAria": "Afficher l’écran Fournisseurs & Clés de MeerKatta sur Mac en grand",
     "imageAlt": "Écran Fournisseurs & Clés de MeerKatta sur Mac montrant les moteurs de Transcription (Apple Speech, Whisper sur l’appareil, Groq, OpenRouter) et de Polissage (Codex CLI, Claude Code, OpenRouter, Groq, Cerebras).",

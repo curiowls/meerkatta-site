@@ -129,7 +129,7 @@
   },
   "providers": {
     "eyebrow": "离线与 AI 选项",
-    "title": "开箱即用，或自由接入你的本地模型、API 与 CLI。",
+    "title": "开箱即用，或自由接入你的 API 密钥、离线引擎与 CLI。",
     "lead": "MeerKatta 将**转写**（语音转文字）与**润色**（可选文字整理）分开设置。你可以先用零配置的托管 AI 起步，也可以选择买断版 BYOK，自由搭配离线引擎、云端 API 或本地编程 CLI。",
     "imageAria": "查看大图：MeerKatta Mac 服务商与密钥界面",
     "imageAlt": "MeerKatta Mac 服务商与密钥设置界面，展示转写选项（Apple Speech、设备端 Whisper、Groq、OpenRouter）与润色选项（Codex CLI、Claude Code、OpenRouter、Groq、Cerebras）。",

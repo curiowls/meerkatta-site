@@ -33,7 +33,7 @@
         "Ditado por atalho no Mac e modo Capture flutuante completos",
         "Conecte suas chaves API compatíveis, modelos locais ou Claude Code / Codex CLI",
         "Transcrição bruta offline incluída (Apple Speech e Local Whisper)",
-        "**Velocidade e qualidade:** a qualidade varia um pouco e a velocidade varia bastante conforme o provedor e o modelo escolhidos",
+        "**Velocidade e qualidade:** a qualidade varia levemente e a velocidade depende bastante do provedor escolhido (o MeerKatta seleciona o modelo em cada provedor)",
         "Compra única do software — sem cobrança recorrente do MeerKatta"
       ],
       "cta": "Comprar compra única"
@@ -72,7 +72,7 @@
         },
         {
           "aspect": "Velocidade e consistência",
-          "lifetime": "Qualidade varia um pouco e velocidade varia bastante dependendo do provedor e modelo escolhidos",
+          "lifetime": "Qualidade varia levemente e velocidade depende bastante do provedor escolhido (o MeerKatta escolhe o modelo por provedor)",
           "managed": "**Configuração mais rápida testada** — selecionamos o provedor mais rápido dos nossos testes"
         },
         {
@@ -101,16 +101,16 @@
       "title": "Escolha Compra única se…",
       "bullets": [
         "Você já paga por um provedor de API de IA ou roda modelos localmente.",
-        "Quer liberdade para escolher provedor, modelo ou CLI no Mac (Claude Code / Codex).",
+        "Quer escolher seu próprio provedor de API ou CLI no Mac (Claude Code / Codex).",
         "Prefere uma compra única abaixo de 50 dólares sem mais uma assinatura recorrente.",
-        "Não se importa em ajustar provedor e modelo conforme a velocidade e o estilo desejados."
+        "Não se importa em escolher o provedor conforme a velocidade e a cobrança que prefere."
       ]
     },
     "managed": {
       "title": "Escolha IA gerenciada se…",
       "bullets": [
         "Quer que o MeerKatta funcione na hora sem nenhuma configuração de IA.",
-        "Prefere nossa **configuração de provedor mais rápida testada** sem precisar fazer benchmarks.",
+        "Prefere nossa **configuração de provedor mais rápida testada** sem precisar comparar provedores.",
         "Não quer lidar com chaves API, limites ou faturas separadas de provedores.",
         "Valoriza mais manter o hábito de capturar ideias sem atrito do que montar sua pilha de IA."
       ]
@@ -165,7 +165,7 @@
       },
       {
         "question": "Como velocidade e qualidade se comparam entre BYOK (compra única) e IA gerenciada?",
-        "answer": "Com BYOK (compra única), a qualidade varia um pouco e a velocidade varia bastante dependendo do provedor e modelo escolhidos. Na IA gerenciada, selecionamos a configuração de provedor mais rápida dos nossos testes para manter o ditado ágil e consistente sem ajustes."
+        "answer": "Com BYOK (compra única), a qualidade varia levemente e a velocidade depende bastante do provedor escolhido (o MeerKatta seleciona o modelo dentro de cada provedor para manter a qualidade previsível). Na IA gerenciada, usamos a configuração de provedor mais rápida dos nossos testes para manter o ditado ágil e consistente sem ajustes."
       },
       {
         "question": "Quais provedores de API são compatíveis com a compra única?",

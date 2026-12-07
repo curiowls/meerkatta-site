@@ -141,7 +141,7 @@
       {
         "question": "BYOK와 관리형 AI는 속도와 품질에서 어떻게 다른가요?",
         "paragraphs": [
-          "BYOK(*MeerKatta + 당신의 AI*)는 선택한 제공자와 모델에 따라 품질에 약간의 차이가 있고 응답 속도는 크게 달라질 수 있습니다. 관리형 AI는 자체 테스트에서 가장 빠른 제공자 구성을 적용해 별도 튜닝 없이 빠르고 일관된 결과를 제공합니다.",
+          "BYOK(*MeerKatta + 당신의 AI*)는 품질 차이가 작고 응답 속도가 선택한 제공자에 따라 크게 달라집니다(일관된 품질을 위해 각 제공자 내부 모델은 MeerKatta가 선택합니다). 관리형 AI는 자체 테스트에서 가장 빠른 제공자 구성을 적용해 별도 설정 없이 빠르고 일관된 결과를 제공합니다.",
           "자세한 내용은 [BYOK vs. 관리형 AI 가이드](/journal/dictation-with-your-own-api-key/)나 [Claude Code · Codex CLI 연동 가이드](/journal/dictation-cleanup-with-claude-code-and-codex-cli/)를 읽어 보세요."
         ]
       },

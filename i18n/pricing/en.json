@@ -33,7 +33,7 @@
         "Full Mac hotkey dictation & floating Capture mode",
         "Connect your own supported API keys, local models, or Claude Code / Codex CLI",
         "Raw transcription works offline (Apple Speech & On-device Whisper)",
-        "**Speed & output:** quality varies a bit and speed varies a lot depending on the provider and model you choose",
+        "**Speed & output:** quality varies slightly and turnaround speed depends heavily on your chosen provider (MeerKatta selects the model inside each provider)",
         "One-time software purchase — no recurring MeerKatta fee"
       ],
       "cta": "Buy lifetime"
@@ -72,7 +72,7 @@
         },
         {
           "aspect": "Speed & consistency",
-          "lifetime": "Quality varies a bit and speed varies a lot depending on the provider and model you pick",
+          "lifetime": "Quality varies slightly and speed depends heavily on your chosen provider (MeerKatta picks the model inside each provider)",
           "managed": "**Fastest tested setup** — we select the fastest provider configuration from our testing"
         },
         {
@@ -101,16 +101,16 @@
       "title": "Choose Lifetime if…",
       "bullets": [
         "You already pay for an AI API provider or local inference setup.",
-        "You want to choose your own provider, model, or Mac CLI (Claude Code / Codex).",
+        "You want to choose your own API provider or Mac CLI (Claude Code / Codex).",
         "You prefer a one-time purchase under $50 with no recurring MeerKatta fee.",
-        "You don’t mind tuning provider and model choices for the speed and style you like."
+        "You don’t mind choosing your own provider for the speed and billing setup you prefer."
       ]
     },
     "managed": {
       "title": "Choose Managed AI if…",
       "bullets": [
         "You want MeerKatta to work immediately with zero AI setup.",
-        "You want our **fastest tested provider setup** without benchmarking models yourself.",
+        "You want our **fastest tested provider setup** without comparing providers yourself.",
         "You do not want to manage API keys, quotas, or separate provider billing.",
         "You care more about keeping the capture habit effortless than configuring an AI stack."
       ]
@@ -165,7 +165,7 @@
       },
       {
         "question": "How do speed and quality compare between BYOK Lifetime and Managed AI?",
-        "answer": "With BYOK (Lifetime), output quality varies a bit and turnaround speed varies a lot depending on which provider and model you select. With Managed AI, we pick the fastest provider setup from our testing so dictation feels consistently quick with zero tuning."
+        "answer": "With BYOK (Lifetime), output quality varies slightly and turnaround speed depends heavily on your chosen provider (MeerKatta selects the model inside each provider to keep quality predictable). With Managed AI, we use the fastest provider configuration we identified through testing so dictation feels consistently quick with zero setup."
       },
       {
         "question": "Which API providers are supported for Lifetime?",

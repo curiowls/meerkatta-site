@@ -249,11 +249,10 @@ function watchSpeed(dt) {
 }
 function sizeCanvas() {
   if (!scene) return
-  // The scene is soft by nature and its edges are smoothed in the shader, so it is drawn at
-  // roughly one canvas pixel per CSS pixel and scaled up; that costs half as much as before.
-  const scale = Math.min(devicePixelRatio || 1, 1.5) * (innerWidth < 760 ? 0.7 : 0.62) * quality
-  // never more than about a million pixels, however large the window
-  const fit = Math.min(1, Math.sqrt(1.05e6 / (canvas.clientWidth * canvas.clientHeight * scale * scale)))
+  // Keep fur and facial detail at screen resolution; retain adaptive quality for slow GPUs.
+  const scale = Math.min(devicePixelRatio || 1, 1.5) * quality
+  // Bound the cost on large displays without downsampling ordinary desktop viewports.
+  const fit = Math.min(1, Math.sqrt(2.1e6 / (canvas.clientWidth * canvas.clientHeight * scale * scale)))
   scene.resize(Math.round(canvas.clientWidth * scale * fit), Math.round(canvas.clientHeight * scale * fit))
 }
 

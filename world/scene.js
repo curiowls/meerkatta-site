@@ -259,13 +259,14 @@ void main(){
   float ts=0.; float dust=0.;
   vec4 c0=buried?vec4(0.):card(uT0,uS0,uAsp.x,uFlip.x,uHole*HOLE_DEPTH*.85,ro,rd,tHit,uEye0,uEye0b,uLife.x,0.,ts,dust);
   col=col*(1.-c0.a)+c0.rgb;
-  blur=mix(blur,focusBlur(ts),c0.a);
+  // The character is the focal subject, not part of the soft distant scenery.
+  blur=mix(blur,0.,c0.a);
   col=mix(col,mix(lit,sunC,.25),clamp(dust,0.,1.)*.8);
   vec4 c1=buried?vec4(0.):card(uT1,uS1,uAsp.y,uFlip.y,0.,ro,rd,tHit,uEye1,vec4(0.,0.,.0001,.0001),uLife.y,1.7,ts,dust);
   c1*=smoothstep(11.,8.,ts);
   c1.rgb*=mix(vec3(1.),vec3(1.,.84,.74),uDusk);
   col=col*(1.-c1.a)+c1.rgb;
-  blur=mix(blur,focusBlur(ts),c1.a);
+  blur=mix(blur,0.,c1.a);
 
   // Light in the air: faint shafts fanning from the sun, and a few drifting motes that
   // flare as they cross them.

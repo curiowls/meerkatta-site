@@ -217,6 +217,7 @@
     "relatedLabel": "Guias relacionados:",
     "relatedLinks": [
       {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "Fluxos para iPhone e iPad"},
+      {"href": "/journal/best-iphone-ai-dictation-keyboard-apps/", "label": "Comparar teclados de ditado no iPhone e iPad"},
       {"href": "/use-cases/voice-notes-apple-watch/", "label": "Notas de voz no Apple Watch"},
       {"href": "/use-cases/thought-capture/", "label": "Captura de ideias e notas de voz"},
       {"href": "/use-cases/ai-dictation-for-mac/", "label": "Ditado com IA para Mac"},

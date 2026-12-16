@@ -31,6 +31,7 @@ export default defineConfig({
         journalWatchCompare: resolve(__dirname, 'journal/best-apple-watch-dictation-apps/index.html'),
         journalMacCompare: resolve(__dirname, 'journal/apple-dictation-vs-ai-voice-to-text-mac/index.html'),
         journalByokCompare: resolve(__dirname, 'journal/one-time-payment-byok-dictation-apps-mac/index.html'),
+        journalIosCompare: resolve(__dirname, 'journal/best-iphone-ai-dictation-keyboard-apps/index.html'),
         journalCorrection: resolve(__dirname, 'journal/a-correction-is-part-of-the-thought/index.html'),
         journalMascot: resolve(__dirname, 'journal/why-a-meerkat/index.html'),
 

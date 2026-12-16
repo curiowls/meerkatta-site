@@ -217,6 +217,7 @@
     "relatedLabel": "관련 가이드:",
     "relatedLinks": [
       {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "iPhone·iPad 활용 사례"},
+      {"href": "/journal/best-iphone-ai-dictation-keyboard-apps/", "label": "iPhone·iPad 받아쓰기 키보드 비교"},
       {"href": "/use-cases/voice-notes-apple-watch/", "label": "Apple Watch 음성 메모"},
       {"href": "/use-cases/thought-capture/", "label": "생각 기록 및 음성 메모"},
       {"href": "/use-cases/ai-dictation-for-mac/", "label": "Mac AI 받아쓰기"},

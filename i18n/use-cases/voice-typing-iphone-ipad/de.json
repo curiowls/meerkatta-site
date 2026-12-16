@@ -217,6 +217,7 @@
     "relatedLabel": "Weitere Anleitungen:",
     "relatedLinks": [
       {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "Anwendungen für iPhone & iPad"},
+      {"href": "/journal/best-iphone-ai-dictation-keyboard-apps/", "label": "iPhone- & iPad-Diktier-Tastaturen vergleichen"},
       {"href": "/use-cases/voice-notes-apple-watch/", "label": "Sprachnotizen auf der Apple Watch"},
       {"href": "/use-cases/thought-capture/", "label": "Gedanken festhalten & Sprachnotizen"},
       {"href": "/use-cases/ai-dictation-for-mac/", "label": "KI-Diktat für Mac"},

@@ -217,6 +217,7 @@
     "relatedLabel": "Related guides:",
     "relatedLinks": [
       {"href": "/use-cases/?device=ios&intent=focus#finder-title", "label": "iPhone & iPad workflow finder"},
+      {"href": "/journal/best-iphone-ai-dictation-keyboard-apps/", "label": "Compare iPhone & iPad dictation keyboards"},
       {"href": "/use-cases/voice-notes-apple-watch/", "label": "Apple Watch voice notes"},
       {"href": "/use-cases/thought-capture/", "label": "Thought capture & voice notes"},
       {"href": "/use-cases/ai-dictation-for-mac/", "label": "AI dictation for Mac"},

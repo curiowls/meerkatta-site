@@ -278,6 +278,7 @@
     "relatedLabel": "相关指南：",
     "relatedLinks": [
       {"label": "iPhone 与 iPad 语音输入", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "操作按钮与锁屏语音笔记对比", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch 语音笔记", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "自定义词库与个人语气", "href": "/use-cases/custom-vocabulary/"},
       {"label": "接住未说完的念头", "href": "/journal/catch-an-unfinished-thought/"},

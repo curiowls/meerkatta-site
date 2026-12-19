@@ -278,6 +278,7 @@
     "relatedLabel": "Guías relacionadas:",
     "relatedLinks": [
       {"label": "Escritura por voz en iPhone y iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Notas de voz con Botón de acción y Pantalla bloqueada", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Notas de voz en Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "Vocabulario personalizado y voz", "href": "/use-cases/custom-vocabulary/"},
       {"label": "Atrapa una idea inacabada", "href": "/journal/catch-an-unfinished-thought/"},

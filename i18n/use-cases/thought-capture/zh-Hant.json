@@ -278,6 +278,7 @@
     "relatedLabel": "相關指南：",
     "relatedLinks": [
       {"label": "iPhone 與 iPad 語音輸入", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "動作按鈕與鎖定畫面語音筆記比較", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch 語音筆記", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "自訂詞彙與個人語氣", "href": "/use-cases/custom-vocabulary/"},
       {"label": "接住未說完的想法", "href": "/journal/catch-an-unfinished-thought/"},

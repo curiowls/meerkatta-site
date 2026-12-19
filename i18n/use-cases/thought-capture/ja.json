@@ -278,6 +278,7 @@
     "relatedLabel": "関連ガイド：",
     "relatedLinks": [
       {"label": "iPhone・iPad の音声入力", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "アクションボタンとロック画面の音声メモ比較", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch 音声メモ", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "カスタム語彙と自分の声", "href": "/use-cases/custom-vocabulary/"},
       {"label": "途中の思考をキャッチする", "href": "/journal/catch-an-unfinished-thought/"},

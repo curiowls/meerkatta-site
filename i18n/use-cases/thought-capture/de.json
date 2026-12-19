@@ -278,6 +278,7 @@
     "relatedLabel": "Weitere Guides:",
     "relatedLinks": [
       {"label": "Spracheingabe auf iPhone & iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Action-Taste & Sperrbildschirm-Sprachnotizen", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch-Sprachnotizen", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "Eigener Wortschatz & Stimme", "href": "/use-cases/custom-vocabulary/"},
       {"label": "Einen unfertigen Gedanken auffangen", "href": "/journal/catch-an-unfinished-thought/"},

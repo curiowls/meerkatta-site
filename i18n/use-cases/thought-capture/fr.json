@@ -278,6 +278,7 @@
     "relatedLabel": "Guides associés :",
     "relatedLinks": [
       {"label": "Dictée vocale sur iPhone et iPad", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Notes vocales Bouton Action et Écran verrouillé", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Notes vocales sur Apple Watch", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "Vocabulaire personnalisé et voix", "href": "/use-cases/custom-vocabulary/"},
       {"label": "Saisir une pensée inachevée", "href": "/journal/catch-an-unfinished-thought/"},

@@ -278,6 +278,7 @@
     "relatedLabel": "관련 가이드:",
     "relatedLinks": [
       {"label": "iPhone 및 iPad 음성 입력", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "동작 버튼 및 잠금 화면 음성 메모 비교", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch 음성 메모", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "사용자 지정 어휘 및 말투", "href": "/use-cases/custom-vocabulary/"},
       {"label": "덜 끝난 생각 붙잡기", "href": "/journal/catch-an-unfinished-thought/"},

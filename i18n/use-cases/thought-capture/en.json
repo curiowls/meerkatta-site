@@ -278,6 +278,7 @@
     "relatedLabel": "Related guides:",
     "relatedLinks": [
       {"label": "iPhone & iPad voice typing", "href": "/use-cases/voice-typing-iphone-ipad/"},
+      {"label": "Action Button & Lock Screen voice notes", "href": "/journal/iphone-action-button-lock-screen-voice-notes/"},
       {"label": "Apple Watch voice notes", "href": "/use-cases/voice-notes-apple-watch/"},
       {"label": "Custom vocabulary & voice", "href": "/use-cases/custom-vocabulary/"},
       {"label": "Catch an unfinished thought", "href": "/journal/catch-an-unfinished-thought/"},

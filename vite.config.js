@@ -33,6 +33,7 @@ export default defineConfig({
         journalByokCompare: resolve(__dirname, 'journal/one-time-payment-byok-dictation-apps-mac/index.html'),
         journalIosCompare: resolve(__dirname, 'journal/best-iphone-ai-dictation-keyboard-apps/index.html'),
         journalLockScreenCompare: resolve(__dirname, 'journal/iphone-action-button-lock-screen-voice-notes/index.html'),
+        journalGraveyard: resolve(__dirname, 'journal/escape-the-voice-memo-graveyard/index.html'),
         journalCorrection: resolve(__dirname, 'journal/a-correction-is-part-of-the-thought/index.html'),
         journalMascot: resolve(__dirname, 'journal/why-a-meerkat/index.html'),
 

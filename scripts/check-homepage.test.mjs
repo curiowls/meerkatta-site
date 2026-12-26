@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {languages, pagePath} from '../i18n/config.mjs';
 import {catalogs, renderPage} from '../i18n/render.mjs';
 import {homepageCopy} from '../i18n/home.mjs';
@@ -70,4 +71,10 @@ test('All nine homepages link directly to core commercial use-case and technical
       'https://lugugul.com/products',
     ]);
   }
+});
+
+test('Homepage #downloads and #pricing anchors declare scroll-margin-top to clear fixed nav', () => {
+  const worldCss = readFileSync(new URL('../world/world.css', import.meta.url), 'utf8');
+  assert.match(worldCss, /#downloads\s*\{[^}]*scroll-margin-top:/, '#downloads must declare scroll-margin-top so Get MeerKatta keeps hero buttons in view');
+  assert.match(worldCss, /\.under\s*\{[^}]*scroll-margin-top:/, '.under (#pricing) must declare scroll-margin-top to clear fixed nav');
 });

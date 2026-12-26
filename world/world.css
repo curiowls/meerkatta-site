@@ -97,6 +97,10 @@ main { position: relative; z-index: 1; }
 .hero .wink { display: block; font-size: 0.42em; font-weight: 600; letter-spacing: 0; color: var(--brand); margin-bottom: 0.5em; }
 .lede { font-size: clamp(17px, 1.6vw, 21px); max-width: 34ch; color: var(--body-ink); }
 .hero .actions { justify-content: center; margin-top: 6px; }
+#downloads {
+  scroll-margin-top: max(96px, calc(100vh - 240px));
+  scroll-margin-top: max(96px, calc(100svh - 240px));
+}
 .orb-spot-hero { position: absolute; left: 50%; bottom: max(60px, 8%); width: clamp(84px, 9vw, 124px); height: clamp(84px, 9vw, 124px); translate: -50% 0; }
 .scroll-cue {
   position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); white-space: nowrap;
@@ -269,7 +273,7 @@ kbd { font: 600 13px var(--display); padding: 6px 10px; border-radius: 9px; back
 .shelf p { text-align: center; font: 600 12px var(--display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand-strong); }
 
 /* Underground: pricing and FAQ */
-.under { display: grid; gap: clamp(28px, 6vh, 64px); padding: 0 var(--gutter) 70vh; }
+.under { display: grid; gap: clamp(28px, 6vh, 64px); padding: 0 var(--gutter) 70vh; scroll-margin-top: 80px; }
 .panel { max-width: 940px; width: 100%; margin: 0 auto; padding: clamp(24px, 4vw, 44px); border-radius: 28px; background: rgba(251, 246, 238, 0.94); box-shadow: 0 24px 60px rgba(70, 40, 16, 0.26); scroll-margin-top: 80px; }
 .w-head { max-width: 680px; margin: 0 auto; text-align: center; display: grid; gap: 12px; }
 .w-head > p:not(.eyebrow) { color: var(--body-ink); font-size: 16px; }
